@@ -33,7 +33,9 @@ A curated reading order across papers (e.g. "Road to relativity").
 | `id` | string | Unique kebab-case. |
 | `title`, `subtitle` | string | |
 | `intro` | string | Why the papers come in this order; 1–3 paragraphs. |
-| `paperIds` | string[] | Existing paper ids, in reading order. No duplicates inside a path. |
+| `paperIds` | string[] | Existing paper ids, in reading order. No duplicates inside a path. Every id must resolve to a paper in `papers`; the validator fails on unknown refs. |
+
+Current path ids include: `road-to-relativity`, `birth-of-the-quantum`, `the-nucleus`, `thermodynamics-and-statistical-mechanics`, `radiation-electrons-radioactivity`, `atomic-structure-and-spectra`, `general-relativity-and-cosmology`, `quantum-field-theory-origins`, `condensed-matter-low-temperature`.
 
 ### `PaperMeta`
 
@@ -54,6 +56,7 @@ A curated reading order across papers (e.g. "Road to relativity").
 | `difficulty` | number | 1 (accessible), 2 (intermediate), 3 (advanced). |
 | `tags` | string[] | Short topical tags. |
 | `textMode` | string | `hosted` \| `working-translation` \| `paraphrase`. See **Text modes**. |
+| `copyrightException` | string \| omitted | Optional. Documents a deliberate departure from the year↔textMode rule. When set, the validator emits a **warning** instead of failing that check. |
 | `file` | string | Always `papers/<id>.json`, relative to `content/`. |
 | `license` | License | Required. What is hosted and where it came from. Displayed in the paper header. |
 
@@ -79,9 +82,19 @@ A curated reading order across papers (e.g. "Road to relativity").
 | `working-translation` | Our own English translation/paraphrase of the argument, paragraph by paragraph, from the PD original (German/French). Never copied from a modern copyrighted translation. | Original is PD but no PD English translation exists (Planck, Einstein photoelectric/Brownian, Heisenberg, Schrödinger, Born, de Broglie, Noether). |
 | `paraphrase` | Our own close summary in our own words, clearly labelled; the reader is told to open the original alongside. | Original may still be in US copyright (published after `pdCutoffYear`; e.g. Chadwick 1932, EPR 1935, Meitner–Frisch 1939, Bohr–Wheeler 1939). |
 
+### Copyright cutoff (1930)
+
+As of 2026, US public domain covers works **published in or before 1930** (`pdCutoffYear: 1930`).
+
+| Year | Language | Required `textMode` |
+| --- | --- | --- |
+| ≤ 1930 | English | `hosted` |
+| ≤ 1930 | non-English | `working-translation` (project's own), unless a PD English translation is hosted |
+| ≥ 1931 | any | `paraphrase` |
+
 The UI labels the left column with the mode. `paraphrase` papers show a prominent notice with the link to the published source.
 
-Rule of thumb: the validator rejects `textMode: "hosted"` when `year > pdCutoffYear`, and rejects `license.hostedText` values that don't match `textMode`.
+Rule of thumb: the validator **rejects** `textMode: "hosted"` / `working-translation` when `year > pdCutoffYear`, and rejects `license.hostedText` values that don't match `textMode`. If `copyrightException` is set on the paper, that year↔mode mismatch is a **warning** instead of a failure. Pre-cutoff `paraphrase` and English `working-translation` also warn unless an exception is documented.
 
 ---
 
@@ -241,3 +254,16 @@ Progress is per browser. **Export notes** in the header downloads Markdown (all 
 3. Is there a PD English translation (published ≤ cutoff)? Then `hostedText: "public-domain-translation"` and name the translator. The 1923 Methuen *The Principle of Relativity* (Perrett & Jeffery) is the main case.
 4. Otherwise write a **working translation** from the PD original. Never copy a modern copyrighted translation. Wikisource translations are usually CC BY-SA; prefer writing your own to avoid mixing licenses.
 5. Fill `license` completely and honestly. The UI shows it.
+
+---
+
+## Incoming patches (`content/_incoming/`)
+
+Collaborators may update catalog metadata without hand-editing `papers.json`:
+
+1. Drop `content/_incoming/<id>.json` — a JSON object whose `id` matches an existing paper, plus any top-level fields to overwrite.
+2. Nested objects (`license`, and any other object-valued fields) are **replaced wholesale**, not deep-merged.
+3. Run `python3 scripts/merge_incoming.py` (supports `--dry-run`, `--index`, `--incoming`).
+4. On success the script prints per-id changed fields, writes `papers.json`, and deletes applied patch files. Unknown ids or invalid JSON abort with **nothing** applied.
+
+Do not run merge against a live `_incoming/` directory while other agents are still writing patches unless you are the coordinator.

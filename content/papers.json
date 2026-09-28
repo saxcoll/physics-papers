@@ -16,9 +16,14 @@
         "maxwell-1865-electromagnetic",
         "michelson-morley-1887",
         "lorentz-1904-electromagnetic",
+        "poincare-1906-electron-dynamics",
         "einstein-1905-electrodynamics",
         "einstein-1905-inertia-energy",
         "minkowski-1908-space-time",
+        "einstein-1911-light-deflection",
+        "einstein-1915-perihelion",
+        "einstein-1915-field-equations",
+        "schwarzschild-1916-solution",
         "einstein-1916-general-relativity"
       ]
     },
@@ -28,13 +33,25 @@
       "subtitle": "From black-body radiation to the Dirac electron",
       "intro": "Planck's energy elements, Einstein's light quanta, Bohr's atom, de Broglie's matter waves, Heisenberg's matrices, Schrödinger's wave equation, Born's probabilities, and Dirac's relativistic electron.",
       "paperIds": [
+        "wien-1896-distribution",
+        "rayleigh-1900-radiation",
+        "planck-1900-quantum-hypothesis",
         "planck-1901-distribution",
         "einstein-1905-photoelectric",
+        "einstein-1907-specific-heats",
         "bohr-1913-atoms",
+        "compton-1923-scattering",
         "de-broglie-1924-waves",
+        "bose-1924-statistics",
         "heisenberg-1925-umdeutung",
+        "born-jordan-1925-matrix",
+        "dirac-1925-fundamental-equations",
+        "born-heisenberg-jordan-1926",
         "schrodinger-1926-eigenvalues",
         "born-1926-collisions",
+        "fermi-1926-statistics",
+        "heisenberg-1927-uncertainty",
+        "davisson-germer-1927",
         "dirac-1928-electron"
       ]
     },
@@ -45,9 +62,107 @@
       "intro": "Rutherford's nuclear atom, Chadwick's neutron, Meitner–Frisch's fission insight, and Bohr–Wheeler's liquid-drop mechanism.",
       "paperIds": [
         "rutherford-1911-scattering",
+        "gamow-1928-alpha-decay",
         "chadwick-1932-neutron",
+        "cockcroft-walton-1932",
+        "fermi-1934-beta-decay",
+        "yukawa-1935-meson",
+        "hahn-strassmann-1939",
         "meitner-frisch-1939",
         "bohr-wheeler-1939"
+      ]
+    },
+    {
+      "id": "thermodynamics-and-statistical-mechanics",
+      "title": "Thermodynamics and statistical mechanics",
+      "subtitle": "From H-theorem to Ising",
+      "intro": "Boltzmann's kinetic irreversibility and combinatorial entropy, Gibbs's chemical thermodynamics, Einstein's Brownian motion and quantum specific heats, Bose and Fermi statistics, and Onsager's exact Ising solution. A path from 19th-century kinetic theory to modern statistical mechanics.",
+      "paperIds": [
+        "boltzmann-1872-h-theorem",
+        "boltzmann-1877-entropy-probability",
+        "gibbs-1876-equilibria",
+        "einstein-1905-brownian",
+        "einstein-1907-specific-heats",
+        "bose-1924-statistics",
+        "fermi-1926-statistics",
+        "onsager-1944-ising"
+      ]
+    },
+    {
+      "id": "radiation-electrons-radioactivity",
+      "title": "Radiation, electrons, radioactivity",
+      "subtitle": "X-rays, corpuscles, and spontaneous rays",
+      "intro": "Röntgen's X-rays, Becquerel's uranium rays, the Curies' polonium, Thomson's electron, and Millikan's charge — the experimental turn that made atomic physics possible, with Hertz's waves as the Maxwellian prelude.",
+      "paperIds": [
+        "hertz-1888-electric-waves",
+        "rontgen-1895-x-rays",
+        "becquerel-1896-uranium-radiation",
+        "curie-curie-1898-polonium",
+        "thomson-1897-cathode-rays",
+        "millikan-1913-electron-charge"
+      ]
+    },
+    {
+      "id": "atomic-structure-and-spectra",
+      "title": "Atomic structure and spectra",
+      "subtitle": "From Rutherford to Pauli",
+      "intro": "The nuclear atom, Bohr's quantized orbits, Bragg and Moseley's X-ray probes, Franck–Hertz collisions, Sommerfeld's fine structure, Stern–Gerlach, and Pauli's exclusion principle — building the old quantum theory of the atom.",
+      "paperIds": [
+        "rutherford-1911-scattering",
+        "bohr-1913-atoms",
+        "bragg-1913-crystal-xrays",
+        "moseley-1913-atomic-numbers",
+        "franck-hertz-1914",
+        "sommerfeld-1916-fine-structure",
+        "stern-gerlach-1922",
+        "pauli-1925-exclusion",
+        "uhlenbeck-goudsmit-1925-spin"
+      ]
+    },
+    {
+      "id": "general-relativity-and-cosmology",
+      "title": "General relativity and cosmology",
+      "subtitle": "Field equations to expanding universes",
+      "intro": "Einstein's light deflection, perihelion, and field equations; Schwarzschild's exact solution; cosmological constant and Friedmann–Lemaître expansion; Hubble's distance–velocity law; then Oppenheimer–Volkoff neutron cores and Oppenheimer–Snyder collapse.",
+      "paperIds": [
+        "einstein-1911-light-deflection",
+        "einstein-1915-perihelion",
+        "einstein-1915-field-equations",
+        "schwarzschild-1916-solution",
+        "einstein-1916-general-relativity",
+        "einstein-1917-cosmology",
+        "friedmann-1922-universe",
+        "lemaitre-1927-universe",
+        "hubble-1929-nebulae",
+        "oppenheimer-volkoff-1939",
+        "oppenheimer-snyder-1939"
+      ]
+    },
+    {
+      "id": "quantum-field-theory-origins",
+      "title": "Quantum field theory origins",
+      "subtitle": "Radiation, antimatter, and mesons",
+      "intro": "Einstein's A and B coefficients, Dirac's electron and monopole, Anderson's positron, Fermi's β-decay interaction, and Yukawa's meson — the first steps from quantum mechanics toward quantized fields and particle physics.",
+      "paperIds": [
+        "einstein-1917-radiation",
+        "dirac-1928-electron",
+        "dirac-1931-monopole",
+        "anderson-1933-positron",
+        "fermi-1934-beta-decay",
+        "yukawa-1935-meson",
+        "epr-1935"
+      ]
+    },
+    {
+      "id": "condensed-matter-low-temperature",
+      "title": "Condensed matter and low temperature",
+      "subtitle": "Superconductivity and superfluidity",
+      "intro": "Kamerlingh Onnes's superconductivity, Einstein's quantum specific heats, and the 1938 helium-II flow experiments of Kapitsa and Allen–Misener — the cryogenic discoveries that opened condensed-matter physics.",
+      "paperIds": [
+        "kamerlingh-onnes-1911-superconductivity",
+        "einstein-1907-specific-heats",
+        "kapitsa-1938-helium",
+        "allen-misener-1938-helium"
       ]
     }
   ],
@@ -897,6 +1012,2021 @@
         },
         "attribution": "Paraphrase only (selected). Original may still be in US copyright.",
         "notes": "Published 1939. Selected paraphrase; open the Physical Review paper alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "boltzmann-1872-h-theorem",
+      "title": "Further Studies on the Thermal Equilibrium of Gas Molecules",
+      "originalTitle": "Weitere Studien über das Wärmegleichgewicht unter Gasmolekülen",
+      "authors": [
+        "Ludwig Boltzmann"
+      ],
+      "year": 1872,
+      "citation": "Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 66 (1872), 275–370",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Boltzmann derives the Boltzmann transport equation and proves the H-theorem: a quantity H built from the velocity distribution decreases monotonically for colliding molecules, yielding the Maxwellian as the equilibrium distribution. The paper founds kinetic irreversibility and the statistical reading of the second law.",
+      "prerequisites": [],
+      "estimatedMinutes": 120,
+      "difficulty": 3,
+      "tags": [
+        "statistical-mechanics",
+        "kinetic-theory",
+        "h-theorem"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/boltzmann-1872-h-theorem.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Sitzungsberichte (Austrian Academy; digitized)",
+          "url": "https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_66_1872/284/",
+          "edition": "66 (1872), 275–370"
+        },
+        "attribution": "Working translation from Boltzmann's 1872 German text (US PD).",
+        "notes": "Original German US PD (1872). Fresh working translation; modern copyrighted translations not used.",
+        "scope": "selected"
+      }
+    },
+    {
+      "id": "boltzmann-1877-entropy-probability",
+      "title": "On the Relation between the Second Law of the Mechanical Theory of Heat and the Probability Calculus",
+      "originalTitle": "Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung",
+      "authors": [
+        "Ludwig Boltzmann"
+      ],
+      "year": 1877,
+      "citation": "Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 76 (1877), 373–435",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Boltzmann connects thermodynamic entropy to combinatorial probability: the most probable distribution of energy among molecules maximizes W, and S is proportional to log W. This is the conceptual origin of S = k log W and of statistical mechanics as counting microstates.",
+      "prerequisites": [
+        "boltzmann-1872-h-theorem"
+      ],
+      "estimatedMinutes": 100,
+      "difficulty": 3,
+      "tags": [
+        "statistical-mechanics",
+        "entropy",
+        "probability"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/boltzmann-1877-entropy-probability.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Sitzungsberichte (Austrian Academy)",
+          "url": "https://archive.org/details/sitzungsbericht07wigoog",
+          "edition": "76 (1877), 373–435"
+        },
+        "attribution": "Working translation from Boltzmann's 1877 German text (US PD).",
+        "notes": "Original German US PD (1877). Fresh working translation (selected).",
+        "scope": "selected"
+      }
+    },
+    {
+      "id": "gibbs-1876-equilibria",
+      "title": "On the Equilibrium of Heterogeneous Substances (selected)",
+      "originalTitle": "On the Equilibrium of Heterogeneous Substances",
+      "authors": [
+        "J. Willard Gibbs"
+      ],
+      "year": 1876,
+      "citation": "Transactions of the Connecticut Academy of Arts and Sciences 3 (1876–1878), 108–248",
+      "language": "en",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Gibbs's monumental memoir on chemical thermodynamics. Chemical potential, phase equilibria, and the conditions for heterogeneous equilibrium are set out with geometric and analytic precision. Selected: the equilibrium criteria and definition of potentials.",
+      "prerequisites": [],
+      "estimatedMinutes": 150,
+      "difficulty": 3,
+      "tags": [
+        "thermodynamics",
+        "chemical-potential",
+        "phase-equilibria"
+      ],
+      "textMode": "hosted",
+      "file": "papers/gibbs-1876-equilibria.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "public-domain-original",
+        "source": {
+          "name": "Internet Archive / Connecticut Academy",
+          "url": "https://archive.org/details/onequilibriumhe00gibbgoog",
+          "edition": "Trans. Conn. Acad. 3 (1876–1878); selected"
+        },
+        "attribution": "Original English, 1876–78. US public domain.",
+        "notes": "English original published 1876–78. Hosted selected sections from public-domain sources.",
+        "scope": "selected"
+      }
+    },
+    {
+      "id": "hertz-1888-electric-waves",
+      "title": "On Electromagnetic Waves in Air and Their Reflection",
+      "originalTitle": "Über elektromagnetische Wellen im Luftraume und deren Reflexion",
+      "authors": [
+        "Heinrich Hertz"
+      ],
+      "year": 1888,
+      "citation": "Annalen der Physik 34 (1888), 609–623",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Hertz generates and detects free electromagnetic waves with spark-gap oscillators, measuring wavelength and demonstrating reflection — experimental confirmation of Maxwell's electromagnetic theory of light.",
+      "prerequisites": [
+        "maxwell-1865-electromagnetic"
+      ],
+      "estimatedMinutes": 60,
+      "difficulty": 2,
+      "tags": [
+        "electromagnetism",
+        "waves",
+        "maxwell"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/hertz-1888-electric-waves.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Annalen der Physik (Internet Archive)",
+          "url": "https://archive.org/details/annalenderphysi38unkngoog",
+          "edition": "34 (1888), 609–623"
+        },
+        "attribution": "Working translation from Hertz's 1888 German text (US PD).",
+        "notes": "Original German US PD (1888). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "rontgen-1895-x-rays",
+      "title": "On a New Kind of Rays",
+      "originalTitle": "Über eine neue Art von Strahlen",
+      "authors": [
+        "Wilhelm Conrad Röntgen"
+      ],
+      "year": 1895,
+      "citation": "Sitzungsberichte der Physikalisch-medizinischen Gesellschaft zu Würzburg (1895), 132–141",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Röntgen announces X-rays: penetrating radiation from a cathode-ray tube that blackens photographic plates and casts shadows of bones. The discovery opens medical imaging and a new probe of matter.",
+      "prerequisites": [],
+      "estimatedMinutes": 40,
+      "difficulty": 1,
+      "tags": [
+        "x-rays",
+        "discovery",
+        "radiation"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/rontgen-1895-x-rays.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Würzburg Sitzungsberichte / Wikisource",
+          "url": "https://de.wikisource.org/wiki/%C3%9Cber_eine_neue_Art_von_Strahlen",
+          "edition": "1895 preliminary communication"
+        },
+        "attribution": "Working translation from Röntgen's 1895 German text (US PD).",
+        "notes": "Original German US PD (1895). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "becquerel-1896-uranium-radiation",
+      "title": "On the Radiations Emitted by Phosphorescence",
+      "originalTitle": "Sur les radiations émises par phosphorescence",
+      "authors": [
+        "Henri Becquerel"
+      ],
+      "year": 1896,
+      "citation": "Comptes rendus de l'Académie des Sciences 122 (1896), 420–421",
+      "language": "fr",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Becquerel finds that uranium salts fog photographic plates without prior sun exposure — spontaneous radioactivity, distinct from phosphorescence and from Röntgen's X-rays.",
+      "prerequisites": [
+        "rontgen-1895-x-rays"
+      ],
+      "estimatedMinutes": 25,
+      "difficulty": 1,
+      "tags": [
+        "radioactivity",
+        "discovery",
+        "uranium"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/becquerel-1896-uranium-radiation.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Comptes rendus (Gallica / Wikisource)",
+          "url": "https://fr.wikisource.org/wiki/Sur_les_radiations_%C3%A9mises_par_phosphorescence",
+          "edition": "122 (1896), 420–421"
+        },
+        "attribution": "Working translation from Becquerel's 1896 French text (US PD).",
+        "notes": "Original French US PD (1896). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "curie-curie-1898-polonium",
+      "title": "On a New Radioactive Substance Contained in Pitchblende",
+      "originalTitle": "Sur une substance nouvelle radio-active, contenue dans la pechblende",
+      "authors": [
+        "Pierre Curie",
+        "Marie Skłodowska-Curie"
+      ],
+      "year": 1898,
+      "citation": "Comptes rendus de l'Académie des Sciences 127 (1898), 175–178",
+      "language": "fr",
+      "tier": 2,
+      "status": "stub",
+      "overview": "The Curies chemically concentrate a new radioactive substance from pitchblende, more active than uranium, and name it polonium. Chemical search guided by radioactivity measurement begins.",
+      "prerequisites": [
+        "becquerel-1896-uranium-radiation"
+      ],
+      "estimatedMinutes": 30,
+      "difficulty": 1,
+      "tags": [
+        "radioactivity",
+        "polonium",
+        "chemistry"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/curie-curie-1898-polonium.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Comptes rendus (Gallica)",
+          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k3082d/f177.item",
+          "edition": "127 (1898), 175–178"
+        },
+        "attribution": "Working translation from the Curies' 1898 French text (US PD).",
+        "notes": "Original French US PD (1898). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "thomson-1897-cathode-rays",
+      "title": "Cathode Rays",
+      "originalTitle": "Cathode Rays",
+      "authors": [
+        "J. J. Thomson"
+      ],
+      "year": 1897,
+      "citation": "Philosophical Magazine 44 (1897), 293–316",
+      "language": "en",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Thomson measures e/m for cathode rays and argues they are corpuscles far lighter than atoms — the electron. Deflection by electric and magnetic fields settles the particle nature of the rays.",
+      "prerequisites": [],
+      "estimatedMinutes": 70,
+      "difficulty": 2,
+      "tags": [
+        "electron",
+        "cathode-rays",
+        "atomic-structure"
+      ],
+      "textMode": "hosted",
+      "file": "papers/thomson-1897-cathode-rays.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "public-domain-original",
+        "source": {
+          "name": "Philosophical Magazine (Internet Archive)",
+          "url": "https://archive.org/details/londonedinburghd4445lond",
+          "edition": "Series 5, Vol. 44 (1897)"
+        },
+        "attribution": "Original English, 1897. US public domain.",
+        "notes": "English original 1897. Hosted from public-domain sources.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "wien-1896-distribution",
+      "title": "On the Energy Distribution in the Emission Spectrum of a Black Body",
+      "originalTitle": "Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers",
+      "authors": [
+        "Wilhelm Wien"
+      ],
+      "year": 1896,
+      "citation": "Annalen der Physik 58 (1896), 662–669",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Wien proposes an exponential spectral distribution for black-body radiation that fits the short-wavelength data of the 1890s. Planck's later quantum law reduces to Wien's formula in the high-frequency limit.",
+      "prerequisites": [],
+      "estimatedMinutes": 50,
+      "difficulty": 2,
+      "tags": [
+        "black-body",
+        "radiation",
+        "quantum"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/wien-1896-distribution.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Annalen der Physik",
+          "url": "https://doi.org/10.1002/andp.18962940803",
+          "edition": "58 (1896), 662–669"
+        },
+        "attribution": "Working translation from Wien's 1896 German text (US PD).",
+        "notes": "Original German US PD (1896). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "rayleigh-1900-radiation",
+      "title": "Remarks upon the Law of Complete Radiation",
+      "originalTitle": "Remarks upon the Law of Complete Radiation",
+      "authors": [
+        "Lord Rayleigh"
+      ],
+      "year": 1900,
+      "citation": "Philosophical Magazine 49 (1900), 539–540",
+      "language": "en",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Rayleigh argues that classical equipartition applied to cavity modes yields a spectral density proportional to T/λ⁴ at long wavelengths — the Rayleigh–Jeans limit that later exposes the ultraviolet catastrophe.",
+      "prerequisites": [
+        "wien-1896-distribution"
+      ],
+      "estimatedMinutes": 30,
+      "difficulty": 2,
+      "tags": [
+        "black-body",
+        "radiation",
+        "classical"
+      ],
+      "textMode": "hosted",
+      "file": "papers/rayleigh-1900-radiation.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "public-domain-original",
+        "source": {
+          "name": "Philosophical Magazine (Internet Archive)",
+          "url": "https://archive.org/details/londonedinburghd4950lond",
+          "edition": "Series 5, Vol. 49 (1900)"
+        },
+        "attribution": "Original English, 1900. US public domain.",
+        "notes": "English original 1900. Hosted from public-domain sources.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "planck-1900-quantum-hypothesis",
+      "title": "On the Theory of the Energy Distribution Law of the Normal Spectrum",
+      "originalTitle": "Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum",
+      "authors": [
+        "Max Planck"
+      ],
+      "year": 1900,
+      "citation": "Verhandlungen der Deutschen Physikalischen Gesellschaft 2 (1900), 237–245",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Planck's 14 December 1900 lecture introducing energy elements ε = hν in the combinatorial counting of resonator energy. Distinct from the 1901 Annalen derivation already in the catalog; this is the first public statement of the quantum hypothesis.",
+      "prerequisites": [
+        "wien-1896-distribution",
+        "rayleigh-1900-radiation"
+      ],
+      "estimatedMinutes": 60,
+      "difficulty": 3,
+      "tags": [
+        "quantum",
+        "black-body",
+        "planck"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/planck-1900-quantum-hypothesis.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Verhandlungen der DPG (facsimile / archive)",
+          "url": "https://archive.org/details/verhandlungende02unkngoog",
+          "edition": "2 (1900), 237–245"
+        },
+        "attribution": "Working translation from Planck's December 1900 German text (US PD).",
+        "notes": "Original German US PD (1900). Fresh working translation; distinct from the 1901 Annalen paper.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "poincare-1906-electron-dynamics",
+      "title": "On the Dynamics of the Electron",
+      "originalTitle": "Sur la dynamique de l'électron",
+      "authors": [
+        "Henri Poincaré"
+      ],
+      "year": 1906,
+      "citation": "Rendiconti del Circolo Matematico di Palermo 21 (1906), 129–176",
+      "language": "fr",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Poincaré analyzes Lorentz's electron theory, introduces the Lorentz group, and discusses relativistic dynamics and stresses needed for electron stability. A mathematical precursor and parallel to Einstein's 1905 kinematics.",
+      "prerequisites": [
+        "lorentz-1904-electromagnetic"
+      ],
+      "estimatedMinutes": 120,
+      "difficulty": 3,
+      "tags": [
+        "special-relativity",
+        "electron",
+        "lorentz-group"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/poincare-1906-electron-dynamics.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Rendiconti Palermo / Internet Archive",
+          "url": "https://archive.org/details/rendicontidelci21cirogoog",
+          "edition": "21 (1906), 129–176; selected"
+        },
+        "attribution": "Working translation (selected) from Poincaré's 1906 French text (US PD).",
+        "notes": "Original French US PD (1906). Fresh selected working translation.",
+        "scope": "selected"
+      }
+    },
+    {
+      "id": "einstein-1907-specific-heats",
+      "title": "Planck's Theory of Radiation and the Theory of Specific Heat",
+      "originalTitle": "Die Plancksche Theorie der Strahlung und die Theorie der spezifischen Wärme",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "year": 1907,
+      "citation": "Annalen der Physik 22 (1907), 180–190",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Einstein applies Planck's energy quanta to oscillators in a solid, predicting that specific heats fall at low temperature. The first quantum theory of solids and a bridge from black-body radiation to matter.",
+      "prerequisites": [
+        "planck-1901-distribution"
+      ],
+      "estimatedMinutes": 60,
+      "difficulty": 2,
+      "tags": [
+        "quantum",
+        "specific-heat",
+        "solids"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/einstein-1907-specific-heats.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Annalen der Physik / Einstein Papers",
+          "url": "https://einsteinpapers.press.princeton.edu/vol2-doc/380",
+          "edition": "22 (1907), 180–190"
+        },
+        "attribution": "Working translation from Einstein's 1907 German text (US PD).",
+        "notes": "Original German US PD (1907). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "einstein-1911-light-deflection",
+      "title": "On the Influence of Gravitation on the Propagation of Light",
+      "originalTitle": "Über den Einfluss der Schwerkraft auf die Ausbreitung des Lichtes",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "year": 1911,
+      "citation": "Annalen der Physik 35 (1911), 898–908",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Using the equivalence principle, Einstein predicts gravitational redshift and a deflection of starlight by the Sun (half the later GR value). A key step from special relativity toward general relativity.",
+      "prerequisites": [
+        "einstein-1905-electrodynamics"
+      ],
+      "estimatedMinutes": 50,
+      "difficulty": 2,
+      "tags": [
+        "general-relativity",
+        "gravitation",
+        "light-deflection"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/einstein-1911-light-deflection.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Annalen der Physik / Einstein Papers",
+          "url": "https://einsteinpapers.press.princeton.edu/vol3-doc/379",
+          "edition": "35 (1911), 898–908"
+        },
+        "attribution": "Working translation from Einstein's 1911 German text (US PD).",
+        "notes": "Original German US PD (1911). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "einstein-1915-perihelion",
+      "title": "Explanation of the Perihelion Motion of Mercury from the General Theory of Relativity",
+      "originalTitle": "Erklärung der Perihelbewegung des Merkur aus der allgemeinen Relativitätstheorie",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "year": 1915,
+      "citation": "Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften (1915), 831–839",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Einstein computes Mercury's anomalous perihelion advance from nearly-final field equations and obtains ~43″ per century — the first empirical success of general relativity.",
+      "prerequisites": [
+        "einstein-1911-light-deflection"
+      ],
+      "estimatedMinutes": 70,
+      "difficulty": 3,
+      "tags": [
+        "general-relativity",
+        "mercury",
+        "perihelion"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/einstein-1915-perihelion.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Preussische Akademie Sitzungsberichte / ADS",
+          "url": "https://articles.adsabs.harvard.edu/pdf/1915SPAW.......831E",
+          "edition": "1915, 831–839"
+        },
+        "attribution": "Working translation from Einstein's November 1915 German text (US PD).",
+        "notes": "Original German US PD (1915). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "einstein-1915-field-equations",
+      "title": "The Field Equations of Gravitation",
+      "originalTitle": "Die Feldgleichungen der Gravitation",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "year": 1915,
+      "citation": "Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften (1915), 844–847",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Einstein presents the generally covariant gravitational field equations Gμν = κ Tμν in their final November 1915 form, completing the dynamical core of general relativity.",
+      "prerequisites": [
+        "einstein-1915-perihelion"
+      ],
+      "estimatedMinutes": 45,
+      "difficulty": 3,
+      "tags": [
+        "general-relativity",
+        "field-equations"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/einstein-1915-field-equations.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Preussische Akademie Sitzungsberichte / Einstein Papers",
+          "url": "https://einsteinpapers.press.princeton.edu/vol6-doc/245",
+          "edition": "1915, 844–847"
+        },
+        "attribution": "Working translation from Einstein's November 25, 1915 German text (US PD).",
+        "notes": "Original German US PD (1915). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "schwarzschild-1916-solution",
+      "title": "On the Gravitational Field of a Mass Point according to Einstein's Theory",
+      "originalTitle": "Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie",
+      "authors": [
+        "Karl Schwarzschild"
+      ],
+      "year": 1916,
+      "citation": "Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften (1916), 189–196",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Schwarzschild gives the first exact vacuum solution of Einstein's field equations for a point mass — the Schwarzschild metric — proving uniqueness under spherical symmetry and recovering the perihelion result exactly.",
+      "prerequisites": [
+        "einstein-1915-field-equations"
+      ],
+      "estimatedMinutes": 70,
+      "difficulty": 3,
+      "tags": [
+        "general-relativity",
+        "schwarzschild",
+        "exact-solutions"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/schwarzschild-1916-solution.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Preussische Akademie Sitzungsberichte / ADS",
+          "url": "https://articles.adsabs.harvard.edu/pdf/1916SPAW.......189S",
+          "edition": "1916, 189–196"
+        },
+        "attribution": "Working translation from Schwarzschild's 1916 German text (US PD).",
+        "notes": "Original German US PD (1916). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "einstein-1917-radiation",
+      "title": "On the Quantum Theory of Radiation",
+      "originalTitle": "Zur Quantentheorie der Strahlung",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "year": 1917,
+      "citation": "Physikalische Zeitschrift 18 (1917), 121–128",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Einstein introduces spontaneous and stimulated emission coefficients (A and B), derives Planck's law from detailed balance, and argues that each quantum transfer carries momentum hν/c — foreshadowing the photon and the laser.",
+      "prerequisites": [
+        "planck-1901-distribution",
+        "einstein-1905-photoelectric"
+      ],
+      "estimatedMinutes": 70,
+      "difficulty": 2,
+      "tags": [
+        "quantum",
+        "radiation",
+        "stimulated-emission"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/einstein-1917-radiation.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Physikalische Zeitschrift / Einstein Papers",
+          "url": "https://einsteinpapers.press.princeton.edu/vol6-doc/381",
+          "edition": "18 (1917), 121–128"
+        },
+        "attribution": "Working translation from Einstein's 1917 German text (US PD).",
+        "notes": "Original German US PD (1917). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "einstein-1917-cosmology",
+      "title": "Cosmological Considerations in the General Theory of Relativity",
+      "originalTitle": "Kosmologische Betrachtungen zur allgemeinen Relativitätstheorie",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "year": 1917,
+      "citation": "Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften (1917), 142–152",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Einstein introduces a spatially closed static cosmos and the cosmological constant Λ to allow a finite matter-filled universe consistent with the field equations — the founding paper of relativistic cosmology.",
+      "prerequisites": [
+        "einstein-1915-field-equations"
+      ],
+      "estimatedMinutes": 60,
+      "difficulty": 3,
+      "tags": [
+        "cosmology",
+        "general-relativity",
+        "cosmological-constant"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/einstein-1917-cosmology.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Preussische Akademie / Einstein Papers",
+          "url": "https://einsteinpapers.press.princeton.edu/vol6-doc/540",
+          "edition": "1917, 142–152"
+        },
+        "attribution": "Working translation from Einstein's 1917 German text (US PD).",
+        "notes": "Original German US PD (1917). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "kamerlingh-onnes-1911-superconductivity",
+      "title": "On the Sudden Change in the Rate at which the Resistance of Mercury Disappears",
+      "originalTitle": "On the Sudden Change in the Rate at which the Resistance of Mercury Disappears",
+      "authors": [
+        "Heike Kamerlingh Onnes"
+      ],
+      "year": 1911,
+      "citation": "Communications from the Physical Laboratory at the University of Leiden No. 122b (1911); Proc. KNAW 14 (1911), 113–115",
+      "language": "en",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Kamerlingh Onnes reports that the electrical resistance of mercury drops abruptly near 4.2 K — the discovery of superconductivity, made possible by liquid-helium temperatures.",
+      "prerequisites": [],
+      "estimatedMinutes": 35,
+      "difficulty": 1,
+      "tags": [
+        "superconductivity",
+        "low-temperature",
+        "mercury"
+      ],
+      "textMode": "hosted",
+      "file": "papers/kamerlingh-onnes-1911-superconductivity.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "public-domain-original",
+        "source": {
+          "name": "KNAW Proceedings / Leiden Communications",
+          "url": "https://www.dwc.knaw.nl/DL/publications/PU00013005.pdf",
+          "edition": "Proc. KNAW 14 (1911)"
+        },
+        "attribution": "Original English, 1911. US public domain.",
+        "notes": "English original 1911. Hosted from public-domain sources.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "millikan-1913-electron-charge",
+      "title": "On the Elementary Electrical Charge and the Avogadro Constant",
+      "originalTitle": "On the Elementary Electrical Charge and the Avogadro Constant",
+      "authors": [
+        "Robert A. Millikan"
+      ],
+      "year": 1913,
+      "citation": "Physical Review 2 (1913), 109–143",
+      "language": "en",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Millikan's oil-drop determination of the elementary charge e and Avogadro's number. Discrete drops in charge establish the atomicity of electricity with high precision.",
+      "prerequisites": [
+        "thomson-1897-cathode-rays"
+      ],
+      "estimatedMinutes": 80,
+      "difficulty": 2,
+      "tags": [
+        "electron",
+        "fundamental-constants",
+        "experiment"
+      ],
+      "textMode": "hosted",
+      "file": "papers/millikan-1913-electron-charge.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "public-domain-original",
+        "source": {
+          "name": "Physical Review (APS)",
+          "url": "https://doi.org/10.1103/PhysRev.2.109",
+          "edition": "2 (1913), 109–143"
+        },
+        "attribution": "Original English, 1913. US public domain.",
+        "notes": "English original 1913. Hosted from public-domain sources.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "bragg-1913-crystal-xrays",
+      "title": "The Diffraction of Short Electromagnetic Waves by a Crystal",
+      "originalTitle": "The Diffraction of Short Electromagnetic Waves by a Crystal",
+      "authors": [
+        "W. L. Bragg"
+      ],
+      "year": 1913,
+      "citation": "Proceedings of the Cambridge Philosophical Society 17 (1913), 43–57",
+      "language": "en",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Lawrence Bragg interprets Laue spots as reflections from crystal planes and writes nλ = 2d sin θ — Bragg's law — founding X-ray crystallography.",
+      "prerequisites": [
+        "rontgen-1895-x-rays"
+      ],
+      "estimatedMinutes": 55,
+      "difficulty": 2,
+      "tags": [
+        "x-rays",
+        "crystallography",
+        "bragg-law"
+      ],
+      "textMode": "hosted",
+      "file": "papers/bragg-1913-crystal-xrays.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "public-domain-original",
+        "source": {
+          "name": "Cambridge Philosophical Society / Internet Archive",
+          "url": "https://archive.org/details/proceedingsofcam1712camb",
+          "edition": "17 (1913), 43–57"
+        },
+        "attribution": "Original English, 1913. US public domain.",
+        "notes": "English original 1913. Hosted from public-domain sources.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "moseley-1913-atomic-numbers",
+      "title": "The High-Frequency Spectra of the Elements",
+      "originalTitle": "The High-Frequency Spectra of the Elements",
+      "authors": [
+        "H. G. J. Moseley"
+      ],
+      "year": 1913,
+      "citation": "Philosophical Magazine 26 (1913), 1024–1034",
+      "language": "en",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Moseley's law: X-ray frequencies scale with the square of atomic number. The periodic table is ordered by Z, not atomic weight, and missing elements are predicted.",
+      "prerequisites": [
+        "bohr-1913-atoms",
+        "bragg-1913-crystal-xrays"
+      ],
+      "estimatedMinutes": 50,
+      "difficulty": 2,
+      "tags": [
+        "atomic-structure",
+        "x-rays",
+        "periodic-table"
+      ],
+      "textMode": "hosted",
+      "file": "papers/moseley-1913-atomic-numbers.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "public-domain-original",
+        "source": {
+          "name": "Philosophical Magazine (Internet Archive)",
+          "url": "https://archive.org/details/londonedinburghd26lond",
+          "edition": "Series 6, Vol. 26 (1913)"
+        },
+        "attribution": "Original English, 1913. US public domain.",
+        "notes": "English original 1913. Hosted from public-domain sources.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "franck-hertz-1914",
+      "title": "Collisions between Electrons and Mercury Atoms",
+      "originalTitle": "Über Zusammenstöße zwischen Elektronen und den Molekülen des Quecksilberdampfes und die Ionisierungsspannung desselben",
+      "authors": [
+        "James Franck",
+        "Gustav Hertz"
+      ],
+      "year": 1914,
+      "citation": "Verhandlungen der Deutschen Physikalischen Gesellschaft 16 (1914), 457–467",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Franck and Hertz show that electrons lose energy in mercury vapor only in discrete quanta near 4.9 eV, matching a spectral line — direct evidence for Bohr's quantized atomic levels.",
+      "prerequisites": [
+        "bohr-1913-atoms"
+      ],
+      "estimatedMinutes": 45,
+      "difficulty": 2,
+      "tags": [
+        "atomic-structure",
+        "quantum",
+        "experiment"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/franck-hertz-1914.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Verhandlungen der DPG",
+          "url": "https://doi.org/10.1002/andp.19143550603",
+          "edition": "16 (1914), 457–467"
+        },
+        "attribution": "Working translation from Franck–Hertz 1914 German text (US PD).",
+        "notes": "Original German US PD (1914). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "sommerfeld-1916-fine-structure",
+      "title": "On the Quantum Theory of Spectral Lines",
+      "originalTitle": "Zur Quantentheorie der Spektrallinien",
+      "authors": [
+        "Arnold Sommerfeld"
+      ],
+      "year": 1916,
+      "citation": "Annalen der Physik 51 (1916), 1–94",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Sommerfeld generalizes Bohr's atom with elliptical orbits and a relativistic fine-structure formula, introducing azimuthal and radial quantum numbers. Selected: the fine-structure argument.",
+      "prerequisites": [
+        "bohr-1913-atoms"
+      ],
+      "estimatedMinutes": 100,
+      "difficulty": 3,
+      "tags": [
+        "atomic-structure",
+        "spectra",
+        "fine-structure"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/sommerfeld-1916-fine-structure.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Annalen der Physik",
+          "url": "https://doi.org/10.1002/andp.19163561702",
+          "edition": "51 (1916), 1–94; selected"
+        },
+        "attribution": "Working translation (selected) from Sommerfeld's 1916 German text (US PD).",
+        "notes": "Original German US PD (1916). Fresh selected working translation.",
+        "scope": "selected"
+      }
+    },
+    {
+      "id": "friedmann-1922-universe",
+      "title": "On the Curvature of Space",
+      "originalTitle": "Über die Krümmung des Raumes",
+      "authors": [
+        "Alexander Friedmann"
+      ],
+      "year": 1922,
+      "citation": "Zeitschrift für Physik 10 (1922), 377–386",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Friedmann finds non-static solutions of Einstein's equations with expanding or contracting spatial curvature — the Friedmann universes that underlie modern Big Bang cosmology.",
+      "prerequisites": [
+        "einstein-1917-cosmology"
+      ],
+      "estimatedMinutes": 55,
+      "difficulty": 3,
+      "tags": [
+        "cosmology",
+        "general-relativity",
+        "expanding-universe"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/friedmann-1922-universe.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Zeitschrift für Physik",
+          "url": "https://doi.org/10.1007/BF01332580",
+          "edition": "10 (1922), 377–386"
+        },
+        "attribution": "Working translation from Friedmann's 1922 German text (US PD).",
+        "notes": "Original German US PD (1922). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "stern-gerlach-1922",
+      "title": "Experimental Demonstration of Directional Quantization in a Magnetic Field",
+      "originalTitle": "Der experimentelle Nachweis der Richtungsquantelung im Magnetfeld",
+      "authors": [
+        "Otto Stern",
+        "Walther Gerlach"
+      ],
+      "year": 1922,
+      "citation": "Zeitschrift für Physik 9 (1922), 349–352",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Silver atoms in an inhomogeneous magnetic field split into discrete beams — spatial quantization of magnetic moment, later understood as electron spin projection.",
+      "prerequisites": [
+        "sommerfeld-1916-fine-structure"
+      ],
+      "estimatedMinutes": 40,
+      "difficulty": 2,
+      "tags": [
+        "spin",
+        "quantum",
+        "experiment"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/stern-gerlach-1922.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Zeitschrift für Physik",
+          "url": "https://doi.org/10.1007/BF01326983",
+          "edition": "9 (1922), 349–352"
+        },
+        "attribution": "Working translation from Stern–Gerlach 1922 German text (US PD).",
+        "notes": "Original German US PD (1922). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "compton-1923-scattering",
+      "title": "A Quantum Theory of the Scattering of X-rays by Light Elements",
+      "originalTitle": "A Quantum Theory of the Scattering of X-rays by Light Elements",
+      "authors": [
+        "Arthur H. Compton"
+      ],
+      "year": 1923,
+      "citation": "Physical Review 21 (1923), 483–502",
+      "language": "en",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Compton treats X-ray scattering as photon–electron collisions with energy and momentum conservation, explaining the wavelength shift Δλ = (h/mc)(1 − cos θ) and confirming light quanta.",
+      "prerequisites": [
+        "einstein-1905-photoelectric"
+      ],
+      "estimatedMinutes": 70,
+      "difficulty": 2,
+      "tags": [
+        "quantum",
+        "x-rays",
+        "photon"
+      ],
+      "textMode": "hosted",
+      "file": "papers/compton-1923-scattering.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "public-domain-original",
+        "source": {
+          "name": "Physical Review (APS)",
+          "url": "https://doi.org/10.1103/PhysRev.21.483",
+          "edition": "21 (1923), 483–502"
+        },
+        "attribution": "Original English, 1923. US public domain.",
+        "notes": "English original 1923. Hosted from public-domain sources.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "bose-1924-statistics",
+      "title": "Planck's Law and the Light Quantum Hypothesis",
+      "originalTitle": "Plancks Gesetz und Lichtquantenhypothese",
+      "authors": [
+        "Satyendra Nath Bose"
+      ],
+      "year": 1924,
+      "citation": "Zeitschrift für Physik 26 (1924), 178–181",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Bose derives Planck's law by counting indistinguishable light quanta in phase-space cells — Bose–Einstein statistics — without classical wave assumptions. Einstein immediately generalized it to gas molecules.",
+      "prerequisites": [
+        "planck-1901-distribution",
+        "einstein-1905-photoelectric"
+      ],
+      "estimatedMinutes": 45,
+      "difficulty": 2,
+      "tags": [
+        "quantum",
+        "statistics",
+        "bose-einstein"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/bose-1924-statistics.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Zeitschrift für Physik",
+          "url": "https://doi.org/10.1007/BF01327326",
+          "edition": "26 (1924), 178–181"
+        },
+        "attribution": "Working translation from Bose's 1924 German text (US PD).",
+        "notes": "Original German publication US PD (1924). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "pauli-1925-exclusion",
+      "title": "On the Connection between the Closing of Electron Groups in Atoms and the Complex Structure of Spectra",
+      "originalTitle": "Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren",
+      "authors": [
+        "Wolfgang Pauli"
+      ],
+      "year": 1925,
+      "citation": "Zeitschrift für Physik 31 (1925), 765–783",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Pauli's exclusion principle: no two electrons in an atom share the same set of quantum numbers. Closed shells and the periodic table follow, as does the structure of complex spectra.",
+      "prerequisites": [
+        "sommerfeld-1916-fine-structure",
+        "bohr-1913-atoms"
+      ],
+      "estimatedMinutes": 60,
+      "difficulty": 2,
+      "tags": [
+        "atomic-structure",
+        "exclusion-principle",
+        "quantum"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/pauli-1925-exclusion.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Zeitschrift für Physik",
+          "url": "https://doi.org/10.1007/BF02980631",
+          "edition": "31 (1925), 765–783"
+        },
+        "attribution": "Working translation from Pauli's 1925 German text (US PD).",
+        "notes": "Original German US PD (1925). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "uhlenbeck-goudsmit-1925-spin",
+      "title": "Spinning Electrons and the Structure of Spectra",
+      "originalTitle": "Ersetzung der Hypothese vom unmechanischen Zwang durch eine Forderung bezüglich des inneren Verhaltens jedes einzelnen Elektrons",
+      "authors": [
+        "George E. Uhlenbeck",
+        "Samuel Goudsmit"
+      ],
+      "year": 1925,
+      "citation": "Naturwissenschaften 13 (1925), 953–954",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Uhlenbeck and Goudsmit propose that the electron has an intrinsic angular momentum (spin) of ħ/2, explaining anomalous Zeeman effects and duplicating spectral terms without Pauli's ad hoc fourth quantum number alone.",
+      "prerequisites": [
+        "pauli-1925-exclusion",
+        "stern-gerlach-1922"
+      ],
+      "estimatedMinutes": 35,
+      "difficulty": 2,
+      "tags": [
+        "spin",
+        "electron",
+        "spectra"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/uhlenbeck-goudsmit-1925-spin.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Naturwissenschaften",
+          "url": "https://doi.org/10.1007/BF01558878",
+          "edition": "13 (1925), 953–954"
+        },
+        "attribution": "Working translation from Uhlenbeck–Goudsmit 1925 German note (US PD).",
+        "notes": "Original German US PD (1925). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "born-jordan-1925-matrix",
+      "title": "On Quantum Mechanics",
+      "originalTitle": "Zur Quantenmechanik",
+      "authors": [
+        "Max Born",
+        "Pascual Jordan"
+      ],
+      "year": 1925,
+      "citation": "Zeitschrift für Physik 34 (1925), 858–888",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Born and Jordan cast Heisenberg's Umdeutung in matrix algebra, derive the canonical commutation relation pq − qp = h/(2πi), and formulate matrix mechanics systematically.",
+      "prerequisites": [
+        "heisenberg-1925-umdeutung"
+      ],
+      "estimatedMinutes": 90,
+      "difficulty": 3,
+      "tags": [
+        "quantum",
+        "matrix-mechanics"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/born-jordan-1925-matrix.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Zeitschrift für Physik",
+          "url": "https://doi.org/10.1007/BF01328531",
+          "edition": "34 (1925), 858–888; selected"
+        },
+        "attribution": "Working translation (selected) from Born–Jordan 1925 German text (US PD).",
+        "notes": "Original German US PD (1925). Fresh selected working translation.",
+        "scope": "selected"
+      }
+    },
+    {
+      "id": "born-heisenberg-jordan-1926",
+      "title": "On Quantum Mechanics II",
+      "originalTitle": "Zur Quantenmechanik II",
+      "authors": [
+        "Max Born",
+        "Werner Heisenberg",
+        "Pascual Jordan"
+      ],
+      "year": 1926,
+      "citation": "Zeitschrift für Physik 35 (1926), 557–615",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "The three-man paper completes matrix mechanics: perturbation theory, angular momentum, and the treatment of degenerate systems in the new non-commutative formalism.",
+      "prerequisites": [
+        "born-jordan-1925-matrix",
+        "heisenberg-1925-umdeutung"
+      ],
+      "estimatedMinutes": 100,
+      "difficulty": 3,
+      "tags": [
+        "quantum",
+        "matrix-mechanics"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/born-heisenberg-jordan-1926.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Zeitschrift für Physik",
+          "url": "https://doi.org/10.1007/BF01379806",
+          "edition": "35 (1926), 557–615; selected"
+        },
+        "attribution": "Working translation (selected) from Born–Heisenberg–Jordan 1926 German text (US PD).",
+        "notes": "Original German US PD (1926). Fresh selected working translation.",
+        "scope": "selected"
+      }
+    },
+    {
+      "id": "dirac-1925-fundamental-equations",
+      "title": "The Fundamental Equations of Quantum Mechanics",
+      "originalTitle": "The Fundamental Equations of Quantum Mechanics",
+      "authors": [
+        "P. A. M. Dirac"
+      ],
+      "year": 1925,
+      "citation": "Proceedings of the Royal Society A 109 (1925), 642–653",
+      "language": "en",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Dirac independently develops q-number algebra from Heisenberg's paper, identifying quantum Poisson brackets with commutators — a compact formulation of the new mechanics.",
+      "prerequisites": [
+        "heisenberg-1925-umdeutung"
+      ],
+      "estimatedMinutes": 70,
+      "difficulty": 3,
+      "tags": [
+        "quantum",
+        "matrix-mechanics",
+        "poisson-bracket"
+      ],
+      "textMode": "hosted",
+      "file": "papers/dirac-1925-fundamental-equations.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "public-domain-original",
+        "source": {
+          "name": "Proceedings of the Royal Society A",
+          "url": "https://doi.org/10.1098/rspa.1925.0150",
+          "edition": "A 109 (1925), 642–653"
+        },
+        "attribution": "Original English, 1925. US public domain.",
+        "notes": "English original 1925. Hosted from public-domain sources.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "fermi-1926-statistics",
+      "title": "On the Quantization of the Ideal Monatomic Gas",
+      "originalTitle": "Zur Quantelung des idealen einatomigen Gases",
+      "authors": [
+        "Enrico Fermi"
+      ],
+      "year": 1926,
+      "citation": "Zeitschrift für Physik 36 (1926), 902–912",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Fermi quantizes an ideal gas with Pauli exclusion, obtaining Fermi–Dirac statistics and the zero-point pressure of a degenerate electron gas — foundation of electron theory in metals and white dwarfs.",
+      "prerequisites": [
+        "pauli-1925-exclusion",
+        "bose-1924-statistics"
+      ],
+      "estimatedMinutes": 60,
+      "difficulty": 3,
+      "tags": [
+        "quantum",
+        "statistics",
+        "fermi-dirac"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/fermi-1926-statistics.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Zeitschrift für Physik",
+          "url": "https://doi.org/10.1007/BF01400221",
+          "edition": "36 (1926), 902–912"
+        },
+        "attribution": "Working translation from Fermi's 1926 German text (US PD).",
+        "notes": "Original German US PD (1926). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "heisenberg-1927-uncertainty",
+      "title": "On the Perceptual Content of Quantum Theoretical Kinematics and Mechanics",
+      "originalTitle": "Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik",
+      "authors": [
+        "Werner Heisenberg"
+      ],
+      "year": 1927,
+      "citation": "Zeitschrift für Physik 43 (1927), 172–198",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Heisenberg argues that canonically conjugate quantities cannot be simultaneously sharp, illustrating Δx Δp ∼ h with microscope thought experiments — the uncertainty principle.",
+      "prerequisites": [
+        "heisenberg-1925-umdeutung",
+        "born-1926-collisions"
+      ],
+      "estimatedMinutes": 80,
+      "difficulty": 3,
+      "tags": [
+        "quantum",
+        "uncertainty",
+        "foundations"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/heisenberg-1927-uncertainty.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Zeitschrift für Physik",
+          "url": "https://doi.org/10.1007/BF01397280",
+          "edition": "43 (1927), 172–198"
+        },
+        "attribution": "Working translation from Heisenberg's 1927 German text (US PD).",
+        "notes": "Original German US PD (1927). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "davisson-germer-1927",
+      "title": "Diffraction of Electrons by a Crystal of Nickel",
+      "originalTitle": "Diffraction of Electrons by a Crystal of Nickel",
+      "authors": [
+        "C. J. Davisson",
+        "L. H. Germer"
+      ],
+      "year": 1927,
+      "citation": "Physical Review 30 (1927), 705–740",
+      "language": "en",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Davisson and Germer diffract electrons from a nickel crystal and measure wavelengths matching de Broglie's λ = h/p — experimental proof of matter waves.",
+      "prerequisites": [
+        "de-broglie-1924-waves"
+      ],
+      "estimatedMinutes": 70,
+      "difficulty": 2,
+      "tags": [
+        "matter-waves",
+        "experiment",
+        "electron-diffraction"
+      ],
+      "textMode": "hosted",
+      "file": "papers/davisson-germer-1927.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "public-domain-original",
+        "source": {
+          "name": "Physical Review (APS)",
+          "url": "https://doi.org/10.1103/PhysRev.30.705",
+          "edition": "30 (1927), 705–740"
+        },
+        "attribution": "Original English, 1927. US public domain.",
+        "notes": "English original 1927. Hosted from public-domain sources.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "lemaitre-1927-universe",
+      "title": "A Homogeneous Universe of Constant Mass and Increasing Radius",
+      "originalTitle": "Un univers homogène de masse constante et de rayon croissant, rendant compte de la vitesse radiale des nébuleuses extra-galactiques",
+      "authors": [
+        "Georges Lemaître"
+      ],
+      "year": 1927,
+      "citation": "Annales de la Société Scientifique de Bruxelles 47A (1927), 49–59",
+      "language": "fr",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Lemaître derives an expanding-universe solution and relates recessional velocities of nebulae to distance — anticipating Hubble's law and linking Friedmann cosmology to observation.",
+      "prerequisites": [
+        "friedmann-1922-universe"
+      ],
+      "estimatedMinutes": 50,
+      "difficulty": 2,
+      "tags": [
+        "cosmology",
+        "expanding-universe",
+        "nebulae"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/lemaitre-1927-universe.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Annales Société Scientifique Bruxelles / ADS",
+          "url": "https://articles.adsabs.harvard.edu/pdf/1927ASSB...47...49L",
+          "edition": "47A (1927), 49–59"
+        },
+        "attribution": "Working translation from Lemaître's 1927 French text (US PD).",
+        "notes": "Original French US PD (1927). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "gamow-1928-alpha-decay",
+      "title": "On the Quantum Theory of the Atomic Nucleus",
+      "originalTitle": "Zur Quantentheorie des Atomkernes",
+      "authors": [
+        "George Gamow"
+      ],
+      "year": 1928,
+      "citation": "Zeitschrift für Physik 51 (1928), 204–212",
+      "language": "de",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Gamow explains α decay as quantum tunneling through the Coulomb barrier, deriving the Geiger–Nuttall relation from barrier penetration — the first successful quantum theory of nuclear radioactivity.",
+      "prerequisites": [
+        "rutherford-1911-scattering",
+        "schrodinger-1926-eigenvalues"
+      ],
+      "estimatedMinutes": 55,
+      "difficulty": 2,
+      "tags": [
+        "nuclear",
+        "tunneling",
+        "alpha-decay"
+      ],
+      "textMode": "working-translation",
+      "file": "papers/gamow-1928-alpha-decay.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "working-translation",
+        "translator": "Working translation (this project)",
+        "source": {
+          "name": "Zeitschrift für Physik",
+          "url": "https://doi.org/10.1007/BF01343196",
+          "edition": "51 (1928), 204–212"
+        },
+        "attribution": "Working translation from Gamow's 1928 German text (US PD).",
+        "notes": "Original German US PD (1928). Fresh working translation.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "hubble-1929-nebulae",
+      "title": "A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae",
+      "originalTitle": "A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae",
+      "authors": [
+        "Edwin Hubble"
+      ],
+      "year": 1929,
+      "citation": "Proceedings of the National Academy of Sciences 15 (1929), 168–173",
+      "language": "en",
+      "tier": 2,
+      "status": "stub",
+      "overview": "Hubble plots nebular recession velocity against distance and finds an approximately linear relation — observational evidence for cosmic expansion.",
+      "prerequisites": [
+        "lemaitre-1927-universe"
+      ],
+      "estimatedMinutes": 35,
+      "difficulty": 1,
+      "tags": [
+        "cosmology",
+        "hubble-law",
+        "nebulae"
+      ],
+      "textMode": "hosted",
+      "file": "papers/hubble-1929-nebulae.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "public-domain-original",
+        "source": {
+          "name": "PNAS",
+          "url": "https://doi.org/10.1073/pnas.15.3.168",
+          "edition": "15 (1929), 168–173"
+        },
+        "attribution": "Original English, 1929. US public domain.",
+        "notes": "English original 1929. Hosted from public-domain sources.",
+        "scope": "full"
+      }
+    },
+    {
+      "id": "dirac-1931-monopole",
+      "title": "Quantised Singularities in the Electromagnetic Field",
+      "originalTitle": "Quantised Singularities in the Electromagnetic Field",
+      "authors": [
+        "P. A. M. Dirac"
+      ],
+      "year": 1931,
+      "citation": "Proceedings of the Royal Society A 133 (1931), 60–72",
+      "language": "en",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Dirac shows that a magnetic monopole would quantize electric charge via eg = nhc/2 and discusses wave-function singularities — the theoretical birth of the magnetic monopole.",
+      "prerequisites": [
+        "dirac-1928-electron"
+      ],
+      "estimatedMinutes": 50,
+      "difficulty": 3,
+      "tags": [
+        "quantum",
+        "monopole",
+        "electrodynamics"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/dirac-1931-monopole.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Proceedings of the Royal Society A",
+          "url": "https://doi.org/10.1098/rspa.1931.0130",
+          "edition": "A 133 (1931), 60–72"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright; read the Royal Society paper alongside.",
+        "notes": "Published 1931 (after US PD cutoff). Left column is our paraphrase; open the original alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "cockcroft-walton-1932",
+      "title": "Disintegration of Lithium by Swift Protons",
+      "originalTitle": "Disintegration of Lithium by Swift Protons",
+      "authors": [
+        "J. D. Cockcroft",
+        "E. T. S. Walton"
+      ],
+      "year": 1932,
+      "citation": "Proceedings of the Royal Society A 137 (1932), 229–242",
+      "language": "en",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Cockcroft and Walton accelerate protons into lithium and observe α particles — the first artificial nuclear disintegration by accelerated particles, confirming mass–energy conversion.",
+      "prerequisites": [
+        "rutherford-1911-scattering"
+      ],
+      "estimatedMinutes": 45,
+      "difficulty": 2,
+      "tags": [
+        "nuclear",
+        "accelerator",
+        "transmutation"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/cockcroft-walton-1932.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Proceedings of the Royal Society A",
+          "url": "https://doi.org/10.1098/rspa.1932.0133",
+          "edition": "A 137 (1932), 229–242"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright.",
+        "notes": "Published 1932. Paraphrase only; open the Royal Society paper alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "anderson-1933-positron",
+      "title": "The Positive Electron",
+      "originalTitle": "The Positive Electron",
+      "authors": [
+        "Carl D. Anderson"
+      ],
+      "year": 1933,
+      "citation": "Physical Review 43 (1933), 491–494",
+      "language": "en",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Anderson identifies positively charged tracks of electron mass in a cloud chamber — the positron — confirming Dirac's antimatter prediction.",
+      "prerequisites": [
+        "dirac-1928-electron"
+      ],
+      "estimatedMinutes": 30,
+      "difficulty": 1,
+      "tags": [
+        "antimatter",
+        "positron",
+        "cosmic-rays"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/anderson-1933-positron.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Physical Review (APS)",
+          "url": "https://doi.org/10.1103/PhysRev.43.491",
+          "edition": "43 (1933), 491–494"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright.",
+        "notes": "Published 1933. Paraphrase only; open the Physical Review paper alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "fermi-1934-beta-decay",
+      "title": "Attempt at a Theory of β Rays",
+      "originalTitle": "Versuch einer Theorie der β-Strahlen",
+      "authors": [
+        "Enrico Fermi"
+      ],
+      "year": 1934,
+      "citation": "Zeitschrift für Physik 88 (1934), 161–177",
+      "language": "de",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Fermi's field theory of β decay: a neutron transforms into a proton with creation of an electron and neutrino, with a four-fermion interaction that founds weak-interaction theory.",
+      "prerequisites": [
+        "chadwick-1932-neutron"
+      ],
+      "estimatedMinutes": 70,
+      "difficulty": 3,
+      "tags": [
+        "nuclear",
+        "weak-interaction",
+        "beta-decay"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/fermi-1934-beta-decay.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Zeitschrift für Physik",
+          "url": "https://doi.org/10.1007/BF01351864",
+          "edition": "88 (1934), 161–177"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright.",
+        "notes": "Published 1934. Paraphrase only; open the German original alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "yukawa-1935-meson",
+      "title": "On the Interaction of Elementary Particles I",
+      "originalTitle": "On the Interaction of Elementary Particles. I",
+      "authors": [
+        "Hideki Yukawa"
+      ],
+      "year": 1935,
+      "citation": "Proceedings of the Physico-Mathematical Society of Japan 17 (1935), 48–57",
+      "language": "en",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Yukawa proposes a massive boson mediating the short-range nuclear force, with range ~ħ/(mc) fixing a mass near 100 MeV — the meson hypothesis linking nuclear forces to a new particle.",
+      "prerequisites": [
+        "fermi-1934-beta-decay",
+        "chadwick-1932-neutron"
+      ],
+      "estimatedMinutes": 50,
+      "difficulty": 2,
+      "tags": [
+        "nuclear",
+        "meson",
+        "field-theory"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/yukawa-1935-meson.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Proc. Phys.-Math. Soc. Japan (J-STAGE)",
+          "url": "https://www.jstage.jst.go.jp/article/ppmsj1919/17/0/17_0_48/_article",
+          "edition": "17 (1935), 48–57"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright.",
+        "notes": "Published 1935. Paraphrase only; open the J-STAGE original alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "kapitsa-1938-helium",
+      "title": "Viscosity of Liquid Helium below the λ-Point",
+      "originalTitle": "Viscosity of Liquid Helium below the λ-Point",
+      "authors": [
+        "Pyotr Kapitsa"
+      ],
+      "year": 1938,
+      "citation": "Nature 141 (1938), 74",
+      "language": "en",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Kapitsa reports that liquid helium II flows through a narrow channel with vanishing viscosity — experimental discovery of superfluidity.",
+      "prerequisites": [
+        "kamerlingh-onnes-1911-superconductivity"
+      ],
+      "estimatedMinutes": 25,
+      "difficulty": 1,
+      "tags": [
+        "superfluidity",
+        "helium",
+        "low-temperature"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/kapitsa-1938-helium.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Nature (publisher)",
+          "url": "https://doi.org/10.1038/141074a0",
+          "edition": "141 (1938), 74"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright.",
+        "notes": "Published 1938. Paraphrase only; open Nature alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "allen-misener-1938-helium",
+      "title": "Flow of Liquid Helium II",
+      "originalTitle": "Flow of Liquid Helium II",
+      "authors": [
+        "J. F. Allen",
+        "A. D. Misener"
+      ],
+      "year": 1938,
+      "citation": "Nature 141 (1938), 75",
+      "language": "en",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Allen and Misener independently demonstrate frictionless flow of liquid helium II through fine capillaries, confirming superfluidity alongside Kapitsa's letter.",
+      "prerequisites": [
+        "kamerlingh-onnes-1911-superconductivity"
+      ],
+      "estimatedMinutes": 25,
+      "difficulty": 1,
+      "tags": [
+        "superfluidity",
+        "helium",
+        "low-temperature"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/allen-misener-1938-helium.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Nature (publisher)",
+          "url": "https://doi.org/10.1038/141075a0",
+          "edition": "141 (1938), 75"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright.",
+        "notes": "Published 1938. Paraphrase only; open Nature alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "hahn-strassmann-1939",
+      "title": "On the Detection and Behavior of the Alkaline Earth Metals Formed in Irradiating Uranium with Neutrons",
+      "originalTitle": "Über den Nachweis und das Verhalten der bei der Bestrahlung des Urans mittels Neutronen entstehenden Erdalkalimetalle",
+      "authors": [
+        "Otto Hahn",
+        "Fritz Strassmann"
+      ],
+      "year": 1939,
+      "citation": "Die Naturwissenschaften 27 (1939), 11–15",
+      "language": "de",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Hahn and Strassmann chemically identify barium among the products of neutron-irradiated uranium — the experimental discovery of nuclear fission that Meitner and Frisch then interpreted.",
+      "prerequisites": [
+        "chadwick-1932-neutron"
+      ],
+      "estimatedMinutes": 40,
+      "difficulty": 2,
+      "tags": [
+        "nuclear",
+        "fission",
+        "uranium"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/hahn-strassmann-1939.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Die Naturwissenschaften",
+          "url": "https://doi.org/10.1007/BF01488241",
+          "edition": "27 (1939), 11–15"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright.",
+        "notes": "Published 1939. Paraphrase only; open the German original alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "bethe-1939-stellar-energy",
+      "title": "Energy Production in Stars",
+      "originalTitle": "Energy Production in Stars",
+      "authors": [
+        "Hans A. Bethe"
+      ],
+      "year": 1939,
+      "citation": "Physical Review 55 (1939), 434–456",
+      "language": "en",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Bethe identifies the CNO cycle and proton–proton chain as the nuclear energy sources of main-sequence stars, matching solar luminosity with quantum-nuclear reaction rates.",
+      "prerequisites": [
+        "gamow-1928-alpha-decay"
+      ],
+      "estimatedMinutes": 80,
+      "difficulty": 3,
+      "tags": [
+        "astrophysics",
+        "nuclear",
+        "stellar-energy"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/bethe-1939-stellar-energy.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Physical Review (APS)",
+          "url": "https://doi.org/10.1103/PhysRev.55.434",
+          "edition": "55 (1939), 434–456"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright.",
+        "notes": "Published 1939. Paraphrase only; open the Physical Review paper alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "oppenheimer-snyder-1939",
+      "title": "On Continued Gravitational Contraction",
+      "originalTitle": "On Continued Gravitational Contraction",
+      "authors": [
+        "J. R. Oppenheimer",
+        "H. Snyder"
+      ],
+      "year": 1939,
+      "citation": "Physical Review 56 (1939), 455–459",
+      "language": "en",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Oppenheimer and Snyder model the collapse of a pressureless star past the Schwarzschild radius, showing an event horizon forming in finite proper time — the classic general-relativistic black-hole collapse paper.",
+      "prerequisites": [
+        "schwarzschild-1916-solution"
+      ],
+      "estimatedMinutes": 55,
+      "difficulty": 3,
+      "tags": [
+        "general-relativity",
+        "collapse",
+        "black-holes"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/oppenheimer-snyder-1939.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Physical Review (APS)",
+          "url": "https://doi.org/10.1103/PhysRev.56.455",
+          "edition": "56 (1939), 455–459"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright.",
+        "notes": "Published 1939. Paraphrase only; open the Physical Review paper alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "oppenheimer-volkoff-1939",
+      "title": "On Massive Neutron Cores",
+      "originalTitle": "On Massive Neutron Cores",
+      "authors": [
+        "J. R. Oppenheimer",
+        "G. M. Volkoff"
+      ],
+      "year": 1939,
+      "citation": "Physical Review 55 (1939), 374–381",
+      "language": "en",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Oppenheimer and Volkoff integrate the Tolman–Oppenheimer–Volkoff equation for neutron stars and find a maximum mass beyond which no static equilibrium exists.",
+      "prerequisites": [
+        "schwarzschild-1916-solution",
+        "fermi-1926-statistics"
+      ],
+      "estimatedMinutes": 60,
+      "difficulty": 3,
+      "tags": [
+        "general-relativity",
+        "neutron-stars",
+        "compact-objects"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/oppenheimer-volkoff-1939.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Physical Review (APS)",
+          "url": "https://doi.org/10.1103/PhysRev.55.374",
+          "edition": "55 (1939), 374–381"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright.",
+        "notes": "Published 1939. Paraphrase only; open the Physical Review paper alongside.",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "id": "onsager-1944-ising",
+      "title": "Crystal Statistics I. A Two-Dimensional Model with an Order-Disorder Transition",
+      "originalTitle": "Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition",
+      "authors": [
+        "Lars Onsager"
+      ],
+      "year": 1944,
+      "citation": "Physical Review 65 (1944), 117–149",
+      "language": "en",
+      "tier": 3,
+      "status": "stub",
+      "overview": "Onsager's exact solution of the two-dimensional Ising model yields a logarithmic specific-heat singularity and proves that a true phase transition exists in 2D — a landmark of statistical mechanics.",
+      "prerequisites": [
+        "boltzmann-1877-entropy-probability"
+      ],
+      "estimatedMinutes": 90,
+      "difficulty": 3,
+      "tags": [
+        "statistical-mechanics",
+        "ising-model",
+        "phase-transitions"
+      ],
+      "textMode": "paraphrase",
+      "file": "papers/onsager-1944-ising.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Physical Review (APS)",
+          "url": "https://doi.org/10.1103/PhysRev.65.117",
+          "edition": "65 (1944), 117–149"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright.",
+        "notes": "Published 1944. Paraphrase only; open the Physical Review paper alongside.",
         "scope": "paraphrase"
       }
     }

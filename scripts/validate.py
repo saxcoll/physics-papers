@@ -111,7 +111,7 @@ def validate_license(lic, mode: str, year: int, cutoff: int, where: str, report:
     for key in ("attribution", "notes"):
         if not is_str(lic.get(key)):
             report.err(where, f"license.{key} must be a non-empty string")
-    # Copyright sanity.
+    # Copyright sanity (hard rules). Documented exceptions are handled in check_textmode_year.
     if year > cutoff:
         if lic.get("originalStatus") == "public-domain":
             report.warn(where, f"year {year} > cutoff {cutoff} but originalStatus is public-domain; double-check")
@@ -120,6 +120,40 @@ def validate_license(lic, mode: str, year: int, cutoff: int, where: str, report:
     else:
         if lic.get("originalStatus") == "in-copyright":
             report.warn(where, "pre-cutoff paper marked in-copyright; is that right?")
+
+
+def check_textmode_year(meta: dict, cutoff: int, where: str, report: Report) -> None:
+    """textMode-vs-year copyright rule. A non-empty copyrightException demotes the
+    post-cutoff non-paraphrase error to a warning (documented exception).
+    """
+    year = meta.get("year")
+    mode = meta.get("textMode")
+    if not isinstance(year, int) or mode not in TEXT_MODES:
+        return
+    exception = meta.get("copyrightException")
+    has_exception = is_str(exception)
+
+    if year > cutoff and mode != "paraphrase":
+        msg = f"year {year} > PD cutoff {cutoff}: textMode must be 'paraphrase'"
+        if has_exception:
+            report.errors[:] = [e for e in report.errors if e != f"{where}: {msg}"]
+            report.warn(where, f"{msg} (documented copyrightException: {exception})")
+    elif year <= cutoff:
+        language = meta.get("language")
+        if mode == "paraphrase":
+            if has_exception:
+                report.warn(where, f"pre-cutoff paraphrase (copyrightException: {exception})")
+            else:
+                report.warn(
+                    where,
+                    f"year {year} ≤ PD cutoff {cutoff} but textMode is 'paraphrase'; "
+                    "prefer hosted or working-translation, or set copyrightException",
+                )
+        if language == "en" and mode == "working-translation" and not has_exception:
+            report.warn(
+                where,
+                "English original with working-translation; usually textMode should be 'hosted'",
+            )
 
 
 def validate_paper_file(meta: dict, path: Path, report: Report) -> int:
@@ -345,6 +379,9 @@ def main(argv: list[str]) -> int:
         if "blockCount" in meta and not isinstance(meta["blockCount"], int):
             report.err(where, "blockCount must be an integer when present")
         validate_license(meta.get("license"), mode, year if isinstance(year, int) else 0, cutoff, where, report)
+        if "copyrightException" in meta and not is_str(meta.get("copyrightException"), nonempty=False):
+            report.err(where, "copyrightException must be a string when present")
+        check_textmode_year(meta, cutoff, where, report)
 
     # Prerequisites and paths must resolve.
     for pid, meta in metas.items():
@@ -382,6 +419,9 @@ def main(argv: list[str]) -> int:
                 continue
             seen: set[str] = set()
             for ref in paper_ids:
+                if not is_str(ref):
+                    report.err(where, f"paperIds entry {ref!r} must be a string id")
+                    continue
                 if ref not in ids:
                     report.err(where, f"paperIds references unknown paper '{ref}'")
                 if ref in seen:
