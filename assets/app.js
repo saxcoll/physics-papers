@@ -779,6 +779,14 @@ function firstSentence(textValue) {
   return s.length > 220 ? `${s.slice(0, 217)}…` : s;
 }
 
+function paperNavLabel(meta) {
+  if (!meta) return "";
+  const surname = listOf(meta.authors).map((a) => str(a).split(" ").pop()).join("&");
+  const tip = str(meta.title).replace(/^On (the )?/i, "").split(/[,:]/)[0].trim();
+  const short = tip.length > 28 ? `${tip.slice(0, 26)}…` : tip;
+  return `${surname} ${str(meta.year)} · ${short}`;
+}
+
 function shortName(meta) {
   if (!meta) return "";
   const surnames = listOf(meta.authors)
@@ -1086,14 +1094,15 @@ function wireCatalogFilters() {
 function renderTimeline() {
   const YEAR_MIN = 1865;
   const YEAR_MAX = 1945;
-  const span = YEAR_MAX - YEAR_MIN;
   const papers = index.papers
     .slice()
     .filter((m) => Number.isFinite(Number(m.year)))
     .sort((a, b) => Number(a.year) - Number(b.year) || str(a.title).localeCompare(str(b.title)));
 
   const decades = [];
-  for (let d = Math.floor(YEAR_MIN / 10) * 10; d <= YEAR_MAX; d += 10) decades.push(d);
+  let d0 = Math.floor(YEAR_MIN / 10) * 10;
+  if (d0 < YEAR_MIN) d0 += 10;
+  for (let d = d0; d <= YEAR_MAX; d += 10) decades.push(d);
 
   const legend = index.paths
     .map((p) => {
@@ -1102,62 +1111,69 @@ function renderTimeline() {
     })
     .join("");
 
-  // Lane clustering: stack papers that share a year
-  const byYear = new Map();
+  const byDecade = new Map();
+  for (const d of decades) byDecade.set(d, []);
+  // Papers before the first full decade still need a bucket (e.g. 1865 when first marker is 1870).
+  const earlyKey = decades[0] - 10;
+  byDecade.set(earlyKey, []);
   for (const meta of papers) {
     const y = Number(meta.year);
-    if (!byYear.has(y)) byYear.set(y, []);
-    byYear.get(y).push(meta);
+    let bucket = Math.floor(y / 10) * 10;
+    if (!byDecade.has(bucket)) {
+      // clamp into nearest shown decade bucket
+      if (bucket < earlyKey) bucket = earlyKey;
+      else if (bucket > decades[decades.length - 1]) bucket = decades[decades.length - 1];
+      if (!byDecade.has(bucket)) byDecade.set(bucket, []);
+    }
+    byDecade.get(bucket).push(meta);
   }
 
-  const markers = [];
-  for (const [year, group] of [...byYear.entries()].sort((a, b) => a[0] - b[0])) {
-    group.forEach((meta, lane) => {
-      const paths = pathsForPaper(meta.id);
-      const primary = paths[0];
-      const color = primary ? pathColor(primary.id) : PATH_PALETTE[0];
-      const leftPct = Math.max(0, Math.min(100, ((year - YEAR_MIN) / span) * 100));
-      const dots = (paths.length ? paths : [null])
-        .map((p, i) => {
-          const c = p ? pathColor(p.id) : color;
-          return `<span class="tl-dot" style="background:${c.solid}" title="${escapeHtml(p ? str(p.title) : "Unassigned")}"></span>`;
+  const decadeKeys = [...byDecade.keys()].sort((a, b) => a - b).filter((k) => byDecade.get(k).length || (k >= d0 && k <= YEAR_MAX));
+
+  const bands = decadeKeys
+    .map((decade) => {
+      const group = byDecade.get(decade) || [];
+      const label = decade < YEAR_MIN ? `${YEAR_MIN}–${decade + 9}` : `${decade}s`;
+      const items = group
+        .map((meta) => {
+          const paths = pathsForPaper(meta.id);
+          const dots = (paths.length ? paths : [null])
+            .map((p) => {
+              const c = p ? pathColor(p.id) : PATH_PALETTE[0];
+              return `<span class="tl-dot" style="background:${c.solid}" title="${escapeHtml(p ? str(p.title) : "Unassigned")}"></span>`;
+            })
+            .join("");
+          return `<a class="tl-chip catalog-${escapeHtml(str(meta.status, "stub"))}" href="${paperHref(meta)}" data-nav>
+            <span class="tl-chip-dots">${dots}</span>
+            <span class="tl-chip-year">${escapeHtml(str(meta.year))}</span>
+            <span class="tl-chip-title">${escapeHtml(str(meta.title))}</span>
+            <span class="tl-chip-authors">${escapeHtml(listOf(meta.authors).map((a) => str(a).split(" ").pop()).join(" & "))}</span>
+          </a>`;
         })
         .join("");
-      markers.push(`<a class="tl-item" href="${paperHref(meta)}" data-nav style="--tl-left:${leftPct}%;--tl-lane:${lane}" title="${escapeHtml(str(meta.title))} (${year})">
-        <span class="tl-dots">${dots}</span>
-        <span class="tl-label"><span class="tl-year">${year}</span> ${escapeHtml(shortName(meta))}</span>
-        <span class="tl-status badge badge-status badge-${escapeHtml(str(meta.status, "stub"))}">${escapeHtml(statusLabel(str(meta.status, "stub")))}</span>
-      </a>`);
-    });
-  }
-
-  const decadeMarks = decades
-    .map((d) => {
-      const leftPct = Math.max(0, Math.min(100, ((d - YEAR_MIN) / span) * 100));
-      return `<div class="tl-decade" style="--tl-left:${leftPct}%"><span>${d}</span></div>`;
+      return `<div class="tl-band">
+        <h3 class="tl-band-label">${escapeHtml(label)}</h3>
+        <div class="tl-band-items">${items || `<p class="tl-empty muted">No papers in this decade yet.</p>`}</div>
+      </div>`;
     })
     .join("");
 
-  // Vertical list for narrow / also as accessible fallback content
-  const vertical = papers
+  // Compact year axis (dots only) for a quick scan on wide screens
+  const span = YEAR_MAX - YEAR_MIN;
+  const axisDots = papers
     .map((meta) => {
+      const y = Number(meta.year);
+      const leftPct = Math.max(0, Math.min(100, ((y - YEAR_MIN) / span) * 100));
       const paths = pathsForPaper(meta.id);
-      const chips = paths
-        .map((p) => {
-          const c = pathColor(p.id);
-          return `<span class="path-chip" style="--chip-bg:${c.bg};--chip-fg:${c.fg}">${escapeHtml(str(p.title))}</span>`;
-        })
-        .join("");
-      return `<li class="tl-v-item">
-        <a href="${paperHref(meta)}" data-nav>
-          <span class="tl-v-year">${escapeHtml(str(meta.year))}</span>
-          <span class="tl-v-body">
-            <span class="tl-v-title">${escapeHtml(str(meta.title))}</span>
-            <span class="tl-v-meta">${escapeHtml(listOf(meta.authors).join(", "))} · ${statusBadge(meta)}</span>
-            <span class="catalog-paths">${chips}</span>
-          </span>
-        </a>
-      </li>`;
+      const primary = paths[0];
+      const c = primary ? pathColor(primary.id) : PATH_PALETTE[0];
+      return `<a class="tl-axis-dot" href="${paperHref(meta)}" data-nav style="left:${leftPct}%;background:${c.solid}" title="${escapeHtml(str(meta.year) + " — " + str(meta.title))}"></a>`;
+    })
+    .join("");
+  const axisDecades = [YEAR_MIN, ...decades.filter((d) => d > YEAR_MIN && d < YEAR_MAX), YEAR_MAX]
+    .map((d) => {
+      const leftPct = Math.max(0, Math.min(100, ((d - YEAR_MIN) / span) * 100));
+      return `<span class="tl-axis-label" style="left:${leftPct}%">${d}</span>`;
     })
     .join("");
 
@@ -1167,15 +1183,11 @@ function renderTimeline() {
       <p class="lede">Landmark papers from ${YEAR_MIN} to ${YEAR_MAX}. Color marks reading-path membership; a paper on several paths shows multiple dots.</p>
       <ul class="tl-legend">${legend}</ul>
     </section>
-    <section class="timeline-wide" aria-label="Chronological timeline">
-      <div class="tl-axis">
-        ${decadeMarks}
-        <div class="tl-track"></div>
-        <div class="tl-items">${markers.join("")}</div>
-      </div>
+    <section class="timeline-axis-wrap" aria-hidden="true">
+      <div class="tl-axis-rail">${axisDecades}<div class="tl-axis-track">${axisDots}</div></div>
     </section>
-    <section class="timeline-narrow" aria-label="Chronological list">
-      <ol class="tl-v-list">${vertical}</ol>
+    <section class="timeline-bands" aria-label="Papers by decade">
+      ${bands}
     </section>`;
 }
 
@@ -1288,8 +1300,8 @@ function paperNavHtml(meta) {
       return `<div class="paper-nav-row">
         <span class="paper-nav-path"><span class="tl-swatch" style="background:${c.solid}"></span>On <a href="#/path/${encodeURIComponent(path.id)}" data-nav>${escapeHtml(str(path.title))}</a> (${i + 1}/${ids.length})</span>
         <span class="paper-nav-links">
-          ${prev ? `<a href="${paperHref(prev)}" data-nav>← ${escapeHtml(shortName(prev))}</a>` : `<span class="muted">← start</span>`}
-          ${next ? `<a href="${paperHref(next)}" data-nav>${escapeHtml(shortName(next))} →</a>` : `<span class="muted">end →</span>`}
+          ${prev ? `<a href="${paperHref(prev)}" data-nav>← ${escapeHtml(paperNavLabel(prev))}</a>` : `<span class="muted">← start</span>`}
+          ${next ? `<a href="${paperHref(next)}" data-nav>${escapeHtml(paperNavLabel(next))} →</a>` : `<span class="muted">end →</span>`}
         </span>
       </div>`;
     })
