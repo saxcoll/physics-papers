@@ -2,7 +2,298 @@
   "id": "stern-gerlach-1922",
   "title": "Experimental Demonstration of Directional Quantization in a Magnetic Field",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Gerlach & Stern, Z. Phys. 9 (1922), 349–352 (US public domain German), written for this project from the Internet Archive scan/OCR of Zeitschrift für Physik vol. 9. It is not copied from modern translations (including arXiv:2301.11343). Figures are described in the text rather than redrawn. Footnote markers follow the original numbering.",
+  "sections": [
+    {
+      "id": "opening",
+      "heading": "Opening claim",
+      "intro": "A four-page experimental note: silver atoms in an inhomogeneous field split into two discrete beams — presented as direct proof of Richtungsquantelung (directional / space quantization).",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "¶1",
+          "left": [
+            "Recently^{1} a possibility was indicated in this journal of deciding experimentally the question of directional quantization in a magnetic field. In a second communication^{2} it was shown that the normal silver atom has a magnetic moment. Through the continuation of these investigations, of which we permit ourselves to report in what follows, directional quantization in a magnetic field has been established as a fact."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Two prior notes",
+              "body": "^{1} O. Stern, Z. Phys. 7, 249 (1921): proposes deflecting a beam of magnetic atoms in an inhomogeneous field to test Sommerfeld–Debye *Richtungsquantelung* (also called *Raumquantelung*, space quantization).\n\n^{2} W. Gerlach & O. Stern, Z. Phys. 8, 110 (1921): first detection that Ag atoms *are* deflected — hence carry a moment — but without cleanly resolving discrete beams."
+            },
+            {
+              "type": "why",
+              "body": "This note’s claim is stronger than mere deflection: the beam splits into *two discrete* components with *no* undeflected atoms — the signature they take as directional quantization."
+            },
+            {
+              "type": "forward",
+              "body": "Historically they interpreted the moment as orbital (Bohr–Sommerfeld), in units of the Bohr magneton $\\mu_B = e\\hbar/(2m_e)$. The modern reading — electron *spin* with $g\\approx 2$ — comes only with Uhlenbeck & Goudsmit (1925); see [uhlenbeck-goudsmit-1925-spin](https://doi.org/10.1007/BF01558878). Pauli’s exclusion principle (1925) frames why Ag’s closed shells leave one unpaired electron; see [pauli-1925-exclusion](https://doi.org/10.1007/BF02980624)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apparatus",
+      "heading": "Apparatus",
+      "blocks": [
+        {
+          "id": "app-1",
+          "label": "¶2 oven",
+          "left": [
+            "Apparatus. Method and equipment were in general the same as in our earlier experiments. In detail, however, essential improvements^{3} were made, which we communicate here in supplementation of our earlier account. The silver atomic beam issues from an electrically heated little oven of fireclay with a steel insert, in whose lid, for the exit of the silver beam, there was a circular opening of area $1\\,\\mathrm{mm}^{2}$. The distance between oven opening and first beam aperture was increased to $2.5\\,\\mathrm{cm}$, whereby clogging of the opening by silver droplets occasionally spattered out of the oven, as well as too rapid growth by deposition of the atomic beam, was prevented. This first aperture is approximately circular and has an area of $3\\cdot 10^{-3}\\,\\mathrm{mm}^{2}$."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Footnote 3",
+              "body": "Improvements were worked out jointly over the Christmas holidays; the final runs, after Stern left Frankfurt, were carried out by Gerlach alone."
+            },
+            {
+              "type": "notation",
+              "body": "Thermal Ag beam from an effusion oven → collimated by tiny apertures. Mean thermal speed of Ag at oven temperature $T$ is of order $$v \\sim \\sqrt{2k_BT/m_{\\mathrm{Ag}}},$$ so flight time through the magnet (length $\\sim 3.5\\,\\mathrm{cm}$) sets the deflection scale."
+            },
+            {
+              "type": "check",
+              "body": "Why enlarge the oven–aperture gap? What failure mode does a clogged $1\\,\\mathrm{mm}^{2}$ orifice produce for an eight-hour exposure?"
+            }
+          ]
+        },
+        {
+          "id": "app-2",
+          "label": "¶3 collimation",
+          "left": [
+            "$3.3\\,\\mathrm{cm}$ behind this pinhole the silver beam passes a second slit-shaped aperture of $0.8\\,\\mathrm{mm}$ length and $0.03$ to $0.04\\,\\mathrm{mm}$ width. Both apertures are of platinum foil. The slit aperture sits at the beginning of the magnetic field. The opening of the slit lies immediately above the knife-edge $S$ (cf. Fig. 1) and is adjusted relative to the first pinhole and the oven opening so that the silver beam runs parallel to the $3.5\\,\\mathrm{cm}$-long knife-edge. Immediately at the end of the knife-edge the silver atomic beam strikes a glass plate, on which it deposits."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Force in an inhomogeneous field",
+              "body": "A magnetic dipole $\\boldsymbol{\\mu}$ in field $\\mathbf{B}$ has potential $-\\boldsymbol{\\mu}\\cdot\\mathbf{B}$. With $\\mathbf{B}$ mainly along $z$ and strong gradient $\\partial B_z/\\partial z$, the deflecting force is $$F_z = \\mu_z \\frac{\\partial B_z}{\\partial z}.$$ The knife-edge pole tip produces a large $\\partial B_z/\\partial z$ just above the edge — that is why the beam is run *parallel and close* to $S$."
+            },
+            {
+              "type": "why",
+              "body": "Classical continuous orientations of $\\mu_z$ would smear the deposit into a band; discrete allowed $\\mu_z$ values produce discrete spots. The whole geometry is built to make $F_z$ large enough that those spots separate cleanly."
+            },
+            {
+              "type": "context",
+              "body": "Fig. 1 (not redrawn here) shows the slit above knife-edge $S$ and the collector plate at the field exit — the classic Stern–Gerlach magnet profile."
+            }
+          ]
+        },
+        {
+          "id": "app-3",
+          "label": "¶4–5 vacuum",
+          "left": [
+            "The two apertures, the two magnet poles, and the glass plate sit rigidly connected to one another in a brass housing of $1\\,\\mathrm{cm}$ wall thickness, so that pressure of the poles of the electromagnet can cause neither a deformation of the housing nor a displacement of the relative positions of the apertures, the poles, and the plate.",
+            "Evacuation is effected as in the first experiments with two Volmer diffusion pumps and a Gaede mercury pump as forepump. With continuous pumping and cooling with solid carbon dioxide a vacuum of about $10^{-5}\\,\\mathrm{mm}\\,\\mathrm{Hg}$ was reached and permanently maintained."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Rigid mounting matters: a few hundredths of a millimeter of slit misalignment ruins the plate (they say so explicitly below). Magnetic forces on the poles must not walk the collimation."
+            },
+            {
+              "type": "notation",
+              "body": "$10^{-5}\\,\\mathrm{mm}\\,\\mathrm{Hg} \\approx 1.3\\times 10^{-3}\\,\\mathrm{Pa}$ — high vacuum by 1922 standards, needed so Ag atoms fly several centimetres without scattering."
+            },
+            {
+              "type": "context",
+              "body": "Volmer diffusion pumps + Gaede Hg forepump + dry-ice cooling of traps: standard Frankfurt molecular-beam technique of the early 1920s."
+            }
+          ]
+        },
+        {
+          "id": "app-4",
+          "label": "¶6 exposure",
+          "left": [
+            "The \"exposure time\" was extended to eight hours without interruption. But even after eight hours of evaporation, because of the very narrow apertures and the great beam length, the deposit of silver on the collector plate was still so thin that it — as previously reported — had to be developed."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The Ag deposit was chemically intensified (\"developed\") like a latent photographic image so that the split pattern became visible under a microscope. Signal is scarce: tiny solid angle × long flight path."
+            },
+            {
+              "type": "check",
+              "body": "If flux through the slit scales with slit area, roughly how many times fainter is a $0.03\\,\\mathrm{mm}\\times 0.8\\,\\mathrm{mm}$ slit than a $1\\,\\mathrm{mm}^{2}$ oven hole, ignoring angular factors?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "heading": "Results",
+      "blocks": [
+        {
+          "id": "res-1",
+          "label": "¶7 no field",
+          "left": [
+            "Results. Fig. 2 first gives a plate with $4\\tfrac{1}{2}$ hours irradiation time without magnetic field; the magnification is rather exactly 20-fold. Measurement of the original under the microscope with an ocular micrometer gave the following dimensions: length $1.1\\,\\mathrm{mm}$, width at the narrowest place $0.06\\,\\mathrm{mm}$, at the widest place $0.10\\,\\mathrm{mm}$. One sees that the slit is not quite exactly parallel. It should however be pointed out that the figure represents the slit itself at 40-fold magnification, since the \"silver image\" of the slit already has double dimensions; it is difficult to manufacture such a slit in a mount of a few millimetres."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Control: without $\\partial B_z/\\partial z$ one gets a single narrow trace — the geometric image of the slit. Any claimed \"splitting\" must be compared with this baseline width ($\\sim 0.06$–$0.10\\,\\mathrm{mm}$)."
+            },
+            {
+              "type": "notation",
+              "body": "The silver image is broader than the physical slit because of finite source size and beam divergence; they note $\\sim 2\\times$ enlargement, so 20× print $\\Leftrightarrow$ ~40× relative to the metal slit."
+            }
+          ]
+        },
+        {
+          "id": "res-2",
+          "label": "¶8 with field",
+          "left": [
+            "Fig. 3 gives a plate at eight hours exposure time with magnetic field at 20-fold magnification ($20$ scale divisions of the scale image $= 1\\,\\mathrm{mm}$). This is the most successful plate. Two other plates gave in all essential points the same result, though not with this perfect symmetry. It must be said here that a secure adjustment of such small apertures by optical means is very difficult, that for obtaining so perfectly symmetrical a plate as in Fig. 3 a little luck is already needed; mis-settings of an aperture by a few hundredths of a millimetre already suffice to bring a plate completely to ruin."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Fig. 3 is the iconic Stern–Gerlach split: two curved traces, one attracted toward the knife-edge, one repelled. Reproducibility across three runs is emphasized; perfect left–right symmetry is admitted to be partly luck."
+            },
+            {
+              "type": "why",
+              "body": "They are careful about systematics: alignment tolerances of $\\sim 0.01\\,\\mathrm{mm}$ show how fragile the null of an \"undeflected\" central beam would be if it existed — and why they trust its *absence*."
+            }
+          ]
+        },
+        {
+          "id": "res-3",
+          "label": "¶9 other runs",
+          "left": [
+            "The results of the two other experiments are given schematically in Figs. 4a and 4b. In Fig. 4a the silver beam ran intentionally at a somewhat greater distance from the knife-edge than in the experiment of Fig. 3. The slit aperture was here not completely \"filled\". In Fig. 4b there was on the same plate a deposit of a run without field and with field; the beam passed very near the knife-edge, but was displaced by about $0.3\\,\\mathrm{mm}$ in the direction perpendicular to the field (Fig. 4c). As regards clarity of the images, complete splitting, and all other details, however, these plates too are in no way inferior to that reproduced in Fig. 3."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Varying distance from the knife-edge changes $\\partial B_z/\\partial z$ and thus the deflection, but the *two-beam* topology survives — evidence against an artifact of one particular alignment."
+            },
+            {
+              "type": "check",
+              "body": "If $F_z \\propto \\partial B_z/\\partial z$ and the gradient falls off away from the knife-edge, should the split in Fig. 4a be smaller or larger than in Fig. 3? Does that match \"intentionally farther from the edge\"?"
+            }
+          ]
+        },
+        {
+          "id": "res-4",
+          "label": "¶10 two beams",
+          "left": [
+            "The plates show that the silver atomic beam in the inhomogeneous magnetic field is split, in the direction of the inhomogeneity, into two beams, of which one is drawn toward the knife-edge pole and the other is repelled from the knife-edge pole. The deposits show the following details (cf. the schematic Fig. 5)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Two signs of $F_z$ mean two signs of $\\mu_z$: $$F_z = \\mu_z \\frac{\\partial B_z}{\\partial z}.$$ Classically $\\mu_z = \\mu\\cos\\theta$ would be continuous in $[-\\mu,\\mu]$ and fill the gap; quantum directional quantization allows only discrete $\\cos\\theta$."
+            },
+            {
+              "type": "context",
+              "title": "What they thought vs spin",
+              "body": "In 1922 the expected picture was Sommerfeld space quantization of *orbital* angular momentum, with moment of order one Bohr magneton. For Ag the ground term is modern $^{2}S_{1/2}$ ($L=0$, $S=1/2$): the moment is spin, not orbital $L$. That reinterpretation is *not* in this paper — it arrives with Uhlenbeck–Goudsmit (1925). Two beams fit $m_s=\\pm 1/2$ (or, in their language, two orientations of the magneton)."
+            },
+            {
+              "type": "forward",
+              "body": "Textbook Stern–Gerlach: spin-$1/2$ → two spots; the experiment is still the cleanest classroom demonstration that angular-momentum projections are discrete."
+            }
+          ]
+        },
+        {
+          "id": "res-5",
+          "label": "¶11 a–c",
+          "left": [
+            "a) The dimensions of the original were determined under the microscope: length $1.1\\,\\mathrm{mm}$, width $a$ $0.11\\,\\mathrm{mm}$, width $b$ $0.20\\,\\mathrm{mm}$.",
+            "b) The splitting of the atomic beam in the magnetic field takes place into two discrete beams. No undeflected atoms are detectable.",
+            "c) The attraction is somewhat stronger than the repulsion. The attracted atoms come nearer the pole and therewith into zones of greater inhomogeneity, so that the deflection during the fly-by becomes ever larger. Figs. 3 and 4b show the quite considerably increased deflection directly at the knife-edge of the one magnet pole. In the immediate neighbourhood of the knife-edge the attraction becomes very great, so that the sharply pointed bulge directed toward the knife-edge arises."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "No central beam",
+              "body": "Point (b) is the decisive anti-classical statement: a continuous $\\cos\\theta$ distribution would pile intensity at small deflection; they see *none*."
+            },
+            {
+              "type": "derivation",
+              "body": "Attracted atoms ($\\mu_z$ such that $F_z$ points toward the edge) enter larger $\\partial B_z/\\partial z$, so $|F_z|$ grows along the path — nonlinear amplification that produces the pointed bulge on the attracted trace. Repelled atoms fly into weaker gradient, so smaller deflection."
+            },
+            {
+              "type": "check",
+              "body": "If $\\partial B_z/\\partial z$ increases toward the knife-edge, explain in one sentence why the attracted branch is more distorted than the repelled branch."
+            }
+          ]
+        },
+        {
+          "id": "res-6",
+          "label": "¶12 d–e",
+          "left": [
+            "d) The width of the deflected stripes is greater than the width of the undeflected image. The latter is simply the image of the slit aperture $B_2$ projected onto the glass plate from the aperture $B_1$. The deflected stripe is broadened in consequence of the velocity distribution of the silver atoms.",
+            "e) This circumstance sharpens the proof that undeflected atoms are not present in noticeable amount [cf. b)]. For the detection of undeflected atoms coinciding on a small area is much more sensitive than that of deflected atoms spread out over a broader area. The orientation of the magnetic axis perpendicular to the field direction thus appears not to be present."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Deflection angle scales as $\\Delta z \\propto F_z \\, t^{2}/m \\propto (\\mu_z \\partial_z B)/v^{2}$. A thermal spread in $v$ therefore *smears* each discrete $\\mu_z$ component into a stripe wider than the geometric slit image — exactly (d)."
+            },
+            {
+              "type": "why",
+              "body": "Point (e): if a $\\mu_z=0$ (axis $\\perp$ field) class existed, its deposit would be *sharper* and easier to see than the velocity-broadened side beams. Its absence is therefore especially significant."
+            },
+            {
+              "type": "notation",
+              "body": "In modern spin language there is no $m=0$ for $s=1/2$. In 1922 orbital models with integer $m$ *did* often include a $m=0$ (undeflected) beam — which this plate rules out for Ag."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Conclusion and acknowledgments",
+      "blocks": [
+        {
+          "id": "conc-1",
+          "label": "¶13–14",
+          "left": [
+            "We see in these results the direct experimental proof of directional quantization in a magnetic field.",
+            "A detailed presentation of the experiments and results of our previous short communications will appear in the Annalen der Physik as soon as we, on the basis of more accurate measurements of the inhomogeneity of the magnetic field, can make a quantitative statement of the magnitude of the magneton."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Magneton next",
+              "body": "The promised magnitude paper is Gerlach & Stern, Z. Phys. 9, 353–355 (1922), \"Das magnetische Moment des Silberatoms\" — order-of-magnitude one Bohr magneton. Full Annalen write-up followed after better $\\partial B/\\partial z$ calibration."
+            },
+            {
+              "type": "context",
+              "body": "\"Magneton\" here means the atomic magnetic moment unit they are measuring — identified with Bohr’s $\\mu_B$. They do *not* yet say \"electron spin\"."
+            },
+            {
+              "type": "forward",
+              "body": "Later: Uhlenbeck–Goudsmit spinning electron (1925) reinterprets the two Ag beams; Pauli exclusion (1925) organizes the shell structure that makes Ag a clean one-electron moment. Path: this note → [uhlenbeck-goudsmit-1925-spin] / [pauli-1925-exclusion]."
+            }
+          ]
+        },
+        {
+          "id": "conc-2",
+          "label": "¶15 thanks",
+          "left": [
+            "The electromagnet needed for these experiments we procured with funds from a foundation of the Kaiser Wilhelm Institute for Physics, whose director, Mr. A. Einstein, our warmest thanks are also to be expressed here. Further we thank most obligingly the Association of Friends and Patrons of the University of Frankfurt a. M. for the ample means which they so readily placed at our disposal for continuing the experiments.",
+            "Frankfurt a. M. and Rostock i. M., February 1922."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Einstein, as director of the Kaiser Wilhelm Institute for Physics, helped fund the electromagnet — a concrete link between the relativity community and early quantum atomic physics in Weimar Germany."
+            },
+            {
+              "type": "why",
+              "body": "Closing dated February 1922; received 1 March 1922. Stern had already moved to Rostock; Gerlach finished the definitive plates in Frankfurt."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

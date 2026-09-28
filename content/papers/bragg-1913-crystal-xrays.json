@@ -2,7 +2,547 @@
   "id": "bragg-1913-crystal-xrays",
   "title": "The Diffraction of Short Electromagnetic Waves by a Crystal",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original from Proceedings of the Cambridge Philosophical Society 17 (1913), 43–57 (US public domain), cleaned from the Internet Archive scan of volume XVII (identifier proceedingsofcam1718191316camb; printed pp. 43–57) and checked against W. L. Bragg’s personal reprint reproduced in the 2013 Bragg Centenary booklet. OCR noise (misread letters, broken fractions, page headers) removed; display mathematics restored as KaTeX. Bragg’s angle θ is the optical angle of incidence from the normal, so his λ = 2d cos θ is the modern Bragg law nλ = 2d sin θ_B with glancing angle θ_B = π/2 − θ. Intensity marks in the tables (asterisks, +, ‘invisible’) follow the paper’s arbitrary scale. Plate II (Laue photograph and key) is described in the commentary rather than redrawn; Tables I–IV are included in full for the plane series Bragg computes.",
+  "sections": [
+    {
+      "id": "laue-experiment",
+      "heading": "Laue’s experiment and theory",
+      "intro": "Bragg opens from Friedrich, Knipping and Laue’s 1912 zinc-blende photographs, then states Laue’s three-dimensional grating conditions before criticising the discrete-wavelength assumption.",
+      "blocks": [
+        {
+          "id": "laue-1",
+          "label": "p. 43 ¶1",
+          "left": [
+            "Herren Friedrich, Knipping, and Laue have lately published a paper entitled ‘Interference Phenomena with Röntgen Rays*,’ the experiments which form the subject of the paper being carried out in the following way. A very narrow pencil of rays from an X-ray bulb is isolated by a series of lead screens pierced with fine holes. In the path of this beam is set a small slip of crystal, and a photographic plate is placed a few centimetres behind the crystal at right angles to the beam. When the plate is developed, there appears on it, as well as the intense spot caused by the undeviated X-rays, a series of fainter spots forming an intricate geometrical pattern. By moving the photographic plate backwards or forwards it can be seen that these spots are formed by rectilinear pencils spreading in all directions from the crystal, some of them making an angle of over 45° with the direction of the incident radiation.",
+            "*Sitzungsberichte der Königlich Bayerischen Akademie der Wissenschaften. June 1912."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Laue 1912",
+              "body": "Friedrich & Knipping, under Laue’s suggestion (Munich, April–June 1912), sent a narrow X-ray beam through a crystal onto a photographic plate. Spots off the primary beam showed that crystals can diffract X-rays — decisive evidence that X-rays are short electromagnetic waves (or at least have a wave aspect)."
+            },
+            {
+              "type": "forward",
+              "body": "This Cambridge paper (read 11 Nov. 1912, printed early 1913) reinterprets those spots as specular reflections from lattice planes and writes Bragg’s law. Later the same year the Braggs’ spectrometer papers and Moseley’s X-ray spectra ([`moseley-1913-atomic-numbers`](https://en.wikipedia.org/wiki/Henry_Moseley)) build on that geometry."
+            },
+            {
+              "type": "why",
+              "body": "Bragg deliberately omits “X-rays” from the title — his father W. H. Bragg still favoured a corpuscular picture; the son’s wave-reflection argument is offered without prejudging the name."
+            }
+          ]
+        },
+        {
+          "id": "laue-2",
+          "label": "p. 43 ¶2",
+          "left": [
+            "When the crystal is a specimen of cubical zinc blende, and one of its three principal cubic axes is set parallel to the incident beam, the pattern of spots is symmetrical about the two remaining axes. This pattern is shown in Plate II. Laue’s theory of the formation of this pattern is as follows. He considers the molecules of the crystal to form a three-dimensional grating, each molecule being capable of emitting secondary vibrations when struck by incident electromagnetic waves from the X-ray bulb. He places the molecules in the simplest possible of the three cubical point systems, that is, molecules arranged in space in a pattern whose element is a little cube of side ‘$a$,’ with a molecule at each corner. He takes coordinate axes whose origin is at a point in the crystal and which are parallel to the sides of the cubes. The incident waves are propagated in a direction parallel to the $z$ axis, and on account of the narrowness of the beam the wave surfaces may be taken to be parallel to the $xy$ plane. The spots are considered to be interference maxima of the waves scattered by the orderly arrangement of molecules in the crystal. In order to get an interference maximum in the direction whose cosines are $\\alpha$, $\\beta$, $\\gamma$, for incident radiation of wave-length $\\lambda$, the following equations must be satisfied $$a\\alpha = h_1\\lambda,\\quad a\\beta = h_2\\lambda,\\quad a(1-\\gamma)=h_3\\lambda \\qquad\\text{(1)}$$ where $h_1$, $h_2$, $h_3$ are integers."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Laue’s conditions (direction cosines $\\alpha,\\beta,\\gamma$ of the diffracted ray; cube edge $a$): $$a\\alpha=h_1\\lambda,\\quad a\\beta=h_2\\lambda,\\quad a(1-\\gamma)=h_3\\lambda.$$ These are the phase-matching conditions along the three cubic axes for a simple-cubic molecular lattice. Modern Laue equations use reciprocal-lattice vectors $\\mathbf{k}'-\\mathbf{k}=\\mathbf{G}$."
+            },
+            {
+              "type": "context",
+              "body": "Laue placed ZnS molecules at cube corners (simple cubic). Bragg will later insist on the face-centred arrangement of Pope & Barlow — crucial for which $h_1,h_2,h_3$ actually appear."
+            },
+            {
+              "type": "check",
+              "body": "For the undeviated beam, $\\alpha=\\beta=0$, $\\gamma=1$. Do equations (1) then force $\\lambda$ indeterminate / $h_i=0$? What does that mean physically?"
+            }
+          ]
+        },
+        {
+          "id": "laue-3",
+          "label": "p. 44 ¶2–3",
+          "left": [
+            "These equations express the condition that the secondary waves of wave-length $\\lambda$ from a molecule, considered for simplicity as being at the origin of coordinates, should be in phase with those from its neighbours along the three axes, and that therefore the secondary waves from all the molecules in the crystal must be in phase in the direction whose cosines are $\\alpha$, $\\beta$, $\\gamma$.",
+            "The distance of the crystal from the photographic plate in the experiment was $3.56$ cm. The pencil of X-rays on striking the crystal had for cross-section a circle of diameter about a millimetre, and the dimensions of the spots are of the same order. The plate of crystal was only $0.5$ millimetre thick. It is thus easy to calculate with considerable accuracy from the position of a spot on the photographic plate the direction cosines of the pencil to which it corresponds, since the pencils of rays may be all taken as coming from the centre of the crystal. Laue found, on doing this for each spot, that as a matter of fact the values for $\\alpha$, $\\beta$, $1-\\gamma$ so obtained were in the numerical ratio of three small integers $h_1$, $h_2$, $h_3$, as they should be by equations (1)."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Geometry first: each spot’s $(x,y)$ on the plate fixes $(\\alpha,\\beta,\\gamma)$. Agreement with small-integer $h_i$ is Laue’s evidence that the lattice equations are the right language — even if his wavelength story is wrong."
+            },
+            {
+              "type": "notation",
+              "body": "With plate at $z=3.56\\,\\mathrm{cm}$ and spot at $(x,y)$, $$\\alpha:x=\\beta:y=\\gamma:z=1/R,\\quad R=\\sqrt{x^2+y^2+z^2}.$$"
+            }
+          ]
+        },
+        {
+          "id": "laue-4",
+          "label": "p. 44 example",
+          "left": [
+            "For instance, a spot appears on the photographic plate whose coordinates referred to the $x$ and $y$ axes are $$x=0.28\\,\\mathrm{cm},\\quad y=1.42\\,\\mathrm{cm}.$$ The distance of the crystal from the photographic plate, $3.56$ cm., gives $z$. Thus $$\\frac{\\alpha}{0.28}=\\frac{\\beta}{1.42}=\\frac{\\gamma}{3.56}=\\frac{1}{\\sqrt{(0.28)^2+(1.42)^2+(3.56)^2}}=\\frac{1}{3.83}.$$ Thus $$\\frac{\\alpha}{0.28}=\\frac{\\beta}{1.42}=\\frac{1-\\gamma}{0.27},$$ or $$\\alpha:\\beta:1-\\gamma \\;::\\; 1:5:1.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From $R=\\sqrt{0.28^2+1.42^2+3.56^2}\\approx 3.83\\,\\mathrm{cm}$: $\\gamma=3.56/3.83\\approx 0.930$, so $1-\\gamma\\approx 0.070$. Then $\\alpha/(0.28)=\\beta/(1.42)=(1-\\gamma)/0.27$ yields the integer ratio $1:5:1$ — Laue’s $(h_1,h_2,h_3)$ labels for this spot."
+            },
+            {
+              "type": "check",
+              "body": "Recompute $R$ and $1-\\gamma$. Is $0.27$ exact or rounded? How sensitive is the $1:5:1$ assignment to a $0.01\\,\\mathrm{cm}$ shift in $y$?"
+            }
+          ]
+        },
+        {
+          "id": "laue-5",
+          "label": "p. 44–45",
+          "left": [
+            "Laue considers some thirteen of the most intense spots in the pattern. Owing to the high symmetry of the figure, the whole pattern is a repetition of that part of it contained in an octant. Thus these thirteen represent a very large proportion of all the spots in the figure. For these spots he obtains corresponding integers $h_1$, $h_2$, $h_3$ which are always small, the greatest being the number 10. But even if one confines oneself to integers less than 10, there are a great many combinations of $h_1$, $h_2$, $h_3$ which might give spots on the photographic plate which are in fact not there, and there is no obvious difference between the numbers $h_1$, $h_2$, $h_3$ which correspond to actual spots, and those which are not represented.",
+            "To explain this Laue assumes that only a few definite wave-lengths are present in the incident radiation, and that equations (1) are merely approximately satisfied."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The missing-spot problem: many small-integer $(h_1,h_2,h_3)$ predict spots that never appear. Laue’s fix — a handful of discrete $\\lambda$ values, with (1) only approximate — is what Bragg will reject."
+            },
+            {
+              "type": "context",
+              "body": "In 1912 the continuous (“white”) X-ray spectrum was not yet cleanly separated from characteristic lines. Laue’s discrete-$\\lambda$ assumption was natural but, Bragg argues, empirically wrong for these photographs."
+            }
+          ]
+        },
+        {
+          "id": "laue-6",
+          "label": "p. 45",
+          "left": [
+            "Considering equations (1) it is clear that when $h_1$, $h_2$, $h_3$ are fixed $\\lambda/a$ can only have one value. However if $h_1$, $h_2$, $h_3$ are multiplied by an integral factor $p$, equations (1) can still be satisfied, but now by a wave-length $\\lambda/p$. By adjusting the numbers $h_1$, $h_2$, $h_3$ in this way, Laue accounts for all the spots considered by means of five different wave-lengths in the incident radiation. They are $$\\lambda=0.0377a,\\quad \\lambda=0.0563a,\\quad \\lambda=0.0663a,\\quad \\lambda=0.1051a,\\quad \\lambda=0.143a.$$ For instance, in the example given above, where it was found that $$\\alpha:\\beta:1-\\gamma \\;::\\; 1:5:1,$$ these numbers are multiplied by 2, becoming $2$, $10$, $2$. Then they can be assigned to a wave-length $\\lambda/a=0.037$, approximately equal to the first of those given above.",
+            "However, this explanation seems unsatisfactory. Several sets of numbers $h_1$, $h_2$, $h_3$ can be found giving values of $\\lambda/a$ approximating very closely to the five values above and yet no spot in the figure corresponds to these numbers. I think it is possible to explain the formation of the interference pattern without assuming that the incident radiation consists of merely a small number of wave-lengths. The explanation which I propose, on the contrary, assumes the existence of a continuous spectrum over a wide range in the incident radiation, and the action of the crystal as a diffraction grating will be considered from a different point of view which leads to some simplification."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The pivot",
+              "body": "Laue’s five-$\\lambda$ list still predicts absent spots. Bragg’s alternative: a *continuous* incident spectrum, with the crystal selecting discrete directions by reflection from lattice planes — so each spot corresponds to whatever $\\lambda$ satisfies the plane condition, not to a pre-existing line spectrum."
+            },
+            {
+              "type": "forward",
+              "body": "Laue later (March 1913) worried that a continuum would blacken the whole plate. Bragg’s law shows why it does not: only discrete $(d,\\theta,\\lambda)$ combinations reinforce."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bragg-law",
+      "heading": "Reflection from crystal planes — Bragg’s law",
+      "intro": "The heart of the paper: treat Laue spots as reflections of X-ray pulses from parallel atomic planes, with path difference $2d\\cos\\theta$.",
+      "blocks": [
+        {
+          "id": "bragg-1",
+          "label": "p. 46 ¶1",
+          "left": [
+            "Regard the incident light as being composed of a number of independent pulses, much as Schuster does in his treatment of the action of an ordinary line grating. When a pulse falls on a plane it is reflected. If it falls on a number of particles scattered over a plane which are capable of acting as centres of disturbance when struck by the incident pulse, the secondary waves from them will build up a wave front, exactly as if part of the pulse had been reflected from the plane, as in Huygens’ construction for a reflected wave."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Arthur Schuster, *An Introduction to the Theory of Optics* (1909): a diffraction grating “manufactures” spectral lines from white light by turning each incident pulse into a delayed train. Bragg imports that pulse picture into three dimensions."
+            },
+            {
+              "type": "why",
+              "body": "Huygens on a plane of scatterers $\\Rightarrow$ a specular reflected front. That licenses talking of “reflection from planes” instead of summing over every molecule as Laue did."
+            }
+          ]
+        },
+        {
+          "id": "bragg-2",
+          "label": "p. 46 ¶2 — Bragg’s law",
+          "left": [
+            "The atoms composing the crystal may be arranged in a great many ways in systems of parallel planes, the simplest being the cleavage planes of the crystal. I propose to regard each interference maximum as due to the reflection of the pulses in the incident beam in one of these systems. Consider the crystal as divided up in this way into a set of parallel planes. A minute fraction of the energy of a pulse traversing the crystal will be reflected from each plane in succession, and the corresponding interference maximum will be produced by a train of reflected pulses. The pulses in the train follow each other at intervals of $2d\\cos\\theta$, where $\\theta$ is the angle of incidence of the primary rays on the plane, $d$ is the shortest distance between successive identical planes in the crystal. Considered thus, the crystal actually ‘manufactures’ light of definite wave-lengths, much as, according to Schuster, a diffraction grating does. The difference in this case lies in the extremely short length of the waves. Each incident pulse produces a train of pulses and this train is resolvable into a series of wave-lengths $\\lambda$, $\\lambda/2$, $\\lambda/3$, $\\lambda/4$ etc. where $\\lambda=2d\\cos\\theta$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Path difference $\\rightarrow$ Bragg’s law",
+              "body": "Successive identical planes spaced $d$ apart; ray incident at angle $\\theta$ from the *normal*. Extra path for the deeper plane: $2d\\cos\\theta$. Constructive interference for Fourier components with $$n\\lambda = 2d\\cos\\theta\\qquad (n=1,2,3,\\ldots).$$ Bragg writes the fundamental $\\lambda=2d\\cos\\theta$ and notes the harmonics $\\lambda/n$.\n\n**Modern form.** Let $\\theta_B=\\pi/2-\\theta$ be the *glancing* angle (from the plane). Then $\\cos\\theta=\\sin\\theta_B$, so $$n\\lambda=2d\\sin\\theta_B$$ — the form used from 1913 onward in the Bragg spectrometer papers."
+            },
+            {
+              "type": "notation",
+              "body": "Bragg’s $\\theta$: optical angle of incidence (from normal). Modern crystallographic $\\theta$ (or $\\theta_B$): Bragg angle from the plane. Always check which convention a formula uses before plugging in numbers."
+            },
+            {
+              "type": "forward",
+              "body": "This is the first appearance of Bragg’s law. It founds X-ray crystallography: measure $\\theta$ and known $d$ $\\Rightarrow$ $\\lambda$, or known $\\lambda$ $\\Rightarrow$ $d$. See later W. H. & W. L. Bragg, *Proc. Roy. Soc.* A 88 (1913) 428, and structure papers the same year."
+            },
+            {
+              "type": "check",
+              "body": "For first-order reflection from planes with $d=2.8\\,\\mathrm{\\AA}$ at glancing angle $\\theta_B=30^\\circ$, what is $\\lambda$? What incidence angle $\\theta$ (from the normal) would Bragg’s cosine form use for the same geometry?"
+            }
+          ]
+        },
+        {
+          "id": "bragg-3",
+          "label": "p. 46 ¶3–4",
+          "left": [
+            "Though to regard the incident radiation as a series of pulses is equivalent to assuming that all wave-lengths are present in its spectrum, it is probable that the energy of the spectrum will be greater for certain wave-lengths than for others. If the curve representing the distribution of energy in the spectrum rises to a maximum for a definite $\\lambda$ and falls off on either side, the pulses may be supposed to have a certain average ‘breadth’ of the order of this wave-length. Thus it is to be expected that the intensity of the spot produced by a train of waves from a set of planes in the crystal will depend on the value of the wave-length, viz. $2d\\cos\\theta$. When $2d\\cos\\theta$ is too small the successive pulses in the train are so close that they begin to neutralize each other and when again $2d\\cos\\theta$ is too large the pulses follow each other at large intervals and the train contains little energy. Thus the intensity of a spot depends on the energy in the spectrum of the incident radiation characteristic of the corresponding wave-length."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "White-beam (Laue) method: continuous $I(\\lambda)$ of the tube; each reflecting plane picks $\\lambda=2d\\cos\\theta$ (and harmonics). Spot intensity tracks $I(\\lambda)$ at that wavelength — plus geometric/structure factors Bragg discusses next."
+            },
+            {
+              "type": "why",
+              "body": "Explains why only some plane systems give strong spots without inventing a discrete line spectrum: the continuum has a preferred band, so only $2d\\cos\\theta$ in that band lights up."
+            }
+          ]
+        },
+        {
+          "id": "bragg-4",
+          "label": "p. 47 ¶1",
+          "left": [
+            "Another factor may influence the intensity of the spots. Consider a beam of unit cross-section falling on the crystal. The strength of a pulse reflected from a single plane will depend on the number of atoms in that plane which conspire in reflecting the beam. When two sets of planes are compared which produce trains of equal wave-length it is to be expected that if in one set of planes twice as many atoms reflect the beam as in the other set, the corresponding spot will be more intense. In what follows I have assumed that it is reasonable to compare sets of planes in which the same number of atoms on a plane are traversed by unit cross-section of the incident beam, and it is for this reason that I have chosen the somewhat arbitrary parameters by which the planes will be defined. They lead to an easy comparison of the effective density of atoms in the planes. The effective density is the number of atoms per unit area when the plane with the atoms on it is projected on the $xy$ plane, perpendicular to the incident light."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Bragg’s “effective density”: areal density of scatterers projected onto the plane $\\perp$ to the beam — a 1912 stand-in for what later becomes the structure-factor / Lorentz-geometric intensity factors."
+            },
+            {
+              "type": "why",
+              "body": "He needs a fair comparison among plane families: denser planes $\\Rightarrow$ stronger reflected pulses at equal $\\lambda$. That motivates his $(p,q,r,s)$ plane labels below."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zinc-blende",
+      "heading": "Zinc-blende lattice and plane parameters",
+      "intro": "Face-centred cubic packing (Pope & Barlow) instead of Laue’s simple cube; coordinates for reflecting planes.",
+      "blocks": [
+        {
+          "id": "zb-1",
+          "label": "p. 47 ¶2–3",
+          "left": [
+            "Laue considers that the molecules of zinc-blende are arranged at the corners of cubes, this being the simplest of the cubical point systems. According to the theory of Pope and Barlow this is not the most probable arrangement. For an assemblage of spheres of equal volume to be in closest packing, in an arrangement exhibiting cubic symmetry, the atoms must be arranged in such a way that the element of the pattern is a cube with an atom at each corner and one at the centre of each cube face. With regard to the crystal of zinc-blende under consideration zinc and sulphur being both divalent have equal valency volumes and their arrangement is probably of this kind. It will be assumed for the present that the zinc and sulphur atoms are identical as regards their power of emitting secondary waves.",
+            "Take the origin of coordinates at the centre of any atom, the axes being parallel to the cubical axes of the crystal. The distance between successive atoms of the crystal along the axes is taken for convenience to be $2a$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Face-centred cubic (FCC) conventional cell: lattice points at corners and face centres. Bragg’s axial spacing between neighbouring atoms along a cube edge is $2a$ (so his $a$ is half the conventional cubic lattice constant $a_\\mathrm{cub}=2a$)."
+            },
+            {
+              "type": "context",
+              "body": "W. J. Pope & W. Barlow’s closest-packing chemistry (c. 1906–10) favoured FCC for cubic ZnS. Bragg uses that crystallographic prior to choose among the three cubic Bravais lattices — and will show only FCC fits the observed spots."
+            },
+            {
+              "type": "forward",
+              "body": "Assuming Zn and S scatter equally is a first approximation. Real ZnS (zinc blende) is two interpenetrating FCC lattices; unequal scattering later yields structure-factor contrast. Bragg already flags this on p. 56–57."
+            }
+          ]
+        },
+        {
+          "id": "zb-2",
+          "label": "p. 47–48",
+          "left": [
+            "All atoms in the $xz$ plane will have coordinates $$pa,\\; 0,\\; qa$$ where $p$ and $q$ are integers and $p+q$ is even. See fig. 1 in text. The same holds for atoms in the $yz$ plane. Therefore any reflecting plane may be defined by saying that it passes through the origin, and the centres of atoms $$pa,\\; 0,\\; qa$$ and $$0,\\; ra,\\; sa.$$ For instance, the plane on which the triangle $OAB$ lies passes through the origin and $$a,\\; 0,\\; 3a$$ and $$0,\\; a,\\; a.$$",
+            "The planes can now be classified by the corresponding values of $p$, $q$, $r$, $s$ as parameters. The direction cosines of a plane $p\\,q\\,r\\,s$ will be $$\\frac{rq}{\\sqrt{p^2 s^2+q^2 r^2+p^2 r^2}},\\quad \\frac{ps}{\\sqrt{p^2 s^2+q^2 r^2+p^2 r^2}},\\quad \\frac{-pr}{\\sqrt{p^2 s^2+q^2 r^2+p^2 r^2}}.$$ If these are called $l$, $m$, $n$ the direction cosines of the reflected beam are $$2ln,\\quad 2mn,\\quad 2n^2-1,$$ and the position of the interference maximum on the photographic plate can be found in terms of these quantities. The corresponding wave-length is $2d\\cos\\theta$ where $d$ is the perpendicular distance between successive planes. Now $\\theta$ is the angle of incidence, therefore $\\cos\\theta=n$ above. It is easier to find the intercepts which successive planes cut off on the $z$ axis, than their perpendicular distance apart. Calling these intercepts $l$, then $$\\lambda=2d\\cos\\theta=2\\cdot l\\cos\\theta\\cdot\\cos\\theta=2ln^2.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "FCC restriction $p+q$ even: only face-centred lattice sites appear in the $xz$ section. Plane label $(p,q,r,s)$: plane through origin and $(pa,0,qa)$, $(0,ra,sa)$. Direction cosines $(l,m,n)$ of the plane normal; reflected-beam cosines $2ln$, $2mn$, $2n^2-1$ for incidence along $+z$."
+            },
+            {
+              "type": "derivation",
+              "body": "With $\\cos\\theta=n$ (normal’s $z$-cosine) and axial intercept $l$ between successive planes, the perpendicular spacing is $d=l\\,|\\cos\\theta|=ln$ (up to sign), hence $$\\lambda=2d\\cos\\theta=2ln^2.$$ Same content as $n_\\mathrm{order}\\lambda=2d\\cos\\theta$ for the first Fourier component."
+            },
+            {
+              "type": "context",
+              "title": "Fig. 1",
+              "body": "Fig. 1 (in text) sketches the cubic lattice with triangle $OAB$ defining one reflecting plane. Bragg does not yet use Miller indices by name; his $(p,q,r,s)$ and later $(h_1,h_2,h_3)$ play that role."
+            },
+            {
+              "type": "check",
+              "body": "For a plane with normal nearly along $z$ ($n\\approx 1$), show $\\lambda\\approx 2l$. What does a large axial intercept $l$ mean for $d$ and for spot intensity if $I(\\lambda)$ peaks at moderate $\\lambda$?"
+            }
+          ]
+        },
+        {
+          "id": "zb-3",
+          "label": "p. 49",
+          "left": [
+            "Consider the atoms as arranged in vertical rows parallel to the $z$ axis in the figure. A plane for which $p=1$ and $r=1$ passes through one atom in every one of these vertical rows (see fig. 3). Therefore the next plane to it passes through a set of atoms all $2a$ above the corresponding atoms in the first plane. Thus for this set of planes, $l=2a$ and the wave-length $\\lambda=4an^2$. The effective density of atoms on such a set of planes is the greatest possible.",
+            "If $p=1$, $r=2$, each plane now passes through atoms in one half of the vertical rows. For instance, the plane through the origin contains no atoms in those vertical rows for which $r$ is odd. The successive planes must cut the $z$ axis at intervals $2a/2$, since the effective density of atoms in each is half as great as before and the whole number of atoms in unit volume of the crystal remains constant. Similarly if $p=1$, $r=3$, $l=2a/3$ and so forth. In the general case $$l=\\frac{2a}{\\text{L.C.M. of }p\\text{ and }r}.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Denser planes $\\Leftrightarrow$ larger spacing between copies (volume density fixed). For L.C.M.$(p,r)=m$, $$l=2a/m,\\qquad \\lambda=2ln^2=(4a/m)n^2.$$ Table I is the densest family $m=1$ ($p=r=1$, $l=2a$, $\\lambda=4an^2$)."
+            },
+            {
+              "type": "why",
+              "body": "Grouping tables by L.C.M.$(p,r)$ compares like with like: same effective density, same $l$, scan over orientation parameters $q,s$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tables",
+      "heading": "Predicted spots and Tables I–IV",
+      "intro": "Bragg computes spot positions and $a/\\lambda$ for plane families and matches Laue’s photograph — every spot accounted for; dense planes with $a/\\lambda$ between about 6 and 9 are strongest.",
+      "blocks": [
+        {
+          "id": "tab-1",
+          "label": "p. 49–50 method",
+          "left": [
+            "In the tables given below planes with the same effective density of atoms on them, and therefore the same values of $l$, are grouped together. The position of the spot reflected by each system of planes considered has been calculated, also the wave-length of the reflected train expressed for convenience in the form $a/\\lambda$, and when in the photograph a spot is visible in the position calculated, its intensity is denoted by star according to an arbitrary scale. When no spot appears in the calculated position, I have put ‘invisible’ opposite that plane.",
+            "There is no need to go any further than the set for which $l=2a/4$, to obtain all the spots in the photograph. Indeed only one spot is given by this last set. Only one spot on the plate is to be assigned to planes of this class. It is curious that the value of $a/\\lambda$ corresponding to this spot should be as great as $11.2$. It is noticeable in the photograph that all spots at any distance from the centre of the pattern tend to become very faint, and the values of $p$, $q$, $r$, $s$ which do give a spot in Table IV are the only ones to be found giving a spot at all near the centre. In the first three tables the parameters corresponding to a value of $a/\\lambda$ between 6 and 9 are represented by the most intense spots.",
+            "Every spot in the photograph is accounted for in the following Tables. I think it is evident that the sets of planes which actually reflect spots can be arranged in a very complete series with few or no gaps."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Completeness is the empirical claim: the observed Laue pattern is a *filled series* of FCC plane reflections in a limited $a/\\lambda$ window — not a sparse sample of five magic wavelengths."
+            },
+            {
+              "type": "notation",
+              "body": "Tabulated quantity $a/\\lambda$ (large when $\\lambda$ is short). Strong spots cluster at $a/\\lambda\\sim 6$–$9$, matching Bragg’s spectral-energy argument on p. 46."
+            },
+            {
+              "type": "forward",
+              "body": "Plate II fig. 3 is Laue’s ZnS photograph; fig. 4 is Bragg’s key with reflection ellipses and plane labels (proto–Miller indices such as $013$, $105$)."
+            }
+          ]
+        },
+        {
+          "id": "tab-2",
+          "label": "Table I",
+          "left": [
+            "TABLE I. Planes for which $p=1$, $r=1$, $l=2a$, $\\lambda=4an^2$.",
+            "Columns: $p$, $q$, $r$, $s$, $a/\\lambda$, Intensity, $h_1$, $h_2$, $h_3$.",
+            "- $1,1,1,3$ — $2.8$ — * — $1,3,1$\n- $1,1,1,5$ — $6.8$ — strong — $1,5,1$\n- $1,1,1,7$ — $12.8$ — * — $1,7,1$\n- $1,1,1,9$ — $20.8$ — Invisible — $1,9,1$\n- $1,3,1,1$ — $2.8$ — * — $3,1,1$\n- $1,3,1,3$ — $4.8$ — * — $3,3,1$\n- $1,3,1,5$ — $8.8$ — strong — $3,5,1$\n- $1,3,1,7$ — $14.8$ — + — $3,7,1$\n- $1,3,1,9$ — $22.8$ — Invisible — $3,9,1$\n- $1,5,1,1$ — $6.8$ — strong — $5,1,1$\n- $1,5,1,3$ — $8.8$ — strong — $5,3,1$\n- $1,5,1,5$ — $12.8$ — * — $5,5,1$\n- $1,5,1,7$ — $18.8$ — Invisible — $5,7,1$\n- $1,7,1,1$ — $12.8$ — * — $7,1,1$\n- $1,7,1,3$ — $14.8$ — + — $7,3,1$\n- $1,7,1,5$ — $18.8$ — Invisible — $7,5,1$\n- $1,9,1,1$ — $20.8$ — Invisible — $9,1,1$",
+            "Range of values of $a/\\lambda$, all possible up to 15."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "For this densest family, Bragg’s $(h_1,h_2,h_3)$ track $(q,s,p)$ (with $p=r=1$). Intensity marks: “strong” = Bragg’s largest star symbols; * moderate; + weak; Invisible = calculated position empty on the plate."
+            },
+            {
+              "type": "check",
+              "body": "Pick the row $1,5,1,3$ with $a/\\lambda=8.8$ (strong). Is $a/\\lambda$ in the 6–9 “most intense” window? Compare with $1,1,1,9$ at $20.8$ (Invisible) — too short a $\\lambda$ for the continuum peak."
+            },
+            {
+              "type": "context",
+              "body": "Tables II–IV (L.C.M. of $p,r$ = 2, 3, 4) continue the series with $l=a$, $2a/3$, $a/2$. Together they exhaust the photograph; Table IV contributes essentially one near-centre spot at $a/\\lambda=11.2$."
+            }
+          ]
+        },
+        {
+          "id": "tab-3",
+          "label": "Tables II–IV (summary)",
+          "left": [
+            "TABLE II. Planes for which L.C.M. of $p$ and $r=2$, $l=a$, $\\lambda=2an^2$. Representative rows include $(p,q,r,s)=(1,1,2,4)$ with $a/\\lambda=3$ (visible); $(1,1,2,8)$ with $a/\\lambda=9$ (*); $(1,1,2,12)$ with $a/\\lambda=19$ (Invisible); $(1,5,2,0)$ with $a/\\lambda=5$ (*); $(1,5,2,4)$ with $a/\\lambda=7$ (*); $(1,7,2,0)$ with $a/\\lambda=13$ (Invisible).",
+            "TABLE III. L.C.M. of $p$ and $r=3$, $l=2a/3$, $\\lambda=4an^2/3$. Range of $a/\\lambda$ about $5.6$–$9.6$ for the visible members (e.g. $(1,1,3,7)$ at $5.6$; $(3,5,3,7)$ and $(3,7,3,5)$ at $6.9$; $(1,3,3,1)$ at $7.6$).",
+            "TABLE IV. L.C.M. of $p$ and $r=4$, $l=2a/4$, $\\lambda=an^2$. Only $(2,4,4,10)$ gives a (weak) spot, at $a/\\lambda=11.2$; the other listed combinations are Invisible.",
+            "In fig. 3, Plate II, is given a photograph of the interference pattern which Laue obtained. In fig. 4, Plate II, the key to the pattern has been drawn, showing in what planes the spots are to be considered as reflected."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Lower effective density (higher L.C.M.) still fills the pattern where $a/\\lambda$ sits in the favoured window — reinforcing that the continuum + plane-reflection picture, not five fixed $\\lambda$’s, organises the data."
+            },
+            {
+              "type": "context",
+              "title": "Ellipses on Plate II",
+              "body": "Turning a plane about a lattice row sweeps the reflected ray on a cone; the plate cuts that cone in an ellipse. Spots lie at ellipse intersections — Bragg’s graphical key in fig. 4."
+            }
+          ]
+        },
+        {
+          "id": "tab-4",
+          "label": "p. 51–53 ellipses",
+          "left": [
+            "Consider a reflecting plane which passes through the atom at the origin and a neighbouring atom, let us suppose the atom whose coordinates are $a$, $0$, $a$. As the plane is turned about the line through these two points the reflected beam traces out a circular cone, which has for axis the line joining the two points and for one of its generators the incident beam. This cone cuts the photographic plate in an ellipse. If the atom through which the plane passes is in the $xz$ plane as above, the ellipse touches the $y$ axis on the photographic plate at the origin. Now take a plane passing through the origin and a point $0$, $a$, $3a$. The locus of the reflected spot as it turns is again an ellipse, which now touches the $x$ axis. The intersections of the two ellipses will give the position of a spot reflected by a plane passing through all three points, the origin, the point $a$, $0$, $a$, and the point $0$, $a$, $3a$.",
+            "The ellipses are drawn in the figure, and the plane corresponding to any spot can be found by noting the ellipses at the intersection of which the spot lies. Only those ellipses have been drawn which give the points in Table I. It will be seen that a very large proportion of the spots in the photograph lie at the intersection of these."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Fixed lattice row = cone axis; specular reflection of a fixed incident direction $\\Rightarrow$ circular cone of reflected rays; flat plate $\\Rightarrow$ ellipse. Two independent rows $\\Rightarrow$ two ellipses; their intersection fixes the plane through both rows."
+            },
+            {
+              "type": "why",
+              "body": "A visual completeness test: most strong spots sit on Table I ellipses — the densest planes dominate the eye of the pattern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laue-equivalence",
+      "heading": "Equivalence with Laue and the FCC selection rule",
+      "blocks": [
+        {
+          "id": "eq-1",
+          "label": "p. 53",
+          "left": [
+            "The analysis involved in this way of regarding the interference phenomena must be fundamentally the same as that employed by Laue. In fig. 1, suppose the phase difference between vibrations from successive atoms along the three axes, when waves of wave-length $\\lambda$ fall on the crystal, to be $2\\pi h_1$, $2\\pi h_2$, $2\\pi h_3$. Then in order that the vibrations from those atoms, which are arranged in the figure at the centres of the cube faces, should also be in phase, one must have $$\\frac{h_1}{2}-\\frac{h_3}{2}=\\text{an integer},\\qquad \\frac{h_2}{2}-\\frac{h_3}{2}=\\text{an integer}.$$ This condition is simply expressed by saying that $h_1$, $h_2$, $h_3$ must all be even or all odd integers. When $h_1$, $h_2$, $h_3$ are given, the value of $\\lambda$ follows from $$\\frac{\\lambda}{2a}=\\frac{2h_3}{\\sqrt{h_1^2+h_2^2+h_3^2}},$$ since here $2a$ has been taken as the distance between neighbouring molecules along the three axes.",
+            "If the three simplest values of $h_1$, $h_2$, $h_3$ for a spot on the plate are not all odd, or all even, then these numbers must be doubled to make them even and the wave-length accordingly halved. When this is done, it can be seen that for each value of $h_3$ there is a series of values of $h_1$ and $h_2$. These numbers all give spots in the photograph if the corresponding value of $a/\\lambda$ lies within a certain range. The smaller the number $h_3$, the larger is the range of $a/\\lambda$ for which spots are visible. Spots whose $a/\\lambda$ lies near the extremity of the range are very faint, those whose $a/\\lambda$ is in the middle of the range are intense. In the tables the values of $h_1$, $h_2$, $h_3$ corresponding to each spot are set down."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "FCC extinctions",
+              "body": "Face-centre atoms must be in phase with the corner lattice. That forces $h_1,h_2,h_3$ all even or all odd — the classic FCC selection rule (reflections with mixed parity are absent). Equivalent modern statement: structure factor vanishes unless $h,k,\\ell$ are unmixed."
+            },
+            {
+              "type": "notation",
+              "body": "With cubic metric and Bragg’s axial $2a$, $$\\frac{\\lambda}{2a}=\\frac{2h_3}{\\sqrt{h_1^2+h_2^2+h_3^2}}$$ ties $\\lambda$ to the direction indices for the geometry of this Laue photograph (incident along $z$)."
+            },
+            {
+              "type": "why",
+              "body": "Reflection language and Laue’s $h_i$ language are the same interference theory; Bragg’s gain is geometric clarity plus the FCC parity rule that Laue’s simple-cube model lacked."
+            },
+            {
+              "type": "check",
+              "body": "Which of $(1,0,0)$, $(1,1,1)$, $(2,0,0)$, $(2,1,0)$ are allowed for FCC? Which would Laue’s corner-only cube have allowed?"
+            }
+          ]
+        },
+        {
+          "id": "eq-2",
+          "label": "p. 54",
+          "left": [
+            "It is quite probable that the qualitative explanation put forward here to account for the intensities of the spots is not the right one, other explanations being possible. For instance, one might substitute for the factor termed ‘effective density’ above, one which expressed the fact that, other things being equal, spots nearer the centre of the pattern were more intense than those farther out. This, together with the right curve for the distribution of energy in the spectrum of the incident radiation, could be made to account for the intensities quite reasonably. This does not vitiate the conclusion that the spots in the pattern represent a series which is complete, and characteristic of a cubical crystalline arrangement. The other arrangements of cubical point systems cannot, as far as I can see, give such a complete series. The other possible arrangements have for elements of their pattern (1) a cube with a molecule or atom at each corner, the arrangement which Laue pictured, or (2) a cube with a molecule at each corner and one at the centre. Neither arrangement will fit the system of planes given above. It is only the third point system, the element of whose pattern has a molecule at each corner and one at the centre of each cube face, which will lend itself to the system of planes found to represent spots in the photograph.",
+            "This last system, seeing that it forms an arrangement of the closest possible packing, is according to the results of Pope and Barlow the most probable one for the cubic form of zinc sulphide."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Honest about intensities; firm about lattice type. Simple cubic and BCC cannot reproduce the observed plane series; only FCC (corners + face centres) does — a structure conclusion from a Laue photograph."
+            },
+            {
+              "type": "forward",
+              "body": "Full atomic structures (rock salt, diamond, …) follow later in 1913 with the Bragg ionisation spectrometer — intensity becomes quantitative. This paper’s result is the lattice type for cubic ZnS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tilt-and-spots",
+      "heading": "Crystal tilt, elastic $\\lambda$, and elliptical spots",
+      "blocks": [
+        {
+          "id": "tilt-1",
+          "label": "p. 54–55",
+          "left": [
+            "In one of the photographs taken by Messrs Friedrich and Knipping the crystal was so oriented that the direction of the incident radiation made equal angles with the three rectangular axes of the crystal. In this case a figure is obtained in which the pattern is a repetition of the spots contained in a sector of angle $\\pi/6$. Regarding the spots as reflections of the incident beam in planes as before, these planes can be found almost as easily as those which reflect the spots in the square pattern, and indeed in many cases the planes are identical. I will not give the calculations here, but one point is of especial interest. A photograph was taken of the crystal oriented so that the pattern obtained was perfectly symmetrical. The crystal was then tilted through $3^\\circ$ about a line perpendicular to the incident beam and to one of the cubical axes. This distorted the pattern considerably, but corresponding spots in the two patterns are easily to be recognised.",
+            "In the first place, the spots in the distorted pattern are all displaced exactly as would be expected if they were reflections in planes fixed in the crystal. For instance, when the reflecting plane contains the line about which the crystal was tilted through $3^\\circ$, it can be ascertained that the movement of the spot corresponds to a deviation of the reflected beam through $6^\\circ$. This alone is, I think, strong evidence that the wave-length $\\lambda$ is elastic, and not confined to a few definite values, and that equations (1) are satisfied rigorously and not merely approximately."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Mirror law: tilt the mirror by $\\alpha$, the reflected ray swings by $2\\alpha$. Here $\\alpha=3^\\circ$ $\\Rightarrow$ $6^\\circ$ swing when the tilt axis lies in the reflecting plane — exactly as observed."
+            },
+            {
+              "type": "why",
+              "title": "“Elastic” $\\lambda$",
+              "body": "If only a few fixed $\\lambda$ existed, tilting would snuff spots out rather than slide them continuously. Continuous sliding means each plane keeps reflecting by picking a new $\\lambda=2d\\cos\\theta$ from the continuum — equations (1) hold exactly at each setting."
+            },
+            {
+              "type": "check",
+              "body": "If a plane is tilted by $\\delta\\theta=3^\\circ$ and $d$ is fixed, estimate the fractional change $\\delta\\lambda/\\lambda$ from $\\lambda\\propto\\cos\\theta$. For $\\theta$ near $0$ vs near $60^\\circ$, which spot’s intensity should jump more?"
+            }
+          ]
+        },
+        {
+          "id": "tilt-2",
+          "label": "p. 55 intensity",
+          "left": [
+            "Besides the distortion of the figure due to the tilting of the crystal, a very marked alteration in the intensity of the spots is to be noticed. This is especially marked for those spots which are near the centre of the pattern, but not on or near the axis about which the crystal is tilted. This is probably due to the fact that for these spots a considerable change in wave-length has taken place. When the angle of incidence $\\theta$ of the primary beam on a set of reflecting planes varies, the value of $2d\\cos\\theta$ is altered and the alteration for the same $\\delta\\theta$ is greater the greater $\\theta$ is.",
+            "One spot in particular changes from being hardly visible in the symmetrical pattern to being by far the most intense when the crystal is tilted. It is the spot reflected in a plane passing through the origin and $$3a,\\; 0,\\; a;\\qquad 0,\\; 3a,\\; a.$$ Planes parallel to this have for $d$, the shortest distance between successive planes, the value $4a/\\sqrt{11}$. It can easily be calculated from the position of the spot that the value of $\\cos\\theta$ changes from $0.19$ to $0.12$ when the crystal is tilted. This corresponds to a change in the value of $a/\\lambda$ from $4.3$ to $6.5$, and it was found before for the square pattern that spots corresponding to the former wave-lengths were weak, those corresponding to the latter intense."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "With $\\lambda=2d\\cos\\theta$ and $d=4a/\\sqrt{11}$, $$\\frac{a}{\\lambda}=\\frac{a}{2d\\cos\\theta}=\\frac{\\sqrt{11}}{8\\cos\\theta}.$$ For $\\cos\\theta=0.19$: $a/\\lambda\\approx 4.3$; for $0.12$: $a/\\lambda\\approx 6.5$ — into the strong window of Tables I–III."
+            },
+            {
+              "type": "why",
+              "body": "Intensity jump on tilt is a spectral-energy effect, not a change of structure — further evidence that $\\lambda$ slides continuously with $\\theta$."
+            }
+          ]
+        },
+        {
+          "id": "tilt-3",
+          "label": "p. 55–56 elliptical spots",
+          "left": [
+            "A curious feature of the photographs may be explained by regarding the spots as formed by reflection. As the distance of the photographic plate from the crystal is altered, the shape of each individual spot varies. At first round, they become more and more elliptical as the plate is moved further away. A reason for this is found in the following. If the incident beam is not perfectly parallel, but slightly conical, rays will strike the crystal at slightly different angles. Regard the crystal as a set of reflecting planes perpendicular to the plane of the paper (fig. 2). The rays striking the reflecting planes on the upper part of the crystal on the whole meet them at a less angle of incidence than those striking the planes at the bottom; the latter are deflected more, and the rays tend on reflection to come to a focus in a horizontal line. On the other hand, rays deviating from the axial direction in a horizontal plane diverge still more after reflection. Thus as the plate is removed from the crystal, the spots up to a certain distance become more and more elliptical."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Elliptical focusing is a reflection signature. It is hard to reconcile with the particle-‘avenue’ channelling picture W. H. Bragg had explored — a likely reason the son’s reflection model won out."
+            },
+            {
+              "type": "context",
+              "title": "Fig. 2",
+              "body": "Fig. 2: lead screen L, crystal C, photographic plates $P_1$, $P_2$ at two distances, with elliptical cross-sections $C_1$, $C_2$ of the reflected pencil."
+            },
+            {
+              "type": "forward",
+              "body": "Astigmatic focusing of Bragg reflections remains familiar in bent-crystal spectrometers and in the shape of Laue spots on flat detectors."
+            }
+          ]
+        },
+        {
+          "id": "tilt-4",
+          "label": "p. 56 rows",
+          "left": [
+            "The atoms of a crystal may be arranged in ‘doubly infinite’ series of parallel rows, as well as in ‘singly infinite’ series of planes. The incident pulse falls on atom after atom in one of these rows, if the row is not parallel to the wave front, and secondary waves are emitted, one from each atom, at definite time intervals. Along any direction lying on a certain circular cone with the row of atoms as axis, these secondary waves will be all in phase, one generator of the cone being, of course, parallel to the direction of the incident radiation. If the row of atoms makes a small angle with the direction, this cone with vertex at the crystal slip may now be considered to cut the photographic plate in an almost circular ellipse passing through the big central spot. Drawing the ellipses which correspond to the most densely packed rows of the crystal, a spot is to be expected at the intersection of two ellipses, for this means that pulses from a doubly infinite set of atoms are in that direction in agreement of phase. Thus it ought to be possible to arrange the spots in the photograph on these ellipses, in whatever way the crystal is oriented, and indeed they appear in all cases. They come out very strongly in the photographs taken with copper sulphate crystals."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Row picture $\\Leftrightarrow$ plane picture: constructive interference on a cone about a lattice row is the same von Laue condition restricted to one lattice direction; two rows (a plane) fix a discrete ray — the spot."
+            },
+            {
+              "type": "context",
+              "body": "Copper sulphate gave Friedrich & Knipping’s first spots (less symmetric than ZnS); the ellipse organisation is especially obvious there."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Conclusion",
+      "blocks": [
+        {
+          "id": "conc-1",
+          "label": "p. 56–57",
+          "left": [
+            "So far it has been assumed that the atoms of zinc and sulphur act in an identical manner with regard to the production of secondary waves, but this assumption is not necessary. What is brought out so strongly by the analysis is this; that the point system to be considered has for element of its pattern a point at each corner of the cube and one at the centre of each cube face. In the arrangement assigned to cubical zinc sulphide and similar crystals by Pope and Barlow, this point system is characteristic of both the arrangement of the individual atoms regarded as equal spheres, and of the arrangement of atoms which are in every way identical as regards nature, orientation, and neighbours in the pattern. The atoms of zinc, for instance, in the zinc blende are grouped four together tetrahedron-wise, and as these little tetrahedra are all similarly oriented and are arranged themselves in the above point system, atoms of zinc identical in all respects will again be arranged in this point system. Which of these factors it is that decides the form of the interference pattern might be found by experiments with crystals in which the point system formed by the centres of all the atoms differs from that formed by the centres of identical atoms.",
+            "In conclusion, I wish to thank Professor Pope for his kind help and advice on the subject of crystal structure."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Open question: does the pattern follow the lattice of *all* atom centres or of *identical* atoms (Zn vs S)? Resolving that needs intensity, not just spot positions — the programme of the Braggs’ 1913 structure determinations and, soon after, Moseley’s atomic-number X-ray spectra (`moseley-1913-atomic-numbers`)."
+            },
+            {
+              "type": "context",
+              "body": "Zinc-blende structure: Zn tetrahedra on an FCC lattice, S on the interpenetrating FCC — the modern ZnS structure. Bragg already sees tetrahedral Zn groupings here, before a full intensity-based refinement."
+            },
+            {
+              "type": "why",
+              "body": "The paper’s deliverables: (1) Bragg’s law $\\lambda=2d\\cos\\theta$; (2) Laue spots as plane reflections from a continuum; (3) FCC lattice for cubic ZnS. Crystallography as a quantitative science starts here."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

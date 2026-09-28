@@ -2,7 +2,379 @@
   "id": "sommerfeld-1916-fine-structure",
   "title": "On the Quantum Theory of Spectral Lines",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Selected working translation covering the relativistic Kepler problem and the fine-structure formula (Teil I quantum conditions for elliptical orbits; Teil II §§1–5). Left column is an original English working translation from Sommerfeld's 1916 German Annalen text (US public domain), written for this project from the Internet Archive OCR of Annalen der Physik 51, Heft 17 (sim_annalen-der-physik_1916_51_17), cross-checked against the Wiley DOI record. It is not copied from modern or CC-BY-SA translations. Display mathematics restore Sommerfeld's numbered results in modern KaTeX where the OCR of fraktur/formulae is damaged; quantum numbers follow his $n$ (azimuthal) and $n'$ (radial).",
+  "sections": [
+    {
+      "id": "selection-frame",
+      "heading": "Selection: relativistic Kepler problem and fine structure",
+      "intro": "Sommerfeld's memoir spans 94 pages (Balmer theory, hydrogen fine structure, X-ray spectra). This page follows the announced selection: elliptical-orbit quantum conditions, the relativistic Kepler problem, the fine-structure constant $\\alpha$, and the fine-structure formula.",
+      "blocks": [
+        {
+          "id": "frame-1",
+          "label": "p. 1–3",
+          "left": [
+            "The following series of articles reproduces the contents of two communications that I presented to the Munich Academy at the end of last year and the beginning of this year, in part abbreviated and in part expanded. The abbreviations were made possible because certain uncertainties in the quantum prescription and scruples about the manner of its application could meanwhile be removed.",
+            "The expansions concern, among other things, in Part I: a more precise discussion of the quantum inequalities and intensity rules I conjectured; quantization of the Kepler ellipse not only as to size and shape but also as to its orientation in space when that orientation is physically determinate. Further, in Part II: a closer examination of the limiting cases of the relativistic Kepler ellipse and its degeneration into spiral form; the significance of the universal moment $p_0$; the closed form of the series formula for hydrogen-like spectra; and the introduction of the universal moment $p_0$ into the quantum prescription."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Published 1916 in *Annalen der Physik* **51**, 1–94, expanding Sommerfeld's 1915 Munich Academy notes. Bohr (1913) had quantized circular orbits; elliptical orbits and relativistic mass variation were the natural next step for explaining the tiny multiplet splittings of H and He$^+$."
+            },
+            {
+              "type": "why",
+              "body": "This page's selection is Part I's phase-integral quantum conditions for $(n,n')$ plus Part II §§1–5, where the relativistic energy and the fine-structure formula appear in closed and expanded form."
+            },
+            {
+              "type": "forward",
+              "body": "The constant $\\alpha\\approx 1/137$ introduced here becomes the fine-structure constant of modern QED; Dirac (1928) later recovers an equivalent level formula from a relativistic wave equation with spin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-i-quanta",
+      "heading": "I. Theory of the Balmer series — quantum conditions for elliptical orbits",
+      "intro": "Before relativity, Sommerfeld shows that separate azimuthal and radial phase integrals still yield Bohr's Balmer energies, with a degeneracy among ellipses sharing $n+n'$.",
+      "blocks": [
+        {
+          "id": "i-phase",
+          "label": "I §1–2",
+          "left": [
+            "The quantum prescription is formulated as a phase integral for each coordinate separately: $$\\oint p_k\\,dq_k = n_k h,$$ with $n_k$ a positive integer (or zero where the corresponding motion vanishes), the integral taken over one full period of that coordinate. The same principle that yields energy quanta $W=nh\\nu$ for a linear resonator yields discrete angular momenta $p=nh/(2\\pi)$ for a mass point in uniform circular rotation.",
+            "Applying the azimuthal integral to Kepler motion about a fixed Coulomb centre, the areal constant $p$ is quantized by $$2\\pi p = n h,$$ so $$p = \\frac{n h}{2\\pi}.$$ Here $n$ is the azimuthal quantum number. Bohr had mostly treated circles and gave no definite quantum rule for ellipses; the point of the present work is to apply the phase-integral condition to the Kepler problem in full."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Sommerfeld's $h$ is Planck's constant; angular momentum is $p=nh/2\\pi=n\\hbar$ with $\\hbar=h/2\\pi$. Modern labels: azimuthal $n\\leftrightarrow n_\\varphi$ or $k$ (later identified with $\\ell+1$ in the old quantum theory); radial $n'\\leftrightarrow n_r$."
+            },
+            {
+              "type": "context",
+              "body": "Ehrenfest and Nicholson had already used discrete angular momenta; Bohr built hydrogen on $mvr=n\\hbar$ for circles. Wilson (1915) and Sommerfeld independently proposed $\\oint p\\,dq=nh$ for each separable coordinate."
+            },
+            {
+              "type": "check",
+              "body": "For a circular orbit, $n'=0$ and $p=mvr$. Recover Bohr's $mvr=n\\hbar$ from $2\\pi p=nh$."
+            }
+          ]
+        },
+        {
+          "id": "i-radial",
+          "label": "I §3–4",
+          "left": [
+            "Bohr's frequency condition $$h\\nu = W_1 - W_2$$ is adopted as provisional: it is extraordinarily successful for the combination principle, yet it packages the transition into a mere energy balance. To use it one needs the Kepler energy in terms of the areal constant $p$ and the eccentricity $\\varepsilon$.",
+            "The radial phase integral, taken from perihelion out to aphelion and back, fixes the allowed eccentricities. Together with $2\\pi p=nh$ one finds that the binding energy depends only on the sum of the quantum numbers: $$W = -\\frac{2\\pi^2 m e^4}{h^2}\\frac{1}{(n+n')^2} = -\\frac{Nh}{(n+n')^2},$$ where $N$ is the Rydberg frequency (for a fixed nucleus). Not merely are the allowed energies discrete: the former denominator $n^2$ of the circular theory is replaced by $(n+n')^2$, so the energy is determined uniquely by how the action quanta are shared between azimuth and radius."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Non-relativistic Kepler: $W=-\\kappa/(2a)$ with $\\kappa=e^2$ (Gaussian) and $a$ the semi-major axis. Phase integrals give $a\\propto (n+n')^2$, hence $W\\propto -1/(n+n')^2$. The eccentricity satisfies $\\varepsilon=\\sqrt{1-n^2/(n+n')^2}$ (up to Sommerfeld's exact factors), so $n'=0$ is the circle."
+            },
+            {
+              "type": "why",
+              "body": "Degeneracy: all ellipses with the same $n+n'$ share one energy. That is why Balmer lines stay sharp even though many orbits contribute. Relativity will lift this degeneracy—fine structure."
+            },
+            {
+              "type": "notation",
+              "body": "Principal quantum number $n_{\\mathrm{prin}}=n+n'$. Modern hydrogen: $E_n=-\\mathrm{Ry}/n_{\\mathrm{prin}}^2$ with the same degeneracy in $\\ell$ until fine structure / Lamb shift."
+            }
+          ]
+        },
+        {
+          "id": "i-balmer",
+          "label": "I §4–5",
+          "left": [
+            "From the energy expression one recovers the Balmer series at once by comparing a final orbit $(n,n')$ with an initial orbit $(m,m')$. The frequency condition yields $$\\nu = N\\left(\\frac{1}{(n+n')^2}-\\frac{1}{(m+m')^2}\\right),$$ that is, the Balmer formula in a new light, depending on four integers that for hydrogen happen to collapse to two. By admitting these quantized elliptical orbits the series gains no new limit frequency and loses none of its sharpness: instead of a washed-out band one again has discrete Balmer lines, but with an extraordinarily multiplied manifold of production paths.",
+            "All ellipses for which $n+n'$ has a fixed value—e.g. $n+n'=2$ for the first visible Balmer term—share the same energy $W$. Part II will show that variable electron mass splits those companions by amounts of order $\\alpha^2$."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "List the $(n,n')$ pairs with $n+n'=3$ and $n\\ge 1$. How many distinct eccentricities sit under one Balmer upper term before relativity?"
+            },
+            {
+              "type": "forward",
+              "body": "In wave mechanics the same $n_{\\mathrm{prin}}^2$ degeneracy appears for the Coulomb problem; spin–orbit and Darwin/relativistic corrections (and later the Lamb shift) split it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-ii-intro",
+      "heading": "II. Fine structure of hydrogen and hydrogen-like lines",
+      "blocks": [
+        {
+          "id": "ii-open",
+          "label": "p. 44–45",
+          "left": [
+            "The experimental support for the novel ideas developed in Part I concerning quantum-selected electron orbits is obtained in this second part precisely from the most inconspicuous results of spectroscopy: the appearance of fine doublets and triplets accessible only to apparatus of the highest resolving power. The fine structure of spectral lines, through the number of components and their separations, gives immediate notice that the orbits of 2, 3, 4, … ellipses or circles drawn in the figures of Part I have real existence—that the dynamics of the stationary motions inside the atom is governed by the quantum concept in the formulation of our phase integrals.",
+            "Thereby an insight opens not only into the details of the processes in hydrogen and hydrogen-like atoms, but, with corresponding development, also into the atomic fields of the other elements, making use of the enormous material accumulated in spectroscopic data."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Fine structure is treated as *evidence* for quantized ellipses, not as a curiosity. Component count and spacing fingerprint which $(n,n')$ orbits exist."
+            },
+            {
+              "type": "context",
+              "body": "By 1916, Michelson and others had resolved tiny hydrogen multiplet structure; ionized helium showed related patterns. Explaining those splittings without washing out Balmer sharpness is the rhetorical hinge of Part II."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-ii-rel-kepler",
+      "heading": "II §1. The Kepler ellipse in relativity theory",
+      "blocks": [
+        {
+          "id": "ii-s1-bohr",
+          "label": "II §1 ¶1",
+          "left": [
+            "Bohr has already pointed repeatedly to the significance of the theory of relativity for the development of his atomic model. He also proposes to interpret the hydrogen doublets as a relativistic effect of order $(v/c)^2$. In taking up this proposal we at the same time change the standpoint in principle: according to the quantum-theoretic viewpoints of Part I it cannot be a matter, as with Bohr, of ellipses of small or vanishing eccentricity; rather the doublet must have its origin in the finitely different, discrete eccentricities of our \"quantized\" ellipses."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Bohr (Phil. Mag., Feb. 1915) estimated a relativistic correction for near-circular orbits. Sommerfeld keeps the $O(v^2/c^2)$ physics but insists the *splitting* comes from discrete $\\varepsilon$ (different $n'$ at fixed $n+n'$), not from a continuous small-eccentricity smear."
+            },
+            {
+              "type": "why",
+              "body": "This is the conceptual pivot: same relativistic kinematics, different quantum kinematics—phase integrals select a discrete set of eccentricities."
+            }
+          ]
+        },
+        {
+          "id": "ii-s1-orbit",
+          "label": "II §1 eqs. (1)–(8)",
+          "left": [
+            "As preparation we derive the relativistic orbit of the electron about the hydrogen nucleus. The nuclear charge is denoted $E$, the electron charge $-e$; the nucleus is taken at rest. Even in relativity the force is the Coulomb force $-eE/r^2$ along the joining line: the relativistic velocity and acceleration corrections vanish for a resting nucleus. The orbit is plane and the areal law holds in the form $$r^2\\dot{\\varphi}=\\frac{p}{m}=\\mathrm{const.}$$ with $p$ the angular-momentum constant and $m=m_0/\\sqrt{1-\\beta^2}$ the variable mass.",
+            "With $\\sigma=1/r$ the orbit equation integrates to $$\\sigma = A\\cos(\\gamma\\varphi)+B\\sin(\\gamma\\varphi)+C,$$ an ellipse with advancing perihelion. The perihelion advances during one revolution by an angle depending on $$\\gamma=\\sqrt{1-\\frac{p_0^2}{p^2}},\\qquad p_0=\\frac{eE}{c}.$$ The normal case of an ellipse-like orbit with slow perihelion motion is $p\\gt p_0$; when $p$ approaches $p_0$ the orbit can become spiral and lose all resemblance to an ellipse (§3)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Gaussian units. $p_0=eE/c$ has dimensions of angular momentum. For hydrogen $E=e$, $p_0=e^2/c$. Modern $\\alpha=e^2/(\\hbar c)$ implies $p_0=\\alpha\\hbar$ when $E=e$."
+            },
+            {
+              "type": "derivation",
+              "body": "From the relativistic energy $$\\frac{m_0 c^2}{\\sqrt{1-\\beta^2}}-\\frac{eE}{r}=W+m_0 c^2$$ (Sommerfeld's $W$ is the excess over rest energy, negative when bound) and the areal law, the orbit in $\\sigma(\\varphi)$ is a harmonic oscillator with shifted frequency $\\gamma$, hence a rosette: closed only if $\\gamma$ is rational."
+            },
+            {
+              "type": "check",
+              "body": "Show $p_0/p_1=e^2/(hc/(2\\pi))=2\\pi e^2/(hc)$ when $p_1=h/(2\\pi)$ and $E=e$. That ratio is $\\alpha$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-ii-energy-alpha",
+      "heading": "II §§2–3. Relativistic energy and the universal moment $p_0$",
+      "blocks": [
+        {
+          "id": "ii-s2-energy",
+          "label": "II §2 eq. (9)",
+          "left": [
+            "Because $W$ is constant in time it suffices to evaluate it at perihelion. Eliminating the speed between the areal law and the energy relation yields Sommerfeld's equation (9) for the relativistic binding energy as a function of the areal constant $p$ and the eccentricity $\\varepsilon$. Expanded in inverse powers of $c$, the expression passes for $c\\to\\infty$ into the non-relativistic energy of Part I, equation (7).",
+            "The printed intermediate algebra is damaged in the available OCR; what matters for the spectrum is the result after the quantum conditions of §4 are imposed. That quantized closed form—unambiguous in Sommerfeld's prose and in every modern reconstruction—is recorded in [[ii-s4-closed]]."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "At perihelion $r=a(1-\\varepsilon)$, $v$ is perpendicular to the radius, so $p=mvr$. Combine with $mc^2-eE/r=W+m_0c^2$ and eliminate $v$ using $\\gamma$ from the orbit. The result depends on $p$ and $\\varepsilon$ only—ready for the two quantum conditions."
+            },
+            {
+              "type": "notation",
+              "body": "Modern total energy including rest mass: $\\mathcal{E}=W+m_0c^2$. Bound states have $\\mathcal{E}\\lt m_0c^2$, hence $W\\lt 0$."
+            }
+          ]
+        },
+        {
+          "id": "ii-s3-alpha",
+          "label": "II §3 eqs. (12)–(12b)",
+          "left": [
+            "For $p=p_0$ and $\\varepsilon\\neq 1$ one finds $r\\to 0$: the orbit hugs the nucleus, the speed approaches $c$, and the mass becomes infinite. Thus $p_0$ is a natural lower bound on the angular momentum $p$. Comparing $p_0$ with the first azimuthal quantum moment $p_1=h/(2\\pi)$ defines the pure number $$\\alpha\\equiv\\frac{p_0}{p_1}=\\frac{2\\pi e E}{hc}.$$ For hydrogen ($E=e$), $$\\alpha=\\frac{2\\pi e^2}{hc}\\approx\\frac{1}{137},\\qquad \\alpha^2\\approx 5\\times 10^{-5}.$$",
+            "In the general hydrogen-like case ($E$ a multiple of $e$) one has $\\alpha Z$ with $Z=E/e$ in place of $\\alpha$. Einstein had remarked that $e^2/c$ has the same dimensions and order as $h$; Jeans tried to fix the numerical factor. We now see that this numerical factor—our $\\alpha$—is the fundamental quantity for describing the fine structure of spectral lines."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Birth of $\\alpha$",
+              "body": "This is the historical introduction of the fine-structure constant. Modern definition (same Gaussian value): $$\\alpha=\\frac{e^2}{4\\pi\\varepsilon_0\\hbar c}\\;\\text{(SI)}=\\frac{e^2}{\\hbar c}\\;\\text{(Gaussian)}\\approx\\frac{1}{137.036}.$$"
+            },
+            {
+              "type": "context",
+              "body": "Sommerfeld's literary aside nods to Einstein (1911) and Jeans (1913) on $e^2/c$ vs $h$. The new claim is spectroscopic: $\\alpha$ sets doublet/triplet spacings, not a speculation about deriving $h$."
+            },
+            {
+              "type": "check",
+              "body": "Estimate $v/c$ on the Bohr ground orbit: $v/c\\approx\\alpha$. Why are fine-structure corrections of relative order $\\alpha^2$?"
+            }
+          ]
+        },
+        {
+          "id": "ii-s3-spiral",
+          "label": "II §3 spirals",
+          "left": [
+            "When $p$ and $\\varepsilon$ approach the joint limit $p\\to p_0$, $\\varepsilon\\to 1$ in different ratios, the orbit need not collapse to a null path. One finds spiral trajectories that wind infinitely often about the nucleus, the electron falling in from finite (or infinite) distance and finally circling at vanishingly small radius with speed $c$. Sommerfeld briefly hoped such paths might illuminate the many-line spectrum of hydrogen, but could not reconcile them with the quantum conditions under the resting-nucleus idealization.",
+            "For spectroscopy the important conclusion is simply that $p_0$ lies far below ordinary quantum angular momenta: $\\alpha=p_0/p_1\\approx 1/137$ is small, so the physically realized orbits stay well inside the ellipse-like regime $p\\gt p_0$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The spiral discussion stakes out the domain of validity: fine structure lives in the $p\\gg p_0$ expansion, not in exotic plunge orbits."
+            },
+            {
+              "type": "context",
+              "body": "Resting-nucleus kinematics fails when $m\\to\\infty$ near $c$; Sommerfeld flags that the spiral formulae are quantitatively unreliable. Modern treatments exclude $r\\to 0$ Coulomb singularities by quantum mechanics (and, deeper, by QED)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-ii-formula",
+      "heading": "II §§4–5. Quantum conditions, closed spectral formula, and the $\\alpha^2$ expansion",
+      "blocks": [
+        {
+          "id": "ii-s4-quanta",
+          "label": "II §4 eqs. (13)–(15)",
+          "left": [
+            "The phase-integral quantum conditions are taken over unchanged from Part I: $$\\oint p_\\varphi\\,d\\varphi = n h,\\qquad \\oint p_r\\,dr = n' h.$$ Because $p_\\varphi=p$ is constant, the azimuthal integral again gives $$2\\pi p = n h.$$ For the radial integral the variable mass appears in $p_r=m\\dot{r}$, but the areal law eliminates $m$. Owing to perihelion advance the $\\varphi$-range for one radial period is $0$ to $2\\pi/\\gamma$ rather than $0$ to $2\\pi$.",
+            "Evaluating the integral with the relativistic orbit yields the radial condition $$\\sqrt{p^2-p_0^2}\\left(\\frac{1}{\\sqrt{1-\\varepsilon^2}}-1\\right)=\\frac{n' h}{2\\pi}$$ (Sommerfeld's equation (15), restored). Combined with $p=nh/(2\\pi)$ and $\\alpha=p_0/p_1$, the eccentricity and angular momentum are fixed by the integers $n,n'$ and the nuclear charge."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Key geometric point: $\\gamma\\lt 1$ stretches the azimuth needed to return to perihelion, so the radial action depends on $\\sqrt{n^2-\\alpha^2 Z^2}$ rather than on $n$ alone. That square root is the relativistic fingerprint in the closed formula."
+            },
+            {
+              "type": "notation",
+              "body": "Today one often writes $k=n$ (azimuthal) and $n_r=n'$, with $n_{\\mathrm{prin}}=n_r+k$. Dirac theory replaces $k$ by $|\\kappa|=j+1/2$."
+            }
+          ]
+        },
+        {
+          "id": "ii-s4-closed",
+          "label": "II §4 eqs. (16)–(18)",
+          "left": [
+            "Substituting the quantized $p$ and $\\varepsilon$ into the energy (9) produces the closed relativistic Balmer formula. With $Z=E/e$ and $\\alpha=2\\pi e^2/(hc)$, $$\\frac{W}{m_0 c^2}=\\left[1+\\frac{\\alpha^2 Z^2}{\\left(n'+\\sqrt{n^2-\\alpha^2 Z^2}\\right)^2}\\right]^{-1/2}-1.$$ Writing this once for quantum numbers $(n,n')$ and energy $W_2$, and once for $(m,m')$ and $W_1$, Bohr's frequency condition supplies the relativistic spectrum of hydrogen-like atoms in the widest sense.",
+            "For ordinary hydrogen ($Z=1$) the same formula holds with $Z=1$. It is therefore no longer the pure quantum sum $n'+n$ alone that fixes the energy: because of the (slightly less than unity) factor under the square root, the separate values of $n'$ and $n$ matter—so long as one keeps correction terms of order $\\alpha^2$. Whereas in ordinary mechanics the $n+n'$ different circular and elliptical orbits belonging to a given $n+n'$ agree exactly in energy, variable electron mass makes those energies fall a little apart. The resulting fine structure is discussed in the later paragraphs of Part II.",
+            "I was led to the above closed form of the spectral equation by a field-post letter from W. Lenz. In my original presentation I had already introduced the power expansion in $\\alpha$ at a somewhat earlier stage, whereby the clarity and closed character of the spectral formula were lost."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Sommerfeld fine-structure formula",
+              "body": "Equivalent modern writing ($n_r=n'$, $k=n$, principal $n_{\\mathrm{prin}}=n_r+k$): $$E_{n_r,k}=m_0 c^2\\left\\{\\left[1+\\frac{\\alpha^2 Z^2}{(n_r+\\sqrt{k^2-\\alpha^2 Z^2})^2}\\right]^{-1/2}-1\\right\\}.$$"
+            },
+            {
+              "type": "why",
+              "body": "Closed form first, expansion second: Lenz's nudge keeps the exact old-quantum result visible. The $\\alpha^2$ series is only for comparing optical doublets; X-rays need higher powers (Part III)."
+            },
+            {
+              "type": "forward",
+              "body": "Dirac's hydrogen fine structure replaces $k$ by $|\\kappa|=j+\\tfrac{1}{2}$ and doubles levels via spin; the *formula* for each $|\\kappa|$ matches Sommerfeld's expression with that substitution—the \"Sommerfeld puzzle\" until spin–orbit was understood."
+            }
+          ]
+        },
+        {
+          "id": "ii-s5-expand",
+          "label": "II §5 eqs. (19)–(23)",
+          "left": [
+            "Expanding equation (17) in powers of the small quantity $\\alpha^2$, and retaining terms through order $\\alpha^4$ as sufficient for the visible region, one finds $$W=-\\frac{Nh Z^2}{(n+n')^2}\\left[1+\\frac{\\alpha^2 Z^2}{(n+n')^2}\\left(\\frac{n+n'}{n}-\\frac{3}{4}\\right)+\\cdots\\right],$$ where $N$ is the Rydberg frequency for a fixed nucleus. The influence of relativity is twofold.",
+            "On the one hand it produces a general increase of the absolute value of the energy by a fractional amount of order $\\tfrac{1}{4}\\alpha^2 Z^2/(n+n')^2$ even for circular orbits—the \"relativity correction of the energy for circular orbits,\" already obtained by Bohr from the elementary relativistic formulae for mass and energy. On the other hand it raises the energy constant $W$ of the various ellipses differently according to their eccentricity, and more strongly for larger eccentricity; that fractional amount is the \"splitting of the energy.\" For circles ($n'=0$) the second part drops out.",
+            "Both effects spring from the same root: the increase of mass as the speed of light is approached. Since approach to $c$ goes hand in hand with approach of the electron to the nucleus, and since more eccentric ellipses come closer to the nucleus at perihelion, it is intelligible that the splitting grows with $n'$ while a relativity correction remains even for $n'=0$. From (12a) one has $\\alpha^2\\approx 5\\times 10^{-5}$. (Sommerfeld notes that the quantity now called $\\alpha^2$ was formerly written with a different conventional factor in his Munich notes.)"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With principal quantum number $n_{\\mathrm{prin}}=n+n'$ and azimuthal $k=n$: $$E_{n_{\\mathrm{prin}},k}=-\\frac{\\mathrm{Ry}\\,Z^2}{n_{\\mathrm{prin}}^2}\\left[1+\\frac{\\alpha^2 Z^2}{n_{\\mathrm{prin}}^2}\\left(\\frac{n_{\\mathrm{prin}}}{k}-\\frac{3}{4}\\right)\\right]+O(\\alpha^4).$$ Optical doublet separations scale as $\\mathrm{Ry}\\,\\alpha^2 Z^4/n_{\\mathrm{prin}}^3 k$."
+            },
+            {
+              "type": "derivation",
+              "body": "Binomial-expand $$\\left[1+\\frac{\\alpha^2 Z^2}{(n'+\\sqrt{n^2-\\alpha^2 Z^2})^2}\\right]^{-1/2}$$ for $\\alpha Z\\ll n$, use $\\sqrt{n^2-\\alpha^2 Z^2}=n\\sqrt{1-\\alpha^2 Z^2/n^2}\\approx n-\\alpha^2 Z^2/(2n)$, and collect $O(\\alpha^2)$. The combination $(n+n')/n-3/4$ is exactly Sommerfeld's split between circle shift and eccentricity splitting."
+            },
+            {
+              "type": "check",
+              "body": "For the $n_{\\mathrm{prin}}=2$ term, compare $k=2$ (circle) with $k=1$ (most eccentric ellipse). Show the $O(\\alpha^2)$ energies differ by a fraction proportional to $\\alpha^2$ of the Balmer term—the H$\\alpha$ fine-structure scale."
+            }
+          ]
+        },
+        {
+          "id": "ii-modern-dict",
+          "label": "modern dictionary",
+          "left": [
+            "[Editorial restatement of the working translation's end-product, in today's letters.] The Sommerfeld fine-structure levels for a hydrogen-like ion of nuclear charge $Z$ are $$E_{n_r,k}=m_0 c^2\\left(\\left[1+\\frac{\\alpha^2 Z^2}{\\bigl(n_r+\\sqrt{k^2-\\alpha^2 Z^2}\\bigr)^2}\\right]^{-1/2}-1\\right),$$ with integers $n_r\\ge 0$, $k\\ge 1$, and principal quantum number $n=n_r+k$. To order $\\alpha^2$, $$E_{n,k}=-\\frac{\\mathrm{Ry}\\,Z^2}{n^2}\\left[1+\\frac{\\alpha^2 Z^2}{n^2}\\left(\\frac{n}{k}-\\frac{3}{4}\\right)\\right],\\qquad \\alpha\\approx\\frac{1}{137}.$$",
+            "Sommerfeld's azimuthal $n$ is this $k$; his radial $n'$ is $n_r$. Bohr's circular orbits are the slice $n_r=0$, $k=n$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Dirac/Schrödinger–Pauli: replace $k$ by $|\\kappa|=j+\\tfrac{1}{2}$. Degeneracy in $\\ell$ for fixed $j$ is a relativistic feature already visible in Sommerfeld's $k$-formula once $k\\leftrightarrow j+1/2$."
+            },
+            {
+              "type": "check",
+              "body": "Set $\\alpha\\to 0$ in the closed formula and recover $E=-\\mathrm{Ry}\\,Z^2/n^2$. Which term in the $\\alpha^2$ bracket vanishes for circular orbits $k=n$?"
+            },
+            {
+              "type": "forward",
+              "body": "See [[ii-s4-closed]] for Sommerfeld's own closed statement and the Lenz anecdote; see Dirac 1928 in this collection for the wave-equation derivation."
+            }
+          ]
+        },
+        {
+          "id": "ii-s5-meaning",
+          "label": "II §5–§7 bridge",
+          "left": [
+            "Higher terms through $\\alpha^6$ are written for later use in the X-ray spectra of Part III, where the smallness of $\\alpha^2$ is offset by a comparatively large $(E/e)^2=Z^2$. For optical hydrogen lines the $\\alpha^2$ formula already predicts a definite multiplet pattern: each Balmer term of principal sum $n+n'$ splits into $n+n'$ neighbouring values labelled by the azimuthal quantum number $n=1,2,\\ldots,n+n'$, with intensities governed by the selection and inequality rules of Part I.",
+            "The sharpest experimental check available to Sommerfeld in 1916 is the fine structure of ionized helium and the optical hydrogen doublets; those comparisons occupy §§8–11 and are omitted from this selection except as the motivation for the formula just derived."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Paschen's He$^+$ measurements were crucial: $Z=2$ amplifies fine structure by $Z^4$ in the leading splitting, making components easier to resolve than in H."
+            },
+            {
+              "type": "forward",
+              "body": "Old quantum theory with Sommerfeld's $(n,k)$ matched the *positions* remarkably well but not selection rules/intensities once spin and the new mechanics arrived. Dirac (1928) + QED Lamb shift (1947) complete the modern story."
+            },
+            {
+              "type": "check",
+              "body": "Dimensional sanity: $\\mathrm{Ry}\\cdot\\alpha^2$ has frequency units. Using $\\mathrm{Ry}\\approx 3.3\\times 10^{15}\\,\\mathrm{Hz}$ and $\\alpha^2\\approx 5.3\\times 10^{-5}$, estimate the H$\\alpha$ fine-structure frequency scale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coda",
+      "heading": "What this selection omits — and what it became",
+      "blocks": [
+        {
+          "id": "coda-1",
+          "label": "editorial",
+          "left": [
+            "Not translated here: the remainder of Part I (spatial orientation of orbits, comparison with Planck's phase-space structure, Schwarzschild–Epstein Stark-effect theory); Part II §§6–12 (alternative quantum prescriptions, detailed hydrogen and helium multiplet arithmetic, spectroscopic units); and Part III on X-ray $K$ and $L$ spectra. A continuation of the memoir appears in the following Annalen Heft.",
+            "Within the announced selection the argument is complete: elliptical orbits labelled by $(n,n')$, relativistic rosette motion, the universal ratio $\\alpha=p_0/p_1\\approx 1/137$, and the fine-structure formula in closed and expanded form."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Path onward in this collection: Bohr 1913 (circular quantized orbits) $\\to$ this paper $\\to$ Dirac 1928 (relativistic electron wave equation). The constant $\\alpha$ reappears wherever $v\\sim\\alpha c$ or radiative corrections are counted in powers of $\\alpha$."
+            },
+            {
+              "type": "context",
+              "body": "Historically this memoir is often called the high-water mark of the old quantum theory: astonishing spectroscopic success with classical orbits plus $\\oint p\\,dq=nh$, before matrix and wave mechanics."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

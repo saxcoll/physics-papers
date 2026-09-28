@@ -2,7 +2,312 @@
   "id": "uhlenbeck-goudsmit-1925-spin",
   "title": "Spinning Electrons and the Structure of Spectra",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Uhlenbeck & Goudsmit's short 1925 German note in *Die Naturwissenschaften* 13, 953–954 (US public domain), written for this project from the journal scan ([nLab PDF](https://ncatlab.org/nlab/files/GoudsmitUhlenbeck-ElektronSpin.pdf); DOI [10.1007/BF01558878](https://doi.org/10.1007/BF01558878)). It is **not** the February 1926 *Nature* English letter of the same display title, and it is not copied from modern copyrighted translations. OCR of Fraktur-adjacent glyphs and two-column footnotes was cleaned against the page images; Abraham-model formulae in footnote 2 of §5 are given in modern KaTeX equivalent to the printed expressions. Landé's vector labels $R,K,J,m$ are kept on the left; the right column maps them to modern $\\mathbf{S}$, $\\boldsymbol{\\ell}$, $\\mathbf{J}$, $g\\approx 2$.",
+  "sections": [
+    {
+      "id": "title",
+      "heading": "Ersetzung der Hypothese vom unmechanischen Zwang…",
+      "intro": "Two-page *Zuschrift* (received/dated Leiden, 17 October 1925; printed 20 November 1925). The German title names the target: replace Landé–Heisenberg \"unmechanical constraint\" by a demand on each electron's *inner* behaviour — what soon became electron spin.",
+      "blocks": [
+        {
+          "id": "title-1",
+          "label": "title",
+          "left": [
+            "Replacement of the hypothesis of unmechanical constraint by a requirement concerning the inner behaviour of each individual electron."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Why this title",
+              "body": "In the Landé–Heisenberg *Verzweigungssatz*, the angular momentum assigned to the atomic \"core\" (*Atomrest*) could not be identified with that of the positive ion — an *unmechanischer Zwang* (\"unmechanical constraint\"). Uhlenbeck–Goudsmit propose to dissolve that fiction by giving *every* electron an intrinsic rotation."
+            },
+            {
+              "type": "forward",
+              "body": "Index English title \"Spinning Electrons and the Structure of Spectra\" matches their later *Nature* **117**, 264–265 (20 Feb 1926) letter. This page translates the **1925 German note**, not that English letter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. Landé's vector model",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "§1 ¶1",
+          "left": [
+            "As is well known, one can describe the structure and the magnetic behaviour of spectra in detail with the help of Landé's vector model $R$, $K$, $J$ and $m$.* Here $R$ denotes the angular momentum of the atomic core — that is, of the atom without the radiating electron — $K$ the angular momentum of the radiating electron, $J$ their resultant, and $m$ the projection of $J$ onto the direction of an external magnetic field, all expressed in the usual quantum units.",
+            "*See E. Back and A. Landé, *Zeemaneffekt und Multiplettstruktur der Spektrallinien*."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Landé → modern",
+              "body": "Rough map (1920s labels ≠ today's letters):\n- $K$ ↔ orbital $\\boldsymbol{\\ell}$ of the valence (\"optical\") electron\n- $R$ ↔ what Landé put on the core; here soon reinterpreted as electron spin $\\mathbf{S}$\n- $J$ ↔ total $\\mathbf{J}=\\boldsymbol{\\ell}+\\mathbf{S}$ (or older core+valence sum)\n- $m$ ↔ $M_J$\n\nQuantum units: multiples of $\\hbar=h/2\\pi$."
+            },
+            {
+              "type": "context",
+              "body": "Landé's vector model (early 1920s) successfully organized multiplet structure and the anomalous Zeeman effect with empirical $g$-factors, before anyone had a mechanical picture of *why* the core looked magnetic."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "§1 a–b",
+          "left": [
+            "One must then assume in this model:\n\n(a) that for the atomic core the ratio of the magnetic moment to the mechanical moment is twice as large as one would classically expect.\n\n(b) that in the formulae where $R^2$, $K^2$, $J^2$ appear, one must replace these by $R^2-\\tfrac{1}{4}$, $K^2-\\tfrac{1}{4}$, $J^2-\\tfrac{1}{4}$. [The Heisenberg averaging.*]",
+            "This model has proved extremely fruitful and has led, among other things, to the disentangling of the most intricate spectra.",
+            "*W. Heisenberg, *Zeitschr. f. Phys.* **26**, 291 (1925)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Proto-$g\\approx 2$ and $j(j+1)$",
+              "body": "(a) is the empirical statement that the core gyromagnetic ratio is $$\\frac{\\mu}{L}=2\\cdot\\frac{e}{2m_e c}$$ (Gaussian), i.e. $g\\approx 2$ rather than the orbital $g_\\ell=1$.\n\n(b) is the 1925 surrogate for replacing $J^2\\to J(J+1)$ (and likewise for $R,K$): subtracting $\\tfrac{1}{4}$ from the squared integer/half-integer labels mimics $\\sqrt{j(j+1)}$ structure in older quantum-number bookkeeping."
+            },
+            {
+              "type": "why",
+              "body": "Spectroscopy already *required* a doubled magnetomechanical ratio on whatever carried the \"extra\" angular momentum. The note will move that demand from the fictitious core onto the electron itself."
+            },
+            {
+              "type": "check",
+              "body": "For orbital motion, $\\boldsymbol{\\mu}=-(e/2m_e c)\\mathbf{L}$ ($g=1$). If spin has $g_s\\approx 2$ and $S_z=\\pm\\hbar/2$, what is $\\mu_z$ in Bohr magnetons?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. Difficulties joining the model to electrons",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "§2 a",
+          "left": [
+            "But one runs into difficulties as soon as one tries to connect Landé's vector model to our ideas about the structure of the atom from electrons. For example:\n\n(a) Pauli* has already shown that for the alkali atoms the atomic core must be magnetically inactive, since otherwise the influence of the relativity correction would cause a dependence of the Zeeman effect on the nuclear charge which is not observed in these spectra.",
+            "*W. Pauli Jr., *Zeitschr. f. Phys.* **31**, 373 (1925)."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Core cannot be the magnet",
+              "body": "If the alkali \"core\" carried Landé's doubled magnetism, relativistic (fine-structure) corrections would entangle Zeeman patterns with nuclear charge $Z$ in a way alkali spectra do not show. So the magnetism cannot sit on a heavy core."
+            },
+            {
+              "type": "context",
+              "body": "Pauli's January 1925 paper already forced the conclusion that alkali magnetism belongs with the *valence* electron — but still without a spinning-electron picture."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "§2 b–c",
+          "left": [
+            "(b) In Landé's model one must not identify the angular momentum of the atomic core with that of the positive ion, as one would expect from the definition of the atomic core. [Branching rule of Landé–Heisenberg* — unmechanical constraint.]\n\n(c) In some spectra recently analysed with the help of Landé's scheme (e.g. vanadium, titanium) the $K$ of the ground term did not agree at all with the value one would expect from the Bohr–Stoner periodic system.",
+            "*See E. Back and A. Landé, *l.c.*, pp. 55 ff."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Unmechanical constraint",
+              "body": "The *Verzweigungssatz* required an angular-momentum bookkeeping for the core that refused to match the ion left after removing the optical electron. Calling that mismatch an *unmechanischer Zwang* was an honest admission that the model was not mechanical."
+            },
+            {
+              "type": "why",
+              "body": "(c) reinforces the same point: orbital $K$ values forced by spectra disagreed with shell-filling expectations if $R$ really lived on a many-electron core."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Pauli's four quantum numbers",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "§3",
+          "left": [
+            "The difficulties named above all point in the same direction, namely that the meaning one assigns to Landé's vectors is probably not correct. Pauli* has already struck out on a new path, which ties on especially to difficulty (a). From this he concluded that for the alkali spectra one must ascribe *all* quantum numbers to the radiating electron alone. According to Pauli each electron then receives, in a magnetic field, 4 independent quantum numbers. With the help of Bohr's building-up principle and a few further general propositions he was then able to reach the same results as Landé in a simple way.** The difficulties named in § 2 disappear completely in Pauli's procedure. Contact with the Bohr–Stoner periodic system is achieved, and new points of view are opened.***",
+            "*W. Pauli Jr., *Zeitschr. f. Phys.* **31**, 765 (1925).\n\n**Compare: S. Goudsmit, *Z. Phys.* **32**, 794 (1925); W. Heisenberg, *Z. Phys.* **32**, 841 (1925); F. Hund, *Z. Phys.* **33**, 345 (1925).\n\n***See the works cited in (a), column 2."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Pauli's four numbers for one electron in a field are the ancestors of $(n,\\ell,m_\\ell,m_s)$ — or equivalently a two-valued fourth quantum number besides Sommerfeld's three. He famously refused a classical picture (\"classically non-describable two-valuedness\")."
+            },
+            {
+              "type": "forward",
+              "body": "Prerequisites on this site: Pauli 1925 on exclusion / four quantum numbers (`pauli-1925-exclusion`) and the Stern–Gerlach context for two-valued magnetic moments."
+            },
+            {
+              "type": "check",
+              "body": "Why does giving *all* alkali quantum numbers to one electron remove the need for a magnetic core — and what does it still leave unexplained (see § 4)?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. The relativity doublet still a puzzle",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "§4",
+          "left": [
+            "In both conceptions, however, the appearance of the so-called relativistic doublet in X-ray and alkali spectra remains a riddle. To explain this fact one has recently been led to assume a classically indescribable two-valuedness in the quantum-theoretical properties of the electron.*",
+            "*W. Heisenberg, *Zeitschr. f. Phys.* **32**, 841 (1925)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Fine structure without spin–orbit",
+              "body": "\"Relativistic doublets\" (alkali fine structure; X-ray $L$-doublets) were partly accounted for by Sommerfeld's relativistic Kepler correction, but the *two-valuedness* of levels with the same $n,k$ still looked like an extra postulate — Pauli's *Zweideutigkeit* — not a dynamical degree of freedom."
+            },
+            {
+              "type": "why",
+              "body": "Landé's successful numerology and Pauli's exclusion bookkeeping both still lack a *mechanism* for the doublet. That is the opening for § 5."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "heading": "§ 5. Intrinsic rotation of the electron",
+      "blocks": [
+        {
+          "id": "s5-1",
+          "label": "§5 ¶1–2",
+          "left": [
+            "It seems to us that still another path is open. Pauli does not bind himself to a model picture. The 4 quantum numbers assigned to each electron have lost their original Landé meaning. It is natural now to give each electron, with its 4 quantum numbers, also 4 degrees of freedom. One can then give the quantum numbers, for example, the following meaning:\n\n$n$ and $k$ remain, as before, the principal and azimuthal quantum numbers of the electron in its orbit.\n\nBut to $R$ one will assign an *intrinsic rotation* of the electron.*",
+            "The remaining quantum numbers keep their old meaning.",
+            "*One should note that the quantum numbers of the electron appearing here must be taken from the alkali spectra. $R$ therefore has, for each electron, only the value $1$ (in Landé's normalization)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Landé $R=1$ ↔ spin $\\tfrac{1}{2}$",
+              "body": "In Landé's normalization used here, $R=1$ for every electron is the alkali-doublet value. In modern language that is electron spin $s=\\tfrac{1}{2}$, with projections $$S_z=m_s\\hbar=\\pm\\tfrac{1}{2}\\hbar$$ and magnitude $$|\\mathbf{S}|=\\sqrt{s(s+1)}\\,\\hbar=\\sqrt{3}/2\\,\\hbar.$$ The half-unit of $\\hbar$ is the intrinsic angular momentum the note is proposing."
+            },
+            {
+              "type": "why",
+              "title": "Four numbers → four freedoms",
+              "body": "If Pauli needs four quantum numbers per electron, give the electron four mechanical degrees of freedom: three orbital ($n,k$ and the usual magnetic projection) plus a spin axis labelled by $R$."
+            },
+            {
+              "type": "forward",
+              "body": "The classical spinning-ball picture is heuristic only. Dirac's 1928 relativistic electron (`dirac-1928-electron`) yields $s=\\tfrac{1}{2}$ and $g=2$ without a literal rotating sphere."
+            }
+          ]
+        },
+        {
+          "id": "s5-2",
+          "label": "§5 fusion",
+          "left": [
+            "Through our conception the views of Landé and of Pauli are formally fused with all their advantages.* The electron must now take over the still ununderstood property (named in § 1 under (a)) which Landé ascribed to the atomic core. The more detailed quantitative carrying-through of this conception will doubtless depend strongly on the choice of electron model.",
+            "*For example, the meaning of Heisenberg's Scheme III also becomes more intelligible, in which for a whole atom one must compose both the $R$'s and the $K$'s of the electrons."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Core $g\\approx 2$ moves onto the electron",
+              "body": "Whatever forced Landé to give the *Atomrest* a doubled magnetomechanical ratio is reassigned to each electron's *Eigenrotation*. Pauli's four-number counting is kept; Landé's vector algebra is reinterpreted rather than discarded."
+            },
+            {
+              "type": "context",
+              "body": "Ehrenfest communicated the note; Kronig had earlier suggested a similar idea privately and been discouraged. The printed German note is the public debut of the Leiden spinning-electron proposal."
+            }
+          ]
+        },
+        {
+          "id": "s5-3",
+          "label": "§5 demand a",
+          "left": [
+            "In order to come into agreement with the facts, one must therefore impose on this model the following requirements:\n\n(a) The ratio of the magnetic moment of the electron to the mechanical moment must, for the intrinsic rotation, be twice as large as for the orbital motion.*",
+            "*For example, for a spherical rotating electron with surface charge one can read off from Abraham's formulae (*Ann. d. Phys.* **10**, 105, 1903):\n\nRotation energy $=\\dfrac{1}{9}\\dfrac{e^2 a}{c^2}\\dot{\\varphi}^2$ ($a$ = electron radius),\n\nso $$p_\\varphi=\\dfrac{2}{9}\\dfrac{e^2 a}{c^2}\\dot{\\varphi},$$\n\nmagnetic moment $$\\mathfrak{m}=\\dfrac{1}{3}\\dfrac{e a^2}{c}\\dot{\\varphi},$$\n\nmass $$m=\\dfrac{2}{3}\\dfrac{e^2}{c^2 a}.$$\n\nHence $$\\frac{\\mathfrak{m}}{p_\\varphi}=2\\times\\frac{e}{2mc},$$\n\ni.e. in fact twice as much as for orbital motion. One should note, however, that if one quantizes this rotational motion, the peripheral speed of the electron would far exceed the speed of light."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "$g_s=2$",
+              "body": "Demand (a) is $$\\boldsymbol{\\mu}_s=-g_s\\frac{e}{2m_e c}\\mathbf{S}\\quad\\text{with}\\quad g_s=2,$$ versus $g_\\ell=1$ for $\\boldsymbol{\\ell}$. Abraham's classical charged spinning sphere *can* give the factor 2 — but only with superluminal rim speed once $S\\sim\\hbar$ and $a$ is a classical electron radius. That paradox already signals that spin is not a tiny classical top."
+            },
+            {
+              "type": "derivation",
+              "body": "Combine $\\mathfrak{m}=\\tfrac{1}{3}(e a^2/c)\\dot{\\varphi}$ with $p_\\varphi=\\tfrac{2}{9}(e^2 a/c^2)\\dot{\\varphi}$ and Abraham's electromagnetic mass $m=\\tfrac{2}{3}e^2/(c^2 a)$: the $\\dot{\\varphi}$ cancels and $$\\frac{\\mathfrak{m}}{p_\\varphi}=\\frac{e}{mc}=2\\cdot\\frac{e}{2mc}.$$ (Gaussian units as in Abraham 1903.)"
+            },
+            {
+              "type": "check",
+              "body": "Why is a classical radius $a\\sim e^2/(m c^2)$ incompatible with both $S\\sim\\hbar$ and $v<c$? Estimate $v/c$ from $S\\sim m a v$."
+            }
+          ]
+        },
+        {
+          "id": "s5-4",
+          "label": "§5 demand b",
+          "left": [
+            "(b) The various orientations of $R$ relative to the orbital plane (or $K$) of the electron must be able to furnish the explanation of the relativity doublet, perhaps in connection with a Heisenberg–Wentzel averaging prescription.*",
+            "*W. Heisenberg, *l.c.*; G. Wentzel, *Ann. d. Phys.* **76**, 803 (1925)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Fine structure and the factor-of-two problem",
+              "body": "Demand (b) is programmatic: spin–orbit orientations of $\\mathbf{S}$ relative to $\\boldsymbol{\\ell}$ should produce the alkali/X-ray doublets. The 1925 note does **not** claim a finished quantitative spin–orbit formula.\n\nHistorically, a naive spin–orbit calculation with $g_s=2$ disagreed with the observed fine-structure interval by a factor of two. L. H. Thomas (*Nature* **117**, 514, 1926; *Phil. Mag.* **3**, 1, 1927) supplied an extra kinematic factor $\\tfrac{1}{2}$ from the relativistic composition of successive boosts (Thomas precession). Treat that factor-of-two episode as settled only *after* this note; Uhlenbeck–Goudsmit here merely require that orientations of $R$ *can* explain the doublet, possibly with Heisenberg–Wentzel averaging."
+            },
+            {
+              "type": "forward",
+              "body": "Dirac's equation later yields both $g=2$ and the correct fine structure (to order $\\alpha^4$) without a hand-built Thomas factor. Modern one-line spin–orbit energy: $$H_{\\mathrm{SO}}=\\frac{g_s}{2}\\frac{e}{2m_e^2 c^2}\\frac{1}{r}\\frac{dV}{dr}\\mathbf{S}\\cdot\\mathbf{L}$$ with Thomas included as the leading $\\tfrac{1}{2}$ when $g_s=2$."
+            },
+            {
+              "type": "check",
+              "body": "If a calculation with $g_s=2$ but *without* Thomas precession gives twice the observed doublet splitting, what single kinematic correction restores agreement — and did this 1925 note already include it?"
+            }
+          ]
+        },
+        {
+          "id": "s5-5",
+          "label": "signature",
+          "left": [
+            "G. E. Uhlenbeck and S. Goudsmit.\n\nLeiden, 17 October 1925.\n\nInstituut voor Theoretische Natuurkunde."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Both were young collaborators of Ehrenfest in Leiden. A follow-up English letter in *Nature* (Feb 1926) under the title \"Spinning Electrons and the Structure of Spectra\" elaborates the same hypothesis for a broader audience."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ehrenfest",
+      "heading": "Note by P. Ehrenfest",
+      "blocks": [
+        {
+          "id": "ehr-1",
+          "label": "Ehrenfest",
+          "left": [
+            "It is only a duty to record that Prof. W. J. de Haas already showed me, some months ago, the apparatus for a very interesting experiment which likewise concerns the problem of the inner rotation of the electron. Although the relevant ideas of Prof. de Haas had been known to me for some time, Messrs Uhlenbeck and Goudsmit, when they recently communicated the above considerations to me, had no knowledge of them whatever.\n\nP. Ehrenfest."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Priority courtesy",
+              "body": "Ehrenfest separates the Leiden theoretical proposal from experimental work of de Haas on electron magnetism / gyromagnetic effects (Einstein–de Haas context). He certifies independence: Uhlenbeck–Goudsmit did not know de Haas's apparatus ideas when they formed the spin hypothesis."
+            },
+            {
+              "type": "forward",
+              "body": "Gyromagnetic experiments (Einstein–de Haas, Barnett) already hinted $g\\approx 2$ for magnetism in ferromagnetic materials — consistent with spin-dominated magnetism — but that is background, not argued in this note."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

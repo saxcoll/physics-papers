@@ -1846,7 +1846,7 @@
       "citation": "Proceedings of the Cambridge Philosophical Society 17 (1913), 43–57",
       "language": "en",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Lawrence Bragg interprets Laue spots as reflections from crystal planes and writes nλ = 2d sin θ — Bragg's law — founding X-ray crystallography.",
       "prerequisites": [
         "rontgen-1895-x-rays"
@@ -1865,13 +1865,14 @@
         "hostedText": "public-domain-original",
         "source": {
           "name": "Cambridge Philosophical Society / Internet Archive",
-          "url": "https://archive.org/details/proceedingsofcam1712camb",
+          "url": "https://archive.org/details/proceedingsofcam1718191316camb",
           "edition": "17 (1913), 43–57"
         },
         "attribution": "Original English, 1913. US public domain.",
-        "notes": "English original 1913. Hosted from public-domain sources.",
+        "notes": "Full English original of W. L. Bragg, Proc. Cambridge Phil. Soc. 17 (1913), 43–57. Hosted from the Internet Archive scan of volume XVII (proceedingsofcam1718191316camb), cross-checked against Bragg’s personal reprint in the 2013 centenary booklet. Mathematics restored as KaTeX; OCR noise cleaned. Tables I–IV included; Plate II described in commentary.",
         "scope": "full"
-      }
+      },
+      "blockCount": 24
     },
     {
       "id": "moseley-1913-atomic-numbers",
@@ -1884,13 +1885,13 @@
       "citation": "Philosophical Magazine 26 (1913), 1024–1034",
       "language": "en",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Moseley's law: X-ray frequencies scale with the square of atomic number. The periodic table is ordered by Z, not atomic weight, and missing elements are predicted.",
       "prerequisites": [
         "bohr-1913-atoms",
         "bragg-1913-crystal-xrays"
       ],
-      "estimatedMinutes": 50,
+      "estimatedMinutes": 55,
       "difficulty": 2,
       "tags": [
         "atomic-structure",
@@ -1903,14 +1904,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "Philosophical Magazine (Internet Archive)",
+          "name": "Philosophical Magazine (Internet Archive / Zenodo scan)",
           "url": "https://archive.org/details/londonedinburghd26lond",
-          "edition": "Series 6, Vol. 26 (1913)"
+          "edition": "Series 6, Vol. 26 (1913), pp. 1024–1034; Zenodo record 1430926"
         },
         "attribution": "Original English, 1913. US public domain.",
-        "notes": "English original 1913. Hosted from public-domain sources.",
+        "notes": "Full text of Moseley's Part I (Phil. Mag. 26, 1024–1034). Cleaned from the Zenodo scan of the Philosophical Magazine pages (also in IA volume londonedinburghd26lond) and cross-checked against the ChemTeam public-domain transcription; OCR errors corrected; KaTeX for display equations. Part II (1914) not included. US public domain (published 1913).",
         "scope": "full"
-      }
+      },
+      "blockCount": 16
     },
     {
       "id": "franck-hertz-1914",
@@ -1964,12 +1966,12 @@
       "citation": "Annalen der Physik 51 (1916), 1–94",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "Sommerfeld generalizes Bohr's atom with elliptical orbits and a relativistic fine-structure formula, introducing azimuthal and radial quantum numbers. Selected: the fine-structure argument.",
+      "status": "complete",
+      "overview": "Sommerfeld generalizes Bohr's atom with elliptical orbits and a relativistic fine-structure formula, introducing azimuthal and radial quantum numbers and the fine-structure constant α≈1/137. Selected: quantum conditions (n,n'), the relativistic Kepler problem, and the fine-structure formula (Teil II §§1–5).",
       "prerequisites": [
         "bohr-1913-atoms"
       ],
-      "estimatedMinutes": 100,
+      "estimatedMinutes": 50,
       "difficulty": 3,
       "tags": [
         "atomic-structure",
@@ -1983,14 +1985,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Annalen der Physik",
-          "url": "https://doi.org/10.1002/andp.19163561702",
-          "edition": "51 (1916), 1–94; selected"
+          "name": "Annalen der Physik (Internet Archive scan)",
+          "url": "https://archive.org/details/sim_annalen-der-physik_1916_51_17",
+          "edition": "51 (1916), 1–94; DOI 10.1002/andp.19163561702; selected Teil I quanta + Teil II §§1–5"
         },
         "attribution": "Working translation (selected) from Sommerfeld's 1916 German text (US PD).",
-        "notes": "Original German US PD (1916). Fresh selected working translation.",
+        "notes": "Original German US PD (1916). Fresh selected working translation from the Internet Archive OCR of Annalen der Physik 51 Heft 17, not copied from modern or CC-BY-SA translations. Scope: selected—elliptical-orbit quantum conditions, relativistic Kepler problem, α, and the fine-structure formula.",
         "scope": "selected"
-      }
+      },
+      "blockCount": 16
     },
     {
       "id": "friedmann-1922-universe",
@@ -2044,12 +2047,12 @@
       "citation": "Zeitschrift für Physik 9 (1922), 349–352",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "Silver atoms in an inhomogeneous magnetic field split into discrete beams — spatial quantization of magnetic moment, later understood as electron spin projection.",
+      "status": "complete",
+      "overview": "Gerlach and Stern send a thermal beam of silver atoms through a strongly inhomogeneous magnetic field and find the deposit splits into two discrete traces — with no undeflected atoms. They present this as the direct experimental proof of Richtungsquantelung (directional / space quantization). The deflecting force is $F_z=\\mu_z\\partial B_z/\\partial z$; in 1922 they read $\\mu$ as an orbital Bohr magneton, while the modern spin-$1/2$ interpretation (Uhlenbeck–Goudsmit) came only in 1925.",
       "prerequisites": [
         "sommerfeld-1916-fine-structure"
       ],
-      "estimatedMinutes": 40,
+      "estimatedMinutes": 35,
       "difficulty": 2,
       "tags": [
         "spin",
@@ -2063,14 +2066,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Zeitschrift für Physik",
-          "url": "https://doi.org/10.1007/BF01326983",
-          "edition": "9 (1922), 349–352"
+          "name": "Zeitschrift für Physik (Internet Archive)",
+          "url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1922_9",
+          "edition": "9 (1922), 349–352; also doi:10.1007/BF01326983"
         },
-        "attribution": "Working translation from Stern–Gerlach 1922 German text (US PD).",
-        "notes": "Original German US PD (1922). Fresh working translation.",
+        "attribution": "Working translation from Gerlach & Stern 1922 German text (US PD).",
+        "notes": "Original German US PD (1922). Fresh working translation from the Internet Archive scan of Z. Phys. 9; not copied from modern translations. Springer DOI https://doi.org/10.1007/BF01326983.",
         "scope": "full"
-      }
+      },
+      "blockCount": 13
     },
     {
       "id": "compton-1923-scattering",
@@ -2161,13 +2165,13 @@
       "citation": "Zeitschrift für Physik 31 (1925), 765–783",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "partial",
       "overview": "Pauli's exclusion principle: no two electrons in an atom share the same set of quantum numbers. Closed shells and the periodic table follow, as does the structure of complex spectra.",
       "prerequisites": [
         "sommerfeld-1916-fine-structure",
         "bohr-1913-atoms"
       ],
-      "estimatedMinutes": 60,
+      "estimatedMinutes": 50,
       "difficulty": 2,
       "tags": [
         "atomic-structure",
@@ -2183,12 +2187,13 @@
         "source": {
           "name": "Zeitschrift für Physik",
           "url": "https://doi.org/10.1007/BF02980631",
-          "edition": "31 (1925), 765–783"
+          "edition": "31 (1925), 765–783; selected"
         },
-        "attribution": "Working translation from Pauli's 1925 German text (US PD).",
-        "notes": "Original German US PD (1925). Fresh working translation.",
-        "scope": "full"
-      }
+        "attribution": "Working translation (selected) from Pauli’s 1925 German text (US PD).",
+        "notes": "Original German US PD (1925). Fresh selected working translation of the programme, four-quantum-number classification, Stoner connection, and exclusion rule; detailed multiplet case studies omitted.",
+        "scope": "selected"
+      },
+      "blockCount": 11
     },
     {
       "id": "uhlenbeck-goudsmit-1925-spin",
@@ -2229,7 +2234,8 @@
         "attribution": "Working translation from Uhlenbeck–Goudsmit 1925 German Naturwissenschaften note (US PD).",
         "notes": "Original German published 1925, US public domain. Left column is this project's fresh working translation of the German short note (not the 1926 Nature English letter, and not copied from a modern copyrighted translation). Full note including Ehrenfest's addendum and the Abraham g=2 footnote.",
         "scope": "full"
-      }
+      },
+      "blockCount": 13
     },
     {
       "id": "born-jordan-1925-matrix",

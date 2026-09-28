@@ -2,7 +2,412 @@
   "id": "moseley-1913-atomic-numbers",
   "title": "The High-Frequency Spectra of the Elements",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original of Part I only (Phil. Mag. 26, 1913, 1024–1034; US public domain). Text cleaned from the Zenodo scan of the Philosophical Magazine pages (also in Internet Archive volume londonedinburghd26lond) and cross-checked against the ChemTeam public-domain transcription; OCR errors corrected; display equations restored as KaTeX where the scan/transcription had broken symbols (Bragg’s law, $Q$, ring force balance, Bohr $2\\to 1$ and L $3\\to 2$ formulae). Footnotes folded into the commentary. Moseley’s Part II (1914) is not hosted here—forward notes point to its fuller survey and missing-element predictions.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "IN the absence of any available method of spectrum analysis, the characteristic types of X radiation, which an atom emits when suitably excited, have hitherto been described in terms of their absorption in aluminium. The interference phenomena exhibited by X rays when scattered by a crystal have now, however, made possible the accurate determination of the frequencies of the various types of radiation. This was shown by W. H. and W. L. Bragg, who by this method analysed the line spectrum emitted by the platinum target of an X-ray tube. C. G. Darwin and the author extended this analysis and also examined the continuous spectrum, which in this case constitutes the greater part of the radiation. Recently Prof. Bragg has also determined the wave-lengths of the strongest lines in the spectra of nickel, tungsten, and rhodium. The electrical methods which have hitherto been employed are, however, only successful where a constant source of radiation is available. The present paper contains a description of a method of photographing these spectra, which makes the analysis of the X rays as simple as any other branch of spectroscopy. The author intends first to make a general survey of the principal types of high-frequency radiation, and then to examine the spectra of a few elements in greater detail and with greater accuracy. The results already obtained show that such data have an important bearing on the question of the internal structure of the atom, and strongly support the views of Rutherford and of Bohr."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "From Barkla to Bragg",
+              "body": "Barkla classified characteristic X-rays (K, L, …) by absorption in aluminium. W. H. & W. L. Bragg (1913) showed that crystal \"reflexion\" measures wavelengths via Bragg's law. Moseley & Darwin had already mapped platinum's line and continuous spectra electrically; photography will survey many elements quickly."
+            },
+            {
+              "type": "context",
+              "body": "Communicated by Rutherford from Manchester. Citations: Rutherford's nuclear atom (1911) and Bohr's 1913 trilogy on atoms and molecules—both still brand-new."
+            },
+            {
+              "type": "forward",
+              "body": "This Part I survey (Ca–Zn, plus Ta) already yields Moseley's law $\\sqrt{\\nu}\\propto(Z-1)$. Part II (1914) extends K and L series from Al to Au and predicts missing elements between Mo–Ru, Nd–Sm, and W–Os."
+            },
+            {
+              "type": "why",
+              "body": "Programme: treat X-ray spectra as spectroscopy proper, then use the regularities as a probe of the atom's interior—not of its chemical \"surface.\""
+            }
+          ]
+        }
+      ],
+      "intro": "Moseley replaces absorption labels for characteristic X-rays with crystal Bragg wavelengths, and promises that the new spectra speak to Rutherford's nucleus and Bohr's atom."
+    },
+    {
+      "id": "apparatus",
+      "heading": "Apparatus and method",
+      "blocks": [
+        {
+          "id": "app-1",
+          "label": "¶2",
+          "left": [
+            "Kaye has shown that an element excited by a stream of sufficiently fast cathode rays emits its characteristic X radiation. He used as targets a number of substances mounted on a truck inside an exhausted tube. A magnetic device enabled each target to be brought in turn into the line of fire. This apparatus was modified to suit the present work. The cathode stream was concentrated on to a small area of the target, and a platinum plate furnished with a fine vertical slit placed immediately in front of the part bombarded. The tube was exhausted by a Gaede mercury pump, charcoal in liquid air being also sometimes used to remove water vapour. The X rays, after passing through the slit marked S in fig. 1, emerged through an aluminium window $\\cdot 02$ mm. thick. The rest of the radiation was shut off by a lead box which surrounded the tube. The rays fell on the cleavage face, C, of a crystal of potassium ferrocyanide which was mounted on the prism-table of a spectrometer. The surface of the crystal was vertical and contained the geometrical axis of the spectrometer."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Kaye (1909): cathode-ray bombardment of solid targets produces the element's own characteristic X-rays. Moseley's truck swaps targets without breaking vacuum—essential for a comparative survey."
+            },
+            {
+              "type": "notation",
+              "body": "Geometry (his fig. 1): source slit $S$ → aluminium window → crystal face $C$ on a spectrometer table → photographic plate. Soft X-rays need thin windows ($0.02\\,\\mathrm{mm}$ Al) and, later for Ca, even goldbeater's skin plus hydrogen."
+            },
+            {
+              "type": "why",
+              "body": "Photography replaces ionization-chamber point-by-point scans: minutes per spectrum, many elements in one campaign."
+            }
+          ]
+        },
+        {
+          "id": "app-2",
+          "label": "eq. (1)",
+          "left": [
+            "Now it is known that X rays consist in general of two types, the heterogeneous radiation and characteristic radiations of definite frequency. The former of these is reflected from such a surface at all angles of incidence, but at the large angles used in the present work the reflexion is of very little intensity. The radiations of definite frequency, on the other hand, are reflected only when they strike the surface at definite angles, the glancing angle of incidence $\\theta$, the wave-length $\\lambda$, and the \"grating constant\" $d$ of the crystal being connected by the relation\n$$n\\lambda = 2d\\sin\\theta.\\tag{1}$$\nwhere $n$, an integer, may be called the \"order\" in which the reflexion occurs. The particular crystal used, which was a fine specimen with face 6 cm. square, was known to give strong reflexions in the first three orders, the third order being the most prominent."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Bragg's law",
+              "body": "$$n\\lambda=2d\\sin\\theta,$$ with $\\theta$ the glancing angle (complement of the angle of incidence from the normal). Continuous (\"heterogeneous\") radiation reflects weakly at these large $\\theta$; sharp characteristic lines dominate the plate."
+            },
+            {
+              "type": "context",
+              "body": "Crystal: potassium ferrocyanide, $d$ about three times rock-salt's—conveniently large angles for the soft K lines of the first-row transition metals."
+            },
+            {
+              "type": "check",
+              "body": "For fixed $n$ and $d$, doubling $\\lambda$ does what to $\\sin\\theta$? Why does Moseley prefer the third-order spectrum for accuracy?"
+            }
+          ]
+        },
+        {
+          "id": "app-3",
+          "label": "¶4",
+          "left": [
+            "If then a radiation of definite wave-length happens to strike any part $P$ of the crystal at a suitable angle, a small part of it is reflected. Assuming for the moment that the source of the radiation is a point, the locus of $P$ is obviously the arc of a circle, and the reflected rays will travel along the generating lines of a cone with apex at the image of the source. The effect on a photographic plate $L$ will take the form of the arc of an hyperbola, curving away from the direction of the direct beam. With a fine slit at $S$, the arc becomes a fine line which is slightly curved in the direction indicated.",
+            "The photographic plate was mounted on the spectrometer arm, and both the plate and the slit were 17 cm. from the axis. The importance of this arrangement lies in a geometrical property, for when these two distances are equal the point $L$ at which a beam reflected at a definite angle strikes the plate is independent of the position of $P$ on the crystal surface. The angle at which the crystal is set is then immaterial so long as a ray can strike some part of the surface at the required angle. The angle $\\theta$ can be obtained from the relation $2\\theta=180^{\\circ}-\\mathrm{SPL}=180^{\\circ}-\\mathrm{SAL}$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Equal slit and plate distances ($17\\,\\mathrm{cm}$) make the spot position depend only on $\\theta$, not on where on the crystal the Bragg condition is met. Crystal orientation becomes forgiving."
+            },
+            {
+              "type": "notation",
+              "body": "From the isosceles geometry of incidence and reflexion, $$2\\theta=180^{\\circ}-\\angle\\mathrm{SAL}.$$ Measure $\\angle\\mathrm{SAL}$ on the plate; recover $\\theta$; then $\\lambda$ from (1)."
+            }
+          ]
+        },
+        {
+          "id": "app-4",
+          "label": "¶5–6",
+          "left": [
+            "The following method was used for measuring the angle SAL. Before taking a photograph a reference line $R$ was made at both ends of the plate by replacing the crystal by a lead screen furnished with a fine slit which coincided with the axis of the spectrometer. A few seconds' exposure to the X rays then gave a line $R$ on the plate, and so defined on it the line joining $S$ and $A$. A second line $R'$ was made in the same way after turning the spectrometer arm through a definite angle. The arm was then turned to the position required to catch the reflected beam and the angles LAP for any lines which were subsequently found on the plate deduced from the known value of $R'AP$ and the position of the lines on the plate. The angle LAR was measured with an error of not more than $0^{\\circ}\\cdot 1$, by superposing on the negative a plate on which reference lines had been marked in the same way at intervals of $1^{\\circ}$. In finding from this the glancing angle of reflexion two small corrections were necessary in practice, since neither the face of the crystal nor the lead slit coincided accurately with the axis of the spectrometer. Wave-lengths varying over a range of about 30 per cent. could be reflected for a given position of the crystal.",
+            "In almost all cases the time of exposure was five minutes. Ilford X-ray plates were used and were developed with rodinal. The plates were mounted in a plate-holder, the front of which was covered with black paper. In order to determine the wave-length from the reflexion angle $\\theta$ it is necessary to know both the order $n$ in which the reflexion occurs and the grating constant $d$. $n$ was determined by photographing every spectrum both in the second order and the third. This also gave a useful check on the accuracy of the measurements; $d$ cannot be calculated directly for the complicated crystal potassium ferrocyanide. The grating constant of this particular crystal had, however, previously been accurately compared with $d'$, the constant of a specimen of rocksalt. It was found that\n$$0\\cdot 9988\\, d=3d'.$$\nNow W. L. Bragg has shown that the atoms in a rock-salt crystal are in simple cubical array. Hence the number of atoms per c.c.\n$$=\\frac{2N\\sigma}{M},$$\n$N$, the number of molecules in a gram-mol., $=6\\cdot 05\\times 10^{23}$, assuming the charge on an electron to be $4\\cdot 89\\times 10^{-10}$; $\\sigma$, the density of this crystal of rocksalt, was $2\\cdot 167$, and $M$ the molecular weight $=58\\cdot 46$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Calibration chain: compare ferrocyanide $d$ to rock-salt $d'$ by $$0.9988\\,d=3d',$$ then compute $$d'=\\left(\\frac{M}{2N\\sigma}\\right)^{1/3}$$ from Avogadro's $N$ (here from Millikan's $e$) and measured density $\\sigma$. Result: $d'=2.814\\times 10^{-8}\\,\\mathrm{cm}$, $d=8.454\\times 10^{-8}\\,\\mathrm{cm}$."
+            },
+            {
+              "type": "context",
+              "body": "Absolute $\\lambda$ inherits the uncertainty in $e$ (hence $N$). Relative spacings of neighbouring elements—the scientific payload—are far more robust."
+            },
+            {
+              "type": "check",
+              "body": "Why photograph both $n=2$ and $n=3$? What must agree if Bragg's law and the angle scale are right?"
+            }
+          ]
+        },
+        {
+          "id": "app-5",
+          "label": "¶7",
+          "left": [
+            "This gives $d'=2\\cdot 814\\times 10^{-8}$ and $d=8\\cdot 454\\times 10^{-8}$ cm. It is seen that the determination of wave-length depends on $e^{-1/3}$, so that the effect of uncertainty in the value of this quantity will not be serious. Lack of homogeneity in the crystal is a more likely source of error, as minute inclusions of water would make the true density greater than that found experimentally."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Since $d'\\propto N^{-1/3}$ and $N\\propto 1/e$ (Faraday constant fixed), $\\lambda\\propto d\\propto e^{-1/3}$. A 1% error in $e$ shifts $\\lambda$ by only $\\sim 0.33\\%$."
+            },
+            {
+              "type": "why",
+              "body": "Moseley flags crystal density, not $e$, as the dominant systematic for absolute wavelengths."
+            }
+          ]
+        }
+      ],
+      "intro": "A Kaye-style multi-target tube, a potassium-ferrocyanide crystal, and equal slit–plate distances turn X-ray wavelength measurement into a photographic plate reading."
+    },
+    {
+      "id": "results",
+      "heading": "Spectra of the elements",
+      "blocks": [
+        {
+          "id": "res-1",
+          "label": "¶8",
+          "left": [
+            "Twelve elements have so far been examined. The ten given in Table I. were chosen as forming a continuous series with only one gap. It was hoped in this way to bring out clearly any systematic results. The inclusion of nickel was of special interest owing to its anomalous position in the periodic system. Radiations from these substances are readily excited, and the large angles of reflexion make it easy to measure the wave-lengths with accuracy. Calcium alone gave any trouble. In this case, owing to the high absorption coefficient of the principal radiation—about 1200 cm.$^{-1}$ in aluminium—the X-ray tube was provided with a window of goldbeaters' skin and the air between the crystal and the photographic plate displaced by hydrogen. The layer of lime which covered the surface of the metal gave off such a quantity of gas that the X rays could only be excited for a second or two at a time. Brass was substituted for zinc to avoid volatilization by the intense heat generated at the point struck by the cathode rays. Ferro-vanadium (35 per cent. V) and ferro-titanium (23 per cent. Ti), for which I am indebted to the International Vanadium Co., proved convenient substitutes for the pure elements, which are not easily obtained in the solid form."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "The Ni–Co inversion",
+              "body": "Chemically Ni sits after Co, but atomic weight then put Ni before Co. Moseley includes both: X-ray order will follow chemistry ($Z$), not $A$."
+            },
+            {
+              "type": "context",
+              "body": "The \"one gap\" is scandium ($Z=21$) between Ca and Ti—left vacant in Table I, later filled in Part II."
+            },
+            {
+              "type": "why",
+              "body": "A continuous chemical sequence is ideal for spotting equal steps in $\\sqrt{\\nu}$."
+            }
+          ]
+        },
+        {
+          "id": "res-2",
+          "label": "¶9 / Plate XXIII",
+          "left": [
+            "Plate XXIII. shows the spectra in the third order placed approximately in register. Those parts of the photographs which represent the same angle of reflexion are in the same vertical line. The actual angles can be taken from Table I. It is to be seen that the spectrum of each element consists of two lines. Of these the stronger has been called $\\alpha$ in the table, and the weaker $\\beta$. The lines found on any of the plates besides $\\alpha$ and $\\beta$ were almost certainly all due to impurities. Thus in both the third and second order the cobalt spectrum shows Ni $\\alpha$ very strongly and Fe $\\alpha$ faintly. In the third order the nickel spectrum shows Mn $\\alpha_2$ faintly. The brass spectra naturally show $\\alpha$ and $\\beta$ both of Cu and of Zn, but Zn $\\beta_2$ has not yet been found. In the second order the ferro-vanadium and ferro-titanium spectra show very intense third-order Fe lines, and the former also shows Cu $\\alpha_3$ faintly. The Co contained Ni and 0·8 per cent. Fe, the Ni 2·2 per cent. Mn, and the V only a trace of Cu. No other lines have been found; but a search over a wide range of wave-lengths has been made only for one or two elements, and perhaps prolonged exposures, which have not yet been attempted, will show more complex spectra. The prevalence of lines due to impurities suggests that this may prove a powerful method of chemical analysis. Its advantage over ordinary spectroscopic methods lies in the simplicity of the spectra and the impossibility of one substance masking the radiation from another. It may even lead to the discovery of missing elements, as it will be possible to predict the position of their characteristic lines."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern labels: Moseley's $\\alpha$ is K$\\alpha$ (actually an unresolved K$\\alpha_{1,2}$ doublet at this resolution); $\\beta$ is K$\\beta$. Wavelengths fall steadily from Ca ($\\lambda_\\alpha\\approx 3.36\\times 10^{-8}\\,\\mathrm{cm}$) to Zn ($\\approx 1.45\\times 10^{-8}\\,\\mathrm{cm}$)."
+            },
+            {
+              "type": "forward",
+              "title": "Missing elements",
+              "body": "Predictable line positions $\\Rightarrow$ hunt for unknown $Z$. Part II (1914) leaves gaps for $Z=43$ (Tc), $61$ (Pm), $75$ (Re)—all later found. Hafnium ($72$) was identified by X-ray spectroscopy in 1923."
+            },
+            {
+              "type": "why",
+              "body": "X-ray spectra are element-specific and almost impossible to mask: a practical chemical tool as well as an atomic one."
+            },
+            {
+              "type": "check",
+              "body": "Why do impurity lines from Fe appear in the ferro-titanium spectrum as *third*-order lines while the Ti lines are second-order on the same plate?"
+            }
+          ]
+        },
+        {
+          "id": "res-3",
+          "label": "¶10–11",
+          "left": [
+            "It will be seen from Table I. that the wave-lengths calculated from the two orders are in good agreement. The third order gives the stronger reflexion, and as the angles dealt with are the larger these results are the more accurate. The similarity of the different spectra is shown by the fact that the two lines $\\alpha$ and $\\beta$ remain approximately constant, not only in relative intensity but also in relative wave-length. The frequency of $\\beta$ increases, however, slightly faster than that of $\\alpha$. The same two lines $\\alpha$ strong and $\\beta$ weak constitute the rhodium spectrum examined by Bragg, and they are obviously in some way closely related. One or two photographs taken with the radiation from platinum gave results in good agreement with those obtained by the electrical method, and no trace of the elaborate system of bands described by de Broglie in the reflexion from rocksalt was encountered. The three lines found by Herveg in the reflexion from selenite doubtless represent part of the Pt spectrum in the second order. The actual breadth of the lines and certain minute details in their structure will not be considered here, as discussion would take too much space and more experiments are needed. The only other element examined was tantalum. In this case the radiation belongs to the L series, and the spectrum consists of a strong line of wave-length $1\\cdot 525\\times 10^{-8}$ cm., two others of less intensity at $1\\cdot 330$ and $1\\cdot 287\\times 10^{-8}$ cm., and probably some very faint lines also."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Barkla's K series for the lighter metals; Ta is heavy enough that the softer L series falls in the same wavelength window. Part II will systematize both series."
+            },
+            {
+              "type": "notation",
+              "body": "Homologous spectra: $\\lambda_\\beta/\\lambda_\\alpha$ nearly constant across elements, with $\\nu_\\beta$ rising a little faster than $\\nu_\\alpha$—already a hint that $\\beta$ is a higher-energy K transition."
+            },
+            {
+              "type": "forward",
+              "body": "Maurice de Broglie's \"bands\" were continuous-spectrum artefacts of the crystal method; Moseley's line spectra match Bragg's electrical Pt work."
+            }
+          ]
+        }
+      ],
+      "intro": "Ten consecutive metals (Ca–Zn, with Sc missing) plus Ta: each K spectrum is a strong α and a weaker β; impurity lines advertise chemical analysis—and missing elements."
+    },
+    {
+      "id": "atomic-number",
+      "heading": "Atomic number from Q",
+      "blocks": [
+        {
+          "id": "an-1",
+          "label": "¶12",
+          "left": [
+            "A discussion will now be given of the meaning of the wave-lengths found for the principal spectrum-line $\\alpha$. In Table I. the values are given of the quantity\n$$Q=\\sqrt{\\frac{\\nu}{\\tfrac{3}{4}\\nu_0}},$$\n$\\nu$ being the frequency of the radiation $\\alpha$, and $\\nu_0$ the fundamental frequency of ordinary line spectra. The latter is obtained from Rydberg's wave-number, $N_0=\\nu_0/c=109{,}720$. The reason for introducing this particular constant will be given later. It is at once evident that $Q$ increases by a constant amount as we pass from one element to the next, using the chemical order of the elements in the periodic system. Except in the case of nickel and cobalt, this is also the order of the atomic weights. While, however, $Q$ increases uniformly the atomic weights vary in an apparently arbitrary manner, so that an exception in their order does not come as a surprise. We have here a proof that there is in the atom a fundamental quantity, which increases by regular steps as we pass from one element to the next. This quantity can only be the charge on the central positive nucleus, of the existence of which we already have definite proof. Rutherford has shown, from the magnitude of the scattering of $\\alpha$ particles by matter, that this nucleus carries a $+$ charge approximately equal to that of $\\tfrac{1}{2}A$ electrons, where $A$ is the atomic weight. Barkla, from the scattering of X rays by matter, has shown that the number of electrons in an atom is roughly $\\tfrac{1}{2}A$, which for an electrically neutral atom comes to the same thing. Now atomic weights increase on the average by about 2 units at a time, and this strongly suggests the view that $N$ increases from atom to atom always by a single electronic unit. We are therefore led by experiment to the view that $N$ is the same as the number of the place occupied by the element in the periodic system. This atomic number is then for H 1, for He 2, for Li 3 $\\ldots$ for Ca 20 $\\ldots$ for Zn 30, &c. This theory was originated by Broek and since used by Bohr. We can confidently predict that in the few cases in which the order of the atomic weights $A$ clashes with the chemical order of the periodic system, the chemical properties are governed by $N$ while $A$ itself is probably a complicated function of $N$. The very close similarity between the X-ray spectra of the different elements shows that these radiations originate inside the atom, and have no direct connexion with the complicated light-spectra and chemical properties which are governed by the structure of its surface."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Definition of $Q$",
+              "body": "$$Q=\\sqrt{\\frac{\\nu}{\\tfrac{3}{4}\\nu_0}},\\qquad \\frac{\\nu_0}{c}=N_0=109{,}720\\,\\mathrm{cm}^{-1}.$$ The factor $\\tfrac{3}{4}$ anticipates Bohr's $2\\to 1$ factor $\\bigl(1-\\tfrac{1}{4}\\bigr)$, so that a hydrogenic K$\\alpha$ with effective charge $(N-1)$ gives $Q=N-1$."
+            },
+            {
+              "type": "context",
+              "title": "van den Broek",
+              "body": "A. van den Broek (1913) conjectured that nuclear charge in units of $e$ equals the ordinal number in the periodic table. Rutherford's $\\alpha$ scattering and Barkla's X-ray scattering only gave $Z\\approx A/2$. Moseley's equal steps in $Q$ are the first sharp experimental confirmation."
+            },
+            {
+              "type": "why",
+              "body": "Atomic *weight* jumps unevenly (and sometimes backwards); $Q$ does not. The ordering principle of the periodic table is nuclear charge $N$ (today $Z$), not $A$."
+            },
+            {
+              "type": "forward",
+              "body": "Co before Ni in $Z$ despite $A_{\\mathrm{Co}}\\gt A_{\\mathrm{Ni}}$; likewise Ar/K and Te/I. Isotopes (Soddy) later explain why $A$ can mis-order."
+            },
+            {
+              "type": "check",
+              "body": "From Ca ($Q\\approx 19$, $N=20$) to Zn ($Q\\approx 29$, $N=30$), by how much should $Q$ rise per step? Compare with Moseley's Table I values $\\sim 19,21,22,\\ldots,29$."
+            }
+          ]
+        }
+      ],
+      "intro": "Define $Q=\\sqrt{\\nu/(3\\nu_0/4)}$. Equal steps in $Q$ force equal steps in nuclear charge—and identify that charge with the element's place in the periodic table."
+    },
+    {
+      "id": "moseley-law",
+      "heading": "Moseley's law and Bohr's atom",
+      "blocks": [
+        {
+          "id": "ml-1",
+          "label": "¶13",
+          "left": [
+            "We will now examine the relation\n$$Q=\\sqrt{\\frac{\\nu}{\\tfrac{3}{4}\\nu_0}}$$\nmore closely. So far the argument has relied on the fact that $Q$ is a quantity which increases from atom to atom by equal steps. Now $Q$ has been obtained by multiplying $\\nu^{1/2}$ by a constant factor so chosen as to make the steps equal to unity. We have, therefore,\n$$Q=N-k,$$\nwhere $k$ is a constant. Hence the frequency $\\nu$ varies as $(N-k)^2$. If $N$ for calcium is really 20 then $k=1$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Moseley's law (K α)",
+              "body": "$$Q=N-1\\qquad\\Rightarrow\\qquad \\nu=\\tfrac{3}{4}\\nu_0(N-1)^2,$$ or in modern form $$\\sqrt{\\nu}\\propto(Z-1).$$ The screening constant $k=1$ for K$\\alpha$ is already essentially today's K-shell screening."
+            },
+            {
+              "type": "derivation",
+              "body": "By construction $Q=c\\sqrt{\\nu}$ with $c$ fixed so $\\Delta Q=1$ between neighbours. Writing $Q=N-k$ absorbs the intercept; Ca's $Q=19.00$ at $N=20$ fixes $k=1$."
+            },
+            {
+              "type": "check",
+              "body": "If Fe has $N=26$, predict $Q$ and the ratio $\\nu_{\\mathrm{Fe}}/\\nu_{\\mathrm{Ca}}$ from $(N-1)^2$. Does Table I's $Q\\approx 24.99$ agree?"
+            }
+          ]
+        },
+        {
+          "id": "ml-2",
+          "label": "¶14",
+          "left": [
+            "There is good reason to believe that the X-ray spectra with which we are now dealing come from the innermost ring of electrons. If these electrons are held in equilibrium by mechanical forces, the angular velocity $\\omega$ with which they are rotating and the radius $r$ of their orbit are connected by\n$$\\omega^2 r=\\frac{e^2}{m r^2}(N-\\sigma_n),$$\nwhere $\\sigma_n$ is a small term arising from the influence of the $n$ electrons in the ring on each other, and $\\sigma_2=0\\cdot 25$, $\\sigma_4=0\\cdot 96$, $\\sigma_6=1\\cdot 83$, $\\sigma_8=2\\cdot 81$. In obtaining this simple expression the very small effect of other outside rings has been neglected. If then, as we pass from atom to atom, the number of electrons in the central ring remains unaltered,\n$$(\\omega^2 r^3)_{N+1}-(\\omega^2 r^3)_N$$\nremains constant; but these experiments have shown that\n$$\\nu_{N+1}^{1/2}-\\nu_N^{1/2}$$\nis also constant, and therefore\n$$\\frac{\\omega^2 r^3}{\\nu^{1/2}}$$\nis constant."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Innermost ring of $n$ electrons: mutual repulsion reduces the effective nuclear charge to $N-\\sigma_n$. Force balance (Gaussian units): $$m\\omega^2 r=\\frac{e^2}{r^2}(N-\\sigma_n)\\quad\\Rightarrow\\quad \\omega^2 r^3=\\frac{e^2}{m}(N-\\sigma_n).$$"
+            },
+            {
+              "type": "derivation",
+              "body": "Fixed $n$ $\\Rightarrow$ $\\Delta(\\omega^2 r^3)=$ const when $N\\to N+1$. Experiment: $\\Delta\\sqrt{\\nu}=$ const. Identifying the two constant steps forces $$\\frac{\\omega^2 r^3}{\\nu^{1/2}}=\\mathrm{const}.$$ With the further assumption $\\nu\\propto\\omega$ (next paragraph), angular momentum $m\\omega r^2$ is the same for every element."
+            },
+            {
+              "type": "context",
+              "body": "\"Innermost ring\" language is 1913 Saturnian/Thomson–Bohr: today, K-shell electrons. The $\\sigma_n$ values are classical ring-correction numbers (cf. J. J. Thomson)."
+            }
+          ]
+        },
+        {
+          "id": "ml-3",
+          "label": "¶15",
+          "left": [
+            "For the types of radiation considered by Bohr, provided the ring moves from one stationary state to another as a whole, and for the ordinary transverse vibrations of the ring, provided the influence of outer rings can be neglected, $\\nu$ is proportional to $\\omega$.",
+            "This gives $\\omega^{3/2} r^3$ and therefore $m\\omega r^2$, the angular momentum of an electron, the same for all the different atoms. Thus we have an experimental verification of the principle of the constancy of angular momentum which was first used by Nicholson, and is the basis of Bohr's theory of the atom.",
+            "It is evident that $k=\\sigma_n$. If then $k=1$, it is suggested that the ring contains 4 electrons, for $\\sigma_4=0\\cdot 96$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Assume $\\nu\\propto\\omega$. Combined with $\\omega^2 r^3\\propto\\sqrt{\\nu}\\propto\\sqrt{\\omega}$, $$\\omega^{3/2} r^3=\\mathrm{const}\\quad\\Leftrightarrow\\quad \\omega r^2=\\mathrm{const}.$$ So $L=m\\omega r^2$ is universal—Bohr–Nicholson angular-momentum quantization in experimental clothing."
+            },
+            {
+              "type": "why",
+              "body": "Moseley reads his slope intercept $k\\approx 1$ as the classical ring correction $\\sigma_4\\approx 0.96$, hinting at a four-electron innermost ring. Modern reading: K-shell screening $\\sigma_K\\approx 1$ for K$\\alpha$, not a literal four-electron ring."
+            },
+            {
+              "type": "forward",
+              "body": "The angular-momentum constancy is a bridge to Bohr, but the emission mechanism (whole-ring jump) will immediately trouble Moseley."
+            }
+          ]
+        },
+        {
+          "id": "ml-4",
+          "label": "¶16",
+          "left": [
+            "We are now justified in making a quantitative comparison between the frequency of $\\alpha$ and that of the fundamental radiation from such a ring calculated from the theory of Bohr. We have obtained the experimental result,\n$$\\nu=\\tfrac{3}{4}\\nu_0(N-1)^2.$$\nOn his theory, making the assumption that the ring moves as a whole from stationary state 2 to state 1, the frequency of the principal radiation emitted is\n$$\\nu=\\left(1-\\frac{1}{2^2}\\right)\\frac{2\\pi^2 e^4 m}{h^3}(N-\\sigma_n)^2,$$\nwhere $e$ is the charge on an electron, $m$ its mass, and $h$ Planck's constant.",
+            "The numerical agreement between these two constants $\\nu_0$ and $\\dfrac{2\\pi^2 e^4 m}{h^3}$ is known to be very close, while Bohr's explanation of the Balmer series for hydrogen assumes them to be identical. This numerical agreement between the experimental values and those calculated from a theory designed to explain the ordinary hydrogen spectrum is remarkable, as the wave-lengths dealt with in the two cases differ by a factor of about 2000. The assumption that the whole ring takes part in the radiation introduces, however, a grave difficulty from energy considerations, while no explanation of the faint line $\\beta$ has been forthcoming. Probably further experiments will show that the theory needs some modification."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Bohr K α",
+              "body": "Hydrogenic levels $E_n=-\\tfrac{1}{2}mc^2\\alpha^2(Z_{\\mathrm{eff}})^2/n^2$ (modern), or Bohr's $$\\nu=\\nu_0(N-\\sigma)^2\\left(\\frac{1}{n_1^2}-\\frac{1}{n_2^2}\\right).$$ For $n_2=2\\to n_1=1$: $$\\nu=\\tfrac{3}{4}\\nu_0(N-\\sigma)^2.$$ Experiment matches with $\\sigma=1$."
+            },
+            {
+              "type": "notation",
+              "body": "Rydberg's $\\nu_0$ is identified with Bohr's combination $$\\nu_0=\\frac{2\\pi^2 e^4 m}{h^3}$$ (Gaussian units)—the same constant that fits hydrogen Balmer lines."
+            },
+            {
+              "type": "why",
+              "body": "Factor $\\sim 2000$ in wavelength between optical H and X-ray K lines, yet one formula. That is the paper's theoretical climax."
+            },
+            {
+              "type": "context",
+              "body": "Moseley's own caveats: (i) a whole-ring $2\\to 1$ jump costs too much energy for a multi-electron ring; (ii) $\\beta$ is unexplained. Modern view: single-electron jumps $2p\\to 1s$ (K$\\alpha$) and $3p\\to 1s$ (K$\\beta$) in a screened nuclear field—Kossel (1914) and later quantum mechanics."
+            },
+            {
+              "type": "check",
+              "body": "Estimate $\\lambda_{\\mathrm{H},\\mathrm{Ly}\\,\\alpha}/\\lambda_{\\mathrm{Cu},\\mathrm{K}\\alpha}$ using $\\nu\\propto(Z-1)^2$ with $Z_{\\mathrm{Cu}}=29$. Is it order $10^3$?"
+            }
+          ]
+        }
+      ],
+      "intro": "From $Q=N-1$ comes $\\nu\\propto(N-1)^2$. Linking that to an innermost electron ring recovers constant angular momentum—and a quantitative match to Bohr's $2\\to 1$ frequency."
+    },
+    {
+      "id": "l-series",
+      "heading": "L series and conclusion",
+      "blocks": [
+        {
+          "id": "ls-1",
+          "label": "¶17",
+          "left": [
+            "The results hitherto obtained for the radiations of the L series are too meagre to justify any explanation. As before, the line of longest wave-length is the most prominent, a result similar to that found in ordinary light-spectra. The wave-lengths found for this line in the case of tantalum and platinum suggest that possibly the frequency is here\n$$\\nu=\\left(\\frac{1}{2^2}-\\frac{1}{3^2}\\right)\\nu_0(N-\\sigma_n)^2.$$\nHere $N$ and $\\sigma_n$ are unknown, but it is evident from the periodic system that $N_{\\mathrm{Pt}}-N_{\\mathrm{Ta}}=5$, while probably $\\sigma_n$ remains the same for all elements in the same column. The actual value found for $\\nu_{\\mathrm{Pt}}-\\nu_{\\mathrm{Ta}}$ is $1\\cdot 40\\times 10^{17}$, and the calculated value is $1\\cdot 07\\times 10^{17}$. Whether this relation really holds good can only be decided by further experiment."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Proposed L analogue of Balmer/Paschen: $$\\nu=\\tfrac{5}{36}\\nu_0(N-\\sigma_L)^2,$$ i.e. a $3\\to 2$ hydrogenic jump with L-shell screening $\\sigma_L$. Part II will fit $\\sigma_L\\approx 7.4$."
+            },
+            {
+              "type": "context",
+              "body": "Only Ta and Pt L data here; the numerical match is rough. The printed figures for $\\nu_{\\mathrm{Pt}}-\\nu_{\\mathrm{Ta}}$ (about $1.40\\times 10^{17}$ measured vs $1.07\\times 10^{17}$ calculated) are taken from the Phil. Mag. page with imperfect OCR—treat the trailing powers of ten as historically standard reprints of this sentence, not as a fresh measurement. Moseley withholds judgment—correctly."
+            },
+            {
+              "type": "forward",
+              "body": "Part II's plot of $\\sqrt{\\nu}$ vs $N$ for L$\\alpha$ is nearly linear with intercept $\\sim 7.4$, the classic Moseley L-law $\\sqrt{\\nu}\\propto(Z-7.4)$."
+            }
+          ]
+        },
+        {
+          "id": "ls-2",
+          "label": "¶18",
+          "left": [
+            "In conclusion I wish to express my warm thanks to Prof. Rutherford for the kind interest which he has taken in this work.",
+            "Physical Laboratory, University of Manchester."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Manchester, Rutherford's laboratory—same room as the nuclear atom and, contemporaneously, Bohr's visit. Moseley would leave for Oxford and then the war; he was killed at Gallipoli in 1915."
+            },
+            {
+              "type": "forward",
+              "body": "Legacy: atomic number $Z$ as the organizing integer of the periodic table; X-ray spectroscopy as the standard elemental fingerprint; a decisive early success for Bohr's frequency condition outside optical spectra."
+            }
+          ]
+        }
+      ],
+      "intro": "A speculative Balmer-like formula for Ta and Pt L lines; thanks to Rutherford."
+    }
+  ]
 }

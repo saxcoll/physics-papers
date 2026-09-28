@@ -2,7 +2,396 @@
   "id": "franck-hertz-1914",
   "title": "Collisions between Electrons and Mercury Atoms",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Franck & Hertz, Verhandlungen der DPG 16 (1914), 457–467 (US public domain German), written for this project from the Internet Archive scan of that volume. It is not copied from Boorse–Motz, Wikisource, or other modern translations. Franck and Hertz themselves interpret the 4.9 V threshold as the *ionization* potential of mercury; the modern reading as excitation to the 2536 Å level came later (notably Bohr). A companion optical paper followed in the same volume.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Presented to the German Physical Society on 24 April 1914. Franck and Hertz open from their earlier ionization-potential measurements and set up a more precise method for mercury vapor.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "On collisions between electrons and the molecules of mercury vapor and the ionization potential of the same; by J. Franck and G. Hertz. (Presented in the session of 24 April 1914.)",
+            "In an earlier paper we were able to show that the ionization potential—that is, the potential difference an electron must traverse freely in order to ionize a gas molecule by impact—is a quantity characteristic of each gas, and we measured this quantity for helium, neon, argon, hydrogen, oxygen, and nitrogen. The method used then was similar to those of Lenard and of v. Baeyer and consisted in the direct determination of the onset of ionization by the impacting electrons."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Prior Franck–Hertz work (1913)",
+              "body": "Their 1913 Verhandlungen paper measured ionization onsets for several gases by detecting when slow electrons first produce ions. The present paper introduces a *different* electrical signature—periodic maxima in collector current—applied to Hg vapor."
+            },
+            {
+              "type": "notation",
+              "body": "Ionization potential $V_i$: if an electron is accelerated through potential difference $V$, its kinetic energy is $eV$. Classically (and in their 1914 reading), inelastic ionizing collisions set in when $eV \\ge eV_i$. Today one writes the threshold energy in electron volts as the numerical value of $V_i$ in volts."
+            },
+            {
+              "type": "why",
+              "body": "The title already frames the critical energy as an *ionization* potential. Keep that historical claim in view: it is what they set out to measure, and what they conclude—even though later theory reassigns 4.9 eV to excitation."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "It required considerable precautions if the results were not to be falsified by electric double layers and by the initial velocity of the electrons leaving the glowing filament employed. Further, special care had to be taken that a limit of ionization was not merely simulated by the observed ionization falling, below a certain speed of the primary electrons, beneath the observation threshold set by the sensitivity of the measuring instruments. Such a possibility seems to us not excluded for the ionization-potential values recently published by F. Mayer, judging from the form of the published curves in contrast to ours, and may perhaps explain the difference between our value and Mayer's for the ionization potential of nitrogen. With careful avoidance of these errors we obtained the ionization potentials to within 1 volt. Later attempts to extend this procedure to metal vapors failed because of the impossibility of excluding disturbances when the apparatus was heated."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Contact potentials, space charge, and filament thermal energy smear electrical onsets. Direct ion detection is also limited by galvanometer sensitivity—hence their push for a method whose signature is a *sharp periodic drop*, not a faint first current."
+            },
+            {
+              "type": "why",
+              "body": "Metal vapors (here Hg) need a heated cell. The old ionization-onset method did not survive that heating; the collision-physics method of this paper does."
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "¶3",
+          "left": [
+            "To test the relations which follow, on the one hand from the quantum theory and on the other from consideration of atomic models, between the magnitude of the ionization potential and other atomic constants—especially radius and proper frequency—it seemed desirable to us to work out a method that surpasses the earlier one in accuracy and can also be applied to metal vapors. This was made possible by our investigations on collisions between slow electrons and gas molecules."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Quantum context in 1914",
+              "body": "They cite Stark-type links $eV_i \\sim h\\nu$ between ionization energy and an electronic proper frequency, and Sommerfeld's dimensional remarks connecting $h$, $e$, $m$, and $\\nu$. Bohr's 1913 hydrogen atom is *not* cited here; Franck and Hertz are testing a quantum *ionization*–spectrum link, not yet Bohr stationary states."
+            },
+            {
+              "type": "forward",
+              "body": "Within a year Bohr would argue that their 4.9 V step matches excitation of Hg, not ionization. Franck and Hertz themselves largely adopted that reading after World War I."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collision-principles",
+      "heading": "Principles of the new method",
+      "blocks": [
+        {
+          "id": "principles-1",
+          "label": "¶4",
+          "left": [
+            "The new procedure, which has for the present been worked out only for the case of gases without affinity for the electron, but which may presumably be applied to other gases as well, makes use of the following facts that emerge from our earlier experiments:",
+            "1. In a collision of an electron whose kinetic energy is smaller than the ionization work with a gas molecule, the electron is in general reflected, but suffers an energy loss that is the smaller the weaker the electron affinity of the gas. In the case of a gas without affinity for the electron this energy loss is immeasurably small.",
+            "2. In a collision between an electron and a gas molecule that leads to ionization, the electron loses its entire kinetic energy.",
+            "3. If in a collision between an electron and a gas molecule the kinetic energy of the electron is equal to or greater than the ionization work, the probability that the collision leads to ionization is not small compared with 1."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Elastic vs inelastic",
+              "body": "For Hg (\"no electron affinity\"): if $K \\lt eV_c$ (their critical energy, which they identify with $eV_i$), collisions are essentially *elastic*—direction changes, kinetic energy of the electron is conserved to measurement precision. If $K \\ge eV_c$, an inelastic channel opens and the electron can lose essentially all of $K$ in one collision.\n\nModern mass ratio: $m_e/M_{\\mathrm{Hg}} \\sim 3\\times 10^{-6}$, so even elastic energy transfer per collision is tiny; the sharp threshold is the inelastic channel."
+            },
+            {
+              "type": "why",
+              "body": "Fact 1 supplies the rising current between thresholds (electrons keep gaining energy from the field despite many scatters). Facts 2–3 supply the sudden inability to climb a retarding potential once inelastic losses set in near the grid."
+            },
+            {
+              "type": "check",
+              "body": "Why does \"loses its entire kinetic energy\" matter for a collector behind a retarding field of a few tenths of a volt?"
+            }
+          ]
+        },
+        {
+          "id": "principles-2",
+          "label": "¶5",
+          "left": [
+            "The new method of measuring the ionization potential rests on the fact that the ionization work is the largest value that the kinetic energy of the electrons may possess if they are still to be reflected by the gas molecules without energy loss in a larger number of impacts.",
+            "Since we wished to use the new procedure for measuring the ionization potential in metal vapors, we first had to convince ourselves that these indeed behave, as regards collisions between electrons and gas molecules, like gases without electron affinity—as was to be expected from their behavior in the electric discharge, above all from the onset of a self-sustained discharge at large vapor density and small field strength."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Operational definition: $V_c$ is the highest accelerating potential at which electrons still suffer only elastic reflections over many mean free paths. Equivalently, it is the spacing of successive current maxima when multiple inelastic losses become possible along the path (derived below)."
+            },
+            {
+              "type": "context",
+              "body": "\"Gases without electron affinity\" here means noble-gas–like behavior: no stable negative ions, elastic scattering of slow electrons. Hg vapor fits that pattern at the pressures they use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apparatus",
+      "heading": "Apparatus and mercury vapor",
+      "blocks": [
+        {
+          "id": "apparatus-1",
+          "label": "¶6 · Fig. 1",
+          "left": [
+            "The apparatus used both for these trials and for the final measurement of the ionization potential is shown in Fig. 1. $D$ is a platinum wire whose middle portion is thinner and can be brought to glowing by an electric current. $N$ is a fine platinum wire gauze that surrounds the wire $D$ cylindrically at a distance of 4 cm, and $G$ is a cylindrical platinum foil that stood at a distance of 1 to 2 mm from $N$. $G$ was connected to earth through a galvanometer. Rings of platinum foil fused into the surface of the glass prevented currents from flowing over the glass from the voltage-carrying parts to the galvanometer. Apart from glass and platinum the apparatus contained no solid constituents. All leads were fused into the glass."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Three-electrode tube",
+              "body": "- $D$: hot cathode (thermionic source).\n- $N$: accelerating grid/gauze at potential $+V$ relative to (a point on) $D$; path length $DN \\approx 4\\,\\mathrm{cm}$.\n- $G$: collector, slightly negative relative to $N$ (retarding field over 1–2 mm).\n\nMeasured current: electrons that pass $N$ with enough residual kinetic energy to climb the retarding potential to $G$."
+            },
+            {
+              "type": "why",
+              "body": "The retarding gap $NG$ is the energy analyzer. Inelastic losses just in front of $N$ leave electrons with nearly zero speed at the gauze—so they cannot reach $G$."
+            }
+          ]
+        },
+        {
+          "id": "apparatus-2",
+          "label": "¶7",
+          "left": [
+            "During the measurement the apparatus stood in an electrically heated paraffin bath. It was connected to the pump, which ran continuously during the measurements, by a narrow U-tube that likewise stood in the heating bath and at its lowest point had an appendix filled with mercury. Since in addition a drop of mercury was present in the lower part of the apparatus proper, the pressure of the mercury vapor will not have been substantially lower than the saturation pressure corresponding to the temperature. The exact value of the pressure is of no consequence. Since most measurements were made at temperatures of 110 to 115°, the pressure of the mercury vapor amounted to about 1 mm."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Saturated Hg vapor near $115^\\circ\\mathrm{C}$: $p \\sim 1\\,\\mathrm{mm\\,Hg} \\approx 130\\,\\mathrm{Pa}$. Mean free path for electrons in Hg under these conditions is short compared with the 4 cm gap—many elastic collisions occur before an electron reaches the grid."
+            },
+            {
+              "type": "context",
+              "body": "Modern teaching tubes often use lower pressure or neon; Franck–Hertz originally needed enough Hg density for repeated inelastic collisions along one cathode–grid path."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elastic-checks",
+      "heading": "Elastic scattering below the threshold",
+      "blocks": [
+        {
+          "id": "elastic-1",
+          "label": "¶8 · Figs. 1–2",
+          "left": [
+            "The preliminary experiments, which were to show that mercury vapor in collisions between electrons and gas molecules behaves like a gas without affinity for the electron, agreed entirely with those formerly carried out with helium. It appeared that the electrons are reflected from the mercury atoms without loss of energy so long as their speed corresponds to a traversed potential of less than about 5 volts. Curves 1 and 2 show, for two cases, the energy-distribution curves, obtained exactly as in the earlier papers by graphical differentiation of those curves that represent the galvanometer current as a function of the retarding potential applied between the wire gauze $N$ and the collecting cylinder $G$. For curve 1 an accelerating potential of 4 volts was applied between $D$ and $N$; for curve 2, 7.5 volts.",
+            "One sees that these measuring results correspond entirely to those obtained with helium. The difference in curve form arises from the different geometrical shape of the apparatuses used. Already from these measurements one recognizes that the sudden onset of inelastic impacts in mercury vapor sets in when the rays have traversed about 5 volts—that is, about 5 volts would be the ionization potential of mercury vapor."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Retarding-potential analysis: if $I(V_r)$ is collector current versus retarding voltage $V_r$, the speed distribution of electrons that crossed $N$ is recovered from $-\\mathrm{d}I/\\mathrm{d}V_r$ (their \"graphical differentiation\"). Below $\\sim 5\\,\\mathrm{V}$ accelerating potential the distribution peaks near the full beam energy—evidence for elastic transport. Above threshold, a slow group appears after inelastic loss."
+            },
+            {
+              "type": "context",
+              "body": "They already read \"$\\approx 5\\,\\mathrm{V}$\" as $V_i(\\mathrm{Hg})$. The next method tightens that to $4.9\\,\\mathrm{V}$ using the spacing of current maxima."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iv-method",
+      "heading": "Current maxima and the 4.9 V interval",
+      "intro": "With fixed retarding potential between $N$ and $G$, they sweep the accelerating voltage between $D$ and $N$. The predicted and observed pattern is a series of sharp maxima spaced by the critical potential.",
+      "blocks": [
+        {
+          "id": "iv-1",
+          "label": "¶9",
+          "left": [
+            "In order to fix this point still more accurately, the procedure now adopted was to measure, at constant retarding potential between $N$ and $G$, the galvanometer current in its dependence on the accelerating potential applied between $D$ and $N$. The following course is to be expected: So long as the accelerating potential is smaller than the retarding one, the current is zero. Then it will rise until the accelerating potential has become equal to the ionization potential. At that moment the electrons near the wire gauze will suffer inelastic impacts and thereby ionize. Since they themselves, and the electrons liberated in the ionization, still traverse only a very small potential up to passage through the gauze, they pass through the gauze without appreciable speed and are unable to run up against the retarding field. The galvanometer current will therefore fall to zero as soon as the accelerating potential has become larger than the ionization potential."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "First maximum",
+              "body": "Let $V$ be the accelerating potential ($D\\to N$) and $V_r$ the fixed retarding potential ($N\\to G$). Electrons reach $N$ with kinetic energy $\\approx eV$ if only elastic collisions intervene.\n\nWhen $V$ just reaches $V_c$ (their ionization potential), inelastic losses occur preferentially *near* $N$, where the energy first hits $eV_c$. After the loss, residual energy at $N$ is $\\approx 0 \\lt eV_r$, so the collector current collapses—producing a sharp peak just below $V=V_c$."
+            },
+            {
+              "type": "why",
+              "body": "Pinning the inelastic zone to the gauze is what makes the drop abrupt. That spatial localization is why the method can be precise to a tenth of a volt."
+            }
+          ]
+        },
+        {
+          "id": "iv-2",
+          "label": "¶10",
+          "left": [
+            "If one raises the accelerating potential further, the place at which the electrons suffer inelastic impacts moves inward from the gauze. The electrons present after the inelastic collision therefore traverse, on the way to the gauze, a potential equal to the difference of the accelerating potential and the ionization potential. As soon as this difference has become larger than the constant retarding potential between $N$ and $G$, electrons can again run up against the retarding field and the galvanometer current rises once more. Since the number of electrons is increased by the ionization, it rises still higher than the first time. As soon, however, as the accelerating potential has become equal to twice the ionization potential, the electrons near the gauze suffer inelastic collisions for the second time. Since in so doing they lose their energy completely, and the newly formed electrons likewise possess no appreciable speed, no electrons can any longer run up against the retarding field. As soon, therefore, as the accelerating potential becomes larger than twice the ionization potential, the galvanometer current sinks again to zero."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Second (and $n$th) maximum",
+              "body": "After one inelastic loss at distance $x$ from the cathode, the electron must regain energy $eV_c$ before the next inelastic collision. For accelerating field roughly uniform along $DN$, successive inelastic zones sit near fractions of the gap when $$V \\approx n V_c,\\qquad n=1,2,3,\\ldots$$\nAt each such $V$, a fresh inelastic loss occurs near $N$, residual energy drops below $eV_r$, and current falls again.\n\nHence maxima are spaced by $V_c$. Growing peak heights (in their ionization reading) reflect multiplication by newly freed electrons—today one attributes the pattern primarily to energy loss / recovery without requiring ionization yield."
+            },
+            {
+              "type": "check",
+              "body": "If the gap is $L=4\\,\\mathrm{cm}$ and $V=2V_c$, roughly where along the path does the *first* inelastic collision occur, assuming a uniform field and a sharp threshold?"
+            }
+          ]
+        },
+        {
+          "id": "iv-3",
+          "label": "¶11",
+          "left": [
+            "Since the same phenomenon repeats whenever the accelerating potential becomes equal to an integral multiple of the ionization potential, we have to expect a curve that possesses maxima of increasing size whose spacing is always equal to the ionization potential. The shape of the curves is in reality still influenced by the fact that a potential of 1.3 volts existed between the ends of the glowing wire serving as electron source, and also by the fact that especially in strong fields retarding for the electrons, positive ions enter the space between $N$ and $G$. The first of these two influences will cause the fall after exceeding an integral multiple of the ionization potential not to occur entirely suddenly, but to extend over an interval of about 1.3 volts. The second, that especially at larger retarding potentials the maxima grow more slowly than they properly should."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Filament drop $\\Delta V_{\\mathrm{fil}}\\approx 1.3\\,\\mathrm{V}$ broadens each peak: different parts of the cathode inject electrons with different reference potentials. Positive-ion current into the $NG$ gap partially offsets the electron signal at large $V_r$."
+            },
+            {
+              "type": "why",
+              "body": "They are preparing the reader for curves that are sharp but not mathematically discontinuous—and explaining why peak heights may not follow pure ionization multiplication."
+            }
+          ]
+        },
+        {
+          "id": "iv-4",
+          "label": "¶12 · Figs. 3–5",
+          "left": [
+            "The results of our measurements represented in curves 3 to 5 show that our expectations have been thoroughly confirmed. The maxima are extraordinarily sharply pronounced and therefore afford the possibility of a very accurate measurement of the ionization potential. The values for the spacing of two neighboring maxima all lie between 4.8 and 5.0 volts, so that we may regard 4.9 volts as the correct value for the ionization potential of mercury vapor.",
+            "In order to compare the new method of measuring the ionization potential with the old one by an example, we also made measurements in helium. Here, however, the conditions are by far not so favorable as with mercury vapor, for the latter has a lower ionization potential than all gases that come into question as impurities, whereas helium on the contrary has the largest ionization potential (20.5 volts). Here, therefore, all admixtures are ionized at smaller speeds of the impacting electrons, thus conditioning completely inelastic impacts and therefore causing a blurring of the maxima. Nevertheless one can still extract the ionization potential from such curves measured in helium with considerable accuracy. Fig. 5 shows a curve measured in helium which yields for the ionization potential the value of 21 volts, in good agreement with our earlier measurements, as whose result we gave 20.5 volts. Because of the unsharpness of the maxima we believe we may ascribe to the new value no greater accuracy than to that determined earlier, so that the value measured in mercury vapor is to be regarded as the most accurately known value of an ionization potential."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "The famous spacing",
+              "body": "$$\\Delta V = 4.9\\,\\mathrm{V}\\quad\\Rightarrow\\quad \\Delta E = 4.9\\,\\mathrm{eV}.$$\nIn the paper this $\\Delta E$ *is* $eV_i(\\mathrm{Hg})$. The modern first excitation energy of Hg ($6^1S_0\\to 6^3P_1$, the 2537 Å intercombination / resonance line) is indeed $\\approx 4.89\\,\\mathrm{eV}$. The true ionization energy of Hg is $\\approx 10.4\\,\\mathrm{eV}$."
+            },
+            {
+              "type": "context",
+              "title": "Historical misidentification",
+              "body": "Franck and Hertz honestly report what the electrical method measures: a discrete inelastic threshold and its multiples. Calling it ionization was the natural reading in 1914 collision theory (inelastic $\\Leftrightarrow$ ionizing). Bohr (1915) and later spectroscopic work separated *excitation* thresholds from *ionization* thresholds; Hg's first inelastic step is excitation."
+            },
+            {
+              "type": "check",
+              "body": "Why is a low $V_c$ (Hg) more robust against impurity gases than a high $V_c$ (He) in this multiple-maximum method?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spectral-link",
+      "heading": "Connection with the 2536 Å resonance line",
+      "blocks": [
+        {
+          "id": "spectral-1",
+          "label": "¶13",
+          "left": [
+            "This fact invites us to test quantitatively, at least for the case of mercury vapor, a connection—first variously emphasized by J. Stark, and obtained from the quantum theory—between the ionization potential and the proper frequency of the electron to be detached, after qualitatively all approaches found on this subject in the literature have hitherto seemed to agree equally well or equally badly, which is conditioned by the order-of-magnitude relation between $h$, $\\nu$, $e$, $m$ and $v$ stressed by Sommerfeld. Most approaches amount to setting the frequency of a definite proper oscillation of an electron multiplied by the constant $h$ equal to the energy required for ionization.",
+            "For mercury vapor it is natural to think of the extremely pronounced proper frequency of the so-called resonance line of mercury vapor found by Wood, $\\lambda=253.6\\,\\mathrm{m}\\mu$. If one computes the product $h\\nu$ for this frequency, one obtains the energy that an electron possesses which has traversed 4.84 volts. That is so good an agreement with the value obtained by us that one can scarcely believe in an accident."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Planck relation vs accelerating volts",
+              "body": "With $\\lambda=2536\\,\\text{Å}=2.536\\times 10^{-7}\\,\\mathrm{m}$,\n$$E=h\\nu=\\frac{hc}{\\lambda}.$$\nNumerically (modern constants) $E/e \\approx 4.89\\,\\mathrm{V}$, matching their 4.84 V estimate with 1914 constants. Franck and Hertz write this as evidence that $$eV_i = h\\nu_{\\mathrm{res}},$$ identifying the electrical threshold with *ionization* work equal to one quantum of the resonance line."
+            },
+            {
+              "type": "context",
+              "body": "R. W. Wood's Hg resonance fluorescence at 2536 Å was well known. Stark-type quantum rules linked $h\\nu$ to ionization; Einstein's photoelectric equation is the same algebra for photoelectrons. Bohr's frequency condition $h\\nu=\\Delta E$ between *stationary states* is the modern organizing idea—but that is not how this paragraph is written."
+            },
+            {
+              "type": "forward",
+              "body": "Abraham Pais later called the (unwitting) match of $\\Delta E$ and $h\\nu$ the first direct experimental proof of Bohr's relation—once the step is read as excitation rather than ionization."
+            }
+          ]
+        },
+        {
+          "id": "spectral-2",
+          "label": "¶14",
+          "left": [
+            "Since our measuring procedure for determining the ionization potential is an indirect one, we have to discuss whether the sudden onset of inelastic impacts of the electrons at a critical speed can also be explained in another way. In fact it is entirely possible to interpret the results by the assumption that the impacting electron converts its energy into light radiation of wavelength $253.6\\,\\mathrm{m}\\mu$ as soon as its energy has reached the corresponding amount $h\\nu$, without ionization having to occur thereby. The possibility would of course be significant for the quantum theory, and we therefore wish to try to demonstrate the appearance of such radiation directly in quartz tubes.",
+            "From the following consideration, however, it seems to us to follow with great certainty that both ionization and light radiation occur."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "They see the excitation alternative—and set it aside",
+              "body": "This paragraph is historically crucial. Franck and Hertz explicitly entertain: inelastic threshold $=$ conversion into $2536\\,\\text{Å}$ light *without* ionization. That is essentially the modern excitation picture (energy stored in the atom, later radiated). They nevertheless argue that ionization *also* occurs at 4.9 V, and summarize 4.9 V as the ionization potential."
+            },
+            {
+              "type": "forward",
+              "body": "A note added in proof (16 May) already reports positive optical detection of 2536 Å under 4.9 V excitation; the companion Verhandlungen paper (same volume) presents that spectrum. Reinterpretation as pure excitation awaited Bohr's critique and postwar synthesis."
+            }
+          ]
+        },
+        {
+          "id": "spectral-3",
+          "label": "¶15",
+          "left": [
+            "The appearance of ionization in collisions of 4.9-volt rays with mercury molecules follows from the following facts:",
+            "1. The ionization potential cannot be smaller than 4.9 volts, since otherwise inelastic impacts would have to appear at a smaller potential.",
+            "2. The ionization potential can exceed 4.9 volts only by extremely small amounts, since otherwise in mercury vapor of several atmospheres a discharge could set in only at a very high field strength. Since at this pressure the free path of the electrons is about $10^{-5}\\,\\mathrm{cm}$, the field strength must be so large that the electrons can freely traverse, on a path of about $10^{-5}\\,\\mathrm{cm}$, the difference between 4.9 volts and the ionization potential. Since now the onset of the discharge in mercury vapor of this pressure occurs at very small field strength, the ionization potential can differ from 4.9 volts only by an extremely small amount.",
+            "3. According to experiments of Steubing, mercury vapor is already ionized when irradiated with light of the spectral region around the line $253.6\\,\\mathrm{m}\\mu$, and Wood also concludes from the complete lack of polarization of the resonance radiation under polarized exciting light that, in accordance with Stark's hypothesis, this resonance radiation—unlike sodium resonance radiation—takes place under ionization phenomena."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Mean-free-path bound (their argument 2)",
+              "body": "At high pressure the electron mean free path is $\\lambda_{\\mathrm{mfp}}\\sim 10^{-5}\\,\\mathrm{cm}$. Between collisions the energy gain is $e\\,\\mathcal{E}\\,\\lambda_{\\mathrm{mfp}}$. If the true ionization potential were $V_i=4.9\\,\\mathrm{V}+\\delta$, a self-sustained discharge at small field $\\mathcal{E}$ would be impossible unless $e\\,\\mathcal{E}\\,\\lambda_{\\mathrm{mfp}}$ can bridge $\\delta$. Observed easy discharge $\\Rightarrow$ $\\delta$ tiny $\\Rightarrow$ $V_i\\approx 4.9\\,\\mathrm{V}$ in their logic.\n\n*Modern caveat:* easy discharge and resonance fluorescence do not force the first inelastic threshold to be ionization; stepwise excitation and Penning-type processes complicate high-pressure breakdown."
+            },
+            {
+              "type": "context",
+              "body": "Argument 3 leans on then-current (partly mistaken) claims that 2536 Å photophysics involves ionization. Resonance fluorescence without ionization is standard today."
+            }
+          ]
+        },
+        {
+          "id": "spectral-4",
+          "label": "¶16",
+          "left": [
+            "For the simultaneous appearance of light radiation it speaks that from the sharpness of the maxima of the curves pictured above one would have to infer a very good yield of ionization, without a correspondingly strong ionization being demonstrable. This would have had to make itself disturbingly noticeable in measurements of the ionization potential in gases by the old procedure in the presence of mercury vapor, but neither v. Baeyer, who sought this influence directly, nor we have been able to observe it. We should therefore like to assume that in a part of the impacts the energy is converted into light radiation. That is, moreover, entirely in agreement with the results of Holm, who in continuing Gehrcke and Seeliger's experiments on light excitation by cathode rays found that the first visible luminescence in various gases always sets in just a little above the potentials that we have found as ionization potentials. Whether in our case the emitted light belongs to the line $253.6\\,\\mathrm{m}\\mu$, we hope soon to be able to establish."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "Separate what the *electrical* data fix ($\\Delta E=4.9\\,\\mathrm{eV}$ discrete loss) from what is *interpretive* (ionization vs excitation). Which parts of ¶15 are data, which are theory-laden?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "heading": "Summary",
+      "blocks": [
+        {
+          "id": "summary-1",
+          "label": "Summary 1–3",
+          "left": [
+            "Summary.",
+            "1. It is shown that the electrons in mercury vapor suffer elastic collisions with the molecules up to a critical speed.",
+            "2. A procedure is described for measuring this critical speed to a tenth of a volt. It is equal to the speed possessed by electrons that have traversed 4.9 volts.",
+            "3. It is shown that the energy of a 4.9-volt ray is exactly equal to one energy quantum of the mercury resonance line $253.6\\,\\mathrm{m}\\mu$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "What the paper established vs what it claimed",
+              "body": "*Established:* elastic scattering of slow electrons in Hg; a sharp critical energy $4.9\\,\\mathrm{eV}$; multiples of that loss along the path; numerical equality with $h\\nu$ for 2536 Å; optical excitation of that line by 4.9 V electrons (proof note / next paper).\n\n*Claimed (1914):* $4.9\\,\\mathrm{V}$ is the ionization potential, with some collisions radiating instead.\n\n*Later consensus:* $4.9\\,\\mathrm{eV}$ is the first excitation energy; ionization of Hg lies near $10.4\\,\\mathrm{eV}$. The experiment remains foundational as a direct electrical probe of quantized atomic energy steps."
+            }
+          ]
+        },
+        {
+          "id": "summary-2",
+          "label": "Summary 4 · note",
+          "left": [
+            "4. The reasons are discussed for holding that in the transfer of energy from the 4.9-volt rays to the mercury molecules a part of the impacts leads to ionization, so that 4.9 volts would be the ionization potential of mercury vapor. Another part of the impacts appears to produce light excitation, of which we conjecture that it consists in the emission of the line $253.6\\,\\mathrm{m}\\mu$.",
+            "Part of the apparatus employed, as well as the platinum used, was procured from funds of the Solvay Foundation, for which we have to express our best thanks.",
+            "Berlin, 5 May 1914. Physical Institute of the University.",
+            "[Note added in proof, 16 May:] We have meanwhile made experiments to demonstrate the excitation of the line $253.6\\,\\mathrm{m}\\mu$ by 4.9-volt rays, which in fact gave a positive result; we shall report on this in the next issue of the Verhandlungen."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Nobel Prize in Physics 1925 (awarded 1926) to Franck and Hertz \"for their discovery of the laws governing the impact of an electron upon an atom.\" Teaching labs still plot $I(V)$ maxima at intervals of the first excitation potential."
+            },
+            {
+              "type": "check",
+              "body": "Using $E(\\mathrm{eV})\\approx 1240/\\lambda(\\mathrm{nm})$, compute $E$ for $\\lambda=253.7\\,\\mathrm{nm}$ and compare with $4.9\\,\\mathrm{eV}$."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
