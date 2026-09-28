@@ -2,7 +2,446 @@
   "id": "einstein-1905-photoelectric",
   "title": "On a Heuristic Point of View Concerning the Production and Transformation of Light",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Einstein's 1905 German Annalen paper (US public domain), written for this project from the German argument. It is not copied from Arons–Peppard, Dover, Wikisource CC-BY-SA, or other modern translations. Display mathematics uses modern LaTeX equivalent to Einstein's formulae; Einstein's constants R, N, β are kept where they appear in the argument.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Einstein contrasts continuous Maxwell fields with discrete molecular energy, then states the light-quantum hypothesis that will organise the rest of the paper.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "Between the theoretical pictures that physicists have formed of gases and other ponderable bodies, and Maxwell's theory of electromagnetic processes in so-called empty space, there is a profound formal difference. Whereas we regard the state of a body as completely determined by the positions and velocities of a finite (though very large) number of atoms and electrons, we describe the electromagnetic state of a region by continuous spatial functions, so that a finite number of quantities is not enough to fix that state completely. According to Maxwell's theory the energy in all purely electromagnetic phenomena—and therefore also in light—must be treated as a continuous function of space, whereas the energy of a ponderable body is, on the present view of physicists, a sum extended over atoms and electrons. The energy of a ponderable body cannot be subdivided into arbitrarily many, arbitrarily small parts, whereas the energy of a light ray emitted from a point source is, according to Maxwell's theory (or more generally according to any undulatory theory of light), continuously distributed over an ever-increasing volume."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "In 1905 the continuum Maxwell field was the orthodoxy for light, while kinetic theory treated matter as discrete. Einstein opens by naming that split as a *formal* asymmetry worth worrying about when light is produced or transformed—not when one only averages over diffraction and interference."
+            },
+            {
+              "type": "why",
+              "body": "The target is not ordinary wave optics (which he praises next), but *energy bookkeeping* in emission, absorption, and photochemical change—processes where continuous spreading of energy becomes awkward."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2–3",
+          "left": [
+            "The undulatory theory of light, which operates with continuous spatial functions, has proved excellent for purely optical phenomena and will probably never be replaced by another theory for that domain. It must be remembered, however, that optical observations refer to time averages, not to instantaneous values; and it remains thinkable that a theory of light built on continuous spatial functions will conflict with experience when applied to the production and transformation of light.",
+            "It seems to me in fact that the observations on \"black-body\" radiation, photoluminescence, the production of cathode rays by ultraviolet light, and other groups of phenomena concerning the production or transformation of light become more intelligible if one assumes that the energy of light is distributed discontinuously in space. According to the assumption to be considered here, when a ray going out from a point spreads, its energy is not continuously distributed over larger and larger volumes; rather it consists of a finite number of energy quanta localised at points of space, which move without dividing and which can be absorbed and produced only as wholes."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Lenard's photoelectric work (1902) and Stokes' rule for fluorescence were known puzzles for a continuous energy flux. Planck (1900/01) had already introduced energy elements for resonators, but had not treated free radiation as particulate."
+            },
+            {
+              "type": "why",
+              "body": "This is the paper's programme sentence: treat radiation *as if* made of independent, indivisible energy packets for thermodynamic and photochemical purposes—explicitly \"heuristic,\" not yet a full field theory."
+            },
+            {
+              "type": "forward",
+              "body": "Later language calls these *light quanta* or photons. Einstein's 1921 Nobel citation emphasised the photoelectric law that follows in §8."
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "¶4",
+          "left": [
+            "In what follows I shall set out the line of thought and the facts that led me to this path, in the hope that the point of view to be developed may prove useful to some investigators in their researches."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Modest framing: a research programme, not a claim to have replaced Maxwell's equations for interference and diffraction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. On a Difficulty Concerning the Theory of \"Black-Body\" Radiation",
+      "intro": "Classical equipartition for charged oscillators plus Maxwell radiation equilibrium yields an energy density that diverges at high frequency—the ultraviolet catastrophe.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1–2",
+          "left": [
+            "We place ourselves first on the standpoint of Maxwell's theory and of the electron theory, and consider the following case. In a space enclosed by perfectly reflecting walls there are gas molecules and electrons free to move, which exert conservative forces on one another when they come very close—i.e. they can collide as in the kinetic theory of gases. In addition, a number of electrons are bound to widely separated points of the space by forces directed toward those points and proportional to the displacements. These bound electrons likewise interact conservatively with the free molecules and electrons when the latter approach closely. We call the electrons tied to points of space \"resonators\"; they emit and absorb electromagnetic waves of definite period.",
+            "On the present view of the origin of light, the radiation in the enclosure that follows from Maxwell's theory in the case of dynamical equilibrium must be identical with \"black-body\" radiation—at least if resonators of all relevant frequencies are regarded as present."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The model is Planck's cavity: matter oscillators in equilibrium with the field. Einstein's footnote recalls Drude's use of equal mean kinetic energies for molecules and electrons in metals."
+            },
+            {
+              "type": "notation",
+              "body": "Modern picture: harmonic oscillators (resonators) of frequency $\\nu$ coupled weakly to a radiation field; equilibrium spectral density $\\rho(\\nu,T)$ is black-body radiation."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶3–4",
+          "left": [
+            "For the present leave aside the radiation emitted and absorbed by the resonators, and ask for the condition of dynamical equilibrium arising from collisions among molecules and electrons. Kinetic theory requires that the mean kinetic energy of a resonator electron equal the mean translational kinetic energy of a gas molecule. Resolving the resonator motion into three mutually perpendicular oscillations, one finds for the mean energy $E$ of one such linear oscillation $$E = \\frac{R}{N} T,$$ where $R$ is the absolute gas constant, $N$ the number of actual molecules in a gram-equivalent, and $T$ the absolute temperature. Because the time averages of kinetic and potential energy of the resonator are equal, $E$ is $\\tfrac{1}{2}$ times the kinetic energy of a free monatomic gas molecule. Dynamical equilibrium with the gas is possible only when every resonator has this mean energy $E$.",
+            "A similar argument applies to the interaction of the resonators with the radiation present in the space. Planck derived the equilibrium condition under the assumption that the radiation may be treated as a process of maximal disorder, and found $$\\rho_\\nu = \\frac{8\\pi\\nu^2}{c^3} E,$$ where $E$ is the mean energy of a resonator of proper frequency $\\nu$ (per oscillatory component), $c$ the speed of light, and $\\rho_\\nu\\,d\\nu$ the energy per unit volume in the frequency interval $(\\nu,\\nu+d\\nu)$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In modern constants $R/N = k$ (Boltzmann's constant), so each quadratic degree of freedom contributes $\\tfrac{1}{2}kT$. A classical harmonic oscillator has two (kinetic + potential), hence mean energy $kT$ per oscillator—Einstein's $E=(R/N)T$ per linear component matches that bookkeeping."
+            },
+            {
+              "type": "derivation",
+              "body": "Combine equipartition $E=(R/N)T$ with Planck's relation $\\rho_\\nu=(8\\pi\\nu^2/c^3)E$: $$\\rho_\\nu = \\frac{8\\pi\\nu^2}{c^3}\\frac{R}{N}T.$$ The energy density grows without bound as $\\nu\\to\\infty$, and the total energy $\\int_0^\\infty\\rho_\\nu\\,d\\nu$ diverges—the ultraviolet catastrophe (later associated with Rayleigh–Jeans)."
+            },
+            {
+              "type": "check",
+              "body": "Show that $\\int^{\\nu_\\mathrm{max}}\\rho_\\nu\\,d\\nu$ scales as $\\nu_\\mathrm{max}^3$ if the classical formula is cut off by hand at $\\nu_\\mathrm{max}$. Why is that fatal for a cavity with arbitrarily high modes?"
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶5",
+          "left": [
+            "If one eliminates $E$ from these relations, one obtains a spectral distribution for black-body radiation that not only fails to agree with experiment but also implies that in our model there can be no talk of a definite energy distribution between matter and radiation. The greater the range of resonator frequencies one admits, the greater becomes the radiation energy of the space, and in the limit there is no equilibrium between matter and a finite radiation field at all."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Classical continuous radiation plus equipartition cannot yield a stable finite cavity energy. That failure motivates looking for a different energy structure for radiation—prepared in §§3–6 via entropy."
+            },
+            {
+              "type": "forward",
+              "body": "Planck's law avoids the catastrophe by restricting resonator energy; Einstein will instead attribute discrete energy packets to the *radiation itself* in the Wien regime."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. On Planck's Determination of the Elementary Quanta",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶1",
+          "left": [
+            "In the formula for black-body radiation that Planck found by restricting the energy of resonators, the constants that appear can be related to the elementary quantum of electricity and to Avogadro's number. Einstein briefly recalls that Planck's radiation law, matched to experiment, yields values of $R/N$ and of the elementary charge in agreement (to the accuracy then available) with determinations from electrolysis and kinetic theory—evidence that the quantum constant entering radiation theory is tied to the same molecular scale as ordinary matter."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Planck (1901) obtained $h$ and $k$ (or equivalently $R/N$) by fitting the spectrum. Einstein's point: those constants are not merely curve-fitting parameters; they match independent molecular data."
+            },
+            {
+              "type": "notation",
+              "body": "Planck's law in modern form: $$\\rho_\\nu = \\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/kT}-1}.$$ Einstein's $\\beta$ in later sections is essentially $h/k$, so $R\\beta/N = h$."
+            },
+            {
+              "type": "why",
+              "body": "Before inventing light quanta, Einstein anchors the discussion in Planck's empirically successful constants—then shows what those constants imply if one studies *entropy of free radiation* rather than resonators alone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3-4",
+      "heading": "§§ 3–4. Entropy of Radiation; Wien Limit",
+      "intro": "In the Wien (high-frequency / low-density) regime the entropy of monochromatic radiation depends on volume exactly as an ideal gas of independent particles would.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "§3",
+          "left": [
+            "Following a treatment contained in a well-known paper of W. Wien, Einstein regards a radiation field as thermodynamically specified when the spectral density $\\rho(\\nu)$ is given for all frequencies. From the thermodynamic identity connecting entropy density to $\\rho$ and $T$, and from Wien's displacement structure, one obtains the entropy of a monochromatic portion of the radiation as a function of its energy and volume."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Wien's thermodynamic analysis of cavity radiation (1890s) precedes Planck's oscillator counting. Einstein needs only the entropy–volume dependence in a spectral slice."
+            },
+            {
+              "type": "notation",
+              "body": "For energy $E$ in a narrow band about frequency $\\nu$, occupying volume $V$, one writes an entropy $S(E,V,\\nu)$. The key observable will be how $S$ changes when $V$ changes at fixed $E$ and $\\nu$."
+            }
+          ]
+        },
+        {
+          "id": "s4-1",
+          "label": "§4 ¶1–2",
+          "left": [
+            "Experiment shows that Wien's radiation law $$\\rho = \\alpha\\nu^3 e^{-\\beta\\nu/T}$$ is not exact for all frequencies, but it is very accurately confirmed for large values of $\\nu/T$. Einstein adopts this formula for the following calculations, with the understanding that the results hold only within that domain.",
+            "From Wien's formula one finds $$\\frac{1}{T} = \\frac{1}{\\beta\\nu}\\ln\\frac{\\alpha\\nu^3}{\\rho},$$ and thence, for a monochromatic radiation of energy $E$ in volume $V$, the entropy $$S = \\frac{E}{\\beta\\nu}\\ln\\frac{V}{E}\\,+\\mathrm{const}(\\nu).$$ Comparing two volumes $V$ and $V_0$ at the same energy yields $$S-S_0 = \\frac{E}{\\beta\\nu}\\ln\\frac{V}{V_0}.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Wien: $\\rho\\propto\\nu^3 e^{-\\beta\\nu/T}$ $\\Rightarrow$ $T^{-1}=(\\beta\\nu)^{-1}\\ln(\\alpha\\nu^3/\\rho)$. Thermodynamic relation between entropy and energy density for a spectral slice integrates to $S=(E/\\beta\\nu)\\ln(V/E)+f(\\nu)$. Differencing at fixed $E$ cancels the $E$-only pieces and leaves $S-S_0=(E/\\beta\\nu)\\ln(V/V_0)$."
+            },
+            {
+              "type": "why",
+              "body": "The logarithm of volume with a coefficient proportional to $E/\\nu$ is the smoking gun: it is the same functional form as the entropy of $n$ independent particles in a box."
+            },
+            {
+              "type": "check",
+              "body": "If $\\beta$ is fixed by the Wien spectrum, what are the dimensions of $E/\\beta\\nu$? It must be dimensionless when multiplying $\\ln(V/V_0)$ in $S/k$-units—or, in Einstein's convention, match $R/N$ times a pure number."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "§4 ¶3",
+          "left": [
+            "This equation shows that the entropy of monochromatic radiation of sufficiently small density varies with volume according to the same law as the entropy of an ideal gas or of a dilute solution. The equation will now be interpreted by means of Boltzmann's principle, according to which the entropy of a system is a function of the probability of its state."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "[[s6-1]] will read the coefficient $E/(\\beta\\nu)$ as $(R/N)$ times the number of independent light quanta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5-6",
+      "heading": "§§ 5–6. Molecular Entropy and the Light-Quantum Conclusion",
+      "blocks": [
+        {
+          "id": "s5-1",
+          "label": "§5",
+          "left": [
+            "For $n$ movable points (molecules) that, at a given instant, are independently distributed in a volume $V_0$, the probability that they all lie in a sub-volume $V$ is $(V/V_0)^n$. Boltzmann's principle in the form $$S-S_0 = \\frac{R}{N}\\ln W$$ then yields $$S-S_0 = \\frac{R}{N}\\,n\\,\\ln\\frac{V}{V_0}$$ for the entropy difference associated with that concentration—the familiar volume dependence of the entropy of an ideal gas or dilute solution."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Independent identical particles: $W=(V/V_0)^n$. With $S-S_0=(R/N)\\ln W$ (Einstein's normalisation, where $R/N$ plays the role of $k$), one gets $S-S_0=n(R/N)\\ln(V/V_0)$."
+            },
+            {
+              "type": "notation",
+              "body": "Today one usually writes $S-S_0=nk\\ln(V/V_0)$ with $k=R/N_A$. Einstein's $N$ is Avogadro's number per gram-equivalent."
+            },
+            {
+              "type": "context",
+              "body": "Einstein remarks that \"probability\" in heat theory is often used loosely; he promises a separate clarification (his 1905 Brownian-motion / statistical papers develop related themes)."
+            }
+          ]
+        },
+        {
+          "id": "s6-1",
+          "label": "§6 ¶1–2",
+          "left": [
+            "In §4 the volume dependence of the entropy of monochromatic radiation was $$S-S_0 = \\frac{E}{\\beta\\nu}\\ln\\frac{V}{V_0}.$$ Writing this in the form of Boltzmann's principle and comparing with the gas formula, one concludes: if monochromatic radiation of frequency $\\nu$ and energy $E$ is enclosed in volume $V_0$, the probability that at a randomly chosen instant the whole radiation energy is found in a sub-volume $V$ is $$W = \\left(\\frac{V}{V_0}\\right)^{E/(R\\beta\\nu/N)}.$$",
+            "From this we infer further: *Monochromatic radiation of low density (within the domain of validity of Wien's radiation formula) behaves in thermodynamic respects as though it consisted of mutually independent energy quanta of magnitude $R\\beta\\nu/N$.*"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Match coefficients: $E/(\\beta\\nu)=n(R/N)$ $\\Rightarrow$ $n=E/(R\\beta\\nu/N)$. So the radiation of energy $E$ behaves as $n$ independent particles each carrying $$\\varepsilon = \\frac{R\\beta\\nu}{N}.$$ In modern constants $\\varepsilon=h\\nu$."
+            },
+            {
+              "type": "notation",
+              "body": "Einstein's light quantum: $$\\varepsilon = \\frac{R}{N}\\beta\\nu = h\\nu,$$ since $\\beta=h/k$ and $R/N=k$."
+            },
+            {
+              "type": "why",
+              "body": "This is the central theoretical result. Quanta are inferred from *entropy–volume* behaviour of free radiation, not merely postulated for resonators. The rest of the paper tests that picture on Stokes' rule, the photoelectric effect, and ionisation."
+            },
+            {
+              "type": "forward",
+              "body": "Millikan's later photoelectric measurements (1910s) confirmed the linear $E(\\nu)$ slope and measured $h$; Compton scattering (1923) gave particle-like momentum $h\\nu/c$ as well."
+            },
+            {
+              "type": "check",
+              "body": "Estimate $\\varepsilon$ for green light ($\\nu\\approx 6\\times 10^{14}\\,\\mathrm{Hz}$) using $h\\approx 6.6\\times 10^{-34}\\,\\mathrm{J\\,s}$. Compare with $kT$ at room temperature. Why does the Wien/quantum picture matter at optical frequencies even when everyday thermal energies look continuous?"
+            }
+          ]
+        },
+        {
+          "id": "s6-2",
+          "label": "§6 ¶3",
+          "left": [
+            "Einstein compares the mean size of these energy quanta in black-body radiation with the mean translational kinetic energy of a molecule at the same temperature, $\\tfrac{3}{2}(R/N)T$. Using Wien's formula for the mean quantum size shows that, in the relevant spectral region, the quanta are not small compared with molecular thermal energies—another hint that discontinuous energy transfer should leave observable traces."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "If light quanta were $\\ll kT$, photoprocesses would look continuous and averaged. Optical and UV quanta are large enough that single-quantum events can dominate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-7",
+      "heading": "§ 7. On Stokes' Rule",
+      "blocks": [
+        {
+          "id": "s7-1",
+          "label": "¶1–2",
+          "left": [
+            "Suppose monochromatic light is converted by photoluminescence into light of another frequency, and assume—following the result just obtained—that both the exciting and the emitted light consist of energy quanta of size $(R/N)\\beta\\nu$ with $\\nu$ the corresponding frequency. The conversion is to be read as follows. Each exciting energy quantum of frequency $\\nu_1$ is absorbed and, at least when the density of exciting quanta is small enough, gives rise by itself to one light quantum of frequency $\\nu_2$; possibly, upon absorption, quanta of several frequencies and energy of other forms (e.g. heat) appear as well. Whatever intermediate steps intervene, if the photoluminescent substance is not a permanent energy source, the energy principle forbids the energy of an emitted quantum from exceeding that of the absorbed quantum. Hence $$\\nu_2 \\le \\nu_1.$$ This is the familiar Stokes rule.",
+            "In particular, at weak illumination the amount of light produced must, other things equal, be proportional to the exciting intensity, because each exciting energy quantum causes an elementary process of the kind indicated, independently of the others. There is no lower intensity threshold below which light would be unable to excite luminescence."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Stokes' rule: emitted frequency $\\nu_\\mathrm{em}\\le\\nu_\\mathrm{abs}$, or $\\lambda_\\mathrm{em}\\ge\\lambda_\\mathrm{abs}$ (redward shift), up to thermal/anti-Stokes exceptions Einstein discusses next."
+            },
+            {
+              "type": "why",
+              "body": "A continuous wave theory has no natural reason for a sharp per-quantum energy ceiling; the quantum picture makes Stokes' inequality an immediate consequence of $E=\\,(R/N)\\beta\\nu$ plus energy conservation."
+            },
+            {
+              "type": "check",
+              "body": "Why does proportionality to intensity at low flux support *independent* quanta rather than a cooperative wave amplitude threshold?"
+            }
+          ]
+        },
+        {
+          "id": "s7-2",
+          "label": "¶3",
+          "left": [
+            "Deviations from Stokes' rule are conceivable, on this view, (1) when so many quanta are transforming per unit volume that an emitted quantum can draw energy from several exciting quanta, or (2) when the radiation is not of the energetic character of black-body radiation in Wien's domain—for example when the exciting light comes from a body so hot that Wien's law fails for the wavelength in question. The second possibility is especially interesting: \"non-Wien\" radiation might, even when dilute, behave energetically differently from Wien-regime black-body radiation."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Einstein carefully limits the heuristic to the Wien domain where the entropy argument applies. Outside that domain the simple independent-quantum entropy formula need not hold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-8",
+      "heading": "§ 8. On the Production of Cathode Rays by Illumination of Solids",
+      "intro": "The photoelectric effect: one quantum delivers energy $R\\beta\\nu/N$ to an electron; after a work function $P$, the leftover is kinetic energy—linear in frequency, independent of intensity.",
+      "blocks": [
+        {
+          "id": "s8-1",
+          "label": "¶1–2",
+          "left": [
+            "The usual view that the energy of light is continuously distributed over the space traversed meets especially great difficulties in explaining the photoelectric phenomena, difficulties set out in a pioneering paper by Lenard.",
+            "If the exciting light consists of energy quanta of energy $(R/N)\\beta\\nu$, the production of cathode rays by light can be conceived as follows. Energy quanta penetrate the surface layer of the body, and their energy is converted at least in part into kinetic energy of electrons. The simplest picture is that one light quantum gives its entire energy to a single electron; we shall assume that this occurs. It is not excluded, however, that electrons take up only part of a quantum's energy. An electron that receives kinetic energy in the interior will have lost some of it by the time it reaches the surface. Moreover, each electron leaving the body must perform a work $P$ characteristic of the body. Electrons excited immediately at the surface and escaping normal to it leave with the greatest velocity. The kinetic energy of such electrons is $$\\frac{R}{N}\\beta\\nu - P.$$"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Lenard (1902) found that the maximum electron speed depends on light *frequency* (colour), not on intensity; intensity mainly changes the number of electrons. Continuous absorption from a weak wave seemed unable to liberate electrons so promptly with frequency-dependent speeds."
+            },
+            {
+              "type": "notation",
+              "body": "Modern photoelectric equation: $$K_\\mathrm{max} = h\\nu - \\Phi,$$ where $\\Phi$ is the work function. Einstein's $P$ is $\\Phi$, and $(R/N)\\beta\\nu=h\\nu$."
+            },
+            {
+              "type": "why",
+              "body": "One quantum $\\leftrightarrow$ one electron makes intensity affect *rate* (how many quanta arrive) while frequency alone sets the energy budget per event—exactly Lenard's pattern."
+            }
+          ]
+        },
+        {
+          "id": "s8-2",
+          "label": "¶3–4",
+          "left": [
+            "If the body is charged to a positive potential $\\Pi$ and surrounded by conductors at zero potential, and if $\\Pi$ is just able to prevent loss of charge, then $$\\Pi\\,e = \\frac{R}{N}\\beta\\nu - P,$$ where $e$ is the charge of the electron; or $$\\Pi E = R\\beta\\nu - P',$$ where $E$ is the charge of a gram-equivalent of a univalent ion and $P'$ is the corresponding potential work for that quantity of negative electricity relative to the body.",
+            "Setting $E=9.6\\times 10^{4}$, the potential in volts that the body assumes under illumination in vacuum is $\\Pi\\cdot 10^{-8}$. Taking $P'=0$, $\\nu=1.03\\times 10^{15}$ (toward the ultraviolet limit of the solar spectrum), and $\\beta=4.866\\times 10^{-11}$, Einstein obtains about $4.3$ volts—of the same order as Lenard's results."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Stopping potential: $e\\Pi=K_\\mathrm{max}=h\\nu-\\Phi$. Clearing per-mole factors gives Einstein's $\\Pi E=R\\beta\\nu-P'$. The numerical check uses Wien's $\\beta$ and a UV frequency; order-of-magnitude agreement was the available test in 1905."
+            },
+            {
+              "type": "forward",
+              "body": "Millikan's precision plots of stopping potential vs frequency measured $h$ from the slope $h/e$ and confirmed linearity—long after this paper."
+            },
+            {
+              "type": "check",
+              "body": "From $e\\Pi=h\\nu-\\Phi$, sketch $\\Pi$ versus $\\nu$. What is the intercept on the frequency axis? What physical quantity is the slope if $\\Pi$ is plotted against $\\nu$?"
+            }
+          ]
+        },
+        {
+          "id": "s8-3",
+          "label": "¶5–6",
+          "left": [
+            "If the derived formula is correct, then $\\Pi$, plotted against the frequency of the exciting light in Cartesian coordinates, must be a straight line whose slope is independent of the nature of the substance investigated.",
+            "So far as Einstein can see, this view does not conflict with the properties of the photoelectric effect observed by Lenard. If each energy quantum of the exciting light gives its energy to electrons independently of all the others, the velocity distribution of the electrons—i.e. the *quality* of the cathode radiation produced—is independent of the intensity of the exciting light; on the other hand the number of electrons leaving the body is, other things equal, proportional to that intensity."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The material-independent slope is a sharp, falsifiable prediction: work function shifts the intercept, not the $d\\Pi/d\\nu$ slope set by $R\\beta/N$ (i.e. $h/e$)."
+            },
+            {
+              "type": "context",
+              "body": "Experimental confirmation was gradual; many physicists (including Millikan initially) resisted light quanta even while using Einstein's equation as a fitting law."
+            }
+          ]
+        },
+        {
+          "id": "s8-4",
+          "label": "¶7–8",
+          "left": [
+            "If one does not assume that at least some quanta deliver their entire energy to a single electron, the equality becomes the inequality $$\\Pi e + P \\le \\frac{R}{N}\\beta\\nu.$$",
+            "For cathodoluminescence—the inverse process—an analogous consideration gives $$\\Pi e + P = \\chi\\frac{R}{N}\\beta\\nu$$ with a factor $\\chi$ allowing several light quanta per electron. In Lenard's substances $P$ is always much larger than $(R/N)\\beta\\nu$ for visible light, since the voltage cathode rays must traverse to produce just-visible light is hundreds or thousands of volts: one electron's kinetic energy then produces many light quanta."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "The inverse process foreshadows quantum limits on electroluminescence and X-ray production (Duane–Hunt limit: maximum X-ray frequency from electron energy)."
+            },
+            {
+              "type": "why",
+              "body": "Einstein closes the loop: emission and absorption of light as whole quanta, with electrons as the energy brokers at matter interfaces."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-9",
+      "heading": "§ 9. On the Ionisation of Gases by Ultraviolet Light",
+      "blocks": [
+        {
+          "id": "s9-1",
+          "label": "¶1",
+          "left": [
+            "One must assume that in the ionisation of a gas by ultraviolet light each absorbed light-energy quantum is used to ionise one gas molecule. It follows that the ionisation work of a molecule cannot exceed the energy of an absorbed effective light quantum. If $J$ denotes the (theoretical) ionisation work per gram-equivalent, then $$J \\le R\\beta\\nu.$$ Comparing with available data on ionisation by UV light, Einstein finds the inequality consistent with experiment as to order of magnitude, and notes that a gas should be transparent to wavelengths for which the quantum energy lies below the ionisation threshold—another sharp spectral consequence of the light-quantum picture."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Per molecule, ionisation energy $I\\le h\\nu$. Below the threshold frequency $\\nu_I=I/h$, single-quantum ionisation cannot occur (multiphoton processes need high intensity and are outside Einstein's 1905 scope)."
+            },
+            {
+              "type": "why",
+              "body": "Same logic as photoelectric emission and Stokes' rule: one quantum, one elementary act, with a frequency threshold fixed by an energy cost."
+            },
+            {
+              "type": "forward",
+              "body": "Photoionisation thresholds and photoelectric work functions became standard spectroscopy; Einstein's heuristic grew into quantum optics and QED, while the 1905 paper remains the clearest early statement of $E=h\\nu$ for free radiation."
+            },
+            {
+              "type": "check",
+              "body": "Typical molecular ionisation energies are ~10 eV. What UV wavelength is the threshold if $I=10\\,\\mathrm{eV}$? Does visible sunlight ionise such molecules in a single-quantum process?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

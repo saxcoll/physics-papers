@@ -2,7 +2,387 @@
   "id": "planck-1901-distribution",
   "title": "On the Law of Distribution of Energy in the Normal Spectrum",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Planck's 1901 Annalen der Physik argument (US public domain German), written for this project from the public-domain German text (Augsburg / Saarland scans of Annalen IV. Folge 4, 553–563). It is not copied from ter Haar, AIP/Journal translations, or Wikisource. Display mathematics use modern KaTeX equivalent to Planck's numbered equations; a few combinatorial middle steps are restated for readability. Equation numbering follows Planck.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Planck opens from the experimental failure of Wien's radiation law and states the programme: find the entropy of a monochromatic resonator as a function of its energy.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "The recent spectral measurements of O. Lummer and E. Pringsheim, and still more strikingly those of H. Rubens and F. Kurlbaum—which also confirmed an earlier result of H. Beckmann—have shown that the law of energy distribution in the normal spectrum first derived by W. Wien from molecular-kinetic considerations, and later by me from the theory of electromagnetic radiation, does not possess general validity.",
+            "The theory therefore needs improvement in any case, and in what follows I shall attempt such an improvement on the basis of the theory of electromagnetic radiation that I have developed. For this it will be necessary, above all, to find in the chain of inferences that led to Wien's energy-distribution law that member which admits of modification; and then to remove that member from the chain and put a suitable substitute in its place."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Why Wien failed in 1900",
+              "body": "Wien's exponential law $u(\\nu,T)\\propto\\nu^3 e^{-a\\nu/T}$ fitted the short-wavelength (\"optical\") side of the black-body curve but failed in the long-wavelength infrared. Rubens and Kurlbaum's residual-ray measurements (late 1900) made the discrepancy unmistakable and drove Planck to revise his entropy assumption."
+            },
+            {
+              "type": "why",
+              "body": "Planck does not abandon his earlier electromagnetic resonator theory. He keeps Kirchhoff's \"normal spectrum\" (cavity equilibrium radiation) and hunts for the one thermodynamic link that forced Wien's law."
+            },
+            {
+              "type": "forward",
+              "body": "The \"substitute\" will be Boltzmann's combinatorial entropy with finite energy elements $\\varepsilon=h\\nu$ — the move that introduces the quantum of action."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2–3",
+          "left": [
+            "That the physical foundations of the electromagnetic theory of radiation—including the hypothesis of \"natural radiation\"—stand up even to sharpened criticism I have set out in my last paper on this subject; and since the calculations likewise contain, so far as I know, no error, there remains the proposition that the law of energy distribution in the normal spectrum is completely determined once one succeeds in computing the entropy $S$ of an irradiated, monochromatically oscillating resonator as a function of its vibrational energy $U$.",
+            "For then, from the relation $$\\frac{dS}{dU}=\\frac{1}{\\vartheta},$$ one obtains the dependence of the energy $U$ on the temperature $\\vartheta$; and since on the other hand the energy $U$ is connected by a simple relation with the radiation density of the corresponding frequency, one also obtains the dependence of that radiation density on temperature. The normal energy distribution is then that for which the radiation densities of all different frequencies possess the same temperature.",
+            "Thus the whole problem reduces to the single task of determining $S$ as a function of $U$, and the essential part of the following investigation is devoted to the solution of that task."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Planck writes temperature as $\\vartheta$ (vartheta). Thermodynamic identity: $$\\frac{1}{T}=\\left(\\frac{\\partial S}{\\partial U}\\right)_{V}.$$ Once $S=S(U)$ is known for a resonator of fixed frequency $\\nu$, invert to get $U(\\vartheta)$, then convert to spectral energy density $u(\\nu,\\vartheta)$ via the resonator–field relation (his eq. (8) below)."
+            },
+            {
+              "type": "context",
+              "body": "\"Natural radiation\" (natürliche Strahlung) is Planck's assumption that radiation phases are irregular enough for irreversible absorption/emission. Kirchhoff's theorem already says the equilibrium spectrum is universal for a given $T$; Planck's route is resonator thermodynamics rather than counting field modes (Jeans)."
+            },
+            {
+              "type": "why",
+              "body": "Programme statement: everything hinges on $S(U)$. The electromagnetic link $U\\leftrightarrow u$ is treated as already settled; the novelty is how entropy is assigned."
+            },
+            {
+              "type": "check",
+              "body": "If $S$ were linear in $U$, what would $U(\\vartheta)$ look like? Why would that spoil a nontrivial spectrum?"
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "¶4–5",
+          "left": [
+            "In my first memoir on this subject I had set down $S$ directly by definition, without further justification, as a simple expression in $U$, and had contented myself with showing that this form of the entropy satisfies all requirements that thermodynamics places upon it. I believed then that it was also the only expression of its kind, and that therefore Wien's law, which follows from it, necessarily possessed general validity. Upon a later closer investigation it appeared to me, however, that there must also be other expressions which achieve the same, and that therefore a further condition is in any case needed in order to compute $S$ uniquely.",
+            "Such a condition I believed I had found in the then immediately plausible proposition that, in an infinitely small irreversible change of a system of $N$ identical resonators nearly in thermal equilibrium and situated in the same stationary radiation field, the associated increase of their total entropy $S_N=NS$ depends only on their total energy $U_N=NU$ and its changes, not on the energy $U$ of the individual resonators. This proposition leads again with necessity to Wien's energy-distribution law. But since the latter is not confirmed by experience, one is compelled to conclude that that proposition cannot be correct in its generality and must therefore be removed from the theory.",
+            "A different condition must therefore now be introduced that permits the calculation of $S$, and to accomplish this a closer examination of the meaning of the entropy concept is necessary. The untenability of the earlier assumption already gives a pointer for the direction of thought to be followed. In what follows a path is described on which a new simple expression for the entropy, and therewith also a new radiation formula, is obtained, which does not appear to stand in contradiction with any of the facts so far established."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Planck's earlier entropy ansatz was essentially $S=-\\frac{U}{a\\nu}\\log\\frac{U}{b\\nu}$ (up to constants), which yields Wien's law. The discarded \"further condition\" made $dS_N$ depend only on $U_N$, forcing that Wien form."
+            },
+            {
+              "type": "why",
+              "body": "This is the methodological pivot of the paper: keep electromagnetic theory and thermodynamics, drop the entropy restriction that enforced Wien, and rebuild $S(U)$ from a probability definition."
+            },
+            {
+              "type": "forward",
+              "body": "The \"new radiation formula\" is Planck's law. Historically it first appeared in the Dec. 1900 DPG note; this 1901 Annalen paper is the finished derivation with $h$ and $k$ evaluated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-i",
+      "heading": "I. Calculation of the entropy of a resonator as a function of its energy",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "§1",
+          "left": [
+            "Entropy implies disorder, and according to the electromagnetic theory of radiation this disorder, for the monochromatic oscillations of a resonator—even when it finds itself in a permanently stationary radiation field—consists in the irregularity with which it continually changes its amplitude and its phase, provided one considers time intervals that are large compared with the period of oscillation but small compared with the time of a measurement. Were amplitude and phase absolutely constant, hence the oscillations perfectly homogeneous, no entropy could exist and the vibrational energy would have to be completely convertible into work.",
+            "The constant energy $U$ of a single stationarily oscillating resonator is accordingly to be understood only as a temporal mean value, or—what comes to exactly the same thing—as the simultaneous mean value of the energies of a large number $N$ of identical resonators that find themselves in the same stationary radiation field, far enough apart not to influence one another directly. In this sense we shall henceforth speak of the mean energy $U$ of a single resonator. Then to the total energy $$U_N = N U$$ of such a system of $N$ resonators there corresponds a certain total entropy $$S_N = N S$$ of the same system, where $S$ denotes the mean entropy of a single resonator; and this entropy $S_N$ rests upon the disorder with which the total energy $U_N$ is distributed among the individual resonators."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Ensemble equivalence: one resonator averaged in time $\\leftrightarrow$ $N$ independent resonators at one instant. $$U_N=NU,\\qquad S_N=NS.$$"
+            },
+            {
+              "type": "why",
+              "body": "Entropy is tied to *distributional* disorder of energy among resonators, not to the mere presence of oscillation. That framing licenses a combinatorial count."
+            },
+            {
+              "type": "context",
+              "body": "Planck's resonators are fictitious Hertzian oscillators exchanging energy with the field—tools for bookkeeping the spectrum, not literal atoms (though he later connects $k$ to molecular constants)."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "§2",
+          "left": [
+            "We now set the entropy $S_N$ of the system, up to an arbitrarily remaining additive constant, proportional to the logarithm of the probability $W$ that the $N$ resonators together possess the energy $U_N$: $$S_N = k \\log W + \\mathrm{const.}\\tag{3}$$",
+            "This stipulation amounts, in my opinion, essentially to a *definition* of the probability $W$ in question; for in the assumptions underlying the electromagnetic theory of radiation we possess no foothold for speaking of such a probability in a definite sense. For the appropriateness of the stipulation thus made one may cite in advance its simplicity and its close kinship with a theorem of the kinetic theory of gases."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Boltzmann's relation in modern form $S=k\\ln W$ (Planck writes $\\log$). The constant $k$ here is what we now call Boltzmann's constant; Planck introduces it as a universal factor before evaluating it numerically in §11–12."
+            },
+            {
+              "type": "context",
+              "body": "Planck cites Boltzmann's 1877 combinatorial memoir. He is deliberately importing gas-theory entropy counting into radiation theory—while insisting that, within pure electrodynamics, $W$ is not already defined."
+            },
+            {
+              "type": "why",
+              "body": "By calling (3) a definition, Planck avoids deriving probability from Maxwell's equations. The physical content will be fixed by equating $W$ to a complexion count and testing against the measured spectrum."
+            },
+            {
+              "type": "forward",
+              "body": "This $k$ is the same constant that appears in $pV=NkT$ and in the modern form of Planck's law. Einstein (1905) would read light quanta off a related entropy argument."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "§3",
+          "left": [
+            "It now comes to finding the probability $W$ that the $N$ resonators together possess the vibrational energy $U_N$. For this it is necessary to regard $U_N$ not as a continuous, indefinitely divisible quantity, but as a discrete quantity composed of a whole number of finite equal parts. Calling such a part an energy element $\\varepsilon$, we must accordingly set $$U_N = P\\,\\varepsilon,\\tag{4}$$ where $P$ is a whole number, in general large, while we leave the value of $\\varepsilon$ still undecided.",
+            "It is then evident that the distribution of the $P$ energy elements among the $N$ resonators can take place in only a finite, perfectly definite number of ways. Each such manner of distribution we call, after an expression used by L. Boltzmann for a similar concept, a \"complexion.\" If one labels the resonators by the numbers $1,2,3,\\ldots,N$, writes these in a row, and under each resonator sets the number of energy elements falling to it in some arbitrarily chosen distribution, one obtains for every complexion a symbol of the following form:",
+            "$$\\begin{array}{c|c|c|c|c|c|c|c|c|c}1&2&3&4&5&6&7&8&9&10\\\\\\hline7&38&11&0&9&2&20&4&4&5\\end{array}$$",
+            "Here $N=10$, $P=100$ is assumed. The number $\\mathfrak{R}$ of all possible complexions is evidently equal to the number of all possible digit patterns that can be obtained in this way, for given $N$ and $P$, for the lower row. For clarity it may still be remarked that two complexions are to be regarded as different if the corresponding digit patterns contain the same digits but in different order."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The quantum step",
+              "body": "Continuous energy would give infinitely many complexions; a finite count forces energy to come in lumps $\\varepsilon$. Planck still treats $\\varepsilon$ as a calculational device whose size will be fixed by Wien's displacement law—not yet as a physical photon."
+            },
+            {
+              "type": "notation",
+              "body": "Stars-and-bars: number of ways to distribute $P$ indistinguishable energy elements into $N$ distinguishable resonators (nonnegative integers) is $$\\binom{N+P-1}{P}.$$ Planck's sample row $(7,38,\\ldots,5)$ sums to $100$."
+            },
+            {
+              "type": "context",
+              "body": "Boltzmann's 1877 \"complexions\" counted microstates of a gas. Planck transplants the word and the counting, but applies them to resonator energies rather than molecular velocities."
+            }
+          ]
+        },
+        {
+          "id": "s1-3b",
+          "label": "§3 (cont.)",
+          "left": [
+            "From the theory of combinations the number of all possible complexions is thus $$\\mathfrak{R} = \\frac{N(N+1)(N+2)\\cdots(N+P-1)}{1\\cdot 2\\cdot 3\\cdots P} = \\frac{(N+P-1)!}{(N-1)!\\,P!}.$$ Now by Stirling's theorem, to a first approximation, $N!=N^N$, and correspondingly $$\\mathfrak{R}\\approx\\frac{(N+P)^{N+P}}{N^N\\,P^P}.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Stirling: $\\log N! \\approx N\\log N - N$. Then $$\\log\\mathfrak{R}\\approx (N+P)\\log(N+P)-N\\log N-P\\log P,$$ which feeds directly into $S_N=k\\log W$ in §5."
+            },
+            {
+              "type": "check",
+              "body": "For $N=2$, $P=3$, list the complexions $(n_1,n_2)$ with $n_1+n_2=3$. Does the count match $\\binom{2+3-1}{3}=4$?"
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "§4",
+          "left": [
+            "The hypothesis that we now wish to lay at the basis of the further calculation runs as follows: the probability $W$ that the $N$ resonators together possess the vibrational energy $U_N$ is proportional to the number $\\mathfrak{R}$ of all complexions possible in the distribution of the energy $U_N$ among the $N$ resonators; or, in other words: any one definite complexion is just as probable as any other definite complexion. Whether this hypothesis really holds in nature can in the last resort be tested only by experience. Conversely, however, if experience should once have decided in its favour, it will become possible to draw from the validity of this hypothesis further conclusions as to the more special nature of the resonator oscillations—namely as to the character of the \"indifferent and, in their magnitude, comparable original ranges\" that then occur, in the terminology of J. v. Kries. At the present stage of the question, to be sure, a further pursuit of this line of thought would still appear premature."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Equal a priori probability of complexions is the statistical postulate. Combined with (3) it turns combinatorics into thermodynamics."
+            },
+            {
+              "type": "context",
+              "body": "von Kries's \"Spielräume\" belong to nineteenth-century probability philosophy. Planck flags, then postpones, a deeper phase-space reading of the energy elements."
+            },
+            {
+              "type": "forward",
+              "body": "Later quantum statistics (Bose 1924; Einstein 1924–25) reinterprets related counting for photons and ideal gases. Planck's 1901 resonators are still classical oscillators with quantized *energy exchange*."
+            }
+          ]
+        },
+        {
+          "id": "s1-5",
+          "label": "§5",
+          "left": [
+            "According to the hypothesis introduced, in connection with equation (3), the entropy of the system of resonators under consideration is, with a suitable determination of the additive constant, $$S_N = k\\log\\mathfrak{R} = k\\bigl\\{(N+P)\\log(N+P)-N\\log N-P\\log P\\bigr\\}.\\tag{5}$$",
+            "Taking account of (4) and (1): $$S_N = k\\left\\{\\left(1+\\frac{U}{\\varepsilon}\\right)\\log\\left(1+\\frac{U}{\\varepsilon}\\right)-\\frac{U}{\\varepsilon}\\log\\frac{U}{\\varepsilon}\\right\\}\\,N.$$ Hence by (2) the entropy $S$ of a resonator as a function of its energy $U$: $$S = k\\left\\{\\left(1+\\frac{U}{\\varepsilon}\\right)\\log\\left(1+\\frac{U}{\\varepsilon}\\right)-\\frac{U}{\\varepsilon}\\log\\frac{U}{\\varepsilon}\\right\\}.\\tag{6}$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From $U_N=NU=P\\varepsilon$ one has $P/N=U/\\varepsilon$. Substitute into (5) and divide by $N$: $$S=k\\Bigl[(1+U/\\varepsilon)\\log(1+U/\\varepsilon)-(U/\\varepsilon)\\log(U/\\varepsilon)\\Bigr].$$"
+            },
+            {
+              "type": "notation",
+              "body": "Differentiating (6) at fixed $\\varepsilon$: $$\\frac{1}{\\vartheta}=\\frac{dS}{dU}=\\frac{k}{\\varepsilon}\\log\\left(1+\\frac{\\varepsilon}{U}\\right),$$ hence $$U=\\frac{\\varepsilon}{e^{\\varepsilon/(k\\vartheta)}-1}.$$ This is the mean energy of a Planck oscillator."
+            },
+            {
+              "type": "check",
+              "body": "Show the Wien limit: if $U\\ll\\varepsilon$, then $U\\approx\\varepsilon\\,e^{-\\varepsilon/(k\\vartheta)}$. Recover the exponential tail of Wien's law once $\\varepsilon\\propto\\nu$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-ii",
+      "heading": "II. Introduction of Wien's displacement law",
+      "intro": "Wien's displacement law fixes how $S$ may depend on $U$ and $\\nu$, forcing the energy element to be $\\varepsilon=h\\nu$.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "§6–7",
+          "left": [
+            "Next to Kirchhoff's theorem of the proportionality of emissive and absorptive power, the so-called displacement law discovered by W. Wien and named after him—which includes the Stefan–Boltzmann law of the dependence of the total radiation on temperature as a special application—forms the most valuable constituent in the firmly established foundation of the theory of heat radiation. In the formulation given it by M. Thiesen it reads $$E\\,d\\lambda = \\vartheta^5\\psi(\\lambda\\vartheta)\\,d\\lambda,$$ where $\\lambda$ is the wavelength, $E\\,d\\lambda$ the spatial density of the \"black\" radiation belonging to the spectral interval $\\lambda$ to $\\lambda+d\\lambda$, $\\vartheta$ the temperature, and $\\psi(x)$ a certain function of the single argument $x$.",
+            "We now wish to examine what Wien's displacement law says about the dependence of the entropy $S$ of our resonator on its energy $U$ and its proper period, and indeed at once in the general case that the resonator finds itself in an arbitrary diathermanous medium. To that end we first generalize Thiesen's form of the law to radiation in an arbitrary diathermanous medium with light-propagation speed $c$. Since we have to consider not the total radiation but monochromatic radiation, it becomes necessary, in comparing different diathermanous media, to introduce the frequency $\\nu$ in place of the wavelength $\\lambda$. Denoting the spatial density of the radiant energy belonging to the spectral interval $\\nu$ to $\\nu+d\\nu$ by $u\\,d\\nu$, one is to write $u\\,d\\nu$ instead of $E\\,d\\lambda$, $c/\\nu$ instead of $\\lambda$, and $c\\,d\\nu/\\nu^2$ instead of $d\\lambda$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern statement: the spectral energy density has the scaling form $$u(\\nu,T)=\\nu^3 f(\\nu/T)$$ (or equivalently $\\lambda^{-5}$ times a function of $\\lambda T$). Stefan–Boltzmann $u_{\\mathrm{tot}}\\propto T^4$ follows by integrating."
+            },
+            {
+              "type": "context",
+              "body": "Kirchhoff (1860): the equilibrium spectrum is universal. Wien (1893): thermodynamic + Doppler scaling constrains that universal function. Planck treats displacement as empirically secure even after Wien's *distribution* law failed."
+            },
+            {
+              "type": "why",
+              "body": "Displacement law is the second pillar: combinatorics gave $S(U/\\varepsilon)$; Wien will force $\\varepsilon\\propto\\nu$ so that only the ratio $U/\\nu$ enters."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "§7–8",
+          "left": [
+            "Now according to the well-known Kirchhoff–Clausius law the energy of definite temperature $\\vartheta$ and definite frequency $\\nu$ emitted by a black surface per unit time into a diathermanous medium is inversely proportional to the square of the propagation speed $c$; hence the spatial energy density $u$ is inversely proportional to $c^3$, and one obtains a form in which the constants of the function $f$ are independent of $c$. Instead of this we may also write $$u = \\frac{\\nu^3}{c^3}f\\!\\left(\\frac{\\nu}{\\vartheta}\\right),\\tag{7}$$ and we see among other things, as is well known, that the radiant energy of definite temperature and frequency contained in a cube of one wavelength is the same for all diathermanous media.",
+            "In order now to pass from the spatial radiation density $u$ to the energy $U$ of a resonator of the same frequency $\\nu$ oscillating stationarily in the radiation field, we use the relation expressed in equation (34) of my memoir on irreversible radiation processes, $$u = \\frac{8\\pi\\nu^2}{c^3}U,\\tag{8}$$ which together with the known relation between intensity and energy density yields the connection between resonator energy and field. From this and from (7) it follows that $$U = \\nu\\,f\\!\\left(\\frac{\\nu}{\\vartheta}\\right),$$ where now $c$ no longer occurs at all."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Equation (8) is the classical mode-density factor for both polarization states in three dimensions: $$\\frac{8\\pi\\nu^2}{c^3}=2\\cdot\\frac{4\\pi\\nu^2}{c^3}.$$ Combined with the quantum mean energy $U$, it produces the spectral density $u(\\nu)$."
+            },
+            {
+              "type": "derivation",
+              "body": "From (7) and (8): $$U=\\frac{c^3}{8\\pi\\nu^2}u=\\frac{1}{8\\pi}\\,\\nu\\,f(\\nu/\\vartheta).$$ Absorbing numerical factors into $f$, Planck writes $U=\\nu\\,f(\\nu/\\vartheta)$ — mean resonator energy is frequency times a universal function of $\\nu/T$."
+            },
+            {
+              "type": "context",
+              "body": "The Rayleigh–Jeans law is exactly (8) with the classical equipartition value $U=kT$. Planck keeps (8) and changes $U(T)$."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "§9",
+          "left": [
+            "Finally we also introduce the entropy $S$ of the resonator by setting $$\\frac{1}{\\vartheta}=\\frac{dS}{dU}.\\tag{9}$$ Then it follows that $S$ depends only on the single variable $U/\\nu$ and contains besides only universal constants: $$S = f\\!\\left(\\frac{U}{\\nu}\\right).\\tag{10}$$ That is the simplest formulation of Wien's displacement law known to me.",
+            "If we apply Wien's displacement law in this last form to the expression (6) for the entropy $S$, we recognize that the energy element $\\varepsilon$ must be proportional to the frequency $\\nu$, hence: $$\\varepsilon = h\\nu,$$ and thus $$S = k\\left\\{\\left(1+\\frac{U}{h\\nu}\\right)\\log\\left(1+\\frac{U}{h\\nu}\\right)-\\frac{U}{h\\nu}\\log\\frac{U}{h\\nu}\\right\\},$$ where $h$ and $k$ are universal constants."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Birth of $h$",
+              "body": "Entropy (6) depends on $U/\\varepsilon$. Displacement requires dependence only on $U/\\nu$. Therefore $\\varepsilon\\propto\\nu$. The proportionality constant is Planck's $h$ — its first appearance as a named universal constant in the finished radiation law."
+            },
+            {
+              "type": "notation",
+              "body": "$$\\varepsilon=h\\nu.\\qquad\\text{(Planck's energy element)}$$ Modern photon energy is the same formula; Planck's 1901 interpretation is still \"elements of resonator energy,\" not free light quanta (Einstein 1905)."
+            },
+            {
+              "type": "forward",
+              "body": "The constant $h$ becomes the quantum of action. Bohr (1913) uses $h$ in $E_m-E_n=h\\nu$; Heisenberg and Schrödinger build entire mechanics around it."
+            },
+            {
+              "type": "check",
+              "body": "Dimensional check: $[h]=[\\varepsilon]/[\\nu]=\\mathrm{energy}\\times\\mathrm{time}$ (action). Confirm erg·sec matches Planck's later numerical unit."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "§10",
+          "left": [
+            "By substitution in (9) one obtains $$\\frac{1}{\\vartheta}=\\frac{k}{h\\nu}\\log\\left(1+\\frac{h\\nu}{U}\\right),$$ and from (8) there then follows the sought energy-distribution law: $$u = \\frac{8\\pi h\\nu^3}{c^3}\\cdot\\frac{1}{e^{h\\nu/(k\\vartheta)}-1},\\tag{12}$$ or also, if with the substitutions indicated in §7 one introduces the wavelength $\\lambda$ again in place of the frequency $\\nu$: $$E = \\frac{8\\pi c h}{\\lambda^5}\\cdot\\frac{1}{e^{ch/(\\lambda k\\vartheta)}-1}.\\tag{13}$$",
+            "The expressions for the intensity and for the entropy of the radiation progressing in the diathermanous medium, as well as the theorem of the increase of the total entropy in non-stationary radiation processes, I intend to derive elsewhere."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From $1/\\vartheta=(k/h\\nu)\\log(1+h\\nu/U)$ invert: $$U=\\frac{h\\nu}{e^{h\\nu/(k\\vartheta)}-1}.$$ Insert into (8): $$u=\\frac{8\\pi\\nu^2}{c^3}U=\\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/(k\\vartheta)}-1}.$$ Wavelength form uses $u\\,d\\nu=E\\,d\\lambda$ with $\\lambda=c/\\nu$."
+            },
+            {
+              "type": "notation",
+              "body": "Modern Planck's law (frequency density of energy): $$u_\\nu(\\nu,T)=\\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/(kT)}-1}.$$ Limits: $h\\nu\\ll kT$ $\\rightarrow$ Rayleigh–Jeans $u_\\nu\\approx 8\\pi\\nu^2 kT/c^3$; $h\\nu\\gg kT$ $\\rightarrow$ Wien $u_\\nu\\approx (8\\pi h\\nu^3/c^3)e^{-h\\nu/(kT)}$."
+            },
+            {
+              "type": "forward",
+              "body": "Equation (12) is the spectral law that ends the ultraviolet catastrophe and launches quantum theory. The same $h$ reappears in photoelectric, atomic, and wave mechanics."
+            },
+            {
+              "type": "check",
+              "body": "Integrate (12) over $\\nu$ from $0$ to $\\infty$ and show $u_{\\mathrm{tot}}\\propto T^4$ (Stefan–Boltzmann), identifying the constant in terms of $h$, $k$, $c$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-iii",
+      "heading": "III. Numerical values",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "§11",
+          "left": [
+            "The values of the two natural constants $h$ and $k$ can be calculated fairly accurately with the help of the measurements at hand. F. Kurlbaum has found that if $S_t$ denotes the total energy radiated in 1 sec into air by 1 cm² of a black body at $t^\\circ\\mathrm{C}$, $$S_{100}-S_{0}=0.0731\\,\\mathrm{W/cm^2}=7.31\\times 10^{5}\\,\\mathrm{erg/(cm^{2}\\cdot s)}.$$ From this there follows the spatial density of the total radiation energy in air at the absolute temperature $1^\\circ$: $$\\frac{4\\cdot 7.31\\times 10^{5}}{3\\times 10^{10}\\,(373^4-273^4)}=7.061\\times 10^{-15}\\,\\mathrm{erg/(cm^{3}\\cdot deg^{4})}.$$",
+            "On the other hand, according to (12) the spatial density of the total radiant energy for $\\vartheta=1$ is $$\\int_0^\\infty u\\,d\\nu=\\frac{48\\pi k^4}{c^3 h^3}\\cdot\\frac{\\pi^4}{90},$$ and by termwise integration one obtains a pure number times $k^4/(h^3 c^3)$. Setting this equal to $7.061\\times 10^{-15}$, with $c=3\\times 10^{10}$, yields $$\\frac{k^4}{h^3}=1.1682\\times 10^{15}\\tag{14}$$ (in the cgs units Planck employs)."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Integrate Planck's law: $$\\int_0^\\infty\\frac{x^3}{e^x-1}\\,dx=\\frac{\\pi^4}{15}.$$ The total energy density is $$a\\vartheta^4=\\frac{4\\sigma}{c}\\vartheta^4$$ with Stefan's constant built from $h,k,c$. Planck uses the measured $S_{100}-S_0$ difference to fix $a$, hence the combination $k^4/h^3$."
+            },
+            {
+              "type": "context",
+              "body": "Absolute radiometry circa 1900 was hard; Kurlbaum's electrical-compensation black-body work supplied the best total-power data Planck had."
+            },
+            {
+              "type": "notation",
+              "body": "Modern values: $h\\approx 6.626\\times 10^{-27}\\,\\mathrm{erg\\cdot s}$, $k\\approx 1.381\\times 10^{-16}\\,\\mathrm{erg/K}$. Planck's 1901 figures (next block) are already remarkably close."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "§12",
+          "left": [
+            "O. Lummer and E. Pringsheim have determined the product $\\lambda_m\\vartheta$, where $\\lambda_m$ is the wavelength of the maximum of $E$ in air at temperature $\\vartheta$, as $2940\\,\\mu\\mathrm{m}\\cdot\\mathrm{deg}$. Thus in absolute measure: $$\\lambda_m\\vartheta = 0.294\\,\\mathrm{cm\\cdot deg}.$$",
+            "On the other hand it follows from (13), on setting the differential quotient of $E$ with respect to $\\lambda$ equal to zero—whereby $\\lambda=\\lambda_m$—that $$\\lambda_m\\vartheta = \\frac{ch}{k}\\cdot\\frac{1}{4.9651},$$ and from this transcendental equation $$\\frac{h}{k}=\\frac{4.9651\\cdot\\lambda_m\\vartheta}{c}.$$",
+            "From this and from (14) there follow the values of the natural constants: $$h=6.55\\times 10^{-27}\\,\\mathrm{erg\\cdot sec},\\qquad k=1.346\\times 10^{-16}\\,\\mathrm{erg/deg}.\\tag{15}$$ These are the same numbers that I stated in my earlier communication."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Maximizing $E(\\lambda)$ leads to the root of $$\\frac{x}{1-e^{-x}}=5$$ with $x=ch/(\\lambda kT)$, giving $x_m\\approx 4.9651$. Wien's displacement constant is then $\\lambda_m T=ch/(k x_m)$."
+            },
+            {
+              "type": "forward",
+              "title": "First numerical $h$",
+              "body": "Equation (15) is the debut of measured $h$ and of $k$ as a radiation constant. Combining $k$ with the gas constant $R$ soon gave Avogadro's number — a bridge from black-body data to molecular counts."
+            },
+            {
+              "type": "context",
+              "body": "\"Earlier communication\" = the DPG notes of Oct./Dec. 1900. The Annalen paper (received 7 Jan 1901) packages the combinatorial derivation with the fitted constants."
+            },
+            {
+              "type": "check",
+              "body": "From Planck's $h$ and $k$, compute $h/k$ and compare with $4.9651\\times 0.294 / (3\\times 10^{10})$. Do the arithmetic roughly match (15)?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

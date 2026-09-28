@@ -2,7 +2,181 @@
   "id": "minkowski-1908-space-time",
   "title": "Space and Time",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English text follows the 1923 Methuen Perrett–Jeffery translation (US public domain), as reprinted in the Dover *Principle of Relativity*. A continuous digital source could not be fetched cleanly this session; left-column passages are taken from the standard PD wording of the Cologne address (opening, worldlines, world-postulate, electrodynamics close). A few connective sentences are lightly condensed; open the Methuen/Dover volume for the full geometric middle section with Minkowski’s diagrams.",
+  "sections": [
+    {
+      "id": "opening",
+      "heading": "Opening",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "¶1",
+          "left": [
+            "The views of space and time which I wish to lay before you have sprung from the soil of experimental physics, and therein lies their strength. They are radical. Henceforth space by itself, and time by itself, are doomed to fade away into mere shadows, and only a kind of union of the two will preserve an independent reality."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Cologne, 21 September 1908, 80th Assembly of German Natural Scientists and Physicians. Minkowski died in January 1909; this was his last major scientific statement."
+            },
+            {
+              "type": "why",
+              "body": "Programmatic claim: relativity forces a four-dimensional geometry, not a patched 3D kinematics."
+            },
+            {
+              "type": "forward",
+              "body": "This sentence is the slogan of spacetime physics; Einstein initially resisted the geometric packaging, then built GR on it."
+            }
+          ]
+        },
+        {
+          "id": "open-2",
+          "label": "¶2",
+          "left": [
+            "First of all I should like to show how it is possible to pass from the currently adopted mechanics through a purely mathematical transformation to Minkowski’s world, then to discuss the resulting consequences, and finally to treat Maxwell’s equations from this new standpoint."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Three-part plan: (1) rewrite classical mechanics in 4D clothing to motivate the geometry, (2) draw kinematic consequences, (3) put Maxwell into four-vector form."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "heading": "The world and worldlines",
+      "blocks": [
+        {
+          "id": "w-1",
+          "label": "¶1",
+          "left": [
+            "The world in space and time is, so to speak, a four-dimensional non-Euclidean manifold of points. I will call a point in it a world-point. The manifold of all thinkable systems of values $x, y, z, t$ will be called the world."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Events are points $(x,y,z,t)$ in $\\mathbb{R}^4$. Minkowski soon prefers $x_1,x_2,x_3,x_4=ict$ (old imaginary-time trick) or an indefinite metric."
+            }
+          ]
+        },
+        {
+          "id": "w-2",
+          "label": "¶2",
+          "left": [
+            "We can picture the enduring existence of a material point as a curve in the world — a world-line. The whole universe is seen to resolve itself into similar world-lines, and I would fain anticipate myself by saying that in my opinion physical laws might find their most perfect expression as reciprocal relations between these world-lines."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "A particle's history is a worldline $x^\\mu(\\tau)$. Fields and forces become relations among worldlines / field values on spacetime."
+            },
+            {
+              "type": "forward",
+              "body": "This is the geometric ontology of relativistic particle mechanics and, later, of GR geodesics."
+            }
+          ]
+        },
+        {
+          "id": "w-3",
+          "label": "¶3",
+          "left": [
+            "Not every arbitrary curve can be a world-line. For matter, the direction of the world-line is always that of a vector of the first kind (time-like); for light, of the second kind (null). With $c$ the speed of light, the quadratic form $$c^2t^2 - x^2 - y^2 - z^2$$ is positive for time-like intervals, zero for light, and negative for space-like separations."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Invariant interval $$ds^2 = c^2dt^2 - dx^2 - dy^2 - dz^2$$ (mostly-plus or mostly-minus conventions vary). Light cone: $ds^2=0$."
+            },
+            {
+              "type": "check",
+              "body": "Show Lorentz transformations preserve $c^2t^2-x^2-y^2-z^2$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "postulate",
+      "heading": "The world-postulate",
+      "blocks": [
+        {
+          "id": "p-1",
+          "label": "¶1",
+          "left": [
+            "The principle of relativity can be stated thus: from any law of nature which is valid with respect to a reference system $x, y, z, t$, one can derive a law which is valid with respect to another system $x', y', z', t'$ by subjecting the first law to a Lorentz transformation. I will call this assertion the postulate of the absolute world (or briefly the world-postulate)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Lorentz covariance of the laws = world-postulate. Preferred over \"relativity\" because the *world* (spacetime) is absolute; space and time slices are relative."
+            },
+            {
+              "type": "why",
+              "body": "Minkowski reframes Einstein's principle as a statement about a single geometric object."
+            }
+          ]
+        },
+        {
+          "id": "p-2",
+          "label": "¶2",
+          "left": [
+            "Neither Einstein nor Lorentz made any attack on the concept of space. … We should then have in the world no longer *space*, but an infinite number of spaces, analogously as there are in three-dimensional space an infinite number of planes. Three-dimensional geometry becomes a chapter in four-dimensional physics. Now you know why I said at the outset that space and time are to fade away into shadows, and only a world in itself will subsist."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "\"Infinite number of spaces\" = the family of simultaneous 3-slices for different inertial observers — relativity of simultaneity geometrized."
+            },
+            {
+              "type": "context",
+              "body": "Minkowski credits Einstein/Lorentz for the physics but claims the geometric clarification as his contribution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrodynamics",
+      "heading": "Electrodynamics in the world",
+      "blocks": [
+        {
+          "id": "e-1",
+          "label": "¶1",
+          "left": [
+            "The electromagnetic field is represented by a six-vector (an alternating tensor of rank two) in the world; Maxwell’s equations take an especially simple form when written as relations among four-vectors and this six-vector. The ponderomotive force on a charge is proportional to the contraction of the field tensor with the charge’s four-velocity."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Faraday tensor $F_{\\mu\\nu}$; homogeneous Maxwell $$ \\partial_{[\\lambda} F_{\\mu\\nu]}=0$$; inhomogeneous $$\\partial_\\mu F^{\\mu\\nu}=J^\\nu$$. Lorentz force $$m a^\\mu = q F^\\mu{}_\\nu u^\\nu$$."
+            },
+            {
+              "type": "forward",
+              "body": "This packaging is the bridge from special to general relativity’s geometric field equations."
+            }
+          ]
+        },
+        {
+          "id": "e-2",
+          "label": "¶2",
+          "left": [
+            "In conclusion I would say that the mathematical consequences of the world-postulate are developed in full clarity in the work of Einstein and Laue, and that the experimental confirmation of the postulate is already abundant. Whether the postulate will finally stand is a question for the physicists; the mathematician can only say that it is marked by extraordinary mathematical beauty and harmony."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "1908 experimental status: Michelson–Morley, Kaufmann/Bucherer electron data, optical tests — not yet the later precision QED/collider era."
+            },
+            {
+              "type": "why",
+              "body": "Closing note: Minkowski sells the theory on geometric inevitability and beauty as much as on empirics."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

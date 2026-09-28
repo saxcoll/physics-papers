@@ -2,7 +2,283 @@
   "id": "bohr-1913-atoms",
   "title": "On the Constitution of Atoms and Molecules, Part I",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Part I only (Binding of Electrons by Positive Nuclei). English original from Project Gutenberg ebook #72787 (US public domain), lightly cleaned of page markers and footnote callouts. Some middle algebraic displays are summarised in the commentary with modern notation.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "IN order to explain the results of experiments on scattering of a rays by matter Prof. Rutherford has given a theory of the structure of atoms. According to this theory, the atoms consist of a positively charged nucleus surrounded by a system of electrons kept together by attractive forces from the nucleus; the total negative charge of the electrons is equal to the positive charge of the nucleus. Further, the nucleus is assumed to be the seat of the essential part of the mass of the atom, and to have linear dimensions exceedingly small compared with the linear dimensions of the whole atom. The number of electrons in an atom is deduced to be approximately equal to half the atomic weight. Great interest is to be attributed to this atom-model; for, as Rutherford has shown, the assumption of the existence of nuclei, as those in question, seems to be necessary in order to account for the results of the experiments on large angle scattering of the rays."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Rutherford 1911: large-angle α scattering ⇒ concentrated positive nucleus. Bohr starts from that model."
+            },
+            {
+              "type": "notation",
+              "body": "Nuclear atom: charge $+Ne$ at a pointlike centre, $N$ electrons of charge $-e$ bound by Coulomb attraction."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2–3",
+          "left": [
+            "In an attempt to explain some of the properties of matter on the basis of this atom-model we meet, however, with difficulties of a serious nature arising from the apparent instability of the system of electrons: difficulties purposely avoided in atom-models previously considered, for instance, in the one proposed by Sir J. J. Thomson. According to the theory of the latter the atom consists of a sphere of uniform positive electrification, inside which the electrons move in circular orbits.",
+            "The principal difference between the atom-models proposed by Thomson and Rutherford consists in the circumstance that the forces acting on the electrons in the atom-model of Thomson allow of certain configurations and motions of the electrons for which the system is in a stable equilibrium; such configurations, however, apparently do not exist for the second atom-model. The nature of the difference in question will perhaps be most clearly seen by noticing that among the quantities characterizing the first atom a quantity appears—the radius of the positive sphere—of dimensions of a length and of the same order of magnitude as the linear extension of the atom, while such a length does not appear among the quantities characterizing the second atom, viz. the charges and masses of the electrons and the positive nucleus; nor can it be determined solely by help of the latter quantities."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Thomson's plum pudding has a built-in length (sphere radius); Rutherford's point nucleus does not — classical electrodynamics alone cannot fix atomic size."
+            },
+            {
+              "type": "notation",
+              "body": "Only constants available classically: $e$, $m$, $E$. No combination has dimension length. With Planck's $h$, length $\\sim h^2/(me^2)$ appears."
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "¶4–5",
+          "left": [
+            "The way of considering a problem of this kind has, however, undergone essential alterations in recent years owing to the development of the theory of the energy radiation, and the direct affirmation of the new assumptions introduced in this theory, found by experiments on very different phenomena such as specific heats, photo-electric effect, Röntgen-rays, &c. The result of the discussion of these questions seems to be a general acknowledgment of the inadequacy of the classical electrodynamics in describing the behaviour of systems of atomic size. Whatever the alteration in the laws of motion of the electrons may be, it seems necessary to introduce in the laws in question a quantity foreign to the classical electrodynamics, i. e. Planck’s constant, or as it often is called the elementary quantum of action. By the introduction of this quantity the question of the stable configuration of the electrons in the atoms is essentially changed, as this constant is of such dimensions and magnitude that it, together with the mass and charge of the particles, can determine a length of the order of magnitude required.",
+            "This paper is an attempt to show that the application of the above ideas to Rutherford’s atom-model affords a basis for a theory of the constitution of atoms. It will further be shown that from this theory we are led to a theory of the constitution of molecules."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Planck's $h$ + Rutherford nucleus → Bohr atom. Photoelectric effect and specific heats already pointed to quanta."
+            },
+            {
+              "type": "context",
+              "body": "Bohr thanks Rutherford — the work was done in Manchester."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. General Considerations",
+      "intro": "Classical Rutherford atom cannot explain stability or spectra; Planck's constant supplies a length.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1",
+          "left": [
+            "The inadequacy of the classical electrodynamics in accounting for the properties of atoms from an atom-model as Rutherford’s, will appear very clearly if we consider a simple system consisting of a positively charged nucleus of very small dimensions and an electron describing closed orbits around it. For simplicity, let us assume that the mass of the electron is negligibly small in comparison with that of the nucleus, and further, that the velocity of the electron is small compared with that of light."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Classical Rutherford atom radiates continuously and spirals in — no stable size, no sharp spectral lines."
+            },
+            {
+              "type": "notation",
+              "body": "Without radiation: Kepler problem with $E=-W$ (binding), frequency of revolution $\\omega$ and size fixed by $W$."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶2",
+          "left": [
+            "Let us at first assume that there is no energy radiation. In this case the electron will describe stationary elliptical orbits. The frequency of revolution and the major-axis of the orbit will depend on the amount of energy which must be transferred to the system in order to remove the electron to an infinitely great distance apart from the nucleus. Denoting the charge of the electron and of the nucleus by and respectively and the mass of the electron by, we thus get Further, it can easily be shown that the mean value of the kinetic energy of the electron taken for a whole revolution is equal to. We see that if the value of is not given, there will be no values of and characteristic for the system in question."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "For circular orbits (nonrelativistic): $$W=\\frac{1}{2}\\frac{2\\pi^2 me^4}{h^2}\\cdot(\\mathrm{later\\ quantized}),\\quad 2a=\\frac{e^2}{W}$$ classically continuum of $W$."
+            },
+            {
+              "type": "check",
+              "body": "Show that $e$, $m$ alone cannot make a length; need $h$."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶3",
+          "left": [
+            "Let us now, however, take the effect of the energy radiation into account, calculated in the ordinary way from the acceleration of the electron. In this case the electron will no longer describe stationary orbits. will continuously increase, and the electron will approach the nucleus describing orbits of smaller and smaller dimensions, and with greater and greater frequency; the electron on the average gaining in kinetic energy at the same time as the whole system loses energy. This process will go on until the dimensions of the orbit are of the same order of magnitude as the dimensions of the electron or those of the nucleus. A simple calculation shows that the energy radiated out during the process considered will be enormously great compared with that radiated out by ordinary molecular processes."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Including Larmor radiation: electron spirals into the nucleus in a tiny fraction of a second — contradicts stable matter."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "¶4",
+          "left": [
+            "It is obvious that the behaviour of such a system will be very different from that of an atomic system occurring in nature. In the first place, the actual atoms in their permanent state seem to have absolutely fixed dimensions and frequencies. Further, if we consider any molecular process, the result seems always to be that after a certain amount of energy characteristic for the systems in question is radiated out, the systems will again settle down in a stable state of equilibrium, in which the distances apart of the particles are of the same order of magnitude as before the process."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Atoms in nature do not behave like continuously radiating classical Rutherford systems — quantum hypotheses are forced."
+            }
+          ]
+        },
+        {
+          "id": "s1-5",
+          "label": "¶5",
+          "left": [
+            "Now the essential point in Planck’s theory of radiation is that the energy radiation from an atomic system does not take place in the continuous way assumed in the ordinary electrodynamics, but that it, on the contrary, takes place in distinctly separated emissions, the amount of energy radiated out from an atomic vibrator of frequency in a single emission being equal to, where is an entire number, and is a universal constant."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Bohr will replace continuous radiation by jumps between stationary states."
+            }
+          ]
+        },
+        {
+          "id": "s1-6",
+          "label": "¶6",
+          "left": [
+            "Returning to the simple case of an electron and a positive nucleus considered above, let us assume that the electron at the beginning of the interaction with the nucleus was at a great distance apart from the nucleus, and had no sensible velocity relative to the latter. Let us further assume that the electron after the interaction has taken place has settled down in a stationary orbit around the nucleus. We shall, for reasons referred to later, assume that the orbit in question is circular; this assumption will, however, make no alteration in the calculations for systems containing only a single electron."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Dimensional analysis: $a_0\\sim h^2/(m e^2)$ (Gaussian) or $a_0=4\\pi\\epsilon_0\\hbar^2/(me^2)$ (SI) — the Bohr radius."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2–5. Spectra and stationary states (selected)",
+      "intro": "Bohr's quantum postulates yield the hydrogen spectrum and a stable ground state.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶1",
+          "left": [
+            "The excellent agreement between the calculated and observed values of the ratios between the wave-lengths in question seems a strong argument in favour of the validity of the foundation of Nicholson’s calculations. Serious objections, however, may be raised against the theory. These objections are intimately connected with the problem of the homogeneity of the radiation emitted. In Nicholson’s calculations the frequency of lines in a line-spectrum is identified with the frequency of vibration of a mechanical system in a distinctly indicated state of equilibrium. As a relation from Planck's theory is used, we might expect that the radiation is sent out in quanta; but systems like those considered, in which the frequency is a function of the energy, cannot emit a finite amount of a homogeneous radiation; for, as soon as the emission of radiation is started, the energy and also the frequency of the system are altered. Further, according to the calculation of Nicholson, the systems are unstable for some modes of vibration. Apart from such objections—which may be only formal (see p. 23)—it must be remarked, that the theory in the form given does not seem to be able to account for the well-known laws of Balmer and Rydberg connecting the frequencies of the lines in the line-spectra of the ordinary elements."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Bohr frequency condition (modern form): $$h\\nu = E_m - E_n$$ for a jump between stationary states."
+            },
+            {
+              "type": "why",
+              "body": "Radiation is emitted only in transitions, not while the electron stays in a stationary orbit — breaks classical electrodynamics locally."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "¶2",
+          "left": [
+            "It will now be attempted to show that the difficulties in question disappear if we consider the problems from the point of view taken in this paper. Before proceeding it may be useful to restate briefly the ideas characterizing the calculations on p. 5. The principal assumptions used are:"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Angular-momentum postulate for circular orbits: $$m v r = n\\hbar = n h/(2\\pi).$$ Combined with Coulomb force $$mv^2/r = e^2/r^2$$ (Gaussian) yields $$E_n = -\\frac{2\\pi^2 me^4}{h^2}\\frac{1}{n^2}.$$"
+            },
+            {
+              "type": "forward",
+              "body": "This is the origin of $E_n=-13.6\\,\\mathrm{eV}/n^2$ for hydrogen."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "¶3",
+          "left": [
+            "(1) That the dynamical equilibrium of the systems in the stationary states can be discussed by help of the ordinary mechanics, while the passing of the systems between different stationary states cannot be treated on that basis."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Balmer formula recovered: $$\\frac{1}{\\lambda}=R\\left(\\frac{1}{2^2}-\\frac{1}{n^2}\\right),\\quad R=\\frac{2\\pi^2 me^4}{h^3 c}.$$"
+            },
+            {
+              "type": "check",
+              "body": "Compute $R$ from $e,m,h,c$ and compare to the experimental Rydberg constant."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "¶4",
+          "left": [
+            "(2) That the latter process is followed by the emission of a homogeneous radiation, for which the relation between the frequency and the amount of energy emitted is the one given by Planck's theory."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Ritz combination principle and spectral series become differences of terms $T_n\\propto 1/n^2$."
+            }
+          ]
+        },
+        {
+          "id": "s2-5",
+          "label": "¶5",
+          "left": [
+            "The first assumption seems to present itself; for it is known that the ordinary mechanics cannot have an absolute validity, but will only hold in calculations of certain mean values of the motion of the electrons. On the other hand, in the calculations of the dynamical equilibrium in a stationary state in which there is no relative displacement of the particles, we need not distinguish between the actual motions and their mean values. The second assumption is in obvious contrast to the ordinary ideas of electrodynamics, but appears to be necessary in order to account for experimental facts."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The same $h$ that fits black-body and photoelectric data now fixes the hydrogen spectrum — unifying power."
+            }
+          ]
+        },
+        {
+          "id": "s2-6",
+          "label": "¶6",
+          "left": [
+            "In the calculations on page 5 we have further made use of the more special assumptions, viz. that the different stationary states correspond to the emission of a different number of Planck’s energy-quanta, and that the frequency of the radiation emitted during the passing of the system from a state in which no energy is yet radiated out to one of the stationary states, is equal to half the frequency of revolution of the electron in the latter state. We can, however (see §3), also arrive at the expressions (3) for the stationary states by using assumptions of somewhat different form. We shall, therefore, postpone the discussion of the special assumptions, and first show how by the help of the above principal assumptions, and of the expressions (3) for the stationary states, we can account for the line-spectrum of hydrogen."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Correspondence principle (later Bohr): for large $n$, quantum frequencies approach classical orbital harmonics."
+            }
+          ]
+        },
+        {
+          "id": "s2-7",
+          "label": "¶7",
+          "left": [
+            "Spectrum of Hydrogen.—General evidence indicates that an atom of hydrogen consists simply of a single electron rotating round a positive nucleus of charge . The reformation of a hydrogen atom, when the electron has been removed to great distances away from the nucleus—e. g.. by the effect of electrical discharge in a vacuum tube—will accordingly correspond to the binding of an electron by a positive nucleus considered on p. 5. If in (3) we put, we get for the total amount of energy radiated out by the formation of one of the stationary states,"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Helium and multi-electron atoms are harder; Part I focuses on the one-electron binding problem."
+            }
+          ]
+        },
+        {
+          "id": "s2-8",
+          "label": "¶8",
+          "left": [
+            "The amount of energy emitted by the passing of the system from a state corresponding to to one corresponding to, is consequently"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Ionization energy of H: $|E_1|=13.6\\,\\mathrm{eV}$. First line of Lyman series: $E_2\\to E_1$ gives UV photon."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

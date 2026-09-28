@@ -3,15 +3,15 @@
   "title": "Does the Inertia of a Body Depend Upon Its Energy-Content?",
   "textMode": "hosted",
   "status": "complete",
-  "readerNote": "Perrett–Jeffery translation from Methuen 1923 (US PD), via the Fourmilab transcription. Display math restores the §8 energy-transformation formulae that the HTML source rendered as images.",
+  "readerNote": "Left column is the 1923 Methuen translation by W. Perrett and G. B. Jeffery (US public domain), from Fourmilab's HTML of that edition. Display mathematics uses KaTeX equivalents of Einstein's equations; the Methuen text already writes $c$ for the speed of light (Einstein's 1905 German used $V$).",
   "sections": [
     {
-      "id": "opening",
-      "heading": "The argument",
-      "intro": "A three-page sequel to electrodynamics of moving bodies: radiation carries inertia.",
+      "id": "argument",
+      "heading": "Does the Inertia of a Body Depend Upon Its Energy-Content?",
+      "intro": "A three-page sequel to the June 1905 electrodynamics paper. Einstein applies the already-derived transformation of radiation energy to a body that emits two equal light pulses in opposite directions, and reads off a mass change $\\Delta m = L/c^2$.",
       "blocks": [
         {
-          "id": "open-1",
+          "id": "arg-1",
           "label": "¶1",
           "left": [
             "The results of the previous investigation lead to a very interesting conclusion, which is here to be deduced."
@@ -19,16 +19,17 @@
           "right": [
             {
               "type": "context",
-              "body": "\"Previous investigation\" = the June 1905 electrodynamics paper, especially §8 (energy of a light complex transforms like frequency)."
+              "title": "Sequel to June 1905",
+              "body": "\"Previous investigation\" is *On the Electrodynamics of Moving Bodies* (*Annalen* 17, 1905). This note appeared in *Annalen der Physik* 18 (1905), 639–641, dated 27 September 1905 — about three months later."
             },
             {
               "type": "why",
-              "body": "Einstein flags that mass–energy is a *corollary* of special relativity plus Maxwell energy, not an independent axiom."
+              "body": "Einstein does not re-derive Lorentz transformations here. He imports one result (the energy of a light pulse in a moving frame) and asks what that implies for the *inertia* of the emitter."
             }
           ]
         },
         {
-          "id": "open-2",
+          "id": "arg-2",
           "label": "¶2–3",
           "left": [
             "I based that investigation on the Maxwell-Hertz equations for empty space, together with the Maxwellian expression for the electromagnetic energy of space, and in addition the principle that:—",
@@ -36,158 +37,240 @@
           ],
           "right": [
             {
+              "type": "context",
+              "body": "The starting point is vacuum Maxwell theory plus the relativity principle already used in the June paper — not a new mechanical postulate about mass."
+            },
+            {
               "type": "notation",
-              "body": "Inputs: vacuum Maxwell equations, electromagnetic field energy density (Maxwell), and the relativity postulate. The light postulate is already in Maxwell (footnote)."
+              "body": "In modern language: the laws of physics take the same form in every inertial frame. Energy and momentum of fields transform as components of a four-vector (or of the stress–energy tensor); Einstein works component-wise with the 1905 transformation formulae."
             },
             {
               "type": "forward",
-              "body": "Later textbook derivations often use four-momentum; Einstein's 1905 route stays close to §8's light-energy transformation."
+              "body": "The italicised statement is the same \"Principle of Relativity\" elevated to a postulate in the June paper. Minkowski (1908) will later geometrize it as invariance under Lorentz transformations in spacetime."
             }
           ]
         },
         {
-          "id": "open-3",
+          "id": "arg-3",
           "label": "¶4",
           "left": [
-            "With these principles as my basis I deduced inter alia the following result (§ 8):— Let a system of plane waves of light, referred to the system of co-ordinates $(x, y, z)$, possess the energy $l$; let the direction of the ray (the wave-normal) make an angle $\\phi$ with the axis of $x$ of the system. If we introduce a new system of co-ordinates $(\\xi, \\eta, \\zeta)$ moving in uniform parallel translation with respect to the system $(x, y, z)$, and having its origin of co-ordinates in motion along the axis of $x$ with the velocity $v$, then this quantity of light—measured in the system $(\\xi, \\eta, \\zeta)$—possesses the energy $$l^*=l\\frac{1-\\frac{v}{c}\\cos\\phi}{\\sqrt{1-v^2/c^2}},$$ where $c$ denotes the velocity of light. We shall make use of this result in what follows."
-          ],
-          "right": [
-            {
-              "type": "notation",
-              "body": "From electrodynamics §8: light-complex energy transforms as $$E' = E\\frac{1-\\beta\\cos\\phi}{\\sqrt{1-\\beta^2}},\\quad \\beta=v/c$$ — same factor as frequency (so $E/\\nu$ is invariant)."
-            },
-            {
-              "type": "check",
-              "body": "Set $\\phi=0$ (light along the boost). Recover the longitudinal Doppler/energy factor $\\sqrt{(1-\\beta)/(1+\\beta)}$."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "emission",
-      "heading": "Emission thought-experiment",
-      "blocks": [
-        {
-          "id": "em-1",
-          "label": "¶5",
-          "left": [
-            "Let there be a stationary body in the system $(x, y, z)$, and let its energy—referred to the system $(x, y, z)$ be $E_0$. Let the energy of the body relative to the system $(\\xi, \\eta, \\zeta)$ moving as above with the velocity $v$, be $H_0$."
-          ],
-          "right": [
-            {
-              "type": "notation",
-              "body": "Body at rest in lab $K=(x,y,z)$ with energy $E_0$. Same body, energy $H_0$ as judged in frame $k$ moving at $v$ along $x$."
-            }
-          ]
-        },
-        {
-          "id": "em-2",
-          "label": "¶6",
-          "left": [
-            "Let this body send out, in a direction making an angle $\\phi$ with the axis of $x$, plane waves of light, of energy $\\tfrac{1}{2}L$ measured relatively to $(x, y, z)$, and simultaneously an equal quantity of light in the opposite direction. Meanwhile the body remains at rest with respect to the system $(x, y, z)$. The principle of energy must apply to this process, and in fact (by the principle of relativity) with respect to both systems of co-ordinates. If we call the energy of the body after the emission of light $E_1$ or $H_1$ respectively, measured relatively to the system $(x, y, z)$ or $(\\xi, \\eta, \\zeta)$ respectively, then by employing the relation given above we obtain $$E_0 = E_1 + \\tfrac{1}{2}L + \\tfrac{1}{2}L,$$ $$H_0 = H_1 + \\tfrac{1}{2}L\\frac{1-\\frac{v}{c}\\cos\\phi}{\\sqrt{1-v^2/c^2}} + \\tfrac{1}{2}L\\frac{1+\\frac{v}{c}\\cos\\phi}{\\sqrt{1-v^2/c^2}} = H_1 + \\frac{L}{\\sqrt{1-v^2/c^2}}.$$"
-          ],
-          "right": [
-            {
-              "type": "why",
-              "body": "Equal opposite pulses cancel momentum in the rest frame, so the body stays at rest in $K$ — no recoil kinematics to track. Energy bookkeeping alone suffices."
-            },
-            {
-              "type": "derivation",
-              "body": "Opposite rays: $\\phi$ and $\\phi+\\pi$ replace $\\cos\\phi$ by $-\\cos\\phi$. The $\\pm\\beta\\cos\\phi$ terms cancel, leaving $$H_0-H_1 = L/\\sqrt{1-v^2/c^2}.$$ In $K$: $E_0-E_1=L$."
-            }
-          ]
-        },
-        {
-          "id": "em-3",
-          "label": "¶7",
-          "left": [
-            "By subtraction we obtain from these equations $$H_0 - E_0 - (H_1 - E_1) = L\\left\\{\\frac{1}{\\sqrt{1-v^2/c^2}}-1\\right\\}.$$"
-          ],
-          "right": [
-            {
-              "type": "derivation",
-              "body": "$(H_0-H_1)-(E_0-E_1)= L/\\sqrt{1-\\beta^2} - L$."
-            }
-          ]
-        },
-        {
-          "id": "em-4",
-          "label": "¶8–9",
-          "left": [
-            "The two differences of the form $H-E$ occurring in this expression have simple physical significations. $H$ and $E$ are energy values of the same body referred to two systems of co-ordinates which are in motion relatively to each other, the body being at rest in one of the two systems (system $(x, y, z)$). Thus it is clear that the difference $H-E$ can differ from the kinetic energy $K$ of the body, with respect to the other system $(\\xi, \\eta, \\zeta)$, only by an additive constant $C$, which depends on the choice of the arbitrary additive constants of the energies $H$ and $E$. Thus we may place $$H_0 - E_0 = K_0 + C,\\qquad H_1 - E_1 = K_1 + C,$$ since $C$ does not change during the emission of light. So we have $$K_0 - K_1 = L\\left\\{\\frac{1}{\\sqrt{1-v^2/c^2}}-1\\right\\}.$$"
-          ],
-          "right": [
-            {
-              "type": "notation",
-              "body": "Identify $H-E$ with kinetic energy $K$ up to a frame-independent additive constant $C$. Emission changes kinetic energy by $$\\Delta K = L(\\gamma-1),\\quad \\gamma=(1-v^2/c^2)^{-1/2}.$$"
-            },
-            {
-              "type": "why",
-              "body": "The constant $C$ drops out of the *difference* $K_0-K_1$, which is what carries physical content."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "conclusion",
-      "heading": "Mass as energy-content",
-      "blocks": [
-        {
-          "id": "con-1",
-          "label": "¶10–11",
-          "left": [
-            "The kinetic energy of the body with respect to $(\\xi, \\eta, \\zeta)$ diminishes as a result of the emission of light, and the amount of diminution is independent of the properties of the body. Moreover, the difference $K_0 - K_1$, like the kinetic energy of the electron (§ 10), depends on the velocity.",
-            "Neglecting magnitudes of fourth and higher orders we may place $$K_0 - K_1 = \\tfrac{1}{2}\\frac{L}{c^2}v^2.$$"
-          ],
-          "right": [
-            {
-              "type": "derivation",
-              "body": "Expand $\\gamma-1 = (1-\\beta^2)^{-1/2}-1 \\approx \\tfrac{1}{2}\\beta^2 + \\tfrac{3}{8}\\beta^4+\\cdots$, so $$L(\\gamma-1)\\approx \\tfrac{1}{2}(L/c^2)v^2$$ to order $v^2/c^2$."
-            },
-            {
-              "type": "notation",
-              "body": "Comparing with Newtonian $K=\\tfrac{1}{2}mv^2$, the effective mass drop is $\\Delta m = L/c^2$."
-            }
-          ]
-        },
-        {
-          "id": "con-2",
-          "label": "¶12",
-          "left": [
-            "From this equation it directly follows that:— If a body gives off the energy $L$ in the form of radiation, its mass diminishes by $L/c^2$. The fact that the energy withdrawn from the body becomes energy of radiation evidently makes no difference, so that we are led to the more general conclusion that The mass of a body is a measure of its energy-content; if the energy changes by $L$, the mass changes in the same sense by $L/9\\times 10^{20}$, the energy being measured in ergs, and the mass in grammes."
-          ],
-          "right": [
-            {
-              "type": "forward",
-              "body": "In modern notation $E=mc^2$ (or $\\Delta E=\\Delta m\\, c^2$). Einstein writes $L$ for energy; $9\\times 10^{20}$ is $c^2$ in cm²/s²."
-            },
-            {
-              "type": "why",
-              "body": "He generalises beyond radiation: *any* energy change shifts inertial mass — the conceptual leap from the special emission setup."
-            },
-            {
-              "type": "check",
-              "body": "Convert: with $c=3\\times 10^{10}\\,\\mathrm{cm/s}$, show $c^2=9\\times 10^{20}\\,\\mathrm{cm}^2/\\mathrm{s}^2$."
-            }
-          ]
-        },
-        {
-          "id": "con-3",
-          "label": "¶13–14",
-          "left": [
-            "It is not impossible that with bodies whose energy-content is variable to a high degree (e.g. with radium salts) the theory may be successfully put to the test.",
-            "If the theory corresponds to the facts, radiation conveys inertia between the emitting and absorbing bodies."
+            "With these principles* as my basis I deduced *inter alia* the following result (§ 8):—",
+            "Let a system of plane waves of light, referred to the system of co-ordinates $(x, y, z)$, possess the energy $l$; let the direction of the ray (the wave-normal) make an angle $\\phi$ with the axis of $x$ of the system. If we introduce a new system of co-ordinates $(\\xi, \\eta, \\zeta)$ moving in uniform parallel translation with respect to the system $(x, y, z)$, and having its origin of co-ordinates in motion along the axis of $x$ with the velocity $v$, then this quantity of light—measured in the system $(\\xi, \\eta, \\zeta)$—possesses the energy\n\n$$l^* = l \\frac{1 - \\frac{v}{c}\\cos\\phi}{\\sqrt{1 - v^2/c^2}}$$\n\nwhere $c$ denotes the velocity of light. We shall make use of this result in what follows."
           ],
           "right": [
             {
               "type": "context",
-              "body": "1905 radium was the obvious high energy-density candidate; binding-energy mass defects in nuclei came later as the clean test."
+              "title": "Footnote",
+              "body": "Methuen footnote (Einstein's): *The principle of the constancy of the velocity of light is of course contained in Maxwell's equations.* So the light postulate is treated as already built into the field equations used in §8 of the June paper."
+            },
+            {
+              "type": "notation",
+              "body": "Frame $K$: coordinates $(x,y,z)$, body at rest later. Frame $K'$: $(\\xi,\\eta,\\zeta)$, moving at velocity $v$ along $K$'s $x$-axis. A light pulse of energy $l$ in $K$, propagating at angle $\\phi$ to that axis, has energy $l^*$ in $K'$.\n\nModern four-vector form: if a null four-momentum has energy $E$ and direction cosine $\\cos\\phi$ in $K$, a boost gives $$E' = \\gamma E\\bigl(1 - \\beta\\cos\\phi\\bigr),$$ with $\\beta = v/c$ and $\\gamma = 1/\\sqrt{1-\\beta^2}$ — exactly Einstein's formula (his $l^*$)."
+            },
+            {
+              "type": "derivation",
+              "body": "This is §8 of the electrodynamics paper: transforming the Maxwell field of a plane wave under the Lorentz transformation and integrating the Poynting energy. Aberration also shifts the angle; only the energy formula is needed here."
+            },
+            {
+              "type": "check",
+              "body": "Set $\\phi = 0$ (light along the boost). Then $l^* = l\\sqrt{(1-\\beta)/(1+\\beta)}$. Does that match the relativistic Doppler factor for energy (and frequency) of a photon?"
+            }
+          ]
+        },
+        {
+          "id": "arg-4",
+          "label": "¶5",
+          "left": [
+            "Let there be a stationary body in the system $(x, y, z)$, and let its energy—referred to the system $(x, y, z)$—be $E_0$. Let the energy of the body relative to the system $(\\xi, \\eta, \\zeta)$, moving as above with the velocity $v$, be $H_0$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "$E_0$: total energy of the body in its rest frame $K$.\n\n$H_0$: energy of the *same* body as measured in the moving frame $K'$ (so in $K'$ the body moves at $-v$).\n\nSubscripts $0$ / $1$ will mean before / after emission."
+            },
+            {
+              "type": "why",
+              "body": "Comparing rest-frame energy $E$ with moving-frame energy $H$ is how Einstein will isolate kinetic energy — and then watch that kinetic energy drop when the body radiates."
+            }
+          ]
+        },
+        {
+          "id": "arg-5",
+          "label": "¶6",
+          "left": [
+            "Let this body send out, in a direction making an angle $\\phi$ with the axis of $x$, plane waves of light, of energy $\\tfrac{1}{2}L$ measured relatively to $(x, y, z)$, and simultaneously an equal quantity of light in the opposite direction. Meanwhile the body remains at rest with respect to the system $(x, y, z)$. The principle of energy must apply to this process, and in fact (by the principle of relativity) with respect to both systems of co-ordinates. If we call the energy of the body after the emission of light $E_1$ or $H_1$ respectively, measured relatively to the system $(x, y, z)$ or $(\\xi, \\eta, \\zeta)$ respectively, then by employing the relation given above we obtain\n\n$$\\begin{aligned}\nE_0 &= E_1 + \\tfrac{1}{2}L + \\tfrac{1}{2}L, \\\\\nH_0 &= H_1 + \\tfrac{1}{2}L \\frac{1 - \\frac{v}{c}\\cos\\phi}{\\sqrt{1 - v^2/c^2}} + \\tfrac{1}{2}L \\frac{1 + \\frac{v}{c}\\cos\\phi}{\\sqrt{1 - v^2/c^2}} \\\\\n&= H_1 + \\frac{L}{\\sqrt{1 - v^2/c^2}}.\n\\end{aligned}$$"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Why two opposite pulses?",
+              "body": "Equal energies $\\tfrac{1}{2}L$ in opposite directions cancel net momentum in the rest frame, so the body stays at rest in $K$. That keeps the kinematics simple: before and after, the body is at rest in $K$ and moving at the same speed in $K'$."
+            },
+            {
+              "type": "derivation",
+              "body": "Rest frame ($K$): energy conservation is immediate — $$E_0 = E_1 + L.$$\n\nMoving frame ($K'$): apply the §8 formula to each pulse. Opposite directions mean $\\phi$ and $\\phi+\\pi$, so $\\cos\\phi \\to -\\cos\\phi$. The two Doppler-like factors add:\n\n$$\\tfrac{1}{2}L\\,\\gamma(1-\\beta\\cos\\phi) + \\tfrac{1}{2}L\\,\\gamma(1+\\beta\\cos\\phi) = L\\gamma,$$\n\nwith $\\gamma = 1/\\sqrt{1-v^2/c^2}$. The $\\cos\\phi$ terms cancel — another reason for opposite beams."
+            },
+            {
+              "type": "notation",
+              "body": "Modern shorthand: in the rest frame the radiated four-momentum is pure energy $L$ with zero net three-momentum. Under a boost, that becomes energy $\\gamma L$ (and momentum $\\gamma L v/c^2$) in $K'$."
+            },
+            {
+              "type": "check",
+              "body": "Verify the algebra: expand the second line and confirm the $\\cos\\phi$ pieces cancel, leaving $H_0 = H_1 + L/\\sqrt{1-v^2/c^2}$."
+            }
+          ]
+        },
+        {
+          "id": "arg-6",
+          "label": "¶7",
+          "left": [
+            "By subtraction we obtain from these equations\n\n$$H_0 - E_0 - (H_1 - E_1) = L\\left\\{\\frac{1}{\\sqrt{1 - v^2/c^2}} - 1\\right\\}.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From $E_0 - E_1 = L$ and $H_0 - H_1 = L\\gamma$,\n\n$$(H_0 - E_0) - (H_1 - E_1) = (H_0 - H_1) - (E_0 - E_1) = L\\gamma - L = L(\\gamma - 1).$$\n\nThat is Einstein's displayed equation."
+            },
+            {
+              "type": "why",
+              "body": "Subtracting isolates how the *difference* between moving-frame and rest-frame energy changes. That difference will be identified with kinetic energy."
+            }
+          ]
+        },
+        {
+          "id": "arg-7",
+          "label": "¶8",
+          "left": [
+            "The two differences of the form $H - E$ occurring in this expression have simple physical significations. $H$ and $E$ are energy values of the same body referred to two systems of co-ordinates which are in motion relatively to each other, the body being at rest in one of the two systems (system $(x, y, z)$). Thus it is clear that the difference $H - E$ can differ from the kinetic energy $K$ of the body, with respect to the other system $(\\xi, \\eta, \\zeta)$, only by an additive constant $C$, which depends on the choice of the arbitrary additive constants of the energies $H$ and $E$. Thus we may place\n\n$$\\begin{aligned}\nH_0 - E_0 &= K_0 + C, \\\\\nH_1 - E_1 &= K_1 + C,\n\\end{aligned}$$\n\nsince $C$ does not change during the emission of light. So we have\n\n$$K_0 - K_1 = L\\left\\{\\frac{1}{\\sqrt{1 - v^2/c^2}} - 1\\right\\}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Write $H = E_{\\mathrm{rest}} + K + C'$ in loose modern language: the energy in $K'$ equals rest energy plus kinetic energy, up to an additive zero of energy. Einstein's $C$ absorbs the convention for where energy is zero; it drops out of *differences*."
+            },
+            {
+              "type": "why",
+              "body": "The key identification: $H - E$ tracks kinetic energy in $K'$ (plus a process-independent constant). Therefore a drop in $H - E$ is a drop in kinetic energy at fixed velocity — which can only mean the inertial mass fell."
+            },
+            {
+              "type": "context",
+              "body": "In 1905 \"rest energy\" $mc^2$ is not yet a standard term; Einstein reasons through kinetic energy $K(v)$ as in §10 of the electrodynamics paper. The rest-energy interpretation is implicit in the mass shift he is about to state."
+            },
+            {
+              "type": "check",
+              "body": "Why can $C$ be taken the same before and after emission? What would go wrong if the zero of energy depended on the body's internal state in a frame-dependent way?"
+            }
+          ]
+        },
+        {
+          "id": "arg-8",
+          "label": "¶9",
+          "left": [
+            "The kinetic energy of the body with respect to $(\\xi, \\eta, \\zeta)$ diminishes as a result of the emission of light, and the amount of diminution is independent of the properties of the body. Moreover, the difference $K_0 - K_1$, like the kinetic energy of the electron (§ 10), depends on the velocity."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Independence of the body's \"properties\" (composition, binding, etc.) is what licenses a *universal* mass–energy link: any energy loss $L$ costs the same inertia, regardless of what the body is made of."
+            },
+            {
+              "type": "context",
+              "body": "§ 10 of the June paper gave the kinetic energy of a slowly accelerated electron, $$K = mc^2\\left(\\frac{1}{\\sqrt{1-v^2/c^2}} - 1\\right),$$ reducing to $\\tfrac{1}{2}mv^2$ at low speed. Einstein is matching the $v$-dependence of $K_0 - K_1$ to that formula."
             },
             {
               "type": "forward",
-              "body": "\"Radiation conveys inertia\" is the conservation-law reading: the field carries the missing $L/c^2$ as momentum/energy flux to the absorber."
+              "body": "Universality of $E \\leftrightarrow m$ later underwrites nuclear mass defects, pair production, and the idea that *all* forms of energy gravitate in general relativity."
+            }
+          ]
+        },
+        {
+          "id": "arg-9",
+          "label": "¶10",
+          "left": [
+            "Neglecting magnitudes of fourth and higher orders we may place\n\n$$K_0 - K_1 = \\frac{1}{2}\\frac{L}{c^2} v^2.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Expand $\\gamma = (1 - \\beta^2)^{-1/2}$ for small $\\beta = v/c$:\n\n$$\\gamma - 1 = \\tfrac{1}{2}\\beta^2 + \\tfrac{3}{8}\\beta^4 + \\cdots.$$\n\nDrop $O(\\beta^4)$ and higher:\n\n$$L(\\gamma - 1) \\approx L \\cdot \\tfrac{1}{2}\\frac{v^2}{c^2} = \\tfrac{1}{2}\\left(\\frac{L}{c^2}\\right) v^2.$$\n\nCompare with Newtonian kinetic energy $\\tfrac{1}{2} m v^2$: the coefficient of $\\tfrac{1}{2}v^2$ has fallen by $L/c^2$."
+            },
+            {
+              "type": "notation",
+              "body": "Without the low-speed expansion one already has the exact statement $$\\Delta K = L(\\gamma - 1) = \\bigl(\\gamma mc^2\\bigr)\\big|_{\\Delta m = L/c^2},$$ i.e. the change in relativistic kinetic energy of a mass $L/c^2$ moving at speed $v$. Einstein's first publication emphasises the Newtonian limit readers knew."
+            },
+            {
+              "type": "check",
+              "body": "Carry the expansion one more term. What is the $O(v^4/c^4)$ correction to $K_0 - K_1$, and does it still match $\\Delta m = L/c^2$ in the full relativistic $K = mc^2(\\gamma-1)$?"
+            }
+          ]
+        },
+        {
+          "id": "arg-10",
+          "label": "¶11",
+          "left": [
+            "From this equation it directly follows that:—",
+            "If a body gives off the energy $L$ in the form of radiation, its mass diminishes by $L/c^2$. The fact that the energy withdrawn from the body becomes energy of radiation evidently makes no difference, so that we are led to the more general conclusion that",
+            "The mass of a body is a measure of its energy-content; if the energy changes by $L$, the mass changes in the same sense by $L/9 \\times 10^{20}$, the energy being measured in ergs, and the mass in grammes."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Origin of $E = mc^2$",
+              "body": "Einstein writes the mass change as $\\Delta m = L/c^2$. With modern letter $E$ for energy this is $E = mc^2$ (or $\\Delta E = \\Delta m\\, c^2$). The paper never writes the three-character formula; the italicised sentences *are* that claim."
+            },
+            {
+              "type": "notation",
+              "body": "cgs arithmetic: $c = 3 \\times 10^{10}\\,\\mathrm{cm/s}$, so $c^2 = 9 \\times 10^{20}\\,\\mathrm{cm}^2/\\mathrm{s}^2$. One gram of mass corresponds to $9 \\times 10^{20}\\,\\mathrm{erg}$ of energy. In SI: $c^2 \\approx 9 \\times 10^{16}\\,\\mathrm{J/kg}$."
+            },
+            {
+              "type": "why",
+              "body": "The \"evidently makes no difference\" step generalises beyond radiation: any loss of energy — heat, binding energy, later nuclear energy — should change inertia the same way. That extrapolation is bold; the thought experiment only *proved* the radiation case."
+            },
+            {
+              "type": "context",
+              "body": "Hasenöhrl (1904) and others had related electromagnetic energy to inertia of cavities; Einstein's argument is for an arbitrary body and rests on relativity of energy, not on a specific ether-cavity model. Priority subtleties exist in the historical literature; the clean $\\Delta m = L/c^2$ statement and its generality are what made this note canonical."
+            }
+          ]
+        },
+        {
+          "id": "arg-11",
+          "label": "¶12",
+          "left": [
+            "It is not impossible that with bodies whose energy-content is variable to a high degree (e.g. with radium salts) the theory may be successfully put to the test."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "In 1905 radium was the poster child for large, mysterious energy release (Becquerel, Curie, Rutherford). Einstein hopes a measurable mass defect might accompany that energy loss. Ordinary chemical energies are far too small: $\\Delta m = \\Delta E/c^2$ is tiny."
+            },
+            {
+              "type": "forward",
+              "body": "Precision tests came much later via nuclear mass spectroscopy and particle physics (binding energies, annihilation). Radioactive heat alone was not a clean 1905-era check of $E = mc^2$, though nuclear mass defects eventually confirmed it spectacularly."
+            },
+            {
+              "type": "check",
+              "body": "Estimate: if 1 g of radium releases roughly $10^9\\,\\mathrm{J}$ over its active life (order-of-magnitude), what mass change $\\Delta m = E/c^2$ does that imply? Is a 1905 chemical balance sensitive enough?"
+            }
+          ]
+        },
+        {
+          "id": "arg-12",
+          "label": "¶13",
+          "left": [
+            "If the theory corresponds to the facts, radiation conveys inertia between the emitting and absorbing bodies."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Closing moral: inertia is not locked inside matter alone — energy in transit (radiation) carries the inertia lost by the emitter until an absorber gains it. Mass is bookkeeping for energy."
+            },
+            {
+              "type": "notation",
+              "body": "A pulse of energy $L$ carries inertial mass $L/c^2$ and momentum $L/c$ (for a directed beam). Two opposite beams cancel momentum but still remove net mass $L/c^2$ from the emitter."
+            },
+            {
+              "type": "forward",
+              "body": "This \"inertia of energy\" theme runs through relativity: stress–energy as source of gravity in GR, photon mass-equivalent in cosmology, and the everyday slogan that mass and energy are the same resource."
             }
           ]
         }
