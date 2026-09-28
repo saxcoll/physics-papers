@@ -2,7 +2,298 @@
   "id": "oppenheimer-volkoff-1939",
   "title": "On Massive Neutron Cores",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Paraphrase only — the 1939 Physical Review text may still be under US copyright. Open the original at https://doi.org/10.1103/PhysRev.55.374 alongside this page. Left-column wording is ours except briefly quoted, attributed phrases.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "I. Introduction",
+      "intro": "Oppenheimer and Volkoff place Landau’s cold degenerate-star problem in a general-relativistic setting and ask whether a pure neutron core can support arbitrarily large mass.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "§I ¶ cold star",
+          "left": [
+            "Ordinary stellar-structure methods need assumptions about how energy is generated inside a star. Landau had urged studying first the simpler limiting case: a fixed mass of material that neither generates energy nor radiates — so that temperature drops out and pressure is fixed by density alone. That cold, degenerate picture already describes white dwarfs reasonably well, but not ordinary main-sequence stars, where energy generation and temperature gradients shape the equilibrium. Once one accepts that main-sequence luminosity comes from thermonuclear burning, Landau’s cold limit becomes interesting again: what happens after the available nuclear fuel is exhausted?"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "1930s backdrop",
+              "body": "Eddington’s *Internal Constitution of the Stars*, Strömgren’s reviews, and Gamow’s short summaries frame the classical program. Landau (1932) argued for studying cold Fermi-gas equilibria without inventing energy-source laws for convenience. Chandrasekhar’s white-dwarf work is the electron-degenerate cousin of the problem treated here for neutrons."
+            },
+            {
+              "type": "why",
+              "body": "The paper’s target is the *end state* after thermonuclear sources fail — not a model of a shining main-sequence star. That isolates the question of gravitational support against degeneracy pressure."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "§I ¶ neutron cores",
+          "left": [
+            "For a cold Fermi gas Landau found no stable equilibria above a critical mass that scales as the inverse square of the effective mass per pressure-supporting particle. For an electron–nucleus mixture with roughly two proton masses per electron that critical mass is about $1.5\\,M_\\odot$. Several authors had then suggested that, in a sufficiently massive star whose central fuel is exhausted, matter might convert into a condensed *neutron* core. Oppenheimer and Serber had estimated a *minimum* neutron-core mass of order $0.1\\,M_\\odot$ once nuclear forces are roughly included; Landau had even floated gradual core growth as a possible stellar energy source. The present question is the other end: is there an *upper* limit on how massive such a neutron core can be?"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Gamow’s nuclear texts and Landau’s 1938 *Nature* note discuss neutron cores. Oppenheimer & Serber, Phys. Rev. 54, 540 (1938), supply the ~$0.1\\,M_\\odot$ lower bound used here. The companion dynamical paper is Oppenheimer & Snyder, Phys. Rev. 55, 455 (1939), on continued gravitational contraction."
+            },
+            {
+              "type": "notation",
+              "body": "Landau’s Newtonian critical mass for a relativistically degenerate Fermi gas scales as $M_\\mathrm{crit}\\propto 1/\\mu^2$, where $\\mu$ is the mean mass per fermion that supplies the pressure. Replacing electrons by neutrons raises $\\mu$ and *lowers* the Newtonian ceiling — Landau’s neutron estimate quoted later is ~$6\\,M_\\odot$ before GR corrections."
+            },
+            {
+              "type": "forward",
+              "body": "The upper bound they seek is today’s Tolman–Oppenheimer–Volkoff (TOV) mass limit for a given equation of state — historically ~$0.7\\,M_\\odot$ for an ideal neutron Fermi gas (see [[results-1]])."
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "§I ¶ two objections",
+          "left": [
+            "Landau’s Newtonian treatment of a fully relativistically degenerate neutron gas already suggested an upper mass near $6\\,M_\\odot$, beyond which the core would tend to collapse. Oppenheimer and Volkoff raise two objections. First, at the densities and masses involved, Newtonian gravity is inadequate — general relativity is required. Second, treating the entire core as *ultra-relativistically* degenerate is suspect: the neutron’s large rest mass makes the non-relativistic Fermi equation of state more appropriate over much of the core, while the neutrons’ kinetic energy still contributes to the gravitating mass. The paper therefore develops the GR hydrostatic problem and then specializes to a cold ideal neutron gas."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The program has two upgrades at once: (1) replace Newtonian hydrostatic balance by the GR structure equations, and (2) use the full cold Fermi EOS (non-relativistic → ultra-relativistic) rather than the ultra-relativistic polytrope alone."
+            },
+            {
+              "type": "check",
+              "body": "Why does a heavier fermion (neutron vs electron) push the Landau critical mass *down* at fixed particle number density scale? Relate $M_\\mathrm{crit}$ to the fermion rest mass in the ultra-relativistic white-dwarf / neutron-core analogy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-equilibrium",
+      "heading": "II. Relativistic treatment of equilibrium",
+      "intro": "Static spherical symmetry plus a perfect-fluid stress–energy tensor yields the Tolman–Oppenheimer–Volkoff structure equations.",
+      "blocks": [
+        {
+          "id": "gr-1",
+          "label": "§II metric",
+          "left": [
+            "The most general static, spherically symmetric line element can be written $$\\mathrm{d}s^2 = -e^{\\lambda(r)}\\mathrm{d}r^2 - r^2\\mathrm{d}\\theta^2 - r^2\\sin^2\\theta\\,\\mathrm{d}\\phi^2 + e^{\\nu(r)}\\mathrm{d}t^2,$$ with two radial metric functions $\\lambda$ and $\\nu$. For matter with no transverse stresses and no bulk motion, the energy–momentum tensor in proper coordinates is that of a perfect fluid: spatial stresses equal $-p$ and the time–time component equals the energy density $\\rho$. With vanishing cosmological constant, Einstein’s equations reduce to three relations among $p$, $\\rho$, $\\lambda'$, and $\\nu'$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Modern Schwarzschild coordinates",
+              "body": "Today one usually writes $$\\mathrm{d}s^2 = -e^{2\\Phi(r)}c^2\\mathrm{d}t^2 + e^{2\\Lambda(r)}\\mathrm{d}r^2 + r^2\\mathrm{d}\\Omega^2,$$ so $\\nu\\leftrightarrow 2\\Phi$ and $\\lambda\\leftrightarrow 2\\Lambda$ (with $c=1$). Oppenheimer–Volkoff follow Tolman’s 1934 textbook conventions ($c=G=1$)."
+            },
+            {
+              "type": "context",
+              "body": "The metric and fluid reduction are taken from Tolman, *Relativity, Thermodynamics and Cosmology* (1934). Tolman’s companion paper in the same *Physical Review* issue supplies exact analytic fluid spheres used for comparison in §IV."
+            }
+          ]
+        },
+        {
+          "id": "gr-2",
+          "label": "eq. TOV",
+          "left": [
+            "Outside the star one recovers the Schwarzschild exterior: the distant-observer mass $m$ is fixed by matching at the surface where $p=0$. Inside, introducing the enclosed-mass function $u(r)$ through $$e^{-\\lambda}=1-2u/r$$ turns the field equations into the first-order system $$\\frac{\\mathrm{d}u}{\\mathrm{d}r}=4\\pi r^2\\rho,$$ $$\\frac{\\mathrm{d}p}{\\mathrm{d}r}=-\\frac{(\\rho+p)(4\\pi r^3 p+u)}{r(r-2u)},$$ together with an equation of state $p=p(\\rho)$. Starting from central pressure $p_0$ (and $u(0)=0$), one integrates outward to the radius $r_b$ where pressure vanishes; the surface value $u(r_b)$ is the gravitational mass measured at infinity."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "TOV equation",
+              "body": "The pressure gradient is the GR hydrostatic balance. Relative to the Newtonian form $\\mathrm{d}p/\\mathrm{d}r=-G\\rho m/r^2$, three relativistic corrections appear (restoring $G,c$): $\\rho+p/c^2$ instead of $\\rho$ (inertia of pressure), $m+4\\pi r^3 p/c^2$ instead of $m$ (pressure gravitates), and a redshift/curvature factor $(1-2Gm/(rc^2))^{-1}$. The modern name is the Tolman–Oppenheimer–Volkoff equation."
+            },
+            {
+              "type": "why",
+              "body": "Once $p(\\rho)$ is specified, the star is an initial-value problem in one variable: choose central density (or $p_0$), integrate, read off total mass and radius. That is the computational strategy of §III."
+            },
+            {
+              "type": "check",
+              "body": "Show that when $p\\ll\\rho c^2$ and $2Gm/(rc^2)\\ll 1$, the TOV equation reduces to Newtonian hydrostatic equilibrium."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fermi-eos",
+      "heading": "III. Particular equations of state",
+      "intro": "An ideal cold neutron Fermi gas supplies $p(\\rho)$; numerical integration of the TOV system then yields a mass–central-density curve with a maximum near $0.7\\,M_\\odot$.",
+      "blocks": [
+        {
+          "id": "eos-1",
+          "label": "§III Fermi gas",
+          "left": [
+            "Constant-density interiors recover Schwarzschild’s interior solution; Tolman’s accompanying paper catalogs other analytic EOS families. For the physical model here, the matter is taken as non-interacting fermions of rest mass $\\mu_0$, with thermal energy neglected. The cold Fermi equation of state admits the parametric representation $$p=Z(\\sinh t-t),\\qquad \\rho=\\tfrac{1}{3}Z(\\sinh t-8\\sinh(t/2)+3t)$$, where the parameter $t$ is fixed by the Fermi momentum and $Z$ sets the density scale. Substituting into the structure equations and choosing units so that $c=G=1$ with a length unit fixed by the neutron mass yields a dimensionless ODE system in $(u(r),t(r))$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern form: with Fermi momentum $p_F$ and $x=p_F/(m_n c)$, $$\\rho=\\frac{\\pi m_n^4 c^3}{3h^3}\\,g(x),\\quad p=\\frac{\\pi m_n^4 c^5}{3h^3}\\,f(x),$$ where $f,g$ are standard Chandrasekhar functions. OV’s $t=4\\mathrm{arcsinh}\\,x$ (conventions differ by factors of 2 in older texts). Limits: $x\\ll 1$ gives $p\\propto\\rho^{5/3}$; $x\\gg 1$ gives $p\\to\\rho/3$."
+            },
+            {
+              "type": "context",
+              "body": "They cite Chandrasekhar’s 1935 white-dwarf thermodynamics, replacing mass density by energy density for the GR source. Nuclear forces and finite temperature are deliberately omitted — an idealization they revisit in §V."
+            },
+            {
+              "type": "why",
+              "body": "Ideal Fermi neutrons are the cleanest EOS that (i) is causal and microscopically motivated in 1939 and (ii) interpolates between the stable $p\\propto\\rho^{5/3}$ regime and the soft ultra-relativistic $p=\\rho/3$ limit that threatens stability."
+            }
+          ]
+        },
+        {
+          "id": "eos-2",
+          "label": "§III integration",
+          "left": [
+            "No analytic integral of the dimensionless TOV system was found, so the equations were integrated numerically for a range of finite central values $t_0$, always with $u(0)=0$. An asymptotic treatment covers the singular limit $t_0\\to\\infty$, which approaches the ultra-relativistic relation $p=\\rho/3$ near the center and matches onto a unique singular solution of the approximate equations — later identified with a limiting case of Tolman’s analytic families. For neutrons the conversion back to cgs units is fixed by a length scale $\\sim 1.4\\times 10^6\\,\\mathrm{cm}$ and a mass scale $\\sim 1.8\\times 10^{34}\\,\\mathrm{g}$; the *shape* of the solution family is independent of the fermion mass, which only sets overall scale."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Near $r=0$ with finite $p_0$, regularity forces $u\\sim (4\\pi/3)\\rho_0 r^3$. The ultra-relativistic singular solution they quote has $e^{t}\\propto 1/r^2$ and $u=3r/14$ in their units — finite mass despite divergent central density, because the proper particle density remains integrable."
+            },
+            {
+              "type": "check",
+              "body": "Why must $u(0)=0$ for a regular center? What goes wrong geometrically if $e^{-\\lambda}$ is non-positive at $r=0$?"
+            }
+          ]
+        },
+        {
+          "id": "results-1",
+          "label": "Fig. 1 / Table I",
+          "left": [
+            "Plotting gravitational mass $m$ against central Fermi parameter $t_0$ (their Fig. 1) is the central numerical result. Starting from small $t_0$, mass rises with central density, reaches a maximum near $t_0\\sim 3$, then falls toward $\\sim\\tfrac{1}{3}\\,M_\\odot$ as $t_0\\to\\infty$. Quantitatively: for neutrons the peak mass is about $0.71\\,M_\\odot$; the infinite-central-density end sits near $0.34\\,M_\\odot$. Correspondingly, *no* static solutions exist for $m\\gtrsim\\tfrac{3}{4}\\,M_\\odot$; *two* solutions (one more extended, one more condensed) exist for intermediate masses $\\tfrac{1}{3}\\,M_\\odot\\lesssim m\\lesssim\\tfrac{3}{4}\\,M_\\odot$; and a single solution exists below $\\sim\\tfrac{1}{3}\\,M_\\odot$. Cores lighter than ~$0.1\\,M_\\odot$ are separately expected to be unstable to reconstitution into nuclei and electrons, so the low-mass end of the neutron sequence is physically truncated."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Historical OV limit vs modern TOV limit",
+              "body": "The ~$0.7\\,M_\\odot$ ceiling is the *ideal Fermi-gas* Oppenheimer–Volkoff limit. Realistic nuclear EOS include strong repulsion at supra-nuclear density and support maximum masses $\\sim 2$–$2.5\\,M_\\odot$ (observationally, pulsars above $2\\,M_\\odot$ exist). The *existence* of a finite maximum for a given microphysical EOS is the enduring structural point; the numerical value $0.7$ is an artifact of omitting nuclear forces."
+            },
+            {
+              "type": "notation",
+              "body": "Abstract thresholds (solar units): one solution for $m\\lt\\tfrac{1}{3}\\,M_\\odot$; two for $\\tfrac{1}{3}\\,M_\\odot\\lt m\\lt\\tfrac{3}{4}\\,M_\\odot$; none for $m\\gt\\tfrac{3}{4}\\,M_\\odot$. Table I’s peak entry $\\approx 0.71\\,M_\\odot$ is the usually quoted historical number."
+            },
+            {
+              "type": "why",
+              "body": "A turning point on the $M(\\rho_c)$ curve signals a change of stability. The descending branch past the maximum is the unstable sequence — the GR analogue of Landau’s warning that not every Emden equilibrium is a *stable* equilibrium."
+            }
+          ]
+        },
+        {
+          "id": "results-2",
+          "label": "§III stability",
+          "left": [
+            "Stability is argued by free-energy reasoning familiar from polytropes. In Newtonian theory, Emden solutions exist for a range of polytropic indices, but Landau emphasized that only configurations with effective adiabatic index $\\gamma>4/3$ are stable: gravitational binding scales as $-\\rho^{1/3}$ while compressional energy scales as $\\rho^{\\gamma-1}$, so the free-energy well changes character across $\\gamma=4/3$. For small OV masses the sequence matches the stable non-relativistic $p\\propto\\rho^{5/3}$ ($\\gamma=5/3$) branch. As particle number increases, a second stationary point appears on the free-energy curve; continuity with the known low-mass minimum implies that the new, more condensed stationary point is a maximum or inflection — hence unstable. Schematic free-energy curves versus $t_0$ at fixed baryon number then explain why one finds one, two, or zero equilibria as mass rises."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Newtonian sketch: $F\\sim -a\\,\\bar{\\rho}^{1/3}+b\\,\\bar{\\rho}^{\\gamma-1}$. For $\\gamma>4/3$ the compressional term dominates at high density and yields a minimum (stable); for $\\gamma<4/3$ the gravitational term wins and the stationary point is unstable. Ultra-relativistic fermions have $\\gamma\\to 4/3$, sitting on the stability boundary even before GR corrections soften support further."
+            },
+            {
+              "type": "context",
+              "body": "Emden’s *Gaskugeln* and Landau’s stability remarks are cited explicitly. The same $\\gamma=4/3$ criterion underlies the Chandrasekhar white-dwarf limit; here GR and neutron rest-mass scales replace the electron white-dwarf microphysics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tolman",
+      "heading": "IV. Discussion — relation to Tolman’s solutions",
+      "intro": "Analytic fluid spheres from Tolman’s accompanying paper reproduce the same qualitative mass limit and the singular ultra-relativistic end-state.",
+      "blocks": [
+        {
+          "id": "tolman-1",
+          "label": "§IV",
+          "left": [
+            "Before drawing astrophysical conclusions, Oppenheimer and Volkoff compare with Tolman’s newly found exact static fluid solutions (same journal issue). Tolman’s Solution IV, tied to a quadratic relation among $p$ and $\\rho$, already exhibits a finite maximum mass; when its central $p_c$ and $\\rho_c$ are restricted to lie near the Fermi EOS, that analytic maximum is $\\sim 0.4\\,M_\\odot$ — the same order as their numerical $0.7\\,M_\\odot$. Tolman’s Solutions V and VI, for appropriate parameters, reproduce the singular $p=\\rho/3$ behavior of the infinite-$t_0$ end-point and yield masses of the same order as the Fermi-gas singular solution. The comparisons are rough by design, but they confirm that a limiting mass and an unstable ultra-relativistic singular configuration are not artifacts of the numerical integration alone."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "R. C. Tolman, \"Static Solutions of Einstein's Field Equations for Spheres of Fluid,\" Phys. Rev. 55, 364–373 (1939) — the paper immediately preceding OV in the issue. OV thank Tolman for pre-publication results and discussion."
+            },
+            {
+              "type": "why",
+              "body": "Matching onto closed-form solutions is a 1939 sanity check: if every reasonable EOS family that softens toward $p\\sim\\rho/3$ shows a mass ceiling, the Fermi-gas numerics are trustworthy in outline."
+            },
+            {
+              "type": "forward",
+              "body": "Modern catalogs of exact TOV solutions still use Tolman’s families as benchmarks; numerical EOS integration remains the standard for realistic nuclear physics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stellar",
+      "heading": "V. Discussion — application to stellar matter",
+      "intro": "With the ideal-gas maximum near $0.7\\,M_\\odot$, static neutron cores seem astrophysically marginal; massive burned-out stars likely require non-static collapse — the link to Oppenheimer–Snyder.",
+      "blocks": [
+        {
+          "id": "stellar-1",
+          "label": "§V ¶ implications",
+          "left": [
+            "For a cold neutron core there are therefore no static equilibria above $m\\approx 0.7\\,M_\\odot$ (the corresponding baryonic mass before collapse is only modestly larger). Combined with the ~$0.1\\,M_\\odot$ lower bound for neutron-core stability against reassembly into nuclei and electrons, and with Landau’s ~$1.5\\,M_\\odot$ threshold below which ordinary electron-degenerate matter need not form a neutron core by collapse, Oppenheimer and Volkoff judge it unlikely that *static* neutron cores play a major role in stellar evolution. The fate of stars heavier than ~$1.5\\,M_\\odot$ after fuel exhaustion remains open. They stress that the critical $0.7\\,M_\\odot$ configuration is nonsingular in the metric — in particular $g_{tt}$ does not vanish at the surface — so the core does not \"protect itself\" from further accretion by an infinite redshift barrier at the boundary."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The logical fork is sharp: either the Fermi EOS fails qualitatively at supra-nuclear density, or sufficiently massive stars never settle to a static neutron core and must keep contracting."
+            },
+            {
+              "type": "context",
+              "body": "Central densities at the mass peak already exceed nuclear density, so extrapolating an ideal neutron gas is acknowledged as insecure — yet their qualitative conclusion is that mild attractions between neutrons would *aid* collapse, not prevent it."
+            }
+          ]
+        },
+        {
+          "id": "stellar-2",
+          "label": "§V ¶ EOS caveats",
+          "left": [
+            "Could a stiffer EOS save arbitrarily large static cores? Repulsive interactions that raise $p$ above the Fermi value at given $\\rho$ would help, but OV argue they cannot remove the limit entirely. At low density such forces are negligible, so the core radius stays finite and the exterior Schwarzschild mass $m=\\tfrac{1}{2}r_b(1-e^{-\\lambda(r_b)})$ stays finite. At high density, causality and positive energy restrict how stiff the EOS can become: $p$ cannot greatly exceed $\\rho/3$ without violating the positive-energy character of the fermions and their non-gravitational fields. In the extreme $p=\\rho/3$ limit the only singular static solution is the one already found, with finite particle number. An order-of-magnitude bound assuming Fermi behavior below ~$10^{15}\\,\\mathrm{g}\\,\\mathrm{cm}^{-3}$ and extreme repulsion above still yields a maximum of order one solar mass — suggesting their $0.7\\,M_\\odot$ is near the truth *within the idealizations of 1939*."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Where history revised the number",
+              "body": "Nuclear saturation, symmetry energy, and short-range repulsion *do* stiffen the EOS above the ideal Fermi gas, raising the maximum mass to the modern $\\sim 2$–$2.5\\,M_\\odot$ range. OV correctly foresaw that repulsion raises the limit, but underestimated how much; they also lacked hyperons, pion/kaon condensates, and quark-matter phases that can soften the EOS again. The qualitative claim — a finite TOV maximum for any reasonable microphysical EOS — survived."
+            },
+            {
+              "type": "notation",
+              "body": "Dominant energy condition / kinetic-theory bound: for a relativistic ideal gas, $p\\le\\rho/3$. Superluminal sound speeds ($\\mathrm{d}p/\\mathrm{d}\\rho>c^2$) are the modern way of saying an EOS is \"too stiff to be physical.\""
+            },
+            {
+              "type": "check",
+              "body": "If an EOS had $p=\\rho$ (stiff fluid) at all densities, would you expect a larger or smaller maximum mass than for $p=\\rho/3$? What causality problem appears?"
+            }
+          ]
+        },
+        {
+          "id": "stellar-3",
+          "label": "§V ¶ nonstatic",
+          "left": [
+            "They conclude that understanding the long-term fate of heavy stars likely requires *non-static* solutions. Among spherical dynamical solutions one might hope to find configurations whose contraction, as seen from outside, becomes arbitrarily slow — quasi-static rather than true equilibria. Heuristically: once a core exceeds the limiting mass it collapses; central density and pressure rise and $e^{\\nu}=g_{tt}$ becomes small near the center, so all local processes appear increasingly redshifted and slowed to a distant observer. Singular static solutions with extreme central concentration are then misleading unless slow time dependence is kept. The paper closes by noting that such dynamical solutions \"are now being investigated\" — the program completed the same year with Oppenheimer and Snyder’s study of continued gravitational contraction."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Pair with Oppenheimer–Snyder 1939",
+              "body": "Oppenheimer & Snyder, \"On Continued Gravitational Contraction,\" Phys. Rev. 55, 455–459 (1939), analyze dust collapse in GR and show that, for an external observer, the star approaches a Schwarzschild singularity asymptotically while co-moving observers reach the singularity in finite proper time — the classical GR collapse narrative that pairs with the OV static-mass limit."
+            },
+            {
+              "type": "why",
+              "body": "OV remove static equilibrium above a mass ceiling; Oppenheimer–Snyder supply the dynamical alternative. Together they are the 1939 origin of the relativistic compact-object / black-hole formation story, decades before the term \"black hole\" or modern nuclear EOS."
+            },
+            {
+              "type": "context",
+              "body": "Quoted caution from their discussion of EOS uncertainty (Phys. Rev. 55, 381): effects \"of raising the pressure for a given density above the value given by the Fermi equation of state … could tend to prevent the collapse.\" That sentence is the historical seed of the modern, higher TOV limit — without overturning the need for collapse when the true maximum is exceeded."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

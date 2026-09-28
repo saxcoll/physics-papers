@@ -2,7 +2,381 @@
   "id": "friedmann-1922-universe",
   "title": "On the Curvature of Space",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Friedmann's 1922 Zeitschrift für Physik paper (US public domain German), written for this project from the Internet Archive OCR/scan of Über die Krümmung des Raumes (Z. Phys. 10, 377–386; DOI https://doi.org/10.1007/BF01332580). It is not copied from Gen. Relativ. Gravit. reprints, Wikisource, or other modern/CC-BY-SA translations. Display mathematics use KaTeX equivalent to Friedmann's numbered equations; a few OCR-garbled formulae were reconstructed from the scan layout and internal consistency (especially eqs. (4)–(7)). Einstein's 1922 objection and 1923 retraction appear in the same IA item and are mentioned in annotations only—not hosted as main text. The paper's single figure (cubic curve family) is described, not redrawn.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "§1. Purpose and assumptions",
+      "intro": "Friedmann situates Einstein's cylindrical and de Sitter's spherical cosmologies, then states the programme: recover both as special cases, and exhibit a new class with time-dependent spatial curvature.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "§1.1",
+          "left": [
+            "In their well-known papers on general cosmological questions, Einstein and de Sitter arrive at two possible types of universe. Einstein obtains the so-called cylindrical world, in which space has constant curvature independent of time, the radius of curvature being connected with the total mass of the matter present in space. De Sitter obtains a spherical world in which not only space but, in a certain sense, the world itself may be spoken of as a world of constant curvature. Both Einstein and de Sitter make certain assumptions about the matter tensor that correspond to incoherent matter and its relative rest—that is, the velocity of matter is assumed sufficiently small compared with the fundamental velocity, the speed of light.",
+            "The aim of this note is, first, the derivation of the cylindrical and spherical worlds (as special cases) from some general assumptions; and second, the proof of the possibility of a world whose spatial curvature is constant with respect to three coordinates that count as spatial, yet depends on time—that is, on the fourth, temporal coordinate. As regards its other properties, this new type is an analogue of Einstein's cylindrical world."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "1917 cosmologies",
+              "body": "Einstein's 1917 *Kosmologische Betrachtungen* introduced a closed, static spatial 3-sphere with cosmological term $\\Lambda$, balancing matter density so that $\\dot{R}=0$. De Sitter's solutions (1916–17) give an empty ($\\varrho=0$) spacetime of constant curvature. Friedmann (Petersburg / Petrograd) asks whether Einstein's field equations force that static preference."
+            },
+            {
+              "type": "why",
+              "body": "The revolutionary claim is already in the second paragraph: spatially homogeneous curvature may vary with time. That undercuts the assumption that cosmology must be a *static* equilibrium."
+            },
+            {
+              "type": "forward",
+              "body": "Time-dependent $R(t)$ is the scale factor of modern FLRW cosmology. Expanding solutions later met Lemaître (1927) and Hubble's redshift–distance relation (1929)."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "§1.2",
+          "left": [
+            "The assumptions underlying our considerations fall into two classes. To the first class belong assumptions that coincide with those of Einstein and de Sitter; they concern the equations satisfied by the gravitational potentials, and the state and motion of matter. To the second class belong assumptions about the general, so to speak geometrical, character of the world; from our hypothesis there follow as special cases Einstein's cylindrical world and also de Sitter's spherical world."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Same field equations and dust-like matter as Einstein/de Sitter; the novelty is geometric—allowing the curvature radius to depend on the time coordinate $x_4$."
+            }
+          ]
+        },
+        {
+          "id": "assumptions-field",
+          "label": "assumptions 1–2",
+          "left": [
+            "The assumptions of the first class are the following:",
+            "1. The gravitational potentials satisfy Einstein's system of equations with the cosmological term, which one may also set equal to zero: $$R_{ik}-\\tfrac{1}{2}g_{ik}R+\\Lambda g_{ik}=-\\kappa T_{ik}\\qquad(i,k=1,2,3,4).\\tag{A}$$ Here $g_{ik}$ are the gravitational potentials, $T_{ik}$ the matter tensor, $\\kappa$ a constant, and $R=g^{ik}R_{ik}$; $R_{ik}$ is determined by the usual expressions in terms of the Christoffel symbols of the second kind. (Friedmann notes that his sign convention for $R_{ik}$ and $R$ differs from the then-usual one.)",
+            "2. Matter is incoherent and in relative rest; or, less strictly, the relative velocities of matter are vanishingly small compared with the speed of light. In consequence the matter tensor is given by $$T_{ik}=0\\quad\\text{for $i$ and $k$ not both $=4$},\\qquad T_{44}=c^{2}\\varrho\\, g_{44},\\tag{C}$$ where $\\varrho$ is the density of matter and $c$ the fundamental velocity. The world coordinates are partitioned into three spatial coordinates $x_1,x_2,x_3$ and the time coordinate $x_4$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Pressureless dust ($p=0$) at rest in the cosmic rest frame: only $T_{44}$ is nonzero. Modern $G_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=8\\pi G\\,T_{\\mu\\nu}/c^4$ matches (A) up to overall sign conventions and the identification of $\\kappa$."
+            },
+            {
+              "type": "context",
+              "body": "\"Incoherent\" (*inkohärent*) means no pressure or internal stresses—idealized galaxies as a continuous dust. Relative rest is the cosmological principle's rest frame, not absolute rest."
+            },
+            {
+              "type": "check",
+              "body": "If $\\Lambda=0$ and $\\varrho=0$, what vacuum solutions of (A) remain available in principle? (Friedmann will recover de Sitter as one stationary case.)"
+            }
+          ]
+        },
+        {
+          "id": "assumptions-geometry",
+          "label": "assumption II",
+          "left": [
+            "The assumptions of the second class are the following:",
+            "I. After partitioning off the three spatial coordinates $x_1,x_2,x_3$ we have a space of constant curvature, which may however depend on $x_4$—the time coordinate. The interval $ds$, determined by $ds^{2}=g_{ik}\\,dx_i\\,dx_k$, can by introduction of suitable spatial coordinates be brought to the form $$ds^{2}=R^{2}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+2g_{14}\\,dx_1\\,dx_4+2g_{24}\\,dx_2\\,dx_4+2g_{34}\\,dx_3\\,dx_4+g_{44}\\,dx_4^{2},$$ where $R$ depends only on $x_4$; $R$ is proportional to the radius of curvature of space, which may therefore vary with time.",
+            "II. In the expression for $ds^{2}$, by a suitable choice of the time coordinate, $g_{14}$, $g_{24}$, $g_{34}$ can be made to vanish—or, briefly, time is orthogonal to space. For this second assumption, it seems to me, no physical or philosophical grounds can be given; it serves exclusively to simplify the calculations. One must still remark that the worlds of Einstein and of de Sitter are contained in our assumptions as special cases."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Scale factor $R(t)$",
+              "body": "Friedmann's $R(x_4)$ is the curvature radius of a 3-sphere (positive spatial curvature). In modern FLRW language the spatial metric is $a(t)^{2}\\,d\\Omega_3^{2}$ with curvature parameter $k=+1$ here; $a(t)\\propto R(t)$."
+            },
+            {
+              "type": "why",
+              "body": "Orthogonality ($g_{i4}=0$) is a gauge choice—synchronous/cosmic time—not a law of nature. Friedmann is explicit that it is for computational convenience."
+            },
+            {
+              "type": "forward",
+              "body": "The 1924 sequel treats constant *negative* spatial curvature ($k=-1$). Flat ($k=0$) slices appear in the later FLRW synthesis."
+            }
+          ]
+        },
+        {
+          "id": "metric-d",
+          "label": "eq. (D)–(D₂)",
+          "left": [
+            "In consequence of assumptions I and II, $ds^{2}$ can be brought to the form $$ds^{2}=R^{2}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+M^{2}\\,dx_4^{2},\\tag{D}$$ where $R$ is a function of $x_4$ and $M$ depends in the general case on all four world coordinates.",
+            "Einstein's universe is obtained if in (D) one replaces $R^{2}$ by $R^{2}/c^{2}$ and moreover sets $M=1$, where $R$ denotes the constant (independent of $x_4$) radius of curvature of space: $$ds^{2}=\\frac{R^{2}}{c^{2}}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+dx_4^{2}.\\tag{D_{1}}$$",
+            "De Sitter's universe is obtained if in (D) one replaces $R^{2}$ by $R^{2}/c^{2}$ and $M$ by $\\cos x_1$: $$ds^{2}=\\frac{R^{2}}{c^{2}}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+\\cos^{2}x_1\\,dx_4^{2}.\\tag{D_{2}}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Closed FLRW with lapse $M$: $$ds^{2}=-M^{2}c^{2}\\,dt^{2}+R(t)^{2}\\,d\\Omega_3^{2}$$ in mostly-minus signature (Friedmann's $dx_4$ plays the role of time, with his overall sign convention). Einstein: constant $R$, $M=1$. De Sitter: same spatial sections with $M=\\cos x_1$ (static coordinates)."
+            },
+            {
+              "type": "context",
+              "body": "Coordinate ranges (his §1.4): $x_1\\in(0,\\pi)$, $x_2\\in(0,\\pi)$, $x_3\\in(0,2\\pi)$—the usual hyperspherical chart on $S^{3}$. Time is left unrestricted for now."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stationary",
+      "heading": "§2.1. Stationary worlds",
+      "intro": "The mixed field equations split solutions into stationary ($R'=0$) and non-stationary ($R'\\neq 0$) cases. Stationary solutions reduce exactly to Einstein or de Sitter.",
+      "blocks": [
+        {
+          "id": "stat-split",
+          "label": "§2.1 start",
+          "left": [
+            "From assumptions (C) and (D) it follows, on setting $i=1,2,3$ and $k=4$ in equations (A), that $$R'(x_4)\\,\\frac{\\partial M}{\\partial x_i}=0\\quad(i=1,2,3).$$ Hence two cases arise: (1) $R'(x_4)=0$, so $R$ is independent of $x_4$—we call this world a *stationary world*; (2) $R'(x_4)\\neq 0$, in which case $M$ depends only on $x_4$—this shall be called the *non-stationary world*."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Either the scale factor is constant, or the lapse $M$ is purely temporal. There is no mixed option under these symmetry assumptions."
+            },
+            {
+              "type": "check",
+              "body": "Why does $R'\\,\\partial_i M=0$ force $M=M(x_4)$ whenever $R'\\neq 0$? What would a spatially varying $M$ do to homogeneity?"
+            }
+          ]
+        },
+        {
+          "id": "stat-solutions",
+          "label": "eqs. (1)–(3)",
+          "left": [
+            "We consider first the stationary world. Writing equations (A) for $i,k=1,2,3$ with $i\\neq k$ yields a system for $M$ whose integration gives $$M=A(x_3,x_4)\\sin x_1\\sin x_2+B(x_2,x_4)\\sin x_1+C(x_1,x_4),\\tag{1}$$ with $A,B,C$ arbitrary functions of their arguments. Solving (A) for the Ricci components and eliminating the unknown density $\\varrho$ from the remaining equations, one finds after lengthy but elementary calculation only two possibilities: $$M=M_0=\\mathrm{const},\\tag{2}$$ or $$M=(A_0 x_4+B_0)\\cos x_1,\\tag{3}$$ with constants $M_0,A_0,B_0$.",
+            "If $M$ is a constant, the stationary world is the cylindrical world. Operating with the potentials of $(\\mathrm{D}_{1})$ and determining the density and $\\Lambda$, one recovers Einstein's known result $$\\Lambda=\\frac{c^{2}}{2R^{2}},\\qquad \\varrho=\\frac{2}{\\kappa R^{2}},$$ with the total mass $\\mathfrak{M}$ of space related to $R$ by Einstein's relation (Friedmann writes $\\mathfrak{M}\\propto R/\\kappa$).",
+            "In the second possible case, when $M$ is given by (3), a suitable transformation of $x_4$ leads to de Sitter's spherical world with $M=\\cos x_1$; with the help of $(\\mathrm{D}_{2})$ one obtains de Sitter's relations $$\\Lambda=\\frac{3c^{2}}{R^{2}},\\qquad \\varrho=0,\\qquad \\mathfrak{M}=0.$$",
+            "We thus have the following result: *the stationary world is either Einstein's cylindrical world or de Sitter's spherical world.*"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Einstein static universe: $\\Lambda=c^{2}/(2R^{2})>0$ balances dust so $\\dot{R}=0$. De Sitter vacuum: $\\Lambda=3c^{2}/R^{2}$, $\\varrho=0$. (OCR of the Einstein mass formula is damaged; the $\\Lambda$–$\\varrho$ pair above is the standard reconstruction matching Friedmann's prose and de Sitter's clear $\\Lambda=3c^{2}/R^{2}$.)"
+            },
+            {
+              "type": "context",
+              "title": "Static preference",
+              "body": "Through 1922 Einstein preferred a static cosmos. Friedmann's classification shows that *if* one demands time-independent $R$, only these two familiar worlds appear—so non-stationarity is the genuine new branch, not a reparametrization of Einstein or de Sitter."
+            },
+            {
+              "type": "check",
+              "body": "In the modern Friedmann equation, set $\\dot{a}=\\ddot{a}=0$ with $k=+1$ and dust. Recover $\\Lambda=4\\pi G\\varrho/c^{2}$ (or equivalent) and relate to $a=R$. Does it match $\\Lambda=c^{2}/(2R^{2})$ up to $\\kappa$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nonstationary",
+      "heading": "§2.2. Non-stationary world: the Friedmann equations",
+      "intro": "With $M=1$, the field equations reduce to two ODEs for $R(t)$ and $\\varrho$. Integration yields the first Friedmann equation and $\\varrho\\propto 1/R^{3}$.",
+      "blocks": [
+        {
+          "id": "nonstat-metric",
+          "label": "eq. (D₃)",
+          "left": [
+            "We now consider the non-stationary world. $M$ is now a function of $x_4$; by a suitable choice of $x_4$ one can arrange (without loss of generality) that $M=1$. To connect with our ordinary notions we give $ds^{2}$ a form analogous to $(\\mathrm{D}_{1})$ and $(\\mathrm{D}_{2})$: $$ds^{2}=\\frac{R^{2}(x_4)}{c^{2}}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+dx_4^{2}.\\tag{D_{3}}$$",
+            "Our task is now the determination of $R$ and $\\varrho$ from equations (A). Equations (A) with unequal indices yield nothing; those with $i=k=1,2,3$ give one relation, and $i=k=4$ another."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Cosmic time gauge: $M=1$ so $x_4=t$ measures proper time for comoving observers. The spatial sections remain unit 3-spheres scaled by $R(t)/c$ in Friedmann's normalisation of $ds$."
+            },
+            {
+              "type": "why",
+              "body": "This is the dynamical FLRW reduction: symmetry kills spatial dependence; only $R(t)$ and $\\varrho(t)$ remain."
+            }
+          ]
+        },
+        {
+          "id": "friedmann-eqs",
+          "label": "eqs. (4)–(5)",
+          "left": [
+            "The equations (A) for $i=k=1,2,3$ give $$\\frac{R'^{2}}{R^{2}}+\\frac{2R''}{R}+\\frac{c^{2}}{R^{2}}-\\Lambda=0,\\tag{4}$$ while $i=k=4$ yields $$\\frac{3R'^{2}}{R^{2}}+\\frac{3c^{2}}{R^{2}}-\\Lambda=\\kappa c^{2}\\varrho,\\tag{5}$$ where $$R'=\\frac{dR}{dx_4},\\qquad R''=\\frac{d^{2}R}{dx_4^{2}}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Modern Friedmann equation",
+              "body": "With scale factor $a(t)\\propto R(t)$, Hubble rate $H=\\dot{a}/a$, curvature $k=+1$, and $\\kappa\\leftrightarrow 8\\pi G/c^{4}$ conventions restored, (5) is the first Friedmann equation $$\\left(\\frac{\\dot{a}}{a}\\right)^{2}=\\frac{8\\pi G}{3}\\varrho-\\frac{k c^{2}}{a^{2}}+\\frac{\\Lambda c^{2}}{3}.$$ Equation (4) is equivalent (via conservation) to the acceleration equation $\\ddot{a}/a=-4\\pi G\\varrho/3+\\Lambda c^{2}/3$ for dust."
+            },
+            {
+              "type": "derivation",
+              "body": "Eliminate $\\Lambda$ between (4) and (5), or differentiate (5) and use $\\nabla_{\\mu}T^{\\mu\\nu}=0$ for dust ($\\dot{\\varrho}+3H\\varrho=0$), to pass between the two ODEs. Friedmann integrates (4) directly in the next block."
+            },
+            {
+              "type": "forward",
+              "body": "These are the *Friedmann equations*. Every modern expanding-universe model with homogeneity and isotropy starts here (with $k\\in\\{-1,0,+1\\}$ and optional $p\\neq 0$)."
+            },
+            {
+              "type": "check",
+              "body": "Set $R'=R''=0$ in (4)–(5). Recover Einstein's static $\\Lambda=c^{2}/(2R^{2})$ and $\\varrho=2/(\\kappa R^{2})$. Where does de Sitter ($\\varrho=0$) sit?"
+            }
+          ]
+        },
+        {
+          "id": "integration",
+          "label": "eqs. (6)–(9)",
+          "left": [
+            "Since $R'\\neq 0$, integration of equation (4), writing $t$ for $x_4$, yields $$\\frac{1}{c^{2}}\\left(\\frac{dR}{dt}\\right)^{2}=\\frac{A}{R}-1+\\frac{\\Lambda}{3}R^{2},\\tag{6}$$ where $A$ is an arbitrary constant. From this equation one obtains $R$ by inversion of an elliptic integral—that is, by solving for $R$ in $$t=\\frac{1}{c}\\int\\frac{dR}{\\sqrt{\\dfrac{A}{R}-1+\\dfrac{\\Lambda}{3}R^{2}}}=\\frac{1}{c}\\int\\frac{\\sqrt{R}\\,dR}{\\sqrt{A-R+\\dfrac{\\Lambda}{3}R^{3}}},\\tag{7}$$ attending to the usual conditions on the change of sign of the square root.",
+            "From equation (5) the density is determined as $$\\varrho=\\frac{3A}{\\kappa R^{3}}.\\tag{8}$$ Through the total mass $\\mathfrak{M}$ of space the constant $A$ is expressed as $$A=\\frac{\\kappa\\mathfrak{M}}{6\\pi^{2}}.\\tag{9}$$ If $\\mathfrak{M}$ is positive, $A$ is likewise positive."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Dust conservation $\\varrho R^{3}=\\mathrm{const}$ is (8). The integration constant $A$ is fixed by the total mass on the closed 3-space (volume $2\\pi^{2}R^{3}$ in curvature-radius units): $\\mathfrak{M}=\\varrho\\cdot 2\\pi^{2}R^{3}$ implies (9)."
+            },
+            {
+              "type": "derivation",
+              "body": "Rewrite (6) as energy-like first integral $$\\dot{R}^{2}=c^{2}\\Bigl(-1+\\frac{A}{R}+\\frac{\\Lambda}{3}R^{2}\\Bigr).$$ Turning points occur where the radicand vanishes—the cubic analysis of the next section."
+            },
+            {
+              "type": "context",
+              "title": "Einstein's objection (1922) and retraction (1923)",
+              "body": "Einstein published a brief *Bemerkung* (Z. Phys. 11, 326, 1922)—in the same Internet Archive item as this paper—claiming the non-stationary solution contradicted $\\nabla_{\\mu}T^{\\mu\\nu}=0$ and thus \"proved\" constancy of $R$. After correspondence (via Krutkoff) he issued a *Notiz* (Z. Phys. 16, 228, 1923) admitting a calculation error: the field equations *do* allow dynamical, centrally symmetric solutions. Those notes are contextual only here; the main text remains Friedmann's 1922 article."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solutions",
+      "heading": "§2.3–6. Types of evolving universe",
+      "intro": "Depending on $\\Lambda$ and $A$, the radicand of (7) has zero, one, or two positive roots. Friedmann classifies monotone worlds of two kinds and a periodic (oscillating) world.",
+      "blocks": [
+        {
+          "id": "cubic-analysis",
+          "label": "§2.3; eq. (10)",
+          "left": [
+            "Consideration of the non-stationary world must be based on equations (6) and (7); $\\Lambda$ is not determined, and we shall assume it may take arbitrary values. We determine those values of the variable at which the square root in (7) can change sign. Restricting attention to positive radii of curvature, it suffices to consider $x\\in(0,\\infty)$ and the values that make the radicand zero or infinite. One value at which the square root vanishes is $x=0$; the remaining values are the positive roots of $$A-x+\\frac{\\Lambda}{3}x^{3}=0.$$",
+            "Writing $y=\\Lambda/3$ and considering in the $(x,y)$-plane the family of cubics $$y x^{2}-x+A=0,\\tag{10}$$ with parameter $A\\in(0,\\infty)$, the curves (see Friedmann's figure) meet the $x$-axis at $x=A$, $y=0$ and have a maximum at $$x=\\frac{3A}{2},\\qquad y=\\frac{4}{27A^{2}}.$$",
+            "For negative $\\Lambda$ the equation has one positive root $x_0\\in(0,A)$. For $\\Lambda$ in $\\bigl(0,\\,4c^{2}/(9A^{2})\\bigr)$ there are two positive roots $x_0=\\Phi(\\Lambda,A)$ and $x_0'=\\Psi(\\Lambda,A)$. For $\\Lambda>4c^{2}/(9A^{2})$ there are no positive roots. (Here the combination $4c^{2}/(9A^{2})$ is the critical value at the maximum of the family, restoring $c$ as in Friedmann's later case distinctions.)"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Phase-line picture for $\\dot{R}^{2}\\propto A/R-1+(\\Lambda/3)R^{2}$. Roots of the cubic are turning points ($\\dot{R}=0$). The critical $\\Lambda\\propto 1/A^{2}$ separates eternally expanding trajectories from those with a bounce or oscillation."
+            },
+            {
+              "type": "why",
+              "body": "Before integrating, Friedmann classifies *allowed* initial radii $R_0$ by reality of the radicand—an early qualitative dynamical-systems treatment of cosmology."
+            },
+            {
+              "type": "context",
+              "body": "The published paper includes one figure: the cubic family (10). We do not reproduce it; the max at $(3A/2,\\,4/(27A^{2}))$ is the analytic content."
+            }
+          ]
+        },
+        {
+          "id": "time-orientation",
+          "label": "time orientation",
+          "left": [
+            "Before discussing (7) we remark: suppose at $t=t_0$ the radius of curvature equals $R_0$; the sign of the square root in (7) is positive or negative according as at $t=t_0$ the radius is increasing or decreasing. By replacing $t$ by $-t$ if necessary we can always make the square root positive—that is, by choice of the sense of time one can always arrange that the radius of curvature increases with time at $t=t_0$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Expansion and contraction are time-reverses of each other under these equations. Fixing $\\dot{R}>0$ at $t_0$ is a convention, not a selection of new physics—yet it frames the \"age since creation\" integrals that follow."
+            }
+          ]
+        },
+        {
+          "id": "monotone-first",
+          "label": "§2.4; eqs. (11)–(12)",
+          "left": [
+            "Consider first the case $\\Lambda>4c^{2}/(9A^{2})$, in which $A-x+(\\Lambda/3)x^{3}=0$ has no positive roots. Equation (7) may then be written $$t-t_0=\\frac{1}{c}\\int_{R_0}^{R}\\frac{dx}{\\sqrt{A/x-1+(\\Lambda/3)x^{2}}},\\tag{11}$$ the square root remaining positive. Hence $R$ is an increasing function of $t$; the positive initial value $R_0$ is free of restriction.",
+            "Since the radius of curvature cannot be smaller than zero, as $t$ decreases from the present it must, diminishing from $R_0$, reach the value zero at some instant $t'$. The time of growth of $R$ from $0$ to $R_0$ we call the *time since the creation of the world*; this time $t'$ is $$t'=\\frac{1}{c}\\int_{0}^{R_0}\\frac{dx}{\\sqrt{A/x-1+(\\Lambda/3)x^{2}}}.\\tag{12}$$ We designate the world under consideration a *monotone world of the first kind*.",
+            "As a function of $R_0$, $A$, and $\\Lambda$, this age increases with $R_0$, decreases when $A$ increases (more mass in space), and decreases when $\\Lambda$ increases. If $A\\ge R_0/2$ the elapsed time is finite for any $\\Lambda$; if $A<R_0/2$ one can find a value $\\Lambda=\\Lambda_1$ approaching which the age grows without bound."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "\"Creation of the world\"",
+              "body": "Friedmann's *Zeit seit der Erschaffung der Welt* is an age from $R=0$—a mathematical singular origin, not a theological claim (his footnote: the time may also be infinite). It is an ancestor of Big Bang age estimates."
+            },
+            {
+              "type": "notation",
+              "body": "Large positive $\\Lambda$ drives accelerating expansion after matter dilution; no recollapse—akin to a closed universe that still expands forever when dark energy dominates."
+            },
+            {
+              "type": "check",
+              "body": "In (12), why does larger $A$ (more mass) *shorten* the age to reach fixed $R_0$ when expanding from $R=0$?"
+            }
+          ]
+        },
+        {
+          "id": "monotone-second",
+          "label": "§2.5; eq. (13)",
+          "left": [
+            "Now let $\\Lambda$ lie in $\\bigl(0,\\,4c^{2}/(9A^{2})\\bigr)$. Then the initial radius may fall in $(0,x_0)$, $(x_0,x_0')$, or $(x_0',\\infty)$. If $R_0\\in(x_0,x_0')$, the square root in (7) is imaginary—a space with that initial curvature is impossible.",
+            "The case $R_0\\in(0,x_0)$ is deferred to the next section. If $R_0>x_0'=\\Psi(\\Lambda,A)$, considerations analogous to the preceding show that $R$ is an increasing function of time, and may begin from the value $x_0'$. The time elapsed from the instant when $R=x_0'$ to the present $R=R_0$ we again call the time since the creation of the world; denoting it $t'$, $$t'=\\frac{1}{c}\\int_{x_0'}^{R_0}\\frac{dx}{\\sqrt{A/x-1+(\\Lambda/3)x^{2}}}.\\tag{13}$$ We call this world a *monotone world of the second kind*."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Here expansion starts from a finite minimum $x_0'$ (a bounce / coasting turning point), not from $R=0$. The forbidden interval $(x_0,x_0')$ is classically inaccessible."
+            },
+            {
+              "type": "why",
+              "body": "Positive but subcritical $\\Lambda$ still permits eternally expanding branches that never hit $R=0$ in the past of the integration—different global structure from the first kind."
+            }
+          ]
+        },
+        {
+          "id": "periodic",
+          "label": "§2.6; eqs. (14)–(15)",
+          "left": [
+            "We now consider $\\Lambda$ between $(-\\infty,\\,0)$. If in this case $R_0>x_0=\\Phi(\\Lambda,A)$, the square root in (7) is imaginary. If $R_0<x_0$, the case coincides with that set aside above. Thus assume $\\Lambda\\in\\bigl(-\\infty,\\,4c^{2}/(9A^{2})\\bigr)$ in the sense of the periodic branch and $R_0<x_0$. By known arguments one shows that $R$ becomes a periodic function of $t$ with period $t_\\pi$, which we call the *world period*: $$t_\\pi=\\frac{2}{c}\\int_{0}^{x_0}\\frac{dx}{\\sqrt{A/x-1+(\\Lambda/3)x^{2}}}.\\tag{14}$$ The radius of curvature varies between $0$ and $x_0$. We call this world the *periodic world*. The period increases when we enlarge $\\Lambda$ (still negative), and tends to infinity as $\\Lambda$ approaches $4c^{2}/(9A^{2})$ from below.",
+            "For small $\\Lambda$ the period is given approximately by $$t_\\pi=\\frac{\\pi A}{c}.\\tag{15}$$",
+            "Regarding the periodic world two viewpoints are possible. If we count two events coincident when their spatial coordinates coincide and the difference of time coordinates is an integral multiple of the period, then the radius grows from $0$ to $x_0$ and decreases again to $0$; the time of the world's existence is finite. If on the other hand time ranges between $-\\infty$ and $+\\infty$ (events coincident only when all four coordinates agree), we obtain a genuine periodicity of the spatial curvature."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Closed dust with $\\Lambda\\le 0$ recollapses: a cycloidal $R(t)$ when $\\Lambda=0$, with full oscillation period $\\pi A/c$ (maximum radius $A$). Negative $\\Lambda$ shortens the allowed amplitude $x_0<A$."
+            },
+            {
+              "type": "context",
+              "body": "Oscillating cosmologies were discussed for decades afterward; singularities at $R=0$ remain. Friedmann already distinguishes identifying $t\\sim t+t_\\pi$ (one finite life) from an eternal periodic covering."
+            },
+            {
+              "type": "check",
+              "body": "For $\\Lambda=0$, verify that $\\dot{R}=0$ at $R=A$ and that the cycloid period from $0\\to A\\to 0$ matches (15)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "heading": "§2.7. Closing remarks",
+      "intro": "Friedmann declines to pick which world is ours, leaves $\\Lambda$ free, and offers only an illustrative mass–period estimate.",
+      "blocks": [
+        {
+          "id": "closing-1",
+          "label": "§2.7",
+          "left": [
+            "Our knowledge is wholly insufficient to carry out numerical calculations and to decide which world our universe is; it is possible that the problem of causality and the problem of centrifugal force will shed light on these questions. It is still to be remarked that the \"cosmological\" quantity $\\Lambda$ remains indeterminate in our formulae, being a surplus constant in the problem; possibly electrodynamic considerations may lead to its evaluation. If we set $\\Lambda=0$ and $\\mathfrak{M}=5\\times 10^{21}$ solar masses, the world period is of the order of $10$ billion years. These figures can certainly serve only as an illustration of our calculations.",
+            "Petrograd, 29 May 1922."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Received 29 June 1922 by *Zeitschrift für Physik*. The $\\sim 10^{10}\\,\\mathrm{yr}$ illustration with $\\Lambda=0$ is order-of-magnitude only—Friedmann stresses it is not an empirical claim. Observational cosmology (Slipher, later Hubble) was not yet folded into the argument."
+            },
+            {
+              "type": "forward",
+              "body": "Within a year Einstein retracted his objection. Lemaître (1927) and the empirical expanding-universe programme transformed Friedmann's \"possibility\" into the standard model. The surplus $\\Lambda$ remains—today measured, not eliminated."
+            },
+            {
+              "type": "why",
+              "body": "The paper's lasting point is mathematical existence: Einstein's equations with dust and $\\Lambda$ *admit* expanding and contracting worlds. Static Einstein and empty de Sitter are special cases, not the general solution under homogeneity."
+            },
+            {
+              "type": "check",
+              "body": "Using (15) with $t_\\pi\\sim 10^{10}\\,\\mathrm{yr}$, estimate $A$ in light-years. Does $A\\sim c t_\\pi/\\pi$ look like a cosmic curvature radius of that era's speculative closed universe?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

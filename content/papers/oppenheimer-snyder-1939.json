@@ -2,7 +2,249 @@
   "id": "oppenheimer-snyder-1939",
   "title": "On Continued Gravitational Contraction",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Paraphrase only — the 1939 Physical Review text may still be under US copyright. Open the original at https://doi.org/10.1103/PhysRev.56.455 alongside this page. Left-column wording is ours except briefly quoted, attributed phrases. Modern labels such as \"event horizon\" appear only in annotations; Oppenheimer and Snyder wrote of the gravitational radius and asymptotic isolation.",
+  "sections": [
+    {
+      "id": "motivation",
+      "heading": "Why continued collapse?",
+      "intro": "The paper opens from the Oppenheimer–Volkoff mass limit for cold neutron cores, then asks what happens when a heavier, fuel-exhausted star cannot settle into any static equilibrium.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "abstract / p. 455",
+          "left": [
+            "When thermonuclear energy sources are exhausted, a sufficiently massive star must contract under its own gravity. Unless rotation splits it, or radiation and mass loss reduce it to roughly solar mass, that contraction continues indefinitely. Oppenheimer and Snyder study the solutions of Einstein's field equations that describe this process. Part I gives qualitative arguments about the metric as the star shrinks; Part II constructs an analytic solution for pressureless matter (dust). For a comoving observer the collapse finishes in a finite proper time — of order a day in their idealized estimate for typical stellar masses — while a distant observer sees the star approach its gravitational radius only asymptotically."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Companion to OV 1939",
+              "body": "Their immediate precedent is Oppenheimer & Volkoff, Phys. Rev. 55, 374 (1939): for a cold sphere of neutrons there is no static GR equilibrium above a maximum mass $\\sim 0.7\\,M_\\odot$ (equation of state dependent; modern TOV limits are higher). This follow-up treats the *dynamical* fate of cores that exceed such limits. The phrase \"black hole\" is later usage (1960s); they speak of continued contraction past the gravitational radius."
+            },
+            {
+              "type": "why",
+              "body": "Static stellar-structure theory stops at the mass limit. The physical question becomes: does GR allow a nonsingular stationary remnant, or must the geometry itself keep evolving?"
+            },
+            {
+              "type": "notation",
+              "body": "Gravitational radius in their notation $r_0=2GM/c^2$ (they write $r_0=2mg/c^2$). Modern Schwarzschild radius $r_s=2GM/c^2$ is the same quantity: the coordinate location of the future event horizon for the exterior vacuum solution."
+            }
+          ]
+        },
+        {
+          "id": "open-2",
+          "label": "p. 455 ¶",
+          "left": [
+            "They recall that general relativity admits no static spherical solutions for cold neutrons above roughly $0.7\\,M_\\odot$, and turn to *nonstatic* solutions for stars heavier than that limit after nuclear fuel is gone. Energy released in collapse can go into particle kinetic energy, radiation, kinetic/potential energy of mass blown off, or rotational energy that might fission the star. If enough mass is lost or spun off, a stable remnant (e.g. a white dwarf) might remain. They restrict attention to the case where that does *not* happen: late-stage contraction with spherical symmetry preserved and the gravitational effect of escaping radiation or matter neglected."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "1939 compact-object landscape: Chandrasekhar's white-dwarf limit, Landau's neutron-core ideas, and OV's TOV integrations. Supernova / mass-ejection physics was speculative; OS deliberately isolate pure gravitational collapse."
+            },
+            {
+              "type": "why",
+              "body": "Idealizations — spherical symmetry, negligible outgoing flux in the exterior, and (in Part II) zero pressure — make an exact matching problem solvable. The claim is that the qualitative fate (approach to $r_0$, finite proper-time collapse) survives milder realism for sufficiently heavy stars."
+            },
+            {
+              "type": "forward",
+              "body": "Modern numerical relativity with pressure, rotation, and neutrino losses still finds horizons forming in many channels above a mass threshold; the OS dust ball remains the textbook exact model."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualitative",
+      "heading": "I. Qualitative exterior picture",
+      "intro": "Outside the star the vacuum metric is Schwarzschild. As the surface falls in, light is reddened and beamed into a narrowing escape cone; distant clocks never see the surface cross $r_0$.",
+      "blocks": [
+        {
+          "id": "qual-1",
+          "label": "§I metric",
+          "left": [
+            "Outside the stellar surface they take the standard static spherical vacuum line element $$\\mathrm{d}s^2 = e^{\\nu}\\,\\mathrm{d}t^2 - e^{\\lambda}\\,\\mathrm{d}r^2 - r^2(\\mathrm{d}\\theta^2+\\sin^2\\theta\\,\\mathrm{d}\\phi^2),$$ with $e^{-\\lambda}=e^{\\nu}=1-r_0/r$. Here $r_0$ is fixed by the star's (constant) gravitational mass. Because pressure cannot support the star against gravity, the boundary radius $r_b$ must decrease and approach $r_0$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "This is the Schwarzschild exterior in curvature coordinates $(t,r,\\theta,\\phi)$. With $G=c=1$, $$\\mathrm{d}s^2=\\Bigl(1-\\frac{2M}{r}\\Bigr)\\mathrm{d}t^2-\\Bigl(1-\\frac{2M}{r}\\Bigr)^{-1}\\mathrm{d}r^2-r^2\\mathrm{d}\\Omega^2,$$ so $r_0=2M=r_s$. Matching requires continuity of the induced metric (and, for dust, appropriate junction conditions) at the surface worldtube."
+            },
+            {
+              "type": "context",
+              "body": "Schwarzschild (1916) already gave the vacuum exterior of a spherical mass. OS use it as the *outside* of a *time-dependent* interior: the constant $M$ (or $r_0$) is set by the total mass-energy, assumed not to change once radiation losses are neglected."
+            },
+            {
+              "type": "check",
+              "body": "Why does Birkhoff's theorem (spherical vacuum $\\Rightarrow$ static Schwarzschild, up to coordinate choice) still allow a collapsing star? What region must remain vacuum and spherically symmetric?"
+            }
+          ]
+        },
+        {
+          "id": "qual-2",
+          "label": "redshift & isolation",
+          "left": [
+            "Near the surface, where pressure must be small anyway, a local observer should see matter falling inward at nearly the speed of light; a distant observer sees that motion slowed by a factor involving $(1-r_0/r_b)$. Energy radiated outward is strongly reduced by Doppler shift from the receding surface, by gravitational redshift $\\sim(1-r_0/r_b)^{1/2}$, and by gravitational light deflection that confines escaping rays to a narrowing cone about the outward normal. The star thus tends to close itself off from communication with a distant observer — only its gravitational field persists."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Frozen-star observables",
+              "body": "For static observers at infinity, the redshift factor for radiation from radius $r$ is $\\sqrt{g_{tt}}=\\sqrt{1-r_s/r}\\to 0$ as $r\\to r_s^+$. Outgoing null geodesics pile up near $r=r_s$: signals take arbitrarily long Schwarzschild $t$ to reach large $r$. Historically this suggested a \"frozen star\" that never quite disappears — a coordinate and causal-structure effect, not a halt of the matter's proper-time history."
+            },
+            {
+              "type": "why",
+              "body": "Part I already states the observational punchline later textbooks call horizon formation: to distant clocks, collapse *approaches* $r_0$ with progressive dimming and beaming; causal contact is lost even though the exterior metric remains Schwarzschild with fixed $M$."
+            },
+            {
+              "type": "forward",
+              "body": "They announce the twin-time claim proved in Part II: infinite Schwarzschild time for asymptotic isolation versus finite proper time for comoving matter (see [[dust-4]])."
+            }
+          ]
+        },
+        {
+          "id": "qual-3",
+          "label": "inequalities",
+          "left": [
+            "Inside the star they keep spherical symmetry and the same metric ansatz, but cannot integrate the full fluid-plus-radiation equations. From the field equations and regularity they extract inequalities: $\\lambda\\ge 0$, $\\nu'\\ge 0$, and related bounds on the stress–energy. Unless $\\lambda$ vanishes sufficiently fast at the center, singularities appear in components of $T^{\\mu}{}_{\\nu}$. They argue a physical star beginning nonsingular cannot develop a true singularity in finite time while the energy-momentum description remains valid — yet if no static end state exists, $\\lambda$ cannot settle to a harmless stationary profile. This motivates solving the limiting case of vanishing pressure."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The qualitative squeeze: no static OV-type end state, yet regularity constraints on the metric functions. Dust ($p=0$) is the integrable extreme of \"pressure insufficient to support.\""
+            },
+            {
+              "type": "context",
+              "body": "They are careful: a singularity in the idealized $T_{\\mu\\nu}$ may signal missing physics (pressure, heat flow, quantum effects) rather than a geometric crisis. Part II nevertheless shows that for dust the geometric collapse *does* complete in finite comoving time."
+            },
+            {
+              "type": "notation",
+              "body": "In curvature coordinates their $\\lambda(r,t)$ and $\\nu(r,t)$ are the usual Schwarzschild-form metric potentials; $e^{\\lambda}\\to\\infty$ at $r=r_0$ is the familiar coordinate pathology of the horizon in Schwarzschild $t$, not automatically a curvature singularity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dust-solution",
+      "heading": "II. Pressureless collapse matched to Schwarzschild",
+      "intro": "With $p=0$, comoving coordinates yield an interior solution of Friedmann–Tolman type; matching fixes the exterior Schwarzschild mass and the relation between comoving time and Schwarzschild $t$.",
+      "blocks": [
+        {
+          "id": "dust-1",
+          "label": "§II dust setup",
+          "left": [
+            "Setting pressure to zero removes static solutions except empty space: the matter undergoes free gravitational collapse. They believe the qualitative features still indicate the fate of stars heavy enough to collapse even when pressure is not literally zero. Following Tolman, they switch to coordinates comoving with the dust. The interior line element is written schematically $$\\mathrm{d}s^2=\\mathrm{d}\\tau^2 - e^{\\overline{\\omega}}\\,\\mathrm{d}R^2 - e^{\\omega}(\\mathrm{d}\\theta^2+\\sin^2\\theta\\,\\mathrm{d}\\phi^2),$$ with energy density the only nonzero stress–energy component in the comoving frame."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Dust: $T^{\\mu\\nu}=\\rho\\,u^{\\mu}u^{\\nu}$ with $p=0$. Comoving observers have four-velocity $u^{\\mu}=(1,0,0,0)$ in these coordinates; each shell is labelled by a fixed comoving radius $R$. The areal radius $r(R,\\tau)$ of a shell obeys a Friedmann-like equation from the Einstein constraints."
+            },
+            {
+              "type": "context",
+              "body": "R. C. Tolman, Proc. Nat. Acad. Sci. 20, 169 (1934) (and related work) on spherically symmetric dust; OS thank Tolman and G. Orner for parts of the development. The homogeneous special case is the closed collapsing FLRW ball matched to Schwarzschild — today's \"Oppenheimer–Snyder collapse\" textbook model."
+            },
+            {
+              "type": "why",
+              "body": "Comoving gauges make the matter worldlines trivial ($R=\\mathrm{const}$) so the ODE/PDE system for the metric functions closes when $p=0$."
+            }
+          ]
+        },
+        {
+          "id": "dust-2",
+          "label": "interior solution",
+          "left": [
+            "Integrating the field equations with a convenient choice of the remaining free radial function, they obtain an explicit collapsing solution: the areal radius of each dust shell decreases with comoving time $\\tau$, and the density rises. A one-parameter family of initial density profiles is admitted under their gauge choice; they specialize to a simple homogeneous-like case in which the gravitational radius $r_0$ appears as an integration constant tied to the total mass."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Modern homogeneous OS ball: interior is a portion of $k=+1$ FLRW dust, $$\\mathrm{d}s^2=-\\mathrm{d}\\tau^2+a(\\tau)^2\\bigl(\\mathrm{d}\\chi^2+\\sin^2\\chi\\,\\mathrm{d}\\Omega^2\\bigr),$$ with $a(\\tau)$ a cycloid (parametric) solution of the Friedmann equation $\\dot{a}^2=\\frac{8\\pi G}{3}\\rho a^2-1$ (or $c$-restored equivalent). Surface at fixed $\\chi=\\chi_b$; exterior Schwarzschild mass $M=\\frac{4\\pi}{3}\\rho a^3\\sin^3\\chi_b$ (up to conventional factors)."
+            },
+            {
+              "type": "notation",
+              "body": "Parametric cycloid (dust, $c=1$): $a=\\frac{a_m}{2}(1+\\cos\\eta)$, $\\tau=\\frac{a_m}{2}(\\eta+\\sin\\eta)$, collapse from rest at $\\eta=0$ to $a=0$ at $\\eta=\\pi$ in finite $\\tau=\\pi a_m/2$."
+            },
+            {
+              "type": "check",
+              "body": "Show that $\\tau$ from maximum expansion to $a=0$ is finite while the Schwarzschild time $t$ for the surface to reach $r=2M$ diverges."
+            }
+          ]
+        },
+        {
+          "id": "dust-3",
+          "label": "matching",
+          "left": [
+            "Outside the surface comoving label $R_b$ they demand the Schwarzschild form, still neglecting the gravity of any escaping radiation: $e^{\\nu}=e^{-\\lambda}=1-r_0/r$. A coordinate transformation from $(R,\\tau)$ to curvature coordinates $(r,t)$ is constructed so that the interior and exterior join at the surface. Matching fixes the transformation functions: exterior Schwarzschild time $t$ is related to comoving $\\tau$ by an implicit equation involving logarithms that become singular as $r\\to r_0$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Junction: continuous areal radius and induced metric on the surface; for dust the surface is timelike and falls on a radial geodesic of the exterior Schwarzschild geometry. Integrating $\\mathrm{d}t/\\mathrm{d}\\tau$ along that geodesic yields $$t\\sim -r_s\\ln\\bigl(r/r_s-1\\bigr)+\\cdots\\quad(r\\to r_s^+),$$ hence $t\\to+\\infty$ as the surface approaches $r_s$."
+            },
+            {
+              "type": "notation",
+              "body": "Null geodesics / escape cone: an outgoing light ray from the surface reaches future null infinity only if emitted before the surface crosses $r=r_s$. After that, all future-directed causal curves from the surface remain inside the horizon."
+            },
+            {
+              "type": "why",
+              "body": "Matching is what turns an abstract collapsing FLRW ball into a model of a *star in an asymptotically flat exterior* — the setting in which redshift and distant-observer time have operational meaning."
+            }
+          ]
+        },
+        {
+          "id": "dust-4",
+          "label": "two times",
+          "left": [
+            "Asymptotically for large Schwarzschild $t$, at fixed exterior $r>r_0$ the metric potentials approach finite limits; only at $r=r_0$ does $e^{\\lambda}$ diverge. For comoving observers, after a finite proper time $\\tau_0$ a light signal can no longer escape from the star — the outward escape cone has closed. For an idealized uniform ball of initial density $\\sim 1\\,\\mathrm{g\\,cm^{-3}}$ and mass $\\sim 10^{33}\\,\\mathrm{g}$, they estimate $\\tau_0$ of order one day. Substituting the matched transformation confirms the Part I picture: distant observers see $r_b(t)\\to r_0$ only as $t\\to\\infty$, with progressive redshift."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Event horizon (modern term)",
+              "body": "What closes at finite $\\tau$ for the surface is the past of future null infinity: the event horizon. In the exterior Schwarzschild chart that hypersurface sits at $r=r_s=2GM/c^2$. Comoving worldlines cross it in finite $\\tau$ and continue to a curvature singularity at areal radius $0$ in finite additional proper time. Distant Schwarzschild $t$ never records the crossing."
+            },
+            {
+              "type": "why",
+              "body": "This is the classic resolution of the \"does anything ever fall in?\" puzzle: *yes* in proper time; *not in finite $t$* for the asymptotic chart. Both statements are encoded in one matched spacetime."
+            },
+            {
+              "type": "check",
+              "body": "Order-of-magnitude: free-fall time $\\sim(G\\bar{\\rho})^{-1/2}$. For $\\bar{\\rho}\\sim 1\\,\\mathrm{g\\,cm^{-3}}$, is a day plausible? Compare to solar mean density."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Closing remarks",
+      "blocks": [
+        {
+          "id": "close-1",
+          "label": "p. 459",
+          "left": [
+            "They expect the same qualitative behavior for any collapsing star that cannot end in a stable stationary state. Real stars should collapse more slowly than this pressureless example because of pressure, radiation, and rotation — yet for objects massive enough that no static remnant exists, the analytic dust model is offered as a guide: continued contraction toward the gravitational radius as seen from afar, completed in finite time for observers who fall with the matter."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Historical place",
+              "body": "Together with OV (1939), this is the founding GR treatment of catastrophic stellar collapse and horizon formation. Acceptance was slow; the modern black-hole paradigm crystallized decades later (Penrose singularity theorem 1965; Wheeler's \"black hole\" coinage; Kerr metric; observational accretion physics)."
+            },
+            {
+              "type": "forward",
+              "body": "Open problems they flag only implicitly — realistic equations of state, nonspherical perturbation, quantum effects at the singularity — remain active. The OS spacetime is still the first exact dynamical model taught for horizon formation."
+            },
+            {
+              "type": "why",
+              "body": "The paper's lasting claim is not the dust idealization itself, but that Einstein's equations *force* continued contraction past $r_0$ once static support fails — linking the OV mass limit to a dynamical endpoint."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

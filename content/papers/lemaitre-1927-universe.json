@@ -2,7 +2,469 @@
   "id": "lemaitre-1927-universe",
   "title": "A Homogeneous Universe of Constant Mass and Increasing Radius",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Lemaître's 1927 French note in *Annales de la Société Scientifique de Bruxelles* 47A, 49–59 (US public domain), written for this project from the ADS/Internet Archive scan (IA item `1927-assb-47-49-l`; bibcode 1927ASSB...47...49L). It is **not** the 1931 *MNRAS* English version, which is abridged, still under US copyright as of 2026, and must not be copied. Display mathematics follow Lemaître's numbering with modern KaTeX; a few OCR-garbled equation glyphs were reconstructed from the scanned pages and flagged in the right column. Footnotes are summarized where they carry physics, not reproduced in full.",
+  "sections": [
+    {
+      "id": "generalites",
+      "heading": "1. Généralités",
+      "intro": "Lemaître contrasts Einstein's static matter-filled universe with de Sitter's empty universe that already seemed to explain nebular recession, then argues that a homogeneous space–time split forces the radius to vary with time.",
+      "blocks": [
+        {
+          "id": "gen-1",
+          "label": "¶1",
+          "left": [
+            "Relativity theory leads one to expect a homogeneous universe in which not only is the distribution of matter uniform, but every position in space is equivalent: there is no centre of gravity. The radius $R$ of space is constant; space is elliptical, of uniform positive curvature $1/R^2$; straight lines issuing from a given point return to their starting-point after a path equal to $\\pi R$; the total volume of space is finite and equal to $\\pi^2 R^3$; the straight lines are closed curves that traverse the whole of space without meeting a boundary.",
+            "*(Footnote: we take space to be simply elliptical, that is, without antipodes.)*"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Elliptic 3-space",
+              "body": "Simply connected hypersphere $S^3$ has volume $2\\pi^2 R^3$; Lemaître's *espace simplement elliptique* identifies antipodes, so volume is $\\pi^2 R^3$ and the longest closed geodesic is $\\pi R$. Curvature radius $R$ is what later FLRW writing often calls $a(t)/\\sqrt{k}$ for $k=+1$."
+            },
+            {
+              "type": "context",
+              "body": "This is the Einstein static spatial geometry (1917), not yet expanding. Homogeneity means no preferred centre — a point he will use against the usual static coordinates on de Sitter space."
+            },
+            {
+              "type": "check",
+              "body": "Why does a complete geodesic of length $\\pi R$ (rather than $2\\pi R$) signal the elliptic identification rather than the full 3-sphere?"
+            }
+          ]
+        },
+        {
+          "id": "gen-2",
+          "label": "¶2–3",
+          "left": [
+            "Two solutions have been proposed. That of de Sitter ignores the presence of matter and assumes its density to be zero. It leads to certain difficulties of interpretation to which we shall return, but its great interest is that it explains the fact that the extra-galactic nebulae seem to flee from us with enormous speed as a simple consequence of the properties of the gravitational field, without our having to suppose that we occupy a point in the universe endowed with special properties.",
+            "The other solution is Einstein's. It takes account of the evident fact that the density of matter is not zero, and it leads to a relation between that density and the radius of the universe. That relation predicted the existence of masses enormously greater than anything known when the theory was first compared with the facts. Those masses have since been discovered, once the distances and dimensions of the extra-galactic nebulae could be established. The radius of the universe computed from Einstein's formula is, according to recent data, some hundreds of times larger than the distance of the most remote objects photographed in our telescopes. *(Cites Hubble, Extra-galactic nebulae, Ap. J. 64, 1926.)*"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "What was on the table in 1927",
+              "body": "de Sitter (1917): empty universe with $\\Lambda>0$; static coordinates make distant clocks appear to run slow / lines shift, so nebular redshifts had been discussed as a *de Sitter effect*. Einstein (1917): dust plus $\\Lambda$ balances gravity in a static spherical space. Hubble's 1926 nebular distances (not yet the 1929 velocity–distance diagram) already made Einstein's $R$ huge compared with the observed sample."
+            },
+            {
+              "type": "why",
+              "body": "Lemaître wants *both* advantages at once: matter (Einstein) *and* a natural account of radial velocities (de Sitter) — without putting the Milky Way at a special centre."
+            },
+            {
+              "type": "forward",
+              "body": "The velocities he will use come from existing compilations (Strömberg 1925 + Hubble magnitudes). The linear $v\\propto r$ estimate in §4 is **1927**, two years before Hubble's 1929 PNAS note Hubble 1929 (*PNAS*; catalog id `hubble-1929-nebulae`)."
+            }
+          ]
+        },
+        {
+          "id": "gen-3",
+          "label": "¶4–5",
+          "left": [
+            "The two solutions therefore each have their advantages. One agrees with the observation of the radial velocities of the nebulae; the other takes account of the presence of matter and gives a satisfactory relation between the radius of the universe and the mass it contains. It seems desirable to obtain an intermediate solution that could combine the advantages of each.",
+            "At first sight no such intermediate exists. A static gravitational field of spherical symmetry admits only two solutions, Einstein's and de Sitter's, if the matter is uniformly distributed and subject to no interior pressure or tension. de Sitter's universe is empty; Einstein's may be described as containing as much matter as it can contain. It is surprising that the theory should be unable to furnish a just mean between these two extremes."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The Birkhoff / uniqueness lore of the day: among *static*, homogeneous, pressureless models with $\\Lambda$, only the empty de Sitter and the Einstein static dust universes appear. Friedmann (1922) had already written non-static solutions; Lemaître rediscovers and, crucially, *observationally calibrates* an expanding branch. (He cites Friedmann elsewhere in the period; this note's narrative runs through Einstein/de Sitter.)"
+            },
+            {
+              "type": "why",
+              "body": "The 'paradox' is a hint: the missing intermediate will appear once the *static* assumption is dropped."
+            },
+            {
+              "type": "check",
+              "body": "If density is fixed and $R$ is fixed, Einstein's balance fixes $\\Lambda$ in terms of density. What freedom remains for a static model that is neither empty nor 'full'?"
+            }
+          ]
+        },
+        {
+          "id": "gen-4",
+          "label": "¶6–7",
+          "left": [
+            "The paradox clears when one realizes that de Sitter's solution does not meet all the requirements of the problem. Space is indeed homogeneous, of constant positive curvature; space-time too is homogeneous, all points of the universe being perfectly equivalent: but the division of space-time into space and time no longer respects that homogeneity. The chosen coordinates introduce a centre to which nothing corresponds in reality; a point at rest at the centre of space describes a geodesic of the universe, a point at rest elsewhere than at the centre does not. The choice of coordinates therefore breaks the homogeneity that existed in the data of the problem, and from that arise the paradoxical results that appear at the 'horizon' of the centre.",
+            "When one introduces coordinates and a corresponding division of space and time that respect the homogeneity of the universe, one finds that the field is no longer static: one obtains a universe of the same form as Einstein's, but in which the radius of space, instead of remaining invariable, varies with time according to a particular law. To find a solution presenting at once the advantages of Einstein's and of de Sitter's, we are thus led to study an Einstein universe in which the radius of space (or of the universe) varies in an arbitrary way."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "de Sitter in homogeneous slicing",
+              "body": "In coordinates that keep spatial sections homogeneous (Lanczos / Weyl pictures he sketches in a long footnote), de Sitter space is an *expanding* $k=+1$ (or flat, Weyl) FLRW geometry with $\\rho=0$. The static chart's artificial centre and horizon are coordinate artifacts."
+            },
+            {
+              "type": "context",
+              "body": "Footnote cites Lanczos (1922), Weyl (1923), Lemaître's own 1925 note on de Sitter, and Du Val (1924). In Weyl's congruence the spatial distance between nebulae grows $\\propto e^{t/R}$ and the Doppler shift is $r/R$ at observation — already a linear velocity–distance relation in empty de Sitter."
+            },
+            {
+              "type": "why",
+              "body": "Programme sentence: keep Einstein's spatial geometry and matter, but allow $R=R(t)$. That is the expanding closed FLRW dust (+$\\Lambda$) model he will integrate."
+            },
+            {
+              "type": "forward",
+              "body": "Modern language: he is choosing the FLRW foliation in which comoving observers are equivalent, so recession is expansion of space rather than motion from a centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "field-equations",
+      "heading": "2. Einstein universe of variable radius. Field equations. Conservation of energy",
+      "intro": "Nebulae are treated as molecules of a homogeneous fluid; the metric is FLRW with scale $R(t)$; Einstein's equations plus local energy conservation close the system.",
+      "blocks": [
+        {
+          "id": "fe-1",
+          "label": "¶1–2",
+          "left": [
+            "Just as for Einstein's solution, we assimilate the universe to a very rarefied gas whose molecules are the extra-galactic nebulae; we suppose them numerous enough that a volume small compared with the universe as a whole still contains enough nebulae for us to speak of the density of matter. We ignore the possible influence of local condensations. Moreover we suppose that the distribution of nebulae is uniform and therefore that the density is independent of position.",
+            "For an arbitrary variation of the radius of the universe the density, uniform in space, varies with time. Moreover the matter is in general subject to stresses which, by homogeneity, reduce to a simple pressure uniform in space and variable with time. The pressure equals two-thirds of the kinetic energy of the molecules and is negligible compared with the energy condensed in matter; the same holds for the interior pressures of the nebulae or of the stars they contain; we are therefore led to set $p=0$. Perhaps one ought still to take account of the radiation pressure of the radiant energy circulating in space; that energy is very weak, but it is distributed through the whole of space and may furnish an important contribution to the mean energy. We shall keep the term $p$ in the general equations, interpreting it as the mean radiation pressure of light, but we shall set $p=0$ when we come to the application to astronomical phenomena."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Cosmological perfect-fluid idealization: nebulae define a continuous density field on scales $\\ll R$. Kinetic/pressure support of galaxies is negligible versus rest-mass energy — the dust approximation — while a small radiation-$p$ is retained formally."
+            },
+            {
+              "type": "context",
+              "body": "Treating nebulae as the 'molecules' of the cosmic gas is the same modeling move Einstein made for stars/nebulae in 1917, now upgraded to a time-dependent $R$."
+            },
+            {
+              "type": "forward",
+              "body": "In the conclusion he will speculate that accumulated radiation pressure *causes* the departure from Einstein's static $R'=0$ — a heuristic, not a modern inflationary mechanism."
+            }
+          ]
+        },
+        {
+          "id": "fe-2",
+          "label": "eq. (1)–(3)",
+          "left": [
+            "We denote by $\\rho$ the density of the total energy; the density of radiant energy will be $3p$ and the density of the energy concentrated in matter is $\\delta=\\rho-3p$. One must identify $\\rho$ and $-p$ with the components $T^4_4$ and $T^1_1=T^2_2=T^3_3$ of the material energy tensor, and $\\delta$ with the trace $T$.",
+            "Compute the components of the contracted Riemann tensor for a universe of interval $$ds^2 = -R^2\\,d\\sigma^2 + dt^2.\\tag{1}$$ Here $d\\sigma$ is the line element of a space of radius equal to one; the radius $R$ of space is a function of time. The gravitational field equations are $$3\\frac{R'^2}{R^2}+\\frac{3}{R^2}=\\lambda+\\kappa\\rho,\\tag{2}$$ $$2\\frac{R''}{R}+\\frac{R'^2}{R^2}+\\frac{1}{R^2}=\\lambda-\\kappa p.\\tag{3}$$ Accents denote derivatives with respect to $t$; $\\lambda$ is the cosmological constant, of unknown value, and $\\kappa$ is Einstein's constant, equal to $1.87\\times 10^{-27}$ in C.G.S. units ($8\\pi$ in natural units)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "FLRW + Einstein equations",
+              "body": "With $c=1$, (1) is closed FLRW: $g_{tt}=1$, spatial metric $R(t)^2 d\\sigma^2_{k=+1}$. Equations (2)–(3) are the Friedmann and acceleration equations with cosmological constant $\\lambda\\equiv\\Lambda$ and Einstein's $\\kappa=8\\pi G/c^4$ (his CGS value). Primes are $d/dt$. Modern dust+Λ writing often uses $H=\\dot a/a$ with $a\\propto R$."
+            },
+            {
+              "type": "derivation",
+              "body": "For metric (1), $G_{tt}+\\lambda g_{tt}=\\kappa T_{tt}$ yields (2); the spatial components yield (3). Differentiating (2) and using (3) recovers local conservation (4) below — the Bianchi identity."
+            },
+            {
+              "type": "check",
+              "body": "Set $R'=R''=0$ in (2)–(3). Recover Einstein's static relations $\\lambda=1/R^2$ and $\\kappa\\rho=2/R^2$ for $p=0$."
+            }
+          ]
+        },
+        {
+          "id": "fe-3",
+          "label": "eq. (4)–(5)",
+          "left": [
+            "The four identities expressing conservation of momentum and energy here reduce to $$\\frac{d\\rho}{dt}+3\\frac{R'}{R}(\\rho+p)=0,\\tag{4}$$ which expresses conservation of energy. This equation may therefore replace (3). It admits an interesting interpretation. Introducing the volume of space $V=\\pi^2 R^3$, it may be written $$d(V\\rho)+p\\,dV=0\\tag{5}$$ and it expresses that the variation of the total energy plus the work performed by the radiation pressure equals zero."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Continuity equation for a perfect fluid in FLRW: $\\dot\\rho+3H(\\rho+p)=0$ with $H=R'/R$. First law for comoving volume: $dE=-p\\,dV$."
+            },
+            {
+              "type": "why",
+              "body": "Keeping (2) plus (4) is enough: acceleration (3) follows. Thermodynamic reading motivates retaining radiation pressure even when it is small."
+            },
+            {
+              "type": "check",
+              "body": "For dust $p=0$, show $V\\delta=$ const. For radiation $p=\\rho/3$, show $\\rho\\propto 1/R^4$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "constant-mass",
+      "heading": "3. Case in which the total mass of the universe remains constant",
+      "intro": "Constant matter mass plus a radiation term yields a first-order equation for $R(t)$; Einstein and de Sitter appear as limits.",
+      "blocks": [
+        {
+          "id": "cm-1",
+          "label": "eq. (6)–(11)",
+          "left": [
+            "Let us seek a solution for which the total mass $M=V\\delta$ remains constant. We may then set $$\\kappa\\delta=\\frac{\\alpha}{R^3},\\tag{6}$$ where $\\alpha$ is a constant. Taking account of the relation $\\rho=\\delta+3p$ between the various sorts of energy, the principle of conservation of energy becomes $$3\\,d(p R^3)+3p R^2\\,dR=0,\\tag{7}$$ whose integration is immediate; denoting by $\\beta$ a constant of integration, we have $$\\kappa p=\\frac{\\beta}{R^4}\\tag{8}$$ and therefore $$\\kappa\\rho=\\frac{\\alpha}{R^3}+\\frac{3\\beta}{R^4}.\\tag{9}$$ Substituting in (2), we have to integrate $$\\frac{R'^2}{R^2}=\\frac{\\lambda}{3}-\\frac{1}{R^2}+\\frac{\\alpha}{3R^3}+\\frac{\\beta}{R^4},\\tag{10}$$ or $$t=\\int\\frac{dR}{\\sqrt{\\frac{\\lambda R^2}{3}-1+\\frac{\\alpha}{3R}+\\frac{\\beta}{R^2}}}.\\tag{11}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Dust + radiation + $\\Lambda$",
+              "body": "Modern FLRW inventory: matter $\\propto R^{-3}$, radiation $\\propto R^{-4}$, curvature $-1/R^2$, vacuum $\\lambda/3$. Equation (10) is the first Friedmann equation for $k=+1$."
+            },
+            {
+              "type": "derivation",
+              "body": "From (4) with $\\delta R^3=$ const and $\\rho=\\delta+3p$: the radiation piece integrates to $p\\propto R^{-4}$. Plug $\\kappa\\rho$ into (2) and rearrange to (10)."
+            },
+            {
+              "type": "forward",
+              "body": "This is the expanding closed universe later called a Friedmann–Lemaître model. Friedmann (1922) had the mathematics; Lemaître's novelty here is the Doppler interpretation and the nebular $R'/R$ estimate."
+            }
+          ]
+        },
+        {
+          "id": "cm-2",
+          "label": "eq. (12)–(14)",
+          "left": [
+            "For $\\alpha$ and $\\beta$ equal to zero we find de Sitter's solution $$R=\\sqrt{\\frac{3}{\\lambda}}\\cosh\\sqrt{\\frac{\\lambda}{3}}\\,(t-t_0).\\tag{12}$$ Einstein's solution is obtained by setting $\\beta=0$ and $R$ constant. Setting $R'=R''=0$ in (2) and (3) yields $$\\lambda=\\frac{1}{R^2},\\qquad \\kappa\\delta=\\frac{2}{R^2},\\tag{13}$$ and by (6) $$\\alpha=\\frac{2}{\\sqrt{\\lambda}}.\\tag{14}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Empty ($\\alpha=\\beta=0$) closed de Sitter in expanding coordinates: $R\\propto\\cosh(H t)$ with $H=\\sqrt{\\lambda/3}$. Einstein static: $\\Lambda=1/R_E^2$ and $\\rho=2\\Lambda/\\kappa$ for dust."
+            },
+            {
+              "type": "why",
+              "body": "Relation (14) ties the conserved mass parameter $\\alpha$ to $\\lambda$ exactly as in the Einstein static universe — the knife-edge case he will adopt so that $R\\to R_0$ only as $t\\to-\\infty$."
+            },
+            {
+              "type": "check",
+              "body": "From (13), show $\\alpha=2R$ when $R$ is the Einstein radius, hence $\\alpha=2/\\sqrt{\\lambda}$."
+            }
+          ]
+        },
+        {
+          "id": "cm-3",
+          "label": "eq. (15)–(19)",
+          "left": [
+            "Einstein's solution does not follow from relation (14) alone; one must also have the initial value of $R'$ vanish. Writing for simplicity $$\\lambda=\\frac{1}{R_0^2}\\tag{15}$$ and setting in (14) $\\beta=0$ and $\\alpha=2R_0$, one finds $$t=R_0\\sqrt{3}\\int \\frac{dR}{R-R_0}\\sqrt{\\frac{R}{R+2R_0}}.\\tag{16}$$ For this solution the two equations (13) are of course no longer verified. If we write $$\\kappa\\delta=\\frac{2}{R_E^2},\\tag{17}$$ we shall have from (14) and (6) $$R^3=R_E^2 R_0.\\tag{18}$$ The value of $R_E$, the radius of the universe deduced from the mean density by Einstein's formula (17), has been estimated by Hubble at $$R_E=8.5\\times 10^{28}\\,\\mathrm{cm}=2.7\\times 10^{10}\\,\\mathrm{parsecs}.\\tag{19}$$ We shall see that the value of $R_0$ can be deduced from the radial velocity of the nebulae; $R$ can then be computed from (18). We shall next show that a solution introducing a relation appreciably different from (14) would lead to consequences that are hardly admissible."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "With $\\beta=0$, $\\alpha=2R_0$, $\\lambda=1/R_0^2$, the radicand of (10) factors as $(R-R_0)^2(R+2R_0)/(3R_0^2 R)$, giving (16). Mass conservation $\\kappa\\delta=2R_0/R^3$ matched to the Einstein density definition (17) produces $R^3=R_E^2 R_0$."
+            },
+            {
+              "type": "context",
+              "body": "Hubble's 1926 density/radius estimate supplies $R_E$. Lemaître's plan is explicit: **use nebular radial velocities to fix the expansion rate and hence $R_0$**, then infer the present $R$. Theory and existing data are combined in 1927."
+            },
+            {
+              "type": "notation",
+              "body": "$R_0$ is the asymptotic Einstein radius approached as $t\\to-\\infty$; $R_E$ is the Einstein radius *computed from today's mean density as if the universe were static*. They coincide only in the static limit $R'=0$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doppler",
+      "heading": "4. Doppler effect due to the variation of the radius of the universe",
+      "intro": "Light travel in metric (1) produces a wavelength stretch $R_\\mathrm{obs}/R_\\mathrm{em}$; for nearby sources this is a linear velocity–distance law, which Lemaître calibrates on Strömberg–Hubble nebulae.",
+      "blocks": [
+        {
+          "id": "dop-1",
+          "label": "eq. (20)–(23)",
+          "left": [
+            "From the form (1) of the universe interval, the equation of a light ray is $$\\sigma_2-\\sigma_1=\\int_{t_1}^{t_2}\\frac{dt}{R}.\\tag{20}$$ We may speak of the point $\\sigma_2$ where we suppose the observer located and of the point $\\sigma_1$ where the light source is found. A ray emitted a little later leaves $\\sigma_1$ at time $t_1+\\delta t_1$ and arrives at $\\sigma_2$ at time $t_2+\\delta t_2$. We therefore have $$\\frac{\\delta t_2}{\\delta t_1}=\\frac{R_2}{R_1}.\\tag{21}$$ Here $t$ is proper time; if $\\delta t_1$ is the period of the emitted light, $\\delta t_2$ is the period of the received light, and $\\delta t_2$ may also be regarded as the period of light emitted under the same conditions in the neighbourhood of the observer. Indeed the period of light emitted under similar physical conditions must be the same everywhere when expressed in proper time.",
+            "$$\\frac{v}{c}=\\frac{\\delta t_2}{\\delta t_1}-1=\\frac{R_2}{R_1}-1\\tag{22}$$ therefore measures the apparent Doppler effect due to the variation of the radius of the universe. It equals the excess over unity of the ratio of the radii of the universe at the instant when the light is received and at the instant when it is emitted. $v$ is the velocity of the observer that would produce the same effect. When the source is sufficiently near we may write approximately $$\\frac{v}{c}=\\frac{R_2-R_1}{R_1}\\approx\\frac{R'}{R}\\,r,$$ where $r$ is the distance of the source. We therefore have $$\\frac{R'}{R}=\\frac{v}{c\\,r}.\\tag{23}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Cosmological redshift",
+              "body": "Exact: $1+z=R(t_\\mathrm{obs})/R(t_\\mathrm{em})$. For $z\\ll 1$, $z\\approx H_0 r/c$ with $H_0=R'/R$ — the linear Hubble–Lemaître law. Lemaître writes the spectroscopic shift as an equivalent recession speed $v$."
+            },
+            {
+              "type": "derivation",
+              "body": "Null geodesic $ds=0$ in (1) gives $d\\sigma=dt/R$. Differentiating the travel integral at fixed $\\sigma_2-\\sigma_1$ yields $\\delta t_2/R_2=\\delta t_1/R_1$. Nearby: $R_2-R_1\\approx R'\\,(t_2-t_1)\\approx R'\\,r$ (with $c$ restored in (23))."
+            },
+            {
+              "type": "why",
+              "body": "This is the theoretical link he needs: observed radial velocities measure $R'/R$, not peculiar motion from a centre."
+            },
+            {
+              "type": "forward",
+              "body": "Equation (23) is the same relation Hubble will plot in 1929; Lemaître already treats $v\\propto r$ as the working hypothesis and estimates the coefficient from published data."
+            }
+          ]
+        },
+        {
+          "id": "dop-2",
+          "label": "¶ data",
+          "left": [
+            "The radial velocities of 43 extra-galactic nebulae are given by Strömberg. The apparent magnitude $m$ of these nebulae is found in Hubble's work. It is possible to deduce their distance, for Hubble has shown that the extra-galactic nebulae are of substantially equal absolute magnitudes (magnitude $-15.2$ at 10 parsecs, individual deviations possibly reaching two magnitudes more or less); the distance $r$ in parsecs is then given by $\\log r=0.2\\,m+4.04$.",
+            "One finds a distance of order $10^6$ parsecs, ranging from a few tenths to $3.3$ million parsecs. The probable error arising from the dispersion in absolute magnitude is moreover considerable. … One may hope to avoid a systematic error by giving the observations a weight proportional to $1/\\sqrt{1+r^2}$, where $r$ is the distance in millions of parsecs."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Data before Hubble 1929",
+              "body": "Strömberg, *Ap. J.* 61 (1925): radial velocities. Hubble, *Ap. J.* 64 (1926): magnitudes/distances with a standard absolute magnitude. Lemaître is **not** waiting for Hubble's 1929 velocity–distance paper; he builds the expansion rate from these earlier catalogues."
+            },
+            {
+              "type": "why",
+              "body": "He weights to reduce leverage of uncertain distant objects and solar-motion confusion (~300 km/s). Footnotes note that raw $v$–$r$ correlations looked weak — as expected when distance errors rival the baseline — yet still adopt $v\\propto r$ as the relativistically motivated working law."
+            },
+            {
+              "type": "check",
+              "body": "If $M_\\mathrm{abs}=-15.2$ at 10 pc, derive $\\log_{10}(r/\\mathrm{pc})=0.2m+4.04$ from the distance-modulus definition."
+            }
+          ]
+        },
+        {
+          "id": "dop-3",
+          "label": "eq. (24) ★",
+          "left": [
+            "Using the 42 nebulae appearing in the lists of Hubble and of Strömberg, and taking account of the proper motion of the Sun (300 km/s in the direction $\\alpha=315^\\circ$, $\\delta=62^\\circ$), one finds a mean distance of $0.95$ million parsecs and a radial velocity of 600 km/s, that is **625 km/s at $10^6$ parsecs**.",
+            "We shall therefore adopt $$\\frac{R'}{R}=\\frac{v}{rc}=\\frac{625\\times 10^5}{10^6\\times 3.08\\times 10^{18}\\times 3\\times 10^{10}}=0.68\\times 10^{-27}\\,\\mathrm{cm}^{-1}.\\tag{24}$$"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Expansion rate in 1927",
+              "body": "This coefficient — about **625 km s$^{-1}$ Mpc$^{-1}$** — is Lemaître's numerical estimate of the cosmic expansion rate from existing nebular velocities and distances. It **predates** Hubble's 1929 determination (~500 km s$^{-1}$ Mpc$^{-1}$ in that paper). Modern $H_0$ is ~70 km s$^{-1}$ Mpc$^{-1}$; both early values were high mainly because of distance-scale errors."
+            },
+            {
+              "type": "why",
+              "body": "Historically decisive paragraph: theory (22)–(23) is joined to data to produce a recession–distance quotient. Do **not** narrate this as 'Hubble discovered expansion and Lemaître followed.'"
+            },
+            {
+              "type": "forward",
+              "body": "The 1931 *MNRAS* English version omitted this numerical paragraph — one reason the priority story was long muddled. The French original retains it."
+            },
+            {
+              "type": "check",
+              "body": "Convert 625 km/s/Mpc into an inverse time $1/H_0$. Roughly how many years is $1/H_0$ with this 1927 value?"
+            }
+          ]
+        },
+        {
+          "id": "dop-4",
+          "label": "eq. (25)–(28)",
+          "left": [
+            "This relation allows us to compute $R_0$. Indeed from (16) $$\\frac{R'}{R}=\\frac{1}{R_0\\sqrt{3}}\\sqrt{1-3y^2+2y^3},\\tag{25}$$ where we have set $$y=\\frac{R_0}{R}.\\tag{26}$$ On the other hand, from (18) and (26), $$R_0^2=R_E^2 y^3\\tag{27}$$ and therefore $$3\\left(\\frac{R'}{R}\\right)^2 R_E^2=\\frac{1-3y^2+2y^3}{y^3}.\\tag{28}$$ Introducing the numerical values of $R'/R$ (24) and of $R_E$ (19), one finds $y=0.0465$. One then has $$R=R_E\\sqrt{y}=0.215\\,R_E=1.83\\times 10^{28}\\,\\mathrm{cm}=6\\times 10^9\\,\\mathrm{parsecs},$$ $$R_0=R y=R_E y^{3/2}=8.5\\times 10^{26}\\,\\mathrm{cm}=2.7\\times 10^8\\,\\mathrm{parsecs}\\approx 9\\times 10^8\\,\\text{light-years}.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Factor the Friedmann radicand to get (25). Eliminate $R_0$ with (27) to obtain algebraic equation (28) for $y$, solved numerically as $y\\approx0.0465$. Then $R=R_E\\sqrt{y}$ and $R_0=R_E y^{3/2}$."
+            },
+            {
+              "type": "notation",
+              "body": "Present universe sits above the Einstein radius: $R\\approx0.2\\,R_E$ while $R_0\\ll R$, so expansion is already well away from the asymptotic static state."
+            },
+            {
+              "type": "context",
+              "body": "OCR on the ADS scan is messy in places; the figures $y=0.0465$, $R=1.83\\times10^{28}$ cm, and 625 km/s per Mpc are secure from the clear printed numerals on the scan."
+            }
+          ]
+        },
+        {
+          "id": "dop-5",
+          "label": "table",
+          "left": [
+            "The integral (16) is readily evaluated. Setting $x^2=R/(R+2R_0)$, one obtains explicit logarithmic expressions for $t$ and for the light-path coordinate $\\sigma=\\int dt/R$. A table of $t$ and $\\sigma$ versus $R/R_0$ is given (constants chosen so that $\\sigma$ and $t$ vanish at $R/R_0=20$ rather than $21.5$). The last column gives the Doppler effect from (22).",
+            "According to the approximate formula (23), $v/c$ would be proportional to $r$ and hence to $\\sigma$. The error committed in adopting that equation is only five thousandths for $v/c=1$. It may therefore be used as long as the spectrum remains visible."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Exact $z=R_\\mathrm{obs}/R_\\mathrm{em}-1$ versus the linear approximation $z\\approx (R'/R)r$. Lemaître checks that for observable spectra ($z\\lesssim 1$) the linear law is excellent in this model."
+            },
+            {
+              "type": "why",
+              "body": "The table advertises that one need not fear strong nonlinear corrections in the contemporary sample — justifying the $v\\propto r$ reduction of the data."
+            },
+            {
+              "type": "check",
+              "body": "At $R/R_0=20$ he sets $\\sigma=0$ 'now'. Roughly what $z$ does the table assign to a source at $\\sigma$ corresponding to $v/c\\sim 1$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relation-14",
+      "heading": "5. Meaning of the relation (14)",
+      "blocks": [
+        {
+          "id": "rel-1",
+          "label": "§5",
+          "left": [
+            "We introduced relation (14) between the constants $\\alpha$ and $\\lambda$ after Einstein's solution. That relation is the condition for the expression under the radical in the denominator of the integral (11) to admit a double root $R_0$, giving on integration a logarithmic term. For simple roots one would obtain by integration a square root, and the corresponding value of $R$ would be a minimum as in de Sitter's solution (12). That minimum would generally occur at an epoch of order $R_0$, say $10^9$ years — that is, at a recent epoch on the scale of stellar evolution. It therefore seems that the relation existing between the constants $\\alpha$ and $\\lambda$ must be near (14), for which this minimum is pushed back to the epoch minus infinity."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Einstein knife-edge",
+              "body": "Double root $\\Leftrightarrow$ the expanding solution asymptotes to the Einstein static radius as $t\\to-\\infty$ (Eddington–Lemaître type evolution). Slightly less $\\Lambda$ (or more mass) yields a bounce at finite past time; much less yields a short timescale from $R=0$ of order $R_0/c$."
+            },
+            {
+              "type": "why",
+              "body": "Stellar-evolution ages (~$10^9$–$10^{10}$ yr in 1920s thinking) are used as a prior against a *recent* minimum. Fine-tuning toward (14) is acknowledged, not hidden."
+            },
+            {
+              "type": "forward",
+              "body": "Eddington (1930) popularized instability of the Einstein universe and the asymptotic-$R_0$ picture; Lemaître's §5 already states the double-root rationale."
+            },
+            {
+              "type": "check",
+              "body": "If the past minimum were only ~$10^9$ yr ago, what qualitative conflict does he see with 'stellar evolution'?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "6. Conclusion",
+      "blocks": [
+        {
+          "id": "conc-1",
+          "label": "¶1–4",
+          "left": [
+            "We have obtained a solution that satisfies the following conditions:",
+            "1. The mass of the universe is constant and is related to the cosmological constant by Einstein's relation $$\\sqrt{\\lambda}=\\frac{2\\pi^2}{\\kappa M}=\\frac{1}{R_0}.$$\n\n2. The radius of the universe increases continually from an asymptotic value $R_0$ at $t=-\\infty$.",
+            "3. The recession of the extra-galactic nebulae is a cosmic effect due to the expansion of space, allowing one to compute the radius $R$ from formulae (24) and (25), or approximately by $$R_0\\approx\\frac{r c}{v\\sqrt{3}}.$$\n\n4. The radius of the universe is of the same order of magnitude as the radius $R_E$ deduced from the density by Einstein's formula. One has $$R=R_E\\sqrt[3]{\\frac{R_0}{R_E}}\\approx\\tfrac{1}{5}R_E.$$"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "What the paper claims",
+              "body": "Four-point abstract of the whole note: conserved mass + $\\Lambda$ as in Einstein, everlasting expansion from $R_0$, **nebular recession as expansion calibrated by data**, and $R\\sim R_E$. Point 3 is the observational punchline."
+            },
+            {
+              "type": "notation",
+              "body": "Approximate $R_0\\approx rc/(v\\sqrt{3})$ is the $y\\to 0$ limit of (25): $R'/R\\approx 1/(R_0\\sqrt{3})$. With his numbers $y$ is small ($0.0465$), so the approximation is fair."
+            },
+            {
+              "type": "forward",
+              "body": "Later cosmology keeps the expansion–redshift link and drops the finely tuned asymptotic Einstein state; big-bang ($R\\to 0$) models become central after 1931–33."
+            }
+          ]
+        },
+        {
+          "id": "conc-2",
+          "label": "¶5–6",
+          "left": [
+            "This solution reconciles the advantages of those of de Sitter and of Einstein. Let us remark that the greater part of the universe is forever beyond our reach. The range of the great Mount Wilson telescope is estimated by Hubble at $5\\times 10^7$ parsecs, that is about $1/200$ of $R$; the corresponding Doppler effect is already 3000 km/s. For a distance $0.087\\,R$ it equals unity: all visible light is thrown into the infra-red. It is impossible that ghost images of nebulae or suns should form, because even if no absorption occurred those images would be thrown several octaves into the infra-red and could not be observed.",
+            "It remains to account for the cause of the expansion of the universe. We have seen that the radiation pressure does work during the expansion. This seems to suggest that the expansion was produced by the radiation itself. In a static universe the light emitted by matter would traverse the closed space, return to its starting-point, and accumulate without cease. It seems that there one must seek the origin of the expansion velocity $R'/R$ which Einstein supposed null and which, in our interpretation, is observed as the radial velocity of the extra-galactic nebulae."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Closing loop: $R'/R$ is identified with the observed nebular radial-velocity field. Einstein's static assumption $R'=0$ is empirically rejected. The radiation-accumulation 'cause' is speculative phenomenology, not a derived instability calculation (Eddington later gave a clearer perturbation argument)."
+            },
+            {
+              "type": "notation",
+              "body": "Horizon / visibility: large $\\sigma$ means large $z$; 'ghost' images around the elliptic space would be extremely redshifted — a relativistic answer to naive closed-space multiple-imaging worries."
+            },
+            {
+              "type": "forward",
+              "body": "Read next in this path: Hubble 1929 (*PNAS*; catalog id `hubble-1929-nebulae`) for the 1929 observational diagram; compare with Friedmann 1922 (catalog id `friedmann-1922-universe`) for the earlier pure-theory expanding solutions."
+            },
+            {
+              "type": "check",
+              "body": "With $H_0\\approx 625$ km/s/Mpc, what recession speed does Lemaître's rule assign at Hubble's 50 Mpc Mount Wilson reach? Does it match his '3000 km/s' remark?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

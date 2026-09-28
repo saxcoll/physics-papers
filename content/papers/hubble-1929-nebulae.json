@@ -2,7 +2,309 @@
   "id": "hubble-1929-nebulae",
   "title": "A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original, PNAS 15 (1929) 168–173 (US public domain). Left column cleaned from the Internet Archive scan B-001-001-868 / project OCR; the preceding Humason note in that volume is omitted. Table digits checked against the PDF; absolute-magnitude ($M_t$) minus signs restored where the printed column omitted repeated minuses after the first row (Mean −15.5 / −15.3 confirm the sign). Equation Greek letters and $10^6$ restored in KaTeX. No figure redrawn — Figure 1 is described in the annotations.",
+  "sections": [
+    {
+      "id": "problem-and-distances",
+      "heading": "The K-term problem and nebular distances",
+      "intro": "Hubble restricts the sample to nebulae with fairly reliable distances and asks whether the old solar-motion \"K term\" is really a velocity–distance effect.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "¶1",
+          "left": [
+            "Determinations of the motion of the sun with respect to the extra-galactic nebulae have involved a K term of several hundred kilometers which appears to be variable. Explanations of this paradox have been sought in a correlation between apparent radial velocities and distances, but so far the results have not been convincing. The present paper is a re-examination of the question, based on only those nebular distances which are believed to be fairly reliable."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "What the K term was",
+              "body": "Pre-1929 solar-motion solutions for nebulae needed a large additive recession term $K$ (hundreds of km/s) that refused to stay fixed — a hint that \"systemic\" velocity grew with distance rather than being a constant solar offset."
+            },
+            {
+              "type": "why",
+              "body": "Hubble's move is methodological: use *only* distances he trusts, then re-fit solar motion with a distance-proportional term."
+            },
+            {
+              "type": "context",
+              "title": "Lemaître 1927",
+              "body": "Georges Lemaître (1927) already had a theoretical expanding-universe model and an observational estimate of the expansion rate. Hubble's 1929 paper is the influential *observational* demonstration with his Mount Wilson distance ladder — not the first expansion idea. Do not read this note as Hubble inventing cosmic expansion *ex nihilo*."
+            }
+          ]
+        },
+        {
+          "id": "dist-ladder-2",
+          "label": "¶2",
+          "left": [
+            "Distances of extra-galactic nebulae depend ultimately upon the application of absolute-luminosity criteria to involved stars whose types can be recognized. These include, among others, Cepheid variables, novae, and blue stars involved in emission nebulosity. Numerical values depend upon the zero point of the period-luminosity relation among Cepheids, the other criteria merely check the order of the distances. This method is restricted to the few nebulae which are well resolved by existing instruments. A study of these nebulae, together with those in which any stars at all can be recognized, indicates the probability of an approximately uniform upper limit to the absolute luminosity of stars, in the late-type spirals and irregular nebulae at least, of the order of $M$ (photographic) $= -6.3$.¹ The apparent luminosities of the brightest stars in such nebulae are thus criteria which, although rough and to be applied with caution, furnish reasonable estimates of the distances of all extra-galactic systems in which even a few stars can be detected."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Cepheids and brightest stars",
+              "body": "**Primary rung:** Cepheid period–luminosity (Leavitt; Shapley's zero point) in nearby resolved systems (Magellanic Clouds, M31, M33, NGC 6822, …).\n\n**Secondary rung:** brightest stars as rough standard candles with $M_{\\mathrm{pg}}\\approx -6.3$ — extends the ladder to less-resolved spirals.\n\nModern language: this is Hubble's early extragalactic distance ladder. The Cepheid zero point and brightest-star calibration are where most of the systematic error in his later $K\\approx 500$ sits."
+            },
+            {
+              "type": "forward",
+              "body": "Baade (1940s–50s) and later Cepheid recalibrations roughly doubled many distances, cutting $H_0$ by a large factor — the main reason Hubble's ~500 km/s/Mpc is far above today's ~70 km/s/Mpc."
+            },
+            {
+              "type": "check",
+              "body": "If the brightest-star absolute magnitude were really $1.5$ mag brighter than Hubble assumed, by what factor would his distances (and thus his $K$) change?"
+            }
+          ]
+        },
+        {
+          "id": "table1-3",
+          "label": "Table 1",
+          "left": [
+            "TABLE 1. Nebulae Whose Distances Have Been Estimated from Stars Involved or from Mean Luminosities in a Cluster\n\n- object | m_s | r | v | m_t | M_t\n- S. Mag. | ·· | 0.032 | +170 | 1.5 | −16.0\n- L. Mag. | ·· | 0.034 | +290 | 0.5 | −17.2\n- N.G.C. 6822 | ·· | 0.214 | −130 | 9.0 | −12.7\n- 598 | ·· | 0.263 | −70 | 7.0 | −15.1\n- 221 | ·· | 0.275 | −185 | 8.8 | −13.4\n- 224 | ·· | 0.275 | −220 | 5.0 | −17.2\n- 5457 | 17.0 | 0.45 | +200 | 9.9 | −13.3\n- 4736 | 17.3 | 0.5 | +290 | 8.4 | −15.1\n- 5194 | 17.3 | 0.5 | +270 | 7.4 | −16.1\n- 4449 | 17.8 | 0.63 | +200 | 9.5 | −14.5\n- 4214 | 18.3 | 0.8 | +300 | 11.3 | −13.2\n- 3031 | 18.5 | 0.9 | −30 | 8.3 | −16.4\n- 3627 | 18.5 | 0.9 | +650 | 9.1 | −15.7\n- 4826 | 18.5 | 0.9 | +150 | 9.0 | −15.7\n- 5236 | 18.5 | 0.9 | +500 | 10.4 | −14.4\n- 1068 | 18.7 | 1.0 | +920 | 9.1 | −15.9\n- 5055 | 19.0 | 1.1 | +450 | 9.6 | −15.6\n- 7331 | 19.0 | 1.1 | +500 | 10.4 | −14.8\n- 4258 | 19.5 | 1.4 | +500 | 8.7 | −17.0\n- 4151 | 20.0 | 1.7 | +960 | 12.0 | −14.2\n- 4382 | ·· | 2.0 | +500 | 10.0 | −16.5\n- 4472 | ·· | 2.0 | +850 | 8.8 | −17.7\n- 4486 | ·· | 2.0 | +800 | 9.7 | −16.8\n- 4649 | ·· | 2.0 | +1090 | 9.5 | −17.0\n- Mean | | | | | −15.5",
+            "$m_s$ = photographic magnitude of brightest stars involved. $r$ = distance in units of $10^6$ parsecs. The first two are Shapley's values. $v$ = measured velocities in km./sec. N. G. C. 6822, 221, 224 and 5457 are recent determinations by Humason. $m_t$ = Holetschek's visual magnitude as corrected by Hopmann. The first three objects were not measured by Holetschek, and the values of $m_t$ represent estimates by the author based upon such data as are available. $M_t$ = total visual absolute magnitude computed from $m_t$ and $r$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "$r$ in units of $10^6$ pc (megaparsecs). $v$ in km/s (positive = recession). Objects 598, 221, 224 are M33, M32, M31. Last four (4382, 4472, 4486, 4649) are treated as Virgo Cluster members at $r=2$."
+            },
+            {
+              "type": "context",
+              "title": "OCR / typesetting notes",
+              "body": "IA OCR sometimes read \"$+$\" as \"$4-$\" on several positive velocities; those are restored to \"$+$\". Absolute magnitudes $M_t$ are negative; the printed PNAS column often omits repeated minus signs after S. Mag. / Mean — restored here and flagged. Digits otherwise match the PDF/SPIFF transcriptions; no uncertain digits remain in this table."
+            },
+            {
+              "type": "why",
+              "body": "This is the empirical backbone: 24 nebulae with independent distance estimates. The roughly rising $v$ with $r$ is already visible by eye (nearby Magellanic Clouds and Local Group members vs Virgo)."
+            }
+          ]
+        },
+        {
+          "id": "nebulae-candles-4",
+          "label": "¶3–4",
+          "left": [
+            "Finally, the nebulae themselves appear to be of a definite order of absolute luminosity, exhibiting a range of four or five magnitudes about an average value $M$ (visual) $= -15.2$.¹ The application of this statistical average to individual cases can rarely be used to advantage, but where considerable numbers are involved, and especially in the various clusters of nebulae, mean apparent luminosities of the nebulae themselves offer reliable estimates of the mean distances.",
+            "Radial velocities of 46 extra-galactic nebulae are now available, but individual distances are estimated for only 24. For one other, N. G. C. 3521, an estimate could probably be made, but no photographs are available at Mount Wilson. The data are given in table 1. The first seven distances are the most reliable, depending, except for M 32 the companion of M 31, upon extensive investigations of many stars involved. The next thirteen distances, depending upon the criterion of a uniform upper limit of stellar luminosity, are subject to considerable probable errors but are believed to be the most reasonable values at present available. The last four objects appear to be in the Virgo Cluster. The distance assigned to the cluster, $2\\times 10^6$ parsecs, is derived from the distribution of nebular luminosities, together with luminosities of stars in some of the later-type spirals, and differs somewhat from the Harvard estimate of ten million light years.²"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Third rung: mean nebular luminosity $\\langle M_V\\rangle\\approx -15.2$ for cluster distance moduli — used for Virgo at $2$ Mpc on Hubble's scale (Harvard's ~10 million ly ≈ 3 Mpc was somewhat larger)."
+            },
+            {
+              "type": "context",
+              "body": "Sample: 46 velocities, 24 distances. Reliability tiers: (1) Cepheid/many-star distances, (2) brightest-star estimates, (3) Virgo mean. Modern Virgo distance is ~16–17 Mpc — another illustration that Hubble's distance scale was systematically short."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linear-solution",
+      "heading": "Linear velocity–distance fit and solar motion",
+      "intro": "Distances become coefficients of a new K term: velocity at unit distance. Two solutions (24 objects vs 9 groups) converge near K ≈ 500 km/s per 10⁶ pc.",
+      "blocks": [
+        {
+          "id": "equation-5",
+          "label": "¶5 / eq.",
+          "left": [
+            "The data in the table indicate a linear correlation between distances and velocities, whether the latter are used directly or corrected for solar motion, according to the older solutions. This suggests a new solution for the solar motion in which the distances are introduced as coefficients of the K term, i. e., the velocities are assumed to vary directly with the distances, and hence K represents the velocity at unit distance due to this effect. The equations of condition then take the form\n\n$$rK + X\\cos\\alpha\\cos\\delta + Y\\sin\\alpha\\cos\\delta + Z\\sin\\delta = v.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "The K term",
+              "body": "Modern Hubble–Lemaître law (local): $v \\approx H_0 r$, with $H_0$ corresponding to Hubble's $K$ (velocity at $r=1$ in his units of $10^6$ pc).\n\nSolar motion: $(X,Y,Z)$ are equatorial components of the Sun's velocity relative to the nebular frame; $\\alpha,\\delta$ are right ascension and declination. The three direction-cosine terms are the projected solar velocity along the line of sight."
+            },
+            {
+              "type": "derivation",
+              "body": "Old solutions used $v = K_0 + X\\cos\\alpha\\cos\\delta + \\cdots$ with constant $K_0$. Hubble replaces $K_0$ by $rK$, so recession grows linearly with distance while still solving for solar apex $(X,Y,Z)$."
+            },
+            {
+              "type": "why",
+              "body": "This is the paper's central modelling step: the \"variable K\" paradox becomes a *distance-dependent* term."
+            }
+          ]
+        },
+        {
+          "id": "solutions-6",
+          "label": "¶6–7",
+          "left": [
+            "Two solutions have been made, one using the 24 nebulae individually, the other combining them into 9 groups according to proximity in direction and in distance. The results are\n\n- 24 objects: $X=-65\\pm 50$, $Y=+226\\pm 95$, $Z=-195\\pm 40$, $K=+465\\pm 50$; apex $A=286^\\circ$, $D=+40^\\circ$, $V_0=306$ km/sec.\n- 9 groups: $X=+3\\pm 70$, $Y=+230\\pm 120$, $Z=-133\\pm 70$, $K=+513\\pm 60$ km./sec. per $10^6$ parsecs; apex $A=269^\\circ$, $D=+33^\\circ$, $V_0=247$ km/sec.",
+            "For such scanty material, so poorly distributed, the results are fairly definite. Differences between the two solutions are due largely to the four Virgo nebulae, which, being the most distant objects and all sharing the peculiar motion of the cluster, unduly influence the value of $K$ and hence of $V_0$. New data on more distant objects will be required to reduce the effect of such peculiar motion. Meanwhile round numbers, intermediate between the two solutions, will represent the probable order of the values. For instance, let $A=277^\\circ$, $D=+36^\\circ$ (Gal. long. $=32^\\circ$, lat. $=+18^\\circ$), $V_0=280$ km./sec., $K=+500$ km./sec. per million parsecs. Mr. Stromberg has very kindly checked the general order of these values by independent solutions for different groupings of the data."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "K ≈ 500 km/s/Mpc",
+              "body": "Hubble's headline figure: $$K \\approx 500\\ \\mathrm{km\\,s^{-1}}\\ \\mathrm{per}\\ 10^6\\ \\mathrm{pc} = 500\\ \\mathrm{km\\,s^{-1}\\,Mpc^{-1}}.$$\n\nModern $H_0$ is about $70\\ \\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ (Planck CMB and local distance-ladder camps differ at the ~$67$–$73$ level). Hubble's value was **systematically high** mainly because his distances were too small (Cepheid zero point, brightest-star calibration, unrecognized stellar populations) — not because redshifts were wildly wrong."
+            },
+            {
+              "type": "context",
+              "body": "He is explicit about sample limits: scanty, poorly distributed, Virgo peculiar motion biases $K$. Round-number compromise $K=+500$ is presented as order-of-magnitude, not a precision cosmology parameter."
+            },
+            {
+              "type": "check",
+              "body": "With $K=500$ km/s/Mpc, what expansion age $1/H_0$ do you get in Gyr? Compare with Earth's radiometric age known by the 1930s — why was this a crisis?"
+            }
+          ]
+        },
+        {
+          "id": "old-k-7",
+          "label": "¶8",
+          "left": [
+            "A constant term, introduced into the equations, was found to be small and negative. This seems to dispose of the necessity for the old constant $K$ term. Solutions of this sort have been published by Lundmark,³ who replaced the old $K$ by $k + lr + mr^2$. His favored solution gave $k=513$, as against the former value of the order of 700, and hence offered little advantage."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Adding a free constant on top of $rK$ does nothing useful — the old constant-$K$ picture is obsolete once distance-linear recession is allowed. Lundmark's quadratic trial is mentioned and set aside."
+            },
+            {
+              "type": "context",
+              "body": "Knut Lundmark and others had already discussed velocity–distance correlations; Hubble's contribution is the cleaner distance set and the linear $rK$ solar-motion solution that stuck in the community."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "figure-and-checks",
+      "heading": "Figure 1 and the Table 2 consistency check",
+      "intro": "Solar-motion-corrected velocities vs distance; then invert the relation for 22 nebulae without prior distances and compare absolute-magnitude distributions.",
+      "blocks": [
+        {
+          "id": "residuals-fig-8",
+          "label": "¶9 / Fig. 1",
+          "left": [
+            "The residuals for the two solutions given above average 150 and 110 km./sec. and should represent the average peculiar motions of the individual nebulae and of the groups, respectively. In order to exhibit the results in a graphical form, the solar motion has been eliminated from the observed velocities and the remainders, the distance terms plus the residuals, have been plotted against the distances. The run of the residuals is about as smooth as can be expected, and in general the form of the solutions appears to be adequate."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Figure 1 (described)",
+              "body": "Hubble's Figure 1 (not redrawn here): radial velocities *corrected for solar motion* vs distance from involved stars / cluster mean luminosities.\n\n- **Filled discs + solid line:** solution using 24 nebulae individually ($K\\approx 465$).\n- **Open circles + broken line:** solution combining nebulae into 9 groups ($K\\approx 513$).\n- **Cross:** mean velocity vs mean distance for the 22 nebulae lacking individual distances.\n\nAxes run to roughly $+1000$ km/s and a few $\\times 10^6$ pc. The plot is the visual signature of an approximately linear velocity–distance relation."
+            },
+            {
+              "type": "notation",
+              "body": "Plotted ordinate ≈ $v - (X\\cos\\alpha\\cos\\delta+Y\\sin\\alpha\\cos\\delta+Z\\sin\\delta) = rK + \\mathrm{residual}$. Mean peculiar motions ~110–150 km/s set the scatter about the line."
+            }
+          ]
+        },
+        {
+          "id": "mean22-9",
+          "label": "¶10",
+          "left": [
+            "The 22 nebulae for which distances are not available can be treated in two ways. First, the mean distance of the group derived from the mean apparent magnitudes can be compared with the mean of the velocities corrected for solar motion. The result, 745 km./sec. for a distance of $1.4\\times 10^6$ parsecs, falls between the two previous solutions and indicates a value for $K$ of 530 as against the proposed value, 500 km./sec."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Independent check: $\\langle v_{\\mathrm{corr}}\\rangle / \\langle r\\rangle = 745 / 1.4 \\approx 530$ km/s per $10^6$ pc — consistent with the adopted round number 500."
+            },
+            {
+              "type": "check",
+              "body": "Verify $745/1.4\\approx 532$. Why does Hubble still prefer the round 500?"
+            }
+          ]
+        },
+        {
+          "id": "table2-10",
+          "label": "Table 2 / ¶11",
+          "left": [
+            "Secondly, the scatter of the individual nebulae can be examined by assuming the relation between distances and velocities as previously determined. Distances can then be calculated from the velocities corrected for solar motion, and absolute magnitudes can be derived from the apparent magnitudes. The results are given in table 2 and may be compared with the distribution of absolute magnitudes among the nebulae in table 1, whose distances are derived from other criteria.",
+            "TABLE 2. Nebulae Whose Distances Are Estimated from Radial Velocities\n\n- object | v | v_s | r | m_t | M_t\n- N.G.C. 278 | +650 | −110 | 1.52 | 12.0 | −13.9\n- 404 | −25 | −65 | ·· | 11.1 | ··\n- 584 | +1800 | +75 | 3.45 | 10.9 | −16.8\n- 936 | +1300 | +115 | 2.37 | 11.1 | −15.7\n- 1023 | +300 | −10 | 0.62 | 10.2 | −13.8\n- 1700 | +800 | +220 | 1.16 | 12.5 | −12.8\n- 2681 | +700 | −10 | 1.42 | 10.7 | −15.0\n- 2683 | +400 | +65 | 0.67 | 9.9 | −14.3\n- 2841 | +600 | −20 | 1.24 | 9.4 | −16.1\n- 3034 | +290 | −105 | 0.79 | 9.0 | −15.5\n- 3115 | +600 | +105 | 1.00 | 9.5 | −15.5\n- 3368 | +940 | +70 | 1.74 | 10.0 | −16.2\n- 3379 | +810 | +65 | 1.49 | 9.4 | −16.4\n- 3489 | +600 | +50 | 1.10 | 11.2 | −14.0\n- 3521 | +730 | +95 | 1.27 | 10.1 | −15.4\n- 3623 | +800 | +35 | 1.53 | 9.9 | −16.0\n- 4111 | +800 | −95 | 1.79 | 10.1 | −16.1\n- 4526 | +580 | −20 | 1.20 | 11.1 | −14.3\n- 4565 | +1100 | −75 | 2.35 | 11.0 | −15.9\n- 4594 | +1140 | +25 | 2.23 | 9.1 | −17.6\n- 5005 | +900 | −130 | 2.06 | 11.1 | −15.5\n- 5866 | +650 | −215 | 1.73 | 11.7 | −14.5\n- Mean | | | | 10.5 | −15.3",
+            "N. G. C. 404 can be excluded, since the observed velocity is so small that the peculiar motion must be large in comparison with the distance effect. The object is not necessarily an exception, however, since a distance can be assigned for which the peculiar motion and the absolute magnitude are both within the range previously determined. The two mean magnitudes, $-15.3$ and $-15.5$, the ranges, 4.9 and 5.0 mag., and the frequency distributions are closely similar for these two entirely independent sets of data; and even the slight difference in mean magnitudes can be attributed to the selected, very bright, nebulae in the Virgo Cluster. This entirely unforced agreement supports the validity of the velocity-distance relation in a very evident matter. Finally, it is worth recording that the frequency distribution of absolute magnitudes in the two tables combined is comparable with those found in the various clusters of nebulae."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Table 2 columns: measured $v$; $v_s$ = projected solar-motion term $X\\cos\\alpha\\cos\\delta+\\cdots$; distance $r=(v-v_s)/K$ with $K=500$; then $m_t$ and absolute $M_t$. Check NGC 278: $(650-(-110))/500=1.52$."
+            },
+            {
+              "type": "why",
+              "body": "If $v\\propto r$ is real, inverting it for nebulae *without* prior distances should recover the same absolute-magnitude distribution as Table 1. The match (means $-15.3$ vs $-15.5$) is Hubble's internal consistency test."
+            },
+            {
+              "type": "context",
+              "title": "OCR notes",
+              "body": "$M_t$ minus signs restored where the print/OCR dropped them (as in Table 1). NGC 404 has no $r$/$M_t$ by design. Remaining digits agree with the PDF and SPIFF transcription."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "heading": "Larger scale, caution, and the de Sitter remark",
+      "intro": "Humason's NGC 7619; Hubble declines detailed cosmological interpretation — then notes the relation may represent the de Sitter effect.",
+      "blocks": [
+        {
+          "id": "humason-11",
+          "label": "¶12",
+          "left": [
+            "The results establish a roughly linear relation between velocities and distances among nebulae for which velocities have been previously published, and the relation appears to dominate the distribution of velocities. In order to investigate the matter on a much larger scale, Mr. Humason at Mount Wilson has initiated a program of determining velocities of the most distant nebulae that can be observed with confidence. These, naturally, are the brightest nebulae in clusters of nebulae. The first definite result,⁴ $v=+3779$ km./sec. for N. G. C. 7619, is thoroughly consistent with the present conclusions. Corrected for the solar motion, this velocity is $+3910$, which, with $K=500$, corresponds to a distance of $7.8\\times 10^6$ parsecs. Since the apparent magnitude is 11.8, the absolute magnitude at such a distance is $-17.65$, which is of the right order for the brightest nebulae in a cluster. A preliminary distance, derived independently from the cluster of which this nebula appears to be a member, is of the order of $7\\times 10^6$ parsecs."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Milton Humason's cluster-redshift programme (note immediately preceding this paper in PNAS 15) extends the relation beyond the nearby sample. NGC 7619: $3910/500=7.8$ Mpc on Hubble's scale — again a short distance by modern standards, but internally consistent."
+            },
+            {
+              "type": "notation",
+              "body": "Claimed result is a *roughly* linear relation that \"appears to dominate\" the velocity distribution — empirical language, not a finished cosmology."
+            }
+          ]
+        },
+        {
+          "id": "premature-12",
+          "label": "¶13",
+          "left": [
+            "New data to be expected in the near future may modify the significance of the present investigation or, if confirmatory, will lead to a solution having many times the weight. For this reason it is thought premature to discuss in detail the obvious consequences of the present results. For example, if the solar motion with respect to the clusters represents the rotation of the galactic system, this motion could be subtracted from the results for the nebulae and the remainder would represent the motion of the galactic system with respect to the extra-galactic nebulae."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Do not overstate",
+              "body": "Hubble explicitly calls detailed interpretation **premature**. This paper is an observational velocity–distance demonstration, not a definitive expanding-universe manifesto. Later popular history often compresses that caution away."
+            }
+          ]
+        },
+        {
+          "id": "desitter-13",
+          "label": "¶14",
+          "left": [
+            "The outstanding feature, however, is the possibility that the velocity-distance relation may represent the de Sitter effect, and hence that numerical data may be introduced into discussions of the general curvature of space. In the de Sitter cosmology, displacements of the spectra arise from two sources, an apparent slowing down of atomic vibrations and a general tendency of material particles to scatter. The latter involves an acceleration and hence introduces the element of time. The relative importance of these two effects should determine the form of the relation between distances and observed velocities; and in this connection it may be emphasized that the linear relation found in the present discussion is a first approximation representing a restricted range in distance."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "de Sitter — possibility, not proof",
+              "body": "Willem de Sitter's empty GR cosmology predicted redshift–distance behaviour. Hubble says the relation *may* represent that effect and can feed curvature discussions — he does **not** claim a definitive expanding-universe cosmology here. Friedmann (1922) and Lemaître (1927) already had dynamical expanding models; Hubble's wording stays with de Sitter and with a linear *approximation* over a limited distance range."
+            },
+            {
+              "type": "forward",
+              "body": "Within a few years the community reads these data (and Humason's extensions) as expansion of space; Hubble himself long preferred cautious \"redshift–distance\" language. The modern name \"Hubble's law\" / Hubble–Lemaître law memorializes the observational relation $v\\approx H_0 r$."
+            },
+            {
+              "type": "check",
+              "body": "In de Sitter's discussion, spectral shift had both a \"clock\" piece and a kinematic scatter piece. Why would their relative weight change the *shape* of $v(r)$, and why does Hubble stress linearity only as a first approximation?"
+            }
+          ]
+        },
+        {
+          "id": "notes-14",
+          "label": "Notes",
+          "left": [
+            "¹ Mt. Wilson Contr., No. 324; Astrophys. J. 64 (1926), 321.\n\n² Harvard Coll. Obs. Circ., 294, 1926.\n\n³ Mon. Not. R. Astr. Soc. 85 (1925), 865–894.\n\n⁴ These Proceedings, 15 (1929), 167."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Note 4 is Humason's NGC 7619 velocity note in the same PNAS issue — the fragment that appears *before* Hubble's paper in some IA scans of the volume."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

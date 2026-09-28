@@ -1732,33 +1732,34 @@
       "citation": "Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften (1917), 142–152",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Einstein introduces a spatially closed static cosmos and the cosmological constant Λ to allow a finite matter-filled universe consistent with the field equations — the founding paper of relativistic cosmology.",
       "prerequisites": [
         "einstein-1915-field-equations"
       ],
-      "estimatedMinutes": 60,
+      "estimatedMinutes": 45,
       "difficulty": 3,
       "tags": [
         "cosmology",
         "general-relativity",
         "cosmological-constant"
       ],
-      "textMode": "working-translation",
+      "textMode": "hosted",
       "file": "papers/einstein-1917-cosmology.json",
       "license": {
         "originalStatus": "public-domain",
-        "hostedText": "working-translation",
-        "translator": "Working translation (this project)",
+        "hostedText": "public-domain-translation",
+        "translator": "W. Perrett and G. B. Jeffery (1923)",
         "source": {
-          "name": "Preussische Akademie / Einstein Papers",
-          "url": "https://einsteinpapers.press.princeton.edu/vol6-doc/540",
-          "edition": "1917, 142–152"
+          "name": "The Principle of Relativity (Methuen, 1923; Internet Archive)",
+          "url": "https://archive.org/details/principleofrelat00lore_0",
+          "edition": "Perrett & Jeffery translation of 1917 Sitzungsberichte paper"
         },
-        "attribution": "Working translation from Einstein's 1917 German text (US PD).",
-        "notes": "Original German US PD (1917). Fresh working translation.",
+        "attribution": "English text: W. Perrett & G. B. Jeffery, The Principle of Relativity (Methuen, 1923). US public domain.",
+        "notes": "Full 1923 Perrett–Jeffery English translation of Einstein's 1917 cosmological paper, cleaned from Internet Archive OCR of principleofrelat00lore_0. US PD (published before 1930). Equations restored in KaTeX from the translation.",
         "scope": "full"
-      }
+      },
+      "blockCount": 25
     },
     {
       "id": "kamerlingh-onnes-1911-superconductivity",
@@ -2002,12 +2003,12 @@
       "citation": "Zeitschrift für Physik 10 (1922), 377–386",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Friedmann finds non-static solutions of Einstein's equations with expanding or contracting spatial curvature — the Friedmann universes that underlie modern Big Bang cosmology.",
       "prerequisites": [
         "einstein-1917-cosmology"
       ],
-      "estimatedMinutes": 55,
+      "estimatedMinutes": 50,
       "difficulty": 3,
       "tags": [
         "cosmology",
@@ -2021,14 +2022,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Zeitschrift für Physik",
-          "url": "https://doi.org/10.1007/BF01332580",
-          "edition": "10 (1922), 377–386"
+          "name": "Zeitschrift für Physik / Internet Archive",
+          "url": "https://archive.org/details/friedmann-alexander-uber-die-krummung-des-raumes",
+          "edition": "Z. Phys. 10 (1922), 377–386"
         },
         "attribution": "Working translation from Friedmann's 1922 German text (US PD).",
-        "notes": "Original German US PD (1922). Fresh working translation.",
+        "notes": "Original German US PD (1922). Fresh working translation from IA OCR/scan; not copied from any modern published translation.",
         "scope": "full"
-      }
+      },
+      "blockCount": 16
     },
     {
       "id": "stern-gerlach-1922",
@@ -2481,12 +2483,12 @@
       "citation": "Annales de la Société Scientifique de Bruxelles 47A (1927), 49–59",
       "language": "fr",
       "tier": 2,
-      "status": "stub",
-      "overview": "Lemaître derives an expanding-universe solution and relates recessional velocities of nebulae to distance — anticipating Hubble's law and linking Friedmann cosmology to observation.",
+      "status": "complete",
+      "overview": "Lemaître (1927) constructs an expanding Einstein universe of constant mass, derives the cosmological redshift from a time-dependent radius $R(t)$, and estimates the expansion rate from existing nebular radial velocities and distances at about 625 km/s per Mpc — connecting FLRW-like dynamics to observation two years before Hubble's 1929 diagram.",
       "prerequisites": [
         "friedmann-1922-universe"
       ],
-      "estimatedMinutes": 50,
+      "estimatedMinutes": 60,
       "difficulty": 2,
       "tags": [
         "cosmology",
@@ -2500,14 +2502,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Annales Société Scientifique Bruxelles / ADS",
-          "url": "https://articles.adsabs.harvard.edu/pdf/1927ASSB...47...49L",
-          "edition": "47A (1927), 49–59"
+          "name": "Annales de la Société Scientifique de Bruxelles (Internet Archive / ADS)",
+          "url": "https://archive.org/details/1927-assb-47-49-l",
+          "edition": "47A (1927), 49–59; ADS bibcode 1927ASSB...47...49L"
         },
-        "attribution": "Working translation from Lemaître's 1927 French text (US PD).",
-        "notes": "Original French US PD (1927). Fresh working translation.",
+        "attribution": "Working translation from Lemaître's 1927 French original (US public domain). Not the 1931 MNRAS English version.",
+        "notes": "Original French published 1927 is US public domain. Left column is a fresh working translation from the French PD text (IA item 1927-assb-47-49-l / ADS PDF), written for this project. The 1931 MNRAS English translation is abridged, not PD in the US as of 2026, and was not used.",
         "scope": "full"
-      }
+      },
+      "blockCount": 18
     },
     {
       "id": "gamow-1928-alpha-decay",
@@ -2562,12 +2565,12 @@
       "citation": "Proceedings of the National Academy of Sciences 15 (1929), 168–173",
       "language": "en",
       "tier": 2,
-      "status": "stub",
-      "overview": "Hubble plots nebular recession velocity against distance and finds an approximately linear relation — observational evidence for cosmic expansion.",
+      "status": "complete",
+      "overview": "Hubble shows that nebular recession velocities increase approximately linearly with distance (K ≈ 500 km/s per 10⁶ pc), using Cepheid and brightest-star distances plus a solar-motion solution with a distance-proportional K term. He suggests the relation may represent the de Sitter effect but calls detailed cosmological interpretation premature — an observational demonstration, not a definitive expanding-universe claim. (Lemaître 1927 already had a theoretical expanding model; modern H₀ ~ 70 km/s/Mpc, Hubble's ~500 was systematically high from a short distance scale.)",
       "prerequisites": [
         "lemaitre-1927-universe"
       ],
-      "estimatedMinutes": 35,
+      "estimatedMinutes": 40,
       "difficulty": 1,
       "tags": [
         "cosmology",
@@ -2580,14 +2583,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "PNAS",
-          "url": "https://doi.org/10.1073/pnas.15.3.168",
-          "edition": "15 (1929), 168–173"
+          "name": "Internet Archive (PNAS 15, 1929)",
+          "url": "https://archive.org/details/B-001-001-868",
+          "edition": "PNAS 15 (1929), 168–173; also DOI 10.1073/pnas.15.3.168"
         },
-        "attribution": "Original English, 1929. US public domain.",
-        "notes": "English original 1929. Hosted from public-domain sources.",
+        "attribution": "Original English, Edwin Hubble, PNAS 1929. US public domain.",
+        "notes": "Hosted PD English cleaned from Internet Archive OCR/PDF of B-001-001-868 (PNAS volume). Preceding Humason note omitted; Hubble text starts at the title. Tables restored against the PDF; absolute-magnitude minus signs restored where typesetting omitted repeats. Full short paper.",
         "scope": "full"
-      }
+      },
+      "blockCount": 14
     },
     {
       "id": "dirac-1931-monopole",
@@ -2908,12 +2912,12 @@
       "citation": "Physical Review 55 (1939), 434–456",
       "language": "en",
       "tier": 3,
-      "status": "stub",
-      "overview": "Bethe identifies the CNO cycle and proton–proton chain as the nuclear energy sources of main-sequence stars, matching solar luminosity with quantum-nuclear reaction rates.",
+      "status": "partial",
+      "overview": "Selected paraphrase of Bethe's 1939 stellar-energy paper: why chemical and gravitational stores cannot power the Sun for geological ages; Gamow tunneling at stellar temperatures; the proton–proton chain and the catalytic CNO cycle converting four protons into helium (~26 MeV, less neutrino losses). Notes Bethe's CNO-for-the-Sun ranking versus the modern pp-dominated solar core.",
       "prerequisites": [
         "gamow-1928-alpha-decay"
       ],
-      "estimatedMinutes": 80,
+      "estimatedMinutes": 55,
       "difficulty": 3,
       "tags": [
         "astrophysics",
@@ -2930,10 +2934,11 @@
           "url": "https://doi.org/10.1103/PhysRev.55.434",
           "edition": "55 (1939), 434–456"
         },
-        "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1939. Paraphrase only; open the Physical Review paper alongside.",
+        "attribution": "Paraphrase only. Original may still be in US copyright. Open the Physical Review text alongside.",
+        "notes": "Published 1939. US copyright may still apply. This project hosts only an original-words paraphrase focused on CNO-cycle and pp-chain energetics — no verbatim Phys. Rev. text. Reader is directed to the APS DOI. Full rate tables, light-element surveys beyond CNO/pp, and §§10–12 applications are omitted (status partial).",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 10
     },
     {
       "id": "oppenheimer-snyder-1939",
@@ -2947,12 +2952,12 @@
       "citation": "Physical Review 56 (1939), 455–459",
       "language": "en",
       "tier": 3,
-      "status": "stub",
-      "overview": "Oppenheimer and Snyder model the collapse of a pressureless star past the Schwarzschild radius, showing an event horizon forming in finite proper time — the classic general-relativistic black-hole collapse paper.",
+      "status": "complete",
+      "overview": "Oppenheimer and Snyder model pressureless (dust) spherical collapse matched to an exterior Schwarzschild geometry. Comoving observers reach the singularity in finite proper time; distant observers see the surface approach the gravitational radius $r_s=2GM/c^2$ only asymptotically (\"frozen star\"), with progressive redshift and a closing escape cone — the classic GR demonstration of horizon formation in stellar collapse (linked to the OV 1939 mass limit).",
       "prerequisites": [
         "schwarzschild-1916-solution"
       ],
-      "estimatedMinutes": 55,
+      "estimatedMinutes": 50,
       "difficulty": 3,
       "tags": [
         "general-relativity",
@@ -2969,10 +2974,11 @@
           "url": "https://doi.org/10.1103/PhysRev.56.455",
           "edition": "56 (1939), 455–459"
         },
-        "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1939. Paraphrase only; open the Physical Review paper alongside.",
+        "attribution": "Paraphrase only. Original may still be in US copyright. Open the Physical Review paper alongside.",
+        "notes": "Published 1939. US copyright may still apply. This project hosts only an original-words paraphrase of the argument — no verbatim journal text. Reader is directed to the publisher DOI https://doi.org/10.1103/PhysRev.56.455.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 10
     },
     {
       "id": "oppenheimer-volkoff-1939",
@@ -2986,13 +2992,13 @@
       "citation": "Physical Review 55 (1939), 374–381",
       "language": "en",
       "tier": 3,
-      "status": "stub",
-      "overview": "Oppenheimer and Volkoff integrate the Tolman–Oppenheimer–Volkoff equation for neutron stars and find a maximum mass beyond which no static equilibrium exists.",
+      "status": "complete",
+      "overview": "Oppenheimer and Volkoff derive the general-relativistic hydrostatic equations for a static spherical star (the TOV equation) and integrate them for a cold ideal neutron Fermi gas. The mass–central-density curve peaks near 0.7 solar masses — the historical OV limit for that EOS — with no static equilibria above ~¾ M☉. Intermediate masses admit a stable extended branch and an unstable condensed branch. They argue that nuclear repulsion may raise the ceiling modestly but cannot remove it within causal EOS constraints, so sufficiently massive burned-out stars must contract indefinitely (pairing with Oppenheimer–Snyder 1939). Modern nuclear EOS push the maximum mass to ~2–2.5 M☉; the finite TOV limit itself remains.",
       "prerequisites": [
         "schwarzschild-1916-solution",
         "fermi-1926-statistics"
       ],
-      "estimatedMinutes": 60,
+      "estimatedMinutes": 65,
       "difficulty": 3,
       "tags": [
         "general-relativity",
@@ -3009,10 +3015,11 @@
           "url": "https://doi.org/10.1103/PhysRev.55.374",
           "edition": "55 (1939), 374–381"
         },
-        "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1939. Paraphrase only; open the Physical Review paper alongside.",
+        "attribution": "Paraphrase only. Original may still be in US copyright. Open the Physical Review paper alongside.",
+        "notes": "Published 1939 (after the project's US PD cutoff of 1930). This project hosts only an original-words paraphrase of the argument — no verbatim Physical Review text. Reader is directed to the publisher DOI.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 13
     },
     {
       "id": "onsager-1944-ising",

@@ -1,8 +1,507 @@
 {
   "id": "einstein-1917-cosmology",
   "title": "Cosmological Considerations in the General Theory of Relativity",
-  "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "textMode": "hosted",
+  "status": "complete",
+  "readerNote": "Left column is the 1923 Methuen English translation by W. Perrett and G. B. Jeffery (*The Principle of Relativity*, US public domain), cleaned from the Internet Archive OCR of principleofrelat00lore_0 (pp. 177–188). Hyphenation and obvious character garbling (φ, ρ, λ, gμν, √−g) are normalized; display equations are restored in KaTeX to match the translation’s numbered formulae—especially (1)–(3), (4)–(5), (9)–(12), (13)–(13a), and (14)–(15), where the OCR is badly broken. A short intermediate Christoffel display in §5 is omitted as unrecoverable from the OCR; the retained result is (14). Einstein’s λ is the cosmological term (modern Λ); his Gμν here is the Ricci tensor in the 1915/16 convention Gμν=−κ(Tμν−½gμνT). Radius of curvature is written R (OCR sometimes reads E or K). German original: Sitzungsberichte Preuss. Akad. (1917) 142–152; cf. Einstein Papers vol. 6.",
+  "sections": [
+    {
+      "id": "opening",
+      "heading": "Opening",
+      "intro": "Boundary conditions at spatial infinity: the parallel between Newtonian Poisson theory and general relativity.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "¶1",
+          "left": [
+            "It is well known that Poisson’s equation\n\n$$\\nabla^2\\phi = 4\\pi K\\rho \\qquad\\qquad (1)$$\n\nin combination with the equations of motion of a material point is not as yet a perfect substitute for Newton’s theory of action at a distance. There is still to be taken into account the condition that at spatial infinity the potential $\\phi$ tends toward a fixed limiting value. There is an analogous state of things in the theory of gravitation in general relativity. Here, too, we must supplement the differential equations by limiting conditions at spatial infinity, if we really have to regard the universe as being of infinite spatial extent."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Poisson + boundary data",
+              "body": "Newton: $\\nabla^2\\phi=4\\pi K\\rho$ alone does not fix $\\phi$; one still needs $\\phi\\to\\phi_\\infty$ (usually $0$) at spatial infinity. Einstein’s $K$ is Newton’s gravitational constant (modern $G$). Relativistic analogue: Einstein’s field equations are local PDEs for $g_{\\mu\\nu}$; on a spatially infinite manifold one still needs fall-off (or other) conditions at infinity."
+            },
+            {
+              "type": "why",
+              "body": "The paper’s hinge: if the cosmos is spatially infinite, GR inherits the same boundary-condition problem that Newtonian gravity already has — and those conditions will turn out to be cosmologically untenable."
+            }
+          ]
+        },
+        {
+          "id": "open-2",
+          "label": "¶2",
+          "left": [
+            "In my treatment of the planetary problem I chose these limiting conditions in the form of the following assumption: it is possible to select a system of reference so that at spatial infinity all the gravitational potentials $g_{\\mu\\nu}$ become constant. But it is by no means evident *a priori* that we may lay down the same limiting conditions when we wish to take larger portions of the physical universe into consideration. In the following pages the reflexions will be given which, up to the present, I have made on this fundamentally important question."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "For the solar-system (planetary) problem Einstein used asymptotic flatness: $g_{\\mu\\nu}\\to\\eta_{\\mu\\nu}$ (constant Minkowski values) at spatial infinity. That is fine locally; cosmologically it reintroduces absolute inertia relative to “space at infinity.”"
+            },
+            {
+              "type": "forward",
+              "body": "The alternative he will adopt — a spatially closed universe — removes infinity as a boundary. That is the founding move of relativistic cosmology (before Friedmann and Lemaître make the cosmos dynamical)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. The Newtonian Theory",
+      "intro": "Newtonian infinity forces vanishing mean density, stellar escape, and a statistical paradox. A toy modification of Poisson’s equation foreshadows the cosmological term.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1",
+          "left": [
+            "It is well known that Newton’s limiting condition of the constant limit for $\\phi$ at spatial infinity leads to the view that the density of matter becomes zero at infinity. For we imagine that there may be a place in universal space round about which the gravitational field of matter, viewed on a large scale, possesses spherical symmetry. It then follows from Poisson’s equation that, in order that $\\phi$ may tend to a limit at infinity, the mean density $\\rho$ must decrease toward zero more rapidly than $1/r^2$ as the distance $r$ from the centre increases.* In this sense, therefore, the universe according to Newton is finite, although it may possess an infinitely great total mass.",
+            "* $\\rho$ is the mean density of matter, calculated for a region which is large as compared with the distance between neighbouring fixed stars, but small in comparison with the dimensions of the whole stellar system."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "For a spherically symmetric mean density, Gauss’s law gives $r^2\\phi'(r)\\propto -M(<r)$. A finite limit $\\phi(\\infty)$ requires the enclosed mass to converge, hence $\\rho$ falling faster than $r^{-2}$ (so that $\\int^\\infty 4\\pi r^2\\rho\\,dr<\\infty$). Cosmologically “finite” here means the gravitating *system* thins out — not a closed topology."
+            },
+            {
+              "type": "check",
+              "body": "If $\\rho=\\rho_0$ (constant) out to radius $R$ and zero beyond, does $\\phi$ approach a finite limit as $r\\to\\infty$? What if $\\rho\\propto 1/r^3$ at large $r$?"
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶2",
+          "left": [
+            "From this it follows in the first place that the radiation emitted by the heavenly bodies will, in part, leave the Newtonian system of the universe, passing radially outwards, to become ineffective and lost in the infinite. May not entire heavenly bodies fare likewise? It is hardly possible to give a negative answer to this question. For it follows from the assumption of a finite limit for $\\phi$ at spatial infinity that a heavenly body with finite kinetic energy is able to reach spatial infinity by overcoming the Newtonian forces of attraction. By statistical mechanics this case must occur from time to time, as long as the total energy of the stellar system — transferred to one single star — is great enough to send that star on its journey to infinity, whence it never can return."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Finite $\\phi_\\infty$ means a finite escape energy. Stars (and light) can leak to infinity; the system is not permanently self-contained. Einstein wants a cosmos that does not “waste away.”"
+            },
+            {
+              "type": "context",
+              "body": "Early-20th-century stellar statistics treated the Milky Way as a finite-ish system in infinite Euclidean space — Seeliger and others had already flagged related difficulties with Newtonian cosmology."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶3–4",
+          "left": [
+            "We might try to avoid this peculiar difficulty by assuming a very high value for the limiting potential at infinity. That would be a possible way, if the value of the gravitational potential were not itself necessarily conditioned by the heavenly bodies. The truth is that we are compelled to regard the occurrence of any great differences of potential of the gravitational field as contradicting the facts. These differences must really be of so low an order of magnitude that the stellar velocities generated by them do not exceed the velocities actually observed.",
+            "If we apply Boltzmann’s law of distribution for gas molecules to the stars, by comparing the stellar system with a gas in thermal equilibrium, we find that the Newtonian stellar system cannot exist at all. For there is a finite ratio of densities corresponding to the finite difference of potential between the centre and spatial infinity. A vanishing of the density at infinity thus implies a vanishing of the density at the centre."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Boltzmann / isothermal atmosphere: $\\rho\\propto e^{-m\\phi/kT}$ (or stellar analogue). A finite $\\Delta\\phi$ between centre and infinity implies a *finite* density ratio $\\rho_\\mathrm{centre}/\\rho_\\infty$. If $\\rho_\\infty=0$, then $\\rho_\\mathrm{centre}=0$ — contradiction with observed stars."
+            },
+            {
+              "type": "why",
+              "body": "Raising $\\phi_\\infty$ to trap stars would demand huge potential contrasts, hence huge stellar speeds — incompatible with the small observed velocities. Statistical equilibrium then kills the whole Newtonian construction."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "¶5, eq. (2)–(3)",
+          "left": [
+            "It seems hardly possible to surmount these difficulties on the basis of the Newtonian theory. We may ask ourselves the question whether they can be removed by a modification of the Newtonian theory. First of all we will indicate a method which does not in itself claim to be taken seriously; it merely serves as a foil for what is to follow. In place of Poisson’s equation we write\n\n$$\\nabla^2\\phi - \\lambda\\phi = 4\\pi K\\rho \\qquad\\qquad (2)$$\n\nwhere $\\lambda$ denotes a universal constant. If $\\rho_0$ be the uniform density of a distribution of mass, then\n\n$$\\phi = -\\frac{4\\pi K}{\\lambda}\\rho_0 \\qquad\\qquad (3)$$\n\nis a solution of equation (2). This solution would correspond to the case in which the matter of the fixed stars was distributed uniformly through space, if the density $\\rho_0$ is equal to the actual mean density of the matter in the universe. The solution then corresponds to an infinite extension of the central space, filled uniformly with matter. If, without making any change in the mean density, we imagine matter to be non-uniformly distributed locally, there will be, over and above the $\\phi$ with the constant value of equation (3), an additional $\\phi$, which in the neighbourhood of denser masses will so much the more resemble the Newtonian field as $\\lambda\\phi$ is smaller in comparison with $4\\pi K\\rho$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Toy cosmological term",
+              "body": "Modified Poisson: $(\\nabla^2-\\lambda)\\phi=4\\pi K\\rho$. Uniform $\\rho=\\rho_0$ admits the constant solution (3). Local clumps add a nearly-Newtonian perturbation when $|\\lambda\\phi|\\ll 4\\pi K\\rho$. This $\\lambda$ is the Newtonian foil for the relativistic cosmological constant he will introduce in §4."
+            },
+            {
+              "type": "derivation",
+              "body": "For constant $\\phi$ and $\\rho$, $\\nabla^2\\phi=0$, so (2) reduces to $-\\lambda\\phi=4\\pi K\\rho_0$, hence (3). Perturbations: write $\\phi=\\phi_0+\\psi$, $\\rho=\\rho_0+\\delta\\rho$; then $(\\nabla^2-\\lambda)\\psi=4\\pi K\\,\\delta\\rho$."
+            },
+            {
+              "type": "check",
+              "body": "Sign: with $\\lambda>0$ and $\\rho_0>0$, (3) gives $\\phi_0<0$ (attractive convention for $\\phi$). What does the homogeneous solution of $(\\nabla^2-\\lambda)\\phi=0$ look like — Yukawa-like screening?"
+            }
+          ]
+        },
+        {
+          "id": "s1-5",
+          "label": "¶6",
+          "left": [
+            "A universe so constituted would have, with respect to its gravitational field, no centre. A decrease of density in spatial infinity would not have to be assumed, but both the mean potential and mean density would remain constant to infinity. The conflict with statistical mechanics which we found in the case of the Newtonian theory is not repeated. With a definite but extremely small density, matter is in equilibrium, without any internal material forces (pressures) being required to maintain equilibrium."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Uniform $\\phi$ and $\\rho$ to infinity: no preferred centre, no density fall-off, no Boltzmann catastrophe. Dust can sit in equilibrium with zero pressure — the Newtonian cartoon of the static Einstein universe."
+            },
+            {
+              "type": "forward",
+              "body": "§4–5 will promote this idea into GR: add $-\\lambda g_{\\mu\\nu}$ to the field equations and fill a closed 3-space with uniform dust."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. The Boundary Conditions According to the General Theory of Relativity",
+      "intro": "Machian degeneration of $g_{\\mu\\nu}$ at infinity fails for the stellar system. Asymptotic Minkowski space and “give up boundary conditions” are both rejected; a spatially closed cosmos remains.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶1",
+          "left": [
+            "In the present paragraph I shall conduct the reader over the road that I have myself travelled, rather a rough and winding road, because otherwise I cannot hope that he will take much interest in the result at the end of the journey. The conclusion I shall arrive at is that the field equations of gravitation which I have championed hitherto still need a slight modification, so that on the basis of the general theory of relativity those fundamental difficulties may be avoided which have been set forth in § 1 as confronting the Newtonian theory. This modification corresponds perfectly to the transition from Poisson’s equation (1) to equation (2) of § 1. We finally infer that boundary conditions in spatial infinity fall away altogether, because the universal continuum in respect of its spatial dimensions is to be viewed as a self-contained continuum of finite spatial (three-dimensional) volume."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Roadmap: modify the field equations (add λ) *and* close space topologically, so there is no spatial infinity at which to impose $g_{\\mu\\nu}$ boundary data."
+            },
+            {
+              "type": "context",
+              "body": "Written February 1917, shortly after the 1915/16 field equations and the 1916 *Annalen* review. Cosmology is still dominated by a static stellar system with small peculiar velocities."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "¶2–3, eq. (4)–(5)",
+          "left": [
+            "The opinion which I entertained until recently, as to the limiting conditions to be laid down in spatial infinity, took its stand on the following considerations. In a consistent theory of relativity there can be no inertia relatively to “space,” but only an inertia of masses relatively to one another. If, therefore, I have a mass at a sufficient distance from all other masses in the universe, its inertia must fall to zero. We will try to formulate this condition mathematically.",
+            "According to the general theory of relativity the negative momentum is given by the first three components, the energy by the last component of the covariant tensor\n\n$$m\\sqrt{-g}\\, g_{\\mu\\alpha}\\frac{dx^\\alpha}{ds} \\qquad\\qquad (4)$$\n\nwhere, as always, we set\n\n$$ds^2 = g_{\\mu\\nu}\\,dx_\\mu\\,dx_\\nu \\qquad\\qquad (5).$$"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Mach’s principle",
+              "body": "Einstein’s reading of Mach: inertia should be *conditioned* by distant matter, not by absolute space. Hence the hope that $g_{\\mu\\nu}$ (which define inertial mass locally) should degenerate when all other masses are removed."
+            },
+            {
+              "type": "notation",
+              "body": "Covariant 4-momentum density along a world-line: $p_\\mu = m\\sqrt{-g}\\,g_{\\mu\\alpha}dx^\\alpha/ds$ in Einstein’s 1916 index placement (coordinates written as $dx_\\mu$). Mostly-minus signature in the isotropic example below. Modern texts usually write $p_\\mu=m g_{\\mu\\alpha}u^\\alpha$ with $u^\\alpha=dx^\\alpha/d\\tau$ and absorb $\\sqrt{-g}$ into density weightings."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "¶4",
+          "left": [
+            "In the particularly perspicuous case of the possibility of choosing the system of co-ordinates so that the gravitational field at every point is spatially isotropic, we have more simply\n\n$$ds^2 = -A\\,(dx_1^2+dx_2^2+dx_3^2)+B\\,dx_4^2.$$\n\nIf, moreover, at the same time\n\n$$\\sqrt{-g}=1=\\sqrt{A^3 B},$$\n\nwe obtain from (4), to a first approximation for small velocities,\n\n$$m\\sqrt{\\frac{A}{B}}\\frac{dx_1}{dx_4},\\quad m\\sqrt{\\frac{A}{B}}\\frac{dx_2}{dx_4},\\quad m\\sqrt{\\frac{A}{B}}\\frac{dx_3}{dx_4}$$\n\nfor the components of momentum, and for the energy (in the static case)\n\n$$m\\sqrt{B}.$$\n\nFrom the expressions for the momentum, it follows that $m\\sqrt{A/B}$ plays the part of the rest mass. As $m$ is a constant peculiar to the point of mass, independently of its position, this expression, if we retain the condition $\\sqrt{-g}=1$ at spatial infinity, can vanish only when $A$ diminishes to zero, while $B$ increases to infinity. It seems, therefore, that such a degeneration of the co-efficients $g_{\\mu\\nu}$ is required by the postulate of relativity of all inertia. This requirement implies that the potential energy $m\\sqrt{B}$ becomes infinitely great at infinity. Thus a point of mass can never leave the system; and a more detailed investigation shows that the same thing applies to light-rays. A system of the universe with such behaviour of the gravitational potentials at infinity would not therefore run the risk of wasting away which was mooted just now in connexion with the Newtonian theory."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "With $g_{11}=g_{22}=g_{33}=-A$, $g_{44}=B$, one has $-g=A^3 B$. Setting $\\sqrt{-g}=1$ fixes $A^3 B=1$. For slow motion $dx_i/dx_4\\ll 1$, the spatial momentum components reduce to $m\\sqrt{A/B}\\,dx_i/dx_4$ and the energy to $m\\sqrt{B}$. Vanishing inertia at infinity $\\Rightarrow\\sqrt{A/B}\\to 0$ with $\\sqrt{-g}=1$, hence $A\\to 0$, $B\\to\\infty$."
+            },
+            {
+              "type": "why",
+              "body": "Degenerate asymptotics would trap matter and light (infinite potential barrier) — fixing the Newtonian “wasting away” worry — *if* such a field could be matched to the actual stellar system."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "¶5–6",
+          "left": [
+            "I wish to point out that the simplifying assumptions as to the gravitational potentials on which this reasoning is based, have been introduced merely for the sake of lucidity. It is possible to find general formulations for the behaviour of the $g_{\\mu\\nu}$ at infinity which express the essentials of the question without further restrictive assumptions.",
+            "At this stage, with the kind assistance of the mathematician J. Grommer, I investigated centrally symmetrical, static gravitational fields, degenerating at infinity in the way mentioned. The gravitational potentials $g_{\\mu\\nu}$ were applied, and from them the energy-tensor $T_{\\mu\\nu}$ of matter was calculated on the basis of the field equations of gravitation. But here it proved that for the system of the fixed stars no boundary conditions of the kind can come into question at all, as was also rightly emphasized by the astronomer de Sitter recently."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Jakob Grommer collaborated with Einstein in Berlin. Willem de Sitter (Amsterdam, Nov. 1916) had already argued that stellar data do not support Machian degeneration of $g_{\\mu\\nu}$ at infinity — pushing toward either asymptotic Minkowski space or abandoning universal boundary conditions."
+            },
+            {
+              "type": "why",
+              "body": "Working *backwards* from a degenerate $g_{\\mu\\nu}$ through the field equations yields a matter tensor incompatible with slowly moving stars."
+            }
+          ]
+        },
+        {
+          "id": "s2-5",
+          "label": "¶7, eq. (6)",
+          "left": [
+            "For the contravariant energy-tensor $T^{\\mu\\nu}$ of ponderable matter is given by\n\n$$T^{\\mu\\nu}=\\rho\\,\\frac{dx_\\mu}{ds}\\frac{dx_\\nu}{ds},$$\n\nwhere $\\rho$ is the density of matter in natural measure. With an appropriate choice of the system of co-ordinates the stellar velocities are very small in comparison with that of light. We may, therefore, substitute $\\sqrt{g_{44}}\\,dx_4$ for $ds$. This shows us that all components of $T^{\\mu\\nu}$ must be very small in comparison with the last component $T^{44}$. But it was quite impossible to reconcile this condition with the chosen boundary conditions. In the retrospect this result does not appear astonishing. The fact of the small velocities of the stars allows the conclusion that wherever there are fixed stars, the gravitational potential (in our case $B$) can never be much greater than here on earth. This follows from statistical reasoning, exactly as in the case of the Newtonian theory. At any rate, our calculations have convinced me that such conditions of degeneration for the $g_{\\mu\\nu}$ in spatial infinity may not be postulated."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Dust (pressureless) stress-energy: $T^{\\mu\\nu}=\\rho u^\\mu u^\\nu$. Slow stars $\\Rightarrow$ only $T^{44}$ is appreciable (energy density); spatial stresses and momenta are $\\sim v/c$ suppressed. Degenerate $B\\to\\infty$ would spoil that hierarchy."
+            },
+            {
+              "type": "check",
+              "body": "If typical stellar speeds satisfy $v/c\\sim 10^{-3}$, estimate $T^{0i}/T^{00}$ and $T^{ij}/T^{00}$. Why does that rule out $B$ growing without bound near the stars?"
+            }
+          ]
+        },
+        {
+          "id": "s2-6",
+          "label": "¶8",
+          "left": [
+            "After the failure of this attempt, two possibilities next present themselves.",
+            "(a) We may require, as in the problem of the planets, that, with a suitable choice of the system of reference, the $g_{\\mu\\nu}$ in spatial infinity approximate to the values\n\n$$\\begin{pmatrix}-1&0&0&0\\\\0&-1&0&0\\\\0&0&-1&0\\\\0&0&0&1\\end{pmatrix}.$$",
+            "(b) We may refrain entirely from laying down boundary conditions for spatial infinity claiming general validity; but at the spatial limit of the domain under consideration we have to give the $g_{\\mu\\nu}$ separately in each individual case, as hitherto we were accustomed to give the initial conditions for time separately."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "(a) is asymptotic Minkowski space in mostly-minus signature — the planetary boundary condition. (b) treats spatial boundary data as free, case-by-case — de Sitter’s “resignation.”"
+            }
+          ]
+        },
+        {
+          "id": "s2-6b",
+          "label": "¶9",
+          "left": [
+            "The possibility (b) holds out no hope of solving the problem, but amounts to giving it up. This is an incontestable position, which is taken up at the present time by de Sitter.* But I must confess that such a complete resignation in this fundamental question is for me a difficult thing. I should not make up my mind to it until every effort to make headway toward a satisfactory view had proved to be vain.",
+            "* de Sitter, Akad. van Wetensch. te Amsterdam, 8 Nov., 1916."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "de Sitter would soon propose his own empty de Sitter universe (1917) with $\\lambda\\neq 0$ and no matter — a rival to Einstein’s matter-filled static cosmos."
+            },
+            {
+              "type": "context",
+              "body": "Einstein refuses (b) as a philosophical stopping place: he wants a *principle* that fixes cosmic boundary behaviour, not case-by-case data."
+            }
+          ]
+        },
+        {
+          "id": "s2-7",
+          "label": "¶10–11",
+          "left": [
+            "Possibility (a) is unsatisfactory in more respects than one. In the first place those boundary conditions pre-suppose a definite choice of the system of reference, which is contrary to the spirit of the relativity principle. Secondly, if we adopt this view, we fail to comply with the requirement of the relativity of inertia. For the inertia of a material point of mass $m$ (in natural measure) depends upon the $g_{\\mu\\nu}$; but these differ but little from their postulated values, as given above, for spatial infinity. Thus inertia would indeed be *influenced*, but would not be *conditioned* by matter (present in finite space). If only one single point of mass were present, according to this view, it would possess inertia, and in fact an inertia almost as great as when it is surrounded by the other masses of the actual universe. Finally, those statistical objections must be raised against this view which were mentioned in respect of the Newtonian theory.",
+            "From what has now been said it will be seen that I have not succeeded in formulating boundary conditions for spatial infinity. Nevertheless, there is still a possible way out, without resigning as suggested under (b). For if it were possible to regard the universe as a continuum which is finite (*closed*) with respect to its spatial dimensions, we should have no need at all of any such boundary conditions. We shall proceed to show that both the general postulate of relativity and the fact of the small stellar velocities are compatible with the hypothesis of a spatially finite universe; though certainly, in order to carry through this idea, we need a generalizing modification of the field equations of gravitation."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Asymptotic flatness leaves a lone test mass with nearly full inertia — Mach fails. Closed space abolishes the boundary instead of choosing (a) or (b)."
+            },
+            {
+              "type": "forward",
+              "body": "Spatially closed FLRW ($k=+1$) descends from this idea; modern observations favour near-flat geometry, but the conceptual move — cosmology without spatial boundary data — remains."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. The Spatially Finite Universe with a Uniform Distribution of Matter",
+      "intro": "Static dust on a 3-sphere: $g_{44}=1$, vanishing shift, and the spatial metric of constant positive curvature.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "¶1–2",
+          "left": [
+            "According to the general theory of relativity the metrical character (curvature) of the four-dimensional space-time continuum is defined at every point by the matter at that point and the state of that matter. Therefore, on account of the lack of uniformity in the distribution of matter, the metrical structure of this continuum must necessarily be extremely complicated. But if we are concerned with the structure only on a large scale, we may represent matter to ourselves as being uniformly distributed over enormous spaces, so that its density of distribution is a variable function which varies extremely slowly. Thus our procedure will somewhat resemble that of the geodesists who, by means of an ellipsoid, approximate to the shape of the earth’s surface, which on a small scale is extremely complicated.",
+            "The most important fact that we draw from experience as to the distribution of matter is that the relative velocities of the stars are very small as compared with the velocity of light. So I think that for the present we may base our reasoning upon the following approximative assumption. There is a system of reference relatively to which matter may be looked upon as being permanently at rest. With respect to this system, therefore, the contravariant energy-tensor $T^{\\mu\\nu}$ of matter is, by reason of (5), of the simple form\n\n$$\\begin{pmatrix}0&0&0&0\\\\0&0&0&0\\\\0&0&0&0\\\\0&0&0&\\rho\\end{pmatrix}.$$",
+            "The scalar $\\rho$ of the (mean) density of distribution may be *a priori* a function of the space co-ordinates. But if we assume the universe to be spatially finite, we are prompted to the hypothesis that $\\rho$ is to be independent of locality. On this hypothesis we base the following considerations."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Cosmological principle *avant la lettre*: coarse-grain to uniform $\\rho$, and take a global rest frame so that only $T^{44}=\\rho$ (dust). Spatial homogeneity on a closed manifold then suggests constant $\\rho$."
+            },
+            {
+              "type": "context",
+              "body": "“Stars at rest” reflects 1917 astronomy: no established cosmic expansion. Hubble’s 1929 redshift–distance relation (and Lemaître 1927) lie in the future."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "¶3, eq. (7)–(8)",
+          "left": [
+            "As concerns the gravitational field, it follows from the equation of motion of the material point\n\n$$\\frac{d^2 x^\\nu}{ds^2}+\\{{\\alpha\\beta\\atop\\nu}\\}\\frac{dx_\\alpha}{ds}\\frac{dx_\\beta}{ds}=0$$\n\nthat a material point in a static gravitational field can remain at rest only when $g_{44}$ is independent of locality. Since, further, we presuppose independence of the time co-ordinate $x_4$ for all magnitudes, we may demand for the required solution that, for all $x_\\nu$,\n\n$$g_{44}=1 \\qquad\\qquad (7).$$\n\nFurther, as always with static problems, we shall have to set\n\n$$g_{14}=g_{24}=g_{34}=0 \\qquad\\qquad (8).$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Geodesic equation with $\\dot x^i=0$ and static metric: the spatial acceleration vanishes only if $\\partial_i g_{44}=0$. Static + time-independent $\\Rightarrow$ one may normalize $g_{44}=1$ everywhere (choice of time unit) and set cross terms $g_{i4}=0$."
+            },
+            {
+              "type": "notation",
+              "body": "Christoffel symbols of the second kind: $\\{{\\alpha\\beta\\atop\\nu}\\}=\\Gamma^\\nu_{\\alpha\\beta}$. Modern: dust world-lines are geodesics; static observers require $\\nabla_i\\ln\\sqrt{g_{00}}=0$."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "¶4–5, eq. (9)–(10)",
+          "left": [
+            "It remains now to determine those components of the gravitational potential which define the purely spatial-geometrical relations of our continuum ($g_{11},g_{12},\\ldots,g_{33}$). From our assumption as to the uniformity of distribution of the masses generating the field, it follows that the curvature of the required space must be constant. With this distribution of mass, therefore, the required finite continuum of the $x_1,x_2,x_3$ with constant $x_4$ will be a spherical space.",
+            "We arrive at such a space, for example, in the following way. We start from a Euclidean space of four dimensions, $\\xi_1,\\xi_2,\\xi_3,\\xi_4$, with a linear element $d\\sigma$; let, therefore,\n\n$$d\\sigma^2 = d\\xi_1^2+d\\xi_2^2+d\\xi_3^2+d\\xi_4^2 \\qquad\\qquad (9).$$\n\nIn this space we consider the hyper-surface\n\n$$\\xi_1^2+\\xi_2^2+\\xi_3^2+\\xi_4^2 = R^2 \\qquad\\qquad (10),$$\n\nwhere $R$ denotes a constant. The points of this hyper-surface form a three-dimensional continuum, a spherical space of radius of curvature $R$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "3-sphere $S^3$",
+              "body": "Unit spatial sections are $S^3$ of curvature radius $R$: the set $\\sum_{a=1}^4\\xi_a^2=R^2$ in Euclidean $\\mathbb{R}^4$. Volume of the 3-sphere is $2\\pi^2 R^3$ (used in §5)."
+            },
+            {
+              "type": "why",
+              "body": "Homogeneous isotropic dust $\\Rightarrow$ constant spatial curvature. Finiteness without boundary picks the positively curved case (spherical space), not infinite flat or hyperbolic 3-space."
+            }
+          ]
+        },
+        {
+          "id": "s3-4",
+          "label": "¶6, eq. (11)",
+          "left": [
+            "The four-dimensional Euclidean space with which we started serves only for a convenient definition of our hyper-surface. Only those points of the hyper-surface are of interest to us which have metrical properties in agreement with those of physical space with a uniform distribution of matter. For the description of this three-dimensional continuum we may employ the co-ordinates $\\xi_1,\\xi_2,\\xi_3$ (the projection upon the hyper-plane $\\xi_4=0$) since, by reason of (10), $\\xi_4$ can be expressed in terms of $\\xi_1,\\xi_2,\\xi_3$. Eliminating $\\xi_4$ from (9), we obtain for the linear element of the spherical space the expression\n\n$$d\\sigma^2 = \\gamma_{\\mu\\nu}\\,d\\xi_\\mu\\,d\\xi_\\nu \\qquad\\qquad (11),$$\n\nwhere\n\n$$\\gamma_{\\mu\\nu}=\\delta_{\\mu\\nu}+\\frac{\\xi_\\mu\\xi_\\nu}{R^2-\\rho^2},\\qquad \\delta_{\\mu\\nu}=\\begin{cases}1,&\\mu=\\nu\\\\0,&\\mu\\neq\\nu,\\end{cases}\\qquad \\rho^2=\\xi_1^2+\\xi_2^2+\\xi_3^2.$$\n\nThe co-ordinates chosen are convenient when it is a question of examining the environment of one of the two points $\\xi_1=\\xi_2=\\xi_3=0$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From $\\xi_4=\\pm\\sqrt{R^2-\\rho^2}$ and $d\\xi_4= -(\\xi_i/\\xi_4)\\,d\\xi_i$, substitute into (9) to get $d\\sigma^2=d\\boldsymbol{\\xi}^2+(\\boldsymbol{\\xi}\\cdot d\\boldsymbol{\\xi})^2/(R^2-\\rho^2)$, i.e. (11)."
+            },
+            {
+              "type": "check",
+              "body": "Near $\\boldsymbol{\\xi}=0$, show $\\gamma_{\\mu\\nu}\\approx\\delta_{\\mu\\nu}$ (locally Euclidean). What is the coordinate singularity as $\\rho\\to R$?"
+            }
+          ]
+        },
+        {
+          "id": "s3-5",
+          "label": "¶7, eq. (12)",
+          "left": [
+            "Now the linear element of the required four-dimensional space-time universe is also given us. For the potential $g_{\\mu\\nu}$, both indices of which differ from 4, we have to set\n\n$$g_{\\mu\\nu}=-\\left(\\delta_{\\mu\\nu}+\\frac{x_\\mu x_\\nu}{R^2-(x_1^2+x_2^2+x_3^2)}\\right) \\qquad\\qquad (12),$$\n\nwhich equation, in combination with (7) and (8), perfectly defines the behaviour of measuring-rods, clocks, and light-rays."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Full static metric: $ds^2=g_{ij}dx^i dx^j + dx_4^2$ with spatial $g_{ij}$ the mostly-minus pullback of the 3-sphere metric (12), $g_{i4}=0$, $g_{44}=1$. This is the Einstein static universe in stereographic-like spatial coordinates."
+            },
+            {
+              "type": "forward",
+              "body": "Modern writing often uses hyperspherical coordinates: $$ds^2=-c^2 dt^2+R^2\\bigl[d\\chi^2+\\sin^2\\chi\\,(d\\theta^2+\\sin^2\\theta\\,d\\phi^2)\\bigr]$$ with constant $R$ — same geometry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. On an Additional Term for the Field Equations of Gravitation",
+      "intro": "The unmodified field equations reject the static closed dust cosmos; adding $-\\lambda g_{\\mu\\nu}$ restores consistency — the cosmological term.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "¶1, eq. (13)",
+          "left": [
+            "My proposed field equations of gravitation for any chosen system of co-ordinates run as follows: —\n\n$$G_{\\mu\\nu}=-\\kappa\\Bigl(T_{\\mu\\nu}-\\tfrac12 g_{\\mu\\nu}T\\Bigr),$$\n\n$$G_{\\mu\\nu}=-\\frac{\\partial}{\\partial x_\\alpha}\\{{\\mu\\nu\\atop\\alpha}\\}+\\{{\\mu\\alpha\\atop\\beta}\\}\\{{\\nu\\beta\\atop\\alpha}\\}+\\frac{\\partial^2\\log\\sqrt{-g}}{\\partial x_\\mu\\partial x_\\nu}-\\{{\\mu\\nu\\atop\\alpha}\\}\\frac{\\partial\\log\\sqrt{-g}}{\\partial x_\\alpha} \\qquad\\qquad (13).$$",
+            "The system of equations (13) is by no means satisfied when we insert for the $g_{\\mu\\nu}$ the values given in (7), (8), and (12), and for the (contravariant) energy-tensor of matter the values indicated in (6). It will be shown in the next paragraph how this calculation may conveniently be made. So that, if it were certain that the field equations (13) which I have hitherto employed were the only ones compatible with the postulate of general relativity, we should probably have to conclude that the theory of relativity does not admit the hypothesis of a spatially finite universe."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Einstein’s $G_{\\mu\\nu}$ = Ricci",
+              "body": "Here $G_{\\mu\\nu}$ is the Ricci tensor (1915/16 notation), *not* the modern Einstein tensor $R_{\\mu\\nu}-\\tfrac12 R g_{\\mu\\nu}$. The field equation $R_{\\mu\\nu}=-\\kappa(T_{\\mu\\nu}-\\tfrac12 g_{\\mu\\nu}T)$ is equivalent to the modern $$G_{\\mu\\nu}^{(\\mathrm{mod})}=\\kappa T_{\\mu\\nu}$$ with $G_{\\mu\\nu}^{(\\mathrm{mod})}=R_{\\mu\\nu}-\\tfrac12 Rg_{\\mu\\nu}$ and the same $\\kappa$ (up to signature conventions). Einstein’s $\\kappa$ equals $8\\pi G/c^4$ in modern units when $c$ is restored carefully."
+            },
+            {
+              "type": "why",
+              "body": "Plugging the static 3-sphere + dust into (13) fails: positive spatial curvature and dust stress-energy do not balance without an extra geometric term."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "¶2, eq. (13a)",
+          "left": [
+            "However, the system of equations (13) allows a readily suggested extension which is compatible with the relativity postulate, and is perfectly analogous to the extension of Poisson’s equation given by equation (2). For on the left-hand side of field equation (13) we may add the fundamental tensor $g_{\\mu\\nu}$, multiplied by a universal constant, $-\\lambda$, at present unknown, without destroying the general covariance. In place of field equation (13) we write\n\n$$G_{\\mu\\nu}-\\lambda g_{\\mu\\nu}=-\\kappa\\Bigl(T_{\\mu\\nu}-\\tfrac12 g_{\\mu\\nu}T\\Bigr) \\qquad\\qquad (13a).$$",
+            "This field equation, with $\\lambda$ sufficiently small, is in any case also compatible with the facts of experience derived from the solar system. It also satisfies laws of conservation of momentum and energy, because we arrive at (13a) in place of (13) by introducing into Hamilton’s principle, instead of the scalar of Riemann’s tensor, this scalar increased by a universal constant; and Hamilton’s principle, of course, guarantees the validity of laws of conservation. It will be shown in § 5 that field equation (13a) is compatible with our conjectures on field and matter."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Birth of $\\Lambda$",
+              "body": "Einstein’s $\\lambda$ is the cosmological constant. Modern form (mostly-plus or mostly-minus with care):\n\n$$G_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=\\kappa T_{\\mu\\nu},\\qquad \\Lambda\\equiv\\lambda.$$\n\nEquivalently, vacuum energy $T_{\\mu\\nu}^{(\\Lambda)}=-(\\Lambda/\\kappa)g_{\\mu\\nu}$. The Newtonian foil was $\\nabla^2\\phi-\\lambda\\phi=4\\pi K\\rho$."
+            },
+            {
+              "type": "derivation",
+              "body": "Varying $\\int(R-2\\Lambda)\\sqrt{-g}\\,d^4x$ (modern) yields $G_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=0$ in vacuum; coupling to matter restores the right-hand side. Bianchi identities still give local conservation $\\nabla^\\mu(T_{\\mu\\nu})=0$."
+            },
+            {
+              "type": "forward",
+              "body": "This is the first appearance of $\\Lambda$ as a physical cosmological term. Decades later Einstein reportedly called it his “greatest blunder” — the *phrase* is usually traced to Gamow’s recollection and is not securely documented as Einstein’s own wording; treat the attribution as uncertain. $\\Lambda$ returned with the accelerating universe (1998)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "heading": "§ 5. Calculation and Result",
+      "intro": "At the coordinate origin the static closed dust solution fixes $\\lambda=\\kappa\\rho/2=1/R^2$ and a finite total mass $M=4\\pi^2 R/\\kappa$.",
+      "blocks": [
+        {
+          "id": "s5-1",
+          "label": "¶1",
+          "left": [
+            "Since all points of our continuum are on an equal footing, it is sufficient to carry through the calculation for one point, e.g. for one of the two points with the co-ordinates\n\n$$x_1=x_2=x_3=0.$$\n\nThen for the $g_{\\mu\\nu}$ in (13a) we have to insert the values\n\n$$\\begin{pmatrix}-1&0&0&0\\\\0&-1&0&0\\\\0&0&-1&0\\\\0&0&0&1\\end{pmatrix}$$\n\nwherever they appear differentiated only once or not at all. From this we readily discover, taking (7), (8), and (13) into account, that all equations (13a) are satisfied if the two relations\n\n$$\\lambda=\\frac{\\kappa\\rho}{2}=\\frac{1}{R^2} \\qquad\\qquad (14)$$\n\nare fulfilled."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "At the origin, undifferentiated $g_{\\mu\\nu}$ may be set to Minkowski values; curvature enters through second derivatives of the spatial metric (12). Evaluating (13a) for static dust yields the algebraic constraints (14). (The translation’s brief intermediate display of Christoffel/log-$\\sqrt{-g}$ terms is badly garbled in the OCR and is omitted here; the end result (14) is standard and matches the German Sitzungsberichte.)"
+            },
+            {
+              "type": "notation",
+              "body": "Modern Einstein static universe ($c=1$, dust $p=0$): $$\\Lambda=4\\pi G\\rho=\\frac{1}{R^2}.$$\nWith Einstein’s $\\kappa=8\\pi G$ (units $c=1$), $\\lambda=\\kappa\\rho/2=4\\pi G\\rho$ matches. (Restore $c$: $\\Lambda=4\\pi G\\rho/c^2$.) Stability: Eddington later showed the Einstein static universe is unstable to expansion/contraction."
+            },
+            {
+              "type": "check",
+              "body": "From (14), eliminate $\\lambda$: relate mean density to curvature radius, $\\rho=2/(\\kappa R^2)$. For $\\kappa=8\\pi G/c^2$ (or your unit choice), what mass density corresponds to $R\\sim 10^{26}\\,\\mathrm{m}$?"
+            }
+          ]
+        },
+        {
+          "id": "s5-2",
+          "label": "¶2, eq. (15)",
+          "left": [
+            "Thus the newly introduced universal constant $\\lambda$ defines both the mean density of distribution $\\rho$ which can remain in equilibrium and also the radius $R$ and the volume $2\\pi^2 R^3$ of spherical space. The total mass $M$ of the universe, according to our view, is finite, and is in fact\n\n$$M=\\rho\\cdot 2\\pi^2 R^3=\\frac{4\\pi^2 R}{\\kappa} \\qquad\\qquad (15).$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Volume of $S^3$ of radius $R$ is $2\\pi^2 R^3$. With $\\rho=2/(\\kappa R^2)$ from (14), $$M=\\rho\\cdot 2\\pi^2 R^3=\\frac{2}{\\kappa R^2}\\cdot 2\\pi^2 R^3=\\frac{4\\pi^2 R}{\\kappa}.$$"
+            },
+            {
+              "type": "why",
+              "body": "A single constant $\\lambda$ fixes equilibrium density, curvature radius, and total mass — a completely determined static cosmos, given $\\kappa$ and an observed $\\rho$ (or $R$)."
+            }
+          ]
+        },
+        {
+          "id": "s5-3",
+          "label": "¶3",
+          "left": [
+            "Thus the theoretical view of the actual universe, if it is in correspondence with our reasoning, is the following. The curvature of space is variable in time and place, according to the distribution of matter, but we may roughly approximate to it by means of a spherical space. At any rate, this view is logically consistent, and from the standpoint of the general theory of relativity lies nearest at hand; whether, from the standpoint of present astronomical knowledge, it is tenable, will not here be discussed. In order to arrive at this consistent view, we admittedly had to introduce an extension of the field equations of gravitation which is not justified by our actual knowledge of gravitation. It is to be emphasized, however, that a positive curvature of space is given by our results, even if the supplementary term is not introduced. That term is necessary only for the purpose of making possible a quasi-static distribution of matter, as required by the fact of the small velocities of the stars."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Closing line: $\\lambda$ is not needed for spatial closure *per se*, but to keep the cosmos *quasi-static* given small stellar speeds. Without $\\lambda$, positive curvature can still appear, but equilibrium dust fails."
+            },
+            {
+              "type": "forward",
+              "body": "Friedmann (1922) and Lemaître (1927) drop the static assumption: $R=R(t)$ with or without $\\Lambda$, yielding expanding universes. Einstein eventually accepted dynamical cosmologies; the static Einstein universe became a historical special case. Observationally, cosmic acceleration revived a small $\\Lambda$ (or dark energy), but not Einstein’s original static motive."
+            },
+            {
+              "type": "context",
+              "body": "Einstein does *not* estimate numerical $\\rho$ or $R$ here — he leaves astronomical tenability open. Density estimates appear in later cosmological literature once galaxy counts and redshifts mature."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

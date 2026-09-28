@@ -2,7 +2,249 @@
   "id": "bethe-1939-stellar-energy",
   "title": "Energy Production in Stars",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "partial",
+  "readerNote": "Selected paraphrase — own words only, not the Physical Review text. Focus: why chemical/gravitational energy fail, Gamow tunneling at stellar temperatures, the proton–proton chain, and the catalytic CNO (carbon–nitrogen–oxygen) cycle that converts four protons into helium. Open Bethe, Phys. Rev. 55 (1939), 434–456 alongside: https://doi.org/10.1103/PhysRev.55.434. Bethe & Critchfield's related 1939 pp-chain note (Phys. Rev. 55, 103) is cited in context but not hosted here.",
+  "missing": "Announced selection covers energetics and qualitative rate physics of the pp chain and CNO cycle only. Omitted from Bethe's long survey: detailed numerical rate tables and penetration-factor algebra for every light-element channel; §§5–6 on why ordinary stars cannot build elements beyond helium (Be-8 bottleneck, α-emission destruction of Li–B, negligible neutrons); exhaustive survey of all proton reactions on nuclei heavier than fluorine; quantitative mass–luminosity / stability / evolution applications (§§10–12) beyond a brief temperature-sensitivity note; appendices and most numerical astrophysical integrations Bethe compares to Eddington models. Rate formulae are paraphrased at Gamow-tunneling level, not reproduced in full.",
+  "sections": [
+    {
+      "id": "energy-problem",
+      "heading": "The stellar energy problem",
+      "intro": "Bethe opens from the observational demand: the Sun and main-sequence stars need a long-lived energy source. Chemical combustion and gravitational contraction cannot supply geological ages; nuclear mass defects can.",
+      "blocks": [
+        {
+          "id": "chem-grav",
+          "label": "intro",
+          "left": [
+            "Stars radiate for timescales set by geology and radioactive dating — of order $10^{9}$ years for the Sun — far longer than chemical fuel could last. Gravitational contraction (Helmholtz–Kelvin) can release gravitational potential energy as heat, but the available store is likewise too small once the age of the Earth is taken seriously. Bethe therefore treats the stellar-energy problem as a nuclear one: somehow protons in the hot stellar interior must be assembled into helium, liberating the binding-energy difference."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Pre-1939 backdrop",
+              "body": "Eddington and others had long argued that only subatomic processes could match solar luminosity over geological time. Atkinson and Houtermans (1929) sketched proton capture via Gamow tunneling; von Weizsäcker (1937–38) discussed catalytic cycles. Bethe's 1939 Physical Review paper is the quantitative synthesis that pins rates to known nuclear data and stellar models."
+            },
+            {
+              "type": "notation",
+              "body": "Rough energy accounting: solar luminosity $L_\\odot \\sim 4\\times 10^{26}\\,\\mathrm{W}$. Chemical energy per gram is $\\sim\\mathrm{eV}$ scale; nuclear binding per nucleon is $\\sim\\mathrm{MeV}$. The helium mass defect relative to four hydrogen atoms is about $28\\,\\mathrm{MeV}$ total (see [[energy-release]]), enough for $\\sim 10^{10}\\,\\mathrm{yr}$ if a few percent of the Sun's hydrogen burns."
+            },
+            {
+              "type": "why",
+              "body": "Ruling out chemistry and contraction first makes the rest of the paper a *which nuclear channel?* question, not a *whether nuclear?* question."
+            },
+            {
+              "type": "check",
+              "body": "Order-of-magnitude: if gravitational energy $\\sim GM^2/R$ for the Sun were radiated at today's $L_\\odot$, how many years of Kelvin–Helmholtz time do you get? Compare to $\\sim 4\\,\\mathrm{Gyr}$ radioactive ages of Earth rocks."
+            }
+          ]
+        },
+        {
+          "id": "net-he",
+          "label": "4H → He",
+          "left": [
+            "The net process Bethe needs is the conversion of four protons into one $\\alpha$-particle (helium-4 nucleus), with two positrons (or equivalently, incorporating two electrons) so that charge is conserved. The energy released is fixed by the mass defect: roughly $26$–$28\\,\\mathrm{MeV}$ per helium nucleus formed, of which a few percent typically escapes as neutrinos from intervening $\\beta^+$ decays. The question is *which sequence of reactions* can accomplish that net conversion at central temperatures of order $10^{7}\\,\\mathrm{K}$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern mass tables: $$4\\,{}^{1}\\mathrm{H} \\to {}^{4}\\mathrm{He} + 2e^{+} + 2\\nu_e$$ releases $Q \\approx 26.7\\,\\mathrm{MeV}$ total, of which $\\sim 0.3$–$2\\,\\mathrm{MeV}$ (channel-dependent) is carried by neutrinos and does not heat the star. The rest thermalizes via photons and positron annihilation."
+            },
+            {
+              "type": "why",
+              "body": "Fixing the *net* $4p\\to\\alpha$ accounting separates the universal energy yield from the catalytic path (pp vs CNO) that achieves it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tunneling-rates",
+      "heading": "Gamow tunneling and stellar reaction rates",
+      "intro": "At stellar temperatures the typical thermal energy is far below the Coulomb barrier between nuclei. Quantum tunneling — as Gamow showed for $\\alpha$ decay — makes rare but nonzero reaction rates.",
+      "blocks": [
+        {
+          "id": "gamow-barrier",
+          "label": "barrier",
+          "left": [
+            "Two nuclei of charges $Z_1 e$ and $Z_2 e$ face a Coulomb barrier of height many hundreds of keV to MeV, while $kT$ at $T \\sim 10^{7}\\,\\mathrm{K}$ is only about $1\\,\\mathrm{keV}$. Classically almost no collisions reach the barrier top. Quantum mechanically, a particle can tunnel through the barrier with a probability that falls exponentially with the Gamow factor — the same physics Gamow used in 1928 for $\\alpha$ emission from radioactive nuclei, now applied to *incoming* charged particles in a thermal distribution."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Link to Gamow 1928",
+              "body": "Gamow's tunneling explanation of $\\alpha$ decay (Z. Phys. 51, 1928) supplies the barrier-penetration idea. Stellar rates use the *inverse* kinematics: a Maxwellian projectile tunnels *in*. Prerequisite on this site: gamow-1928-alpha-decay (stub or hosted translation as available)."
+            },
+            {
+              "type": "notation",
+              "body": "Gamow energy $E_\\mathrm{G} = (\\pi \\alpha Z_1 Z_2)^2 (2\\mu c^2)$ sets the scale. The penetration probability at energy $E$ behaves roughly as $$P(E) \\propto \\exp\\bigl(-b/\\sqrt{E}\\bigr),\\qquad b = \\pi\\alpha Z_1 Z_2\\sqrt{2\\mu c^2}.$$ Thermal rates integrate $P(E)$ against the Maxwell–Boltzmann tail."
+            },
+            {
+              "type": "check",
+              "body": "Compute $kT$ in keV for $T = 1.5\\times 10^{7}\\,\\mathrm{K}$. Why is the reacting energy (Gamow peak) typically tens of keV, not $kT$ itself?"
+            }
+          ]
+        },
+        {
+          "id": "rate-sensitivity",
+          "label": "T-dependence",
+          "left": [
+            "Because the tunneling factor is so steep, stellar fusion rates are extremely temperature-sensitive: a modest rise in central $T$ moves the Gamow peak and can change the energy-generation rate by large factors. Heavier colliding partners (larger $Z_1 Z_2$) have thicker barriers, so their rates climb even more steeply with temperature than proton–proton fusion. That differential sensitivity is why Bethe expects different chains to dominate in cool faint stars versus hot luminous ones."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Schematically the energy generation $\\varepsilon(T)$ for a nonresonant charged-particle reaction scales as a high power of $T$ near stellar conditions (often written $\\varepsilon \\propto T^n$ with $n$ large). For the pp chain $n$ is typically $\\sim 4$–$6$ near solar $T$; for CNO, $n$ can be $\\sim 15$–$20$. Exact exponents depend on the local temperature and the $S$-factor."
+            },
+            {
+              "type": "why",
+              "body": "Temperature sensitivity is the hinge between §§ on individual reactions and the astrophysical conclusion: which cycle wins depends on central $T$, hence on stellar mass and model."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pp-chain",
+      "heading": "The proton–proton chain",
+      "intro": "The direct route starts with two protons fusing to deuterium via a weak interaction, then builds $^3\\mathrm{He}$ and finally $^4\\mathrm{He}$. Bethe treats this as the energy source of cooler, fainter stars.",
+      "blocks": [
+        {
+          "id": "pp-steps",
+          "label": "pp steps",
+          "left": [
+            "The opening step is the weak process $$p + p \\to d + e^{+} + \\nu_e,$$ forming a deuteron. A subsequent radiative capture $$d + p \\to {}^{3}\\mathrm{He} + \\gamma$$ is fast by comparison. Two $^3\\mathrm{He}$ nuclei can then fuse, $$ {}^{3}\\mathrm{He} + {}^{3}\\mathrm{He} \\to {}^{4}\\mathrm{He} + 2p, $$ completing a net $4p \\to \\alpha$ conversion (the two positrons annihilate with electrons). Alternative terminations involving $^7\\mathrm{Be}$ and $^8\\mathrm{B}$ exist as side branches; Bethe's discussion centres on the energetics and the slow $p$–$p$ bottleneck."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Bethe–Critchfield",
+              "body": "The quantitative $p$+$p$ rate was developed with Critchfield (Phys. Rev. 55, 103, 1939). The 434–456 paper embeds that chain in the broader survey and contrasts it with the carbon cycle."
+            },
+            {
+              "type": "notation",
+              "body": "Modern Q-values (approximate): $p+p$ releases $\\sim 0.42\\,\\mathrm{MeV}$ (plus $e^+$ annihilation $\\sim 1.02\\,\\mathrm{MeV}$ later); $d+p$ about $5.5\\,\\mathrm{MeV}$; $^3\\mathrm{He}+{}^3\\mathrm{He}$ about $12.9\\,\\mathrm{MeV}$. Neutrino from $p+p$ carries away a continuous spectrum up to $\\sim 0.42\\,\\mathrm{MeV}$."
+            },
+            {
+              "type": "why",
+              "body": "The weak $p$+$p$ step is the rate-limiting gate: strong and electromagnetic captures afterward are comparatively swift once deuterons exist."
+            },
+            {
+              "type": "check",
+              "body": "Why must the first step be a *weak* interaction (change of charge, emission of $e^{+}$ and $\\nu$), whereas $d+p$ can proceed electromagnetically?"
+            }
+          ]
+        },
+        {
+          "id": "pp-role",
+          "label": "faint stars",
+          "left": [
+            "Because the $p$–$p$ barrier is the lowest possible ($Z_1 Z_2 = 1$), this chain remains relatively effective at the cooler centres of faint main-sequence stars. Bethe argues that for such stars — with central temperatures well below those of the Sun as then modelled — the reaction $H+H=D+e^{+}$ and its sequels are the main energy source. For the Sun and brighter main-sequence stars, given the $\\sim 19\\,\\mathrm{million\\,K}$ centres of contemporary Eddington models, he instead favours the carbon–nitrogen cycle discussed next."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Bethe's claim vs modern view",
+              "body": "Bethe (abstract and §10): CNO is \"the most important source of energy in ordinary stars\"; pp matters mainly for *fainter* stars. That ranking used $T_c \\approx 19\\times 10^{6}\\,\\mathrm{K}$ for the Sun. Modern standard solar models have $T_c \\approx 15\\times 10^{6}\\,\\mathrm{K}$; at that cooler core the pp chain supplies $\\sim 99\\%$ of solar luminosity and CNO only $\\sim 1\\%$. CNO dominates in more massive, hotter main-sequence stars. Flag: Bethe's *mechanisms* stand; his *solar assignment* does not match today's $T_c$."
+            },
+            {
+              "type": "forward",
+              "body": "Solar-neutrino experiments and helioseismology later confirmed pp-dominated solar burning. The historical mis-ranking is a famous caveat in Nobel-era accounts of Bethe's work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cno-cycle",
+      "heading": "The CNO cycle (carbon–nitrogen–oxygen catalysis)",
+      "intro": "Bethe's central result: a catalytic loop through C, N, and O nuclei converts four protons into helium while regenerating the seed carbon. Closely related ideas appear in von Weizsäcker's work; Bethe supplies the rate analysis that matches main-sequence luminosities under 1939 solar models.",
+      "blocks": [
+        {
+          "id": "cno-loop",
+          "label": "§7 cycle",
+          "left": [
+            "The cycle Bethe highlights runs (modern nuclide labels) $$\\begin{aligned} {}^{12}\\mathrm{C} + p &\\to {}^{13}\\mathrm{N} + \\gamma, \\\\ {}^{13}\\mathrm{N} &\\to {}^{13}\\mathrm{C} + e^{+} + \\nu_e, \\\\ {}^{13}\\mathrm{C} + p &\\to {}^{14}\\mathrm{N} + \\gamma, \\\\ {}^{14}\\mathrm{N} + p &\\to {}^{15}\\mathrm{O} + \\gamma, \\\\ {}^{15}\\mathrm{O} &\\to {}^{15}\\mathrm{N} + e^{+} + \\nu_e, \\\\ {}^{15}\\mathrm{N} + p &\\to {}^{12}\\mathrm{C} + {}^{4}\\mathrm{He}. \\end{aligned}$$ Carbon and nitrogen act only as catalysts: the seed $^{12}\\mathrm{C}$ is regenerated in the last step, while four protons have been assembled into one $\\alpha$-particle (with two $\\beta^{+}$ decays along the way)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Bethe–Weizsäcker",
+              "body": "Von Weizsäcker discussed catalytic CN cycles in 1937–38. Bethe's paper is the one that fitted rates to stellar models and identified this loop as uniquely suited for steady energy production. The APS abstract states the cycle explicitly and calls C and N catalysts for combining four protons (and two electrons) into an $\\alpha$-particle."
+            },
+            {
+              "type": "notation",
+              "body": "Branching: a side path $^{15}\\mathrm{N}(p,\\gamma)^{16}\\mathrm{O}$ followed by further captures exists (CNO-II, etc.); the primary CN cycle above dominates the classic discussion. The slowest step in the main CN cycle is usually $^{14}\\mathrm{N}(p,\\gamma)^{15}\\mathrm{O}$."
+            },
+            {
+              "type": "why",
+              "body": "Catalysis solves the abundance problem: you need only a *trace* of carbon to process a large reservoir of hydrogen, without consuming the catalyst."
+            },
+            {
+              "type": "check",
+              "body": "Count protons consumed and $^{12}\\mathrm{C}$ nuclei at the start and end of one full loop. What is the net nuclear change?"
+            }
+          ]
+        },
+        {
+          "id": "cno-unique",
+          "label": "§8 uniqueness",
+          "left": [
+            "Bethe stresses that the carbon–nitrogen reactions are unique in their cyclical character among light nuclei. For nuclei lighter than carbon, proton bombardment tends to eject an $\\alpha$-particle and *destroy* the original nucleus rather than rebuild it. For nuclei heavier than fluorine, radiative proton capture likewise removes the seed without returning it. Oxygen and fluorine channels mostly feed back toward nitrogen, but they are slower than the C–N steps and unimportant for energy production. Thus only the CN(O) loop provides a sustainable catalytic engine for $4p\\to\\alpha$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "This uniqueness argument is why Bethe can crown one cycle as *the* main-sequence mechanism (under his temperature assumptions) rather than a zoo of competing captures."
+            },
+            {
+              "type": "context",
+              "body": "Related negative results in the paper (§§5–6, omitted from this selection): ordinary stellar interiors do not build elements past helium in significant amounts — Be-8 instability and $\\alpha$-emitting light targets block ascent of the periodic table during H-burning."
+            }
+          ]
+        },
+        {
+          "id": "energy-release",
+          "label": "Q and neutrinos",
+          "left": [
+            "Each completed cycle liberates the helium mass defect: about $26\\,\\mathrm{MeV}$ of energy available to the star after neutrino losses. The two $\\beta^{+}$ decays ($^{13}\\mathrm{N}$ and $^{15}\\mathrm{O}$) emit neutrinos that stream out of the star essentially without depositing heat; positron annihilation and $\\gamma$ cascades thermalize the rest. Matching the Sun's luminosity then becomes a question of whether the CN rates at the model central temperature process hydrogen fast enough — Bethe finds agreement if $T_c \\approx 18.5\\times 10^{6}\\,\\mathrm{K}$ versus $\\sim 19\\times 10^{6}\\,\\mathrm{K}$ from Eddington-model integration."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Energy partition (modern): total $Q\\approx 26.7\\,\\mathrm{MeV}$ per $^4\\mathrm{He}$; CNO neutrinos carry $\\sim 1.7\\,\\mathrm{MeV}$ on average combined, leaving $\\sim 25\\,\\mathrm{MeV}$ as heat. Exact neutrino spectra depend on the $\\beta^+$ endpoints of $^{13}\\mathrm{N}$ and $^{15}\\mathrm{O}$."
+            },
+            {
+              "type": "derivation",
+              "body": "Luminosity link: if $\\varepsilon$ is energy generation per gram per second from the cycle, $$L \\sim \\int \\varepsilon\\,\\mathrm{d}m$$ over the core. A steep $\\varepsilon(T)$ concentrates burning near the centre; Bethe's §7/§9 comparisons use that integral against observed $L$."
+            },
+            {
+              "type": "check",
+              "body": "If neutrinos remove $2\\,\\mathrm{MeV}$ of a $27\\,\\mathrm{MeV}$ mass defect, what fraction of the nuclear energy never heats the star?"
+            }
+          ]
+        },
+        {
+          "id": "cno-sun-stars",
+          "label": "§7, §9–10",
+          "left": [
+            "Under 1939 stellar models, Bethe concludes that carbon–nitrogen reactions power ordinary (main-sequence) stars, including the Sun and bright stars such as Y Cygni, with excellent agreement between the temperature needed for the observed luminosity and the temperature from structural integration. Giants are excepted. Only for fainter, cooler stars does he assign primary importance to the proton–proton chain. The steep temperature dependence of the CN rates also feeds his later remarks on stability against temperature perturbations and on the mass–luminosity relation — topics largely outside this selected paraphrase."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Historical vs modern ranking",
+              "body": "Restate carefully: (1) *Bethe 1939*: CNO dominates the Sun and ordinary main-sequence stars; pp for faint cool stars. (2) *Modern*: pp dominates the Sun ($\\sim 99\\%$); CNO fraction grows with mass and dominates above roughly $1.3\\,M_\\odot$. The discrepancy is mainly the overestimated solar $T_c$ in 1930s models, plus improved nuclear rates — not a failure of the cycle chemistry itself."
+            },
+            {
+              "type": "forward",
+              "body": "Nobel Prize 1967 recognized Bethe's work on stellar energy production. Modern solar models, neutrino fluxes, and helioseismology are the empirical sequel to the ranking debate."
+            },
+            {
+              "type": "why",
+              "body": "Closing the selection: the paper's lasting core is the identification of *two* viable $4p\\to\\alpha$ engines and the recognition that temperature (hence stellar mass) chooses between them."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
