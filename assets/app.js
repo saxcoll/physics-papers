@@ -765,10 +765,10 @@ function paperCardHtml(meta, opts = {}) {
     <h3 class="card-title"><a href="${paperHref(meta, pos?.blockId)}" data-nav>${escapeHtml(str(meta.title))}</a></h3>
     <p class="card-meta">${bits.join(" · ")}</p>
     ${opts.overview === false ? "" : `<p class="card-overview">${escapeHtml(firstSentence(meta.overview))}</p>`}
-    <div class="card-foot">
+    ${str(meta.status) !== "stub" && hasStartedPaper(meta.id) && pct > 0 ? `<div class="card-foot">
       <div class="mini-bar" role="progressbar" aria-label="Blocks understood" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><span style="width:${pct}%"></span></div>
       <span class="card-pct">${pct}%</span>
-    </div>
+    </div>` : ""}
   </article>`;
 }
 
@@ -1025,6 +1025,17 @@ function setCatalogHash(filters, replace) {
   }
 }
 
+
+function hasStartedPaper(paperId) {
+  return Boolean(progress.opened[paperId] || understoodCount(paperId) > 0 || positionFor(paperId));
+}
+
+function progressRingHtml(pct, opts = {}) {
+  const p = Math.max(0, Math.min(100, Math.round(Number(pct) || 0)));
+  const label = str(opts.label, "Reading progress");
+  return `<div class="progress-ring" style="--p:${p}" role="progressbar" aria-label="${escapeHtml(label)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${p}"><span class="progress-ring-value">${p}%</span></div>`;
+}
+
 function catalogRowHtml(meta) {
   const pos = positionFor(meta.id);
   const pct = paperPercent(meta);
@@ -1049,10 +1060,7 @@ function catalogRowHtml(meta) {
       <p class="catalog-overview">${escapeHtml(firstSentence(meta.overview))}</p>
       <div class="catalog-paths">${pathMarks}</div>
     </div>
-    <div class="catalog-side">
-      <div class="mini-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><span style="width:${pct}%"></span></div>
-      <span class="card-pct">${status === "stub" && !pct ? "Stub" : `${pct}%`}</span>
-    </div>
+    ${status !== "stub" && hasStartedPaper(meta.id) && pct > 0 ? `<div class="catalog-side">${progressRingHtml(pct, { label: "Blocks understood" })}</div>` : ""}
   </article>`;
 }
 

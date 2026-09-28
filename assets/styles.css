@@ -678,8 +678,11 @@ h1 {
 }
 
 .mini-bar {
-  flex: 1;
+  flex: 1 1 auto;
   height: 5px;
+  min-height: 5px;
+  max-height: 5px;
+  align-self: center;
   border-radius: 999px;
   background: var(--bg-inset);
   overflow: hidden;
@@ -1549,6 +1552,10 @@ h1 {
   gap: 0.65rem;
 }
 
+.catalog-row:not(:has(.catalog-side)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .catalog-row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 6.5rem;
@@ -1629,9 +1636,39 @@ h1 {
 
 .catalog-side {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.35rem;
+  align-items: center;
+  justify-content: flex-end;
+  align-self: center;
+  flex-shrink: 0;
+}
+
+.progress-ring {
+  --p: 0;
+  --size: 2.5rem;
+  box-sizing: border-box;
+  width: var(--size);
+  height: var(--size);
+  min-width: var(--size);
+  min-height: var(--size);
+  max-width: var(--size);
+  max-height: var(--size);
+  aspect-ratio: 1 / 1;
+  flex: 0 0 var(--size);
+  border-radius: 50%;
+  background:
+    radial-gradient(closest-side, var(--bg-raised) 72%, transparent 73% 100%),
+    conic-gradient(var(--green) calc(var(--p) * 1%), var(--bg-inset) 0);
+  display: grid;
+  place-items: center;
+  color: var(--ink-muted);
+  font-size: 0.62rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.progress-ring-value {
+  position: relative;
+  z-index: 1;
 }
 
 .empty-state {
@@ -1826,13 +1863,16 @@ h1 {
     gap: 0.35rem;
   }
 
-  .catalog-row {
+  .catalog-row:not(:has(.catalog-side)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.catalog-row {
     grid-template-columns: 1fr;
   }
 
   .catalog-side {
-    flex-direction: row;
-    align-items: center;
+    justify-content: flex-start;
   }
 }
 

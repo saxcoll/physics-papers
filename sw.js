@@ -1,5 +1,5 @@
 // Bump VERSION when the caching strategy or the shell file list changes.
-const VERSION = "v2";
+const VERSION = "v3";
 const SHELL_CACHE = `physicspapers-shell-${VERSION}`;
 const CONTENT_CACHE = `physicspapers-content-${VERSION}`;
 const KNOWN_CACHES = [SHELL_CACHE, CONTENT_CACHE];
