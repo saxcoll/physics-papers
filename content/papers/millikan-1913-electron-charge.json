@@ -2,7 +2,374 @@
   "id": "millikan-1913-electron-charge",
   "title": "On the Elementary Electrical Charge and the Avogadro Constant",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Selected English original from Physical Review series 2, vol. 2 no. 2 (August 1913), pp. 109–143 (US public domain). Text cleaned from the Internet Archive scan `sim_physical-review_1913-08_2_2` (OCR in `content/_raw/millikan-1913.txt`); broken display equations restored in KaTeX from the printed forms (flagged where OCR left residual uncertainty). Announced selection: introductory method and Stokes formula; viscosity / mean-free-path correction; balancing and speeds $v_1$, $v_2$; charge-quantization evidence; final $e$ and Avogadro $N$. Detailed viscosity redeterminations (§2 tables), chronoscope calibrations, full drop tables IV–XIX, and derived radiation constants ($h$, $c_2$, etc.) are omitted.",
+  "missing": "Announced selection is complete. Omitted from this side-by-side (present in Phys. Rev. 2, 109–143): most of §2 (viscosity of air tables and method comparisons), §3 chronoscope calibration tables, full observational Tables IV–XIX and Table XX row-by-row, Figs. 2–3 beyond the intercept argument, §11–12 comparisons and derived constants ($n$, $E_0$, $k$, $h$, $c_2$), and acknowledgments detail.",
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "§ 1. Introductory",
+      "intro": "Millikan improves his 1911 oil-drop method: absolute $e$ and Avogadro’s $N$ are limited by constants in the formula, not by scatter among drops.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1–2",
+          "left": [
+            "The experiments herewith reported were undertaken with the view of introducing certain improvements into the oil-drop method of determining $e$ and $N$ and thus obtaining a higher accuracy than had before been possible in the evaluation of these most fundamental constants.",
+            "In the original observations by this method such excellent agreement was found between the values of $e$ derived from different measurements (l. c., p. 384) that it was evident that if appreciable errors existed they must be looked for in the constant factors entering into the final formula rather than in inaccuracies in the readings or irregularities in the behavior of the drops. Accordingly a systematic redetermination of all these constants was begun some three years ago."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "After Thomson’s $e/m$",
+              "body": "Thomson’s 1897 cathode-ray work (`thomson-1897-cathode-rays`) gave $e/m$ for the corpuscle. Absolute $e$ (hence mass $m$) still needed an independent charge measurement. Cloud and water-drop methods (Townsend, Thomson, H. A. Wilson, Millikan’s early work) were limited by evaporation and poorly known radii; the oil-drop technique freezes a *single* charged droplet under observation."
+            },
+            {
+              "type": "forward",
+              "body": "This 1913 paper is the classic high-precision oil-drop determination. Combined with $e/m$, it fixes the electron mass; with the Faraday constant it fixes Avogadro’s number $N$."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "eq. (1)",
+          "left": [
+            "As is now well known the oil-drop method rested originally upon the assumption of Stokes’s law and gave the charge $e_n$ on a given drop through the equation\n\n$$e_n = \\frac{4}{3}\\pi\\left(\\frac{9\\eta}{2}\\right)^{3/2}\\left[\\frac{1}{g(\\sigma-\\rho)}\\right]^{1/2}\\frac{(v_1+v_2)\\,v_1^{1/2}}{F},\\qquad(1)$$\n\nin which $\\eta$ is the coefficient of viscosity of air, $\\sigma$ the density of the oil, $\\rho$ that of the air, $v_1$ the speed of descent of the drop under gravity and $v_2$ its speed of ascent under the influence of an electric field of strength $F$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Equivalently (same algebra),\n\n$$e_n = \\frac{9\\pi\\sqrt{2}}{\\sqrt{(\\sigma-\\rho)g}}\\,\\eta^{3/2}\\,\\frac{(v_1+v_2)\\,v_1^{1/2}}{F}.$$\n\n*(Reconstruction.)* Display math in the IA OCR is destroyed; this is the standard Stokes-based oil-drop formula matching Millikan’s printed $(4/3)\\pi(9\\eta/2)^{3/2}$ structure and the factors named in the surrounding sentence. Do **not** replace $(v_1+v_2)v_1^{1/2}$ by $(\\eta v_1)^{3/2}(1/v_1+1/v_2)$ — that is a different (incorrect) grouping."
+            },
+            {
+              "type": "derivation",
+              "title": "Balancing / speeds → charge",
+              "body": "Assume speed $\\propto$ net force (Stokes drag). Fall under gravity alone: $v_1 = k\\,mg$. Rise under field: $v_2 = k(Fe_n-mg)$. Eliminate $k$:\n\n$$\\frac{v_1}{v_2}=\\frac{mg}{Fe_n-mg}\\quad\\Rightarrow\\quad e_n=\\frac{mg}{F}\\,\\frac{v_1+v_2}{v_1}.$$\n\nStokes: $mg=6\\pi\\eta a v_1$ with $a=\\sqrt{9\\eta v_1/(2(\\sigma-\\rho)g)}$ from $v_1=(2/9)a^2(\\sigma-\\rho)g/\\eta$. Substituting yields (1). Pure *balance* ($v_2=0$) is the special case $Fe_n=mg$."
+            },
+            {
+              "type": "check",
+              "body": "Show that (1) scales as $\\eta^{3/2}$ and as $1/F$. Why does a 0.2% error in $\\eta$ matter more than a 0.2% error in the voltmeter reading?"
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶ quantization",
+          "left": [
+            "The essential feature of the method consisted in repeatedly changing the charge on a given drop by the capture of ions from the air and in thus obtaining a series of charges with each drop. These charges showed a very exact multiple relationship under all circumstances—a fact which demonstrated very directly the atomic structure of the electric charge. If Stokes’s law were correct the greatest common divisor of this series of charges should have been the absolute value of the elementary electrical charge. But the fact that this greatest common divisor failed to come out a constant when drops of different sizes were used showed that Stokes’s law breaks down when the diameter of a drop begins to approach the order of magnitude of the mean free path of a gas molecule."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Two claims: (i) *atomicity* of charge — successive charges on one drop are integer multiples of a common unit (independent of Stokes); (ii) *absolute* size of that unit — which *does* need a correct hydrodynamic law. Size-dependent GCDs expose the Stokes failure."
+            },
+            {
+              "type": "context",
+              "body": "Ionization (X-rays, etc.) changes the integer $n$ on a watched drop mid-run — Millikan’s decisive improvement over one-shot cloud averages."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "eq. (2)–(4)",
+          "left": [
+            "Consequently the following corrected form of Stokes’s law for the speed of a drop falling under gravity was suggested.\n\n$$v_1 = \\frac{2}{9}\\frac{ga^2(\\sigma-\\rho)}{\\eta}\\left(1+A\\frac{l}{a}\\right),\\qquad(2)$$\n\nin which $a$ is the radius of the drop, $l$ the mean free path of a gas molecule and $A$ an undetermined constant. It is to be particularly emphasized that the term in the brackets was expressly set up merely as a first order correction term in $l/a$ and involved no theoretical assumptions of any sort; further that the constant $A$ was empirically determined through the use only of small values of $l/a$ and that the values of $e$ and $N$ obtained were therefore precisely as trustworthy as were the observations themselves.",
+            "Calling then $e_1$ the greatest common divisor of all the various values of $e_n$ found in a series of observations on a given drop there resulted from the combination of (1) and (2) the equation\n\n$$e_1\\left(1+A\\frac{l}{a}\\right)^{-3/2}=e,\\qquad(3)$$\n\nor\n\n$$e=\\frac{e_1}{\\bigl(1+A\\,l/a\\bigr)^{3/2}}.\\qquad(4)$$\n\nIt was from this equation that $e$ was obtained after $A$ had been found by a graphical method which will be more fully considered presently."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Uncorrected Stokes under-reads the speed for small $a$ (slip / Knudsen regime). Apparent elementary charge $e_1$ from (1) is therefore too large; extrapolating $l/a\\to 0$ recovers true $e$. Later Millikan prefers $(1+b/(pa))$ with pressure $p$ in place of $l$ (same physics)."
+            },
+            {
+              "type": "derivation",
+              "body": "If true fall speed is Stokes speed times $(1+A l/a)$, the radius inferred from $v_1$ (and thus $e_n\\propto a\\,v_1$ structure) scales so that $e_1=e(1+A l/a)^{3/2}$. Plotting $e_1^{2/3}$ vs $l/a$ is linear: intercept $e^{2/3}$, slope $A e^{2/3}$ (§5)."
+            },
+            {
+              "type": "context",
+              "title": "Against Roux / Cunningham",
+              "body": "Millikan rejects Roux’s purely theoretical $A$ (about twice too large) and Cunningham’s elastic-impact constants. $A$ is fit from data at small $l/a$, then used carefully — an empirical, not kinetic-theory-first, stance."
+            }
+          ]
+        },
+        {
+          "id": "s1-5",
+          "label": "¶ factors; oil",
+          "left": [
+            "The factors then which enter into the determination of $e$ are: (1) The density factor, $\\sigma-\\rho$; (2) the electric field strength, $F$; (3) the viscosity of air, $\\eta$; (4) the speeds, $v_1$ and $v_2$; (5) the drop radius, $a$; (6) the correction term constant, $A$.",
+            "Liquid rather than solid spheres were originally chosen because of the far greater certainty with which their density and sphericity could be known. Nevertheless I originally used liquids of widely different viscosities (light oil, glycerine, mercury) and obtained the same results with them all within the limits of error, thus showing experimentally that so far as this work was concerned, the drops all acted like rigid spheres. The material used for the drops in the following experiments was the highest grade of clock-oil, the density of which, at $23^\\circ$ C., … was found … to be $0.9199$ with an error of not more than one part in 10,000."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Why oil, not water?",
+              "body": "Water (and alcohol) droplets evaporate on the timescale of a run, so mass and radius drift — fatal for a precision $v_1$. Non-volatile clock-oil keeps $\\sigma$ and $a$ stable for hours. Density and sphericity of a liquid drop are also better known than for solid microspheres of the era. (Earlier cloud-chamber / water-drop $e$ work suffered exactly those evaporative systematics.)"
+            },
+            {
+              "type": "check",
+              "body": "Laplace excess pressure inside a drop is $\\sim \\alpha/R$. For Millikan’s smallest $R\\sim 5\\times 10^{-5}$ cm he argues compressibility changes density by only $\\sim 2\\times 10^{-5}$. Why does that kill the “tiny drops are denser” objection?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "heading": "§§ 4–6. Speeds, radius, and tests of the method",
+      "intro": "Force–speed proportionality, radius from $v_1$ and $v_2$, and how changing $n$ by ionization proves the elementary charge without trusting the field-on drag law alone.",
+      "blocks": [
+        {
+          "id": "s6-1",
+          "label": "eq. (6)–(7)",
+          "left": [
+            "It will be seen that the equation\n\n$$\\frac{v_1}{v_2}=\\frac{mg}{Fe-mg}\\qquad(6)$$\n\ncontains no assumption whatever save that a given body moves through a given medium with a speed which is proportional to the force acting upon it. Substitution in this equation of $m=\\tfrac{4}{3}\\pi a^3(\\sigma-\\rho)$ and the solution of the resulting equation for $a$ gives\n\n$$a=\\left[\\frac{3Fe}{4\\pi g(\\sigma-\\rho)}\\,\\frac{v_1}{v_1+v_2}\\right]^{1/3}.\\qquad(7)$$\n\nThe substitution in this equation of an approximately correct value of $e$ yields $a$ with an error but one third as great as that contained in the assumed value of $e$. … In the following work the value of $e$ substituted in (7) to obtain $a$ was $4.78\\times 10^{-10}$ but the final value of $e$ obtained would not have been appreciably different if the value substituted in (7) to obtain $a$ had been 5 per cent. or 6 per cent. in error."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Balancing drop algebra",
+              "body": "From $v\\propto$ force: $v_1\\propto mg$, $v_2\\propto(Fe-mg)$. Eq. (6) is their ratio. Solving for $e$ recovers $e=(mg/F)(v_1+v_2)/v_1$. Solving instead for $a$ with buoyant mass $m=\\tfrac{4}{3}\\pi a^3(\\sigma-\\rho)$ gives (7). Radius enters the *correction* (4), so a rough $e$ already yields adequate $a$."
+            },
+            {
+              "type": "notation",
+              "body": "*(OCR.)* Equation (7) is restored from Millikan’s $m=\\tfrac{4}{3}\\pi a^3(\\sigma-\\rho)$ substitution into (6); the scan’s glyphs for the cube root are unreadable. Structure matches the 1911 precursor and standard textbook reconstructions."
+            }
+          ]
+        },
+        {
+          "id": "s6-2",
+          "label": "§5 A vs pressure",
+          "left": [
+            "This constant was before graphically determined (l. c., p. 379) by plotting the values of $e_1^{2/3}$ as ordinates and those of $l/a$ as abscissæ and observing that if we let $x=l/a$, $y=e_1^{2/3}$ and $y_0=e^{2/3}$ equation (3) may be written in the form\n\n$$y=y_0(1+Ax),\\qquad(8)$$\n\nso that $A=(\\mathrm{slope})/y_0$. … Accordingly in the new observations the variation of $l/a$ was effected chiefly through the variation of $l$, i.e., of the pressure $p$, rather than of $a$. This made possible not only the accurate evaluation of $e$, but also the solution of the interesting question as to the law of fall of a given drop through air at reduced pressures."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Varying pressure changes mean free path at fixed drop size — a long lever arm on $l/a$ without ultra-slow tiny drops (convection and Brownian noise)."
+            },
+            {
+              "type": "notation",
+              "body": "Later he rewrites the correction as $(1+b/(pa))$ and plots $e_1^{2/3}$ vs $1/(pa)$, avoiding an uncertain kinetic-theory factor in $l=\\eta/(k\\,n\\bar{c})$."
+            }
+          ]
+        },
+        {
+          "id": "s6-3",
+          "label": "§6 assumptions",
+          "left": [
+            "In order to make clear the method of treatment of the following observations a brief consideration of the assumptions underlying the oil-drop method must here be made. These assumptions may be stated thus:",
+            "1. The drag which the medium exerts upon a given drop is unaffected by its charge.",
+            "2. Under the conditions of observation the oil drops move through the medium essentially as would solid spheres. … Neither (2a) distortions due to the electric field nor (2b) internal convection within the drop modify appreciably the law of motion of an oil drop.",
+            "3. The density of oil droplets is independent of their radius down to $a=.00005$ cm."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "These are the experimental integrity conditions for reading $e$ from speeds. Millikan’s programme is to *test* them, not merely assert them."
+            }
+          ]
+        },
+        {
+          "id": "s6-4",
+          "label": "eq. (10)–(13)",
+          "left": [
+            "It will be seen that [assumption (2a)] is contained in the fundamental equation of the method (see (7)) which may be written in the form\n\n$$ne = \\frac{mg}{F}(v_1+v_2),\\qquad(10)$$\n\nor still more conveniently, with $t_g$ and $t_F$ the times to fall under gravity and to rise under the field $F$ through the fixed cross-hair distance,\n\n$$ne = \\frac{mg\\,t_g}{F}\\left(\\frac{1}{t_g}+\\frac{1}{t_F}\\right).\\qquad(11)$$\n\n… after the same drop has caught $n'$ additional units … The subtraction of (11) from the corresponding charged equation shows that the elementary charge is also $\\tfrac{mg t_g}{F}$ times the greatest common divisor of the successive values of $(1/t_F'-1/t_F)$. In other words $(1/t_g+1/t_F)_0$ and $(1/t_F'-1/t_F)_0$ are one and the same quantity, but while the first represents essentially a speed measurement when the field is off, the second represents a speed measurement in a powerful electric field."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "With path length $d$ fixed, $v_1=d/t_g$, $v_2=d/t_F$, so $v_1+v_2\\propto(1/t_g+1/t_F)$. When the drop captures ions, $n\\to n+n'$ and only $t_F$ jumps. Differences of $1/t_F$ isolate $\\Delta n$ without needing the gravity run — a field-on check of the same elementary step."
+            },
+            {
+              "type": "why",
+              "title": "Ionization changing $n$",
+              "body": "X-rays ionize the chamber air; the watched drop captures ions and $n$ changes by small integers (often 1 or 2). The ladder of charges on *one* drop is the direct evidence for quantized $e$."
+            },
+            {
+              "type": "notation",
+              "body": "*(Reconstruction.)* Eqs. (10)–(11) restore Millikan’s $ne\\propto(v_1+v_2)$ and time form; OCR glyphs for (10)–(13) are blank. The prose identity of the two GCDs is unambiguous in the text."
+            }
+          ]
+        },
+        {
+          "id": "s6-5",
+          "label": "¶ tests",
+          "left": [
+            "Now a very careful experimental study of the relations of $(1/t_g+1/t_F)_0$ and $(1/t_F'-1/t_F)_0$ shows so perfect agreement that no effect of distortion in changing measurably the value of $e$ can be admitted. (See Tables IV. to XIX.)",
+            "Turning next to assumption (1), this can be tested in three ways, all of which have been tried with negative results. First a drop containing from one up to six or seven elementary charges can be completely discharged and its time of fall under gravity when uncharged compared with its time when charged. Second, the multiple relationships shown in the successive charges carried by a given drop may be very carefully examined. … The fact, then, that for a given value of $l/a$ the value of $e_1$ actually comes out independent of the radius or charge of the drops shows conclusively either that no one of these possible sources of error exists, or else that they neutralize one another so that for the purposes of this experiment they do not exist. … This removes I think every criticism which has been suggested of the oil-drop method of determining $e$ and $N$."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Millikan is answering contemporary objections (field distortion, internal circulation in liquid drops, density vs size, charge-dependent drag). The multiple-charge ladder and pressure-varied $l/a$ comparisons are his experimental replies."
+            },
+            {
+              "type": "forward",
+              "title": "Historiography (brief)",
+              "body": "Later historians (notably Holton) noted that Millikan’s notebooks include drops not used in the published 1913 reduction — a data-selection controversy. Modern reassessments typically find that the dominant period systematic was the absolute viscosity of air (and related hydrodynamic corrections), not fabricated charge ladders; the atomicity evidence is robust even when absolute $e$ shifts. Treat the episode as historiography of precision measurement, not as undoing quantization."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-8",
+      "heading": "§§ 7–9. Apparatus and observations",
+      "intro": "Constant-temperature chamber, X-ray ionization, and a typical drop’s $t_g$, $t_F$ ladder.",
+      "blocks": [
+        {
+          "id": "s8-1",
+          "label": "§7 improvements",
+          "left": [
+            "To recapitulate, then, the improvements which have been introduced into the oil-drop method, consist in (1) a redetermination of $\\eta$; (2) an improved optical system; (3) an arrangement for observing speeds at all pressures; (4) the more perfect elimination of convection; (5) the experimental proof of the correctness of all the assumptions underlying the method, viz., (a) that a charge does not alter the drag of the medium on the charged body; (b) that the oil drops act essentially like solid spheres; (c) that the density of the oil drops is the same as the density of the oil in bulk."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Precision $e$ is a *metrology* problem: viscosity, path length, temperature control, and hydrodynamics dominate over stopwatch scatter."
+            }
+          ]
+        },
+        {
+          "id": "s8-2",
+          "label": "§8 apparatus",
+          "left": [
+            "The experimental arrangements are shown in Fig. 1. … Complete stagnancy of the air between the condenser plates $M$ and $N$ was attained first by absorbing all of the heat rays from the arc $A$ by means of a water cell $w$, 80 cm. long, and a cupric chloride cell $d$, and second by immersing the whole vessel $D$ in a constant temperature bath $G$ of gas-engine oil (40 liters) which permitted, in general, fluctuations of not more than $0.02^\\circ$ C. during an observation. This constant temperature bath was found essential if such consistency of measurement as is shown below was to be obtained. … The air about the drop $p$ was ionized when desired by means of Röntgen rays from $X$ which readily passed through the glass window $g$. … Through the third of these windows, set at an angle of about $18^\\circ$ from the line $Xpa$ and in the same horizontal plane, the oil drop is observed."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Parallel-plate capacitor ($\\sim 16$ mm gap, $\\sim 5000$ V), atomized clock-oil, microscope with shallow depth of focus, Hipp chronoscope timing. Heat filtering + oil bath kill convection that would fake $v_1$."
+            },
+            {
+              "type": "notation",
+              "body": "Field $F=V/d$ in esu once $V$ and plate separation are known; Millikan’s voltmeter chain is calibrated against Weston / Bureau of Standards references."
+            }
+          ]
+        },
+        {
+          "id": "s8-3",
+          "label": "§9 Table IV",
+          "left": [
+            "The record of a typical set of readings on a given drop is shown in Table IV. The first column, headed $t_g$, gives the successive readings on the time of descent under gravity. The fourth column, headed $t_F$, gives the successive times of ascent under the influence of the field $F$ …. These two columns contain all the data which is used in the computations. … The seventh column, headed $n'$, contains the number of elementary units caught at each change, a number determined simply by observing by what number the quantity just before it in column 6 must be divided to obtain the constancy shown in the eighth column, which contains the successive determinations of $(1/t_F'-1/t_F)_0$ …. Similarly the ninth column, headed $n$, gives the total number of units of charge on the drop …. Since $n'$ is always a small number and in some of the changes almost always has the value 1 or 2 its determination for any change is obviously never a matter of the slightest uncertainty. On the other hand, $n$ is often a large number, but with the aid of the known values of $n'$ it can always be found with absolute certainty so long as it does not exceed say 100 or 150."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The experiment’s qualitative heart is here: $n'$ steps of 1 or 2 are unambiguous; large $n$ is then reconstructed from the ladder. That is charge quantization as a laboratory fact."
+            },
+            {
+              "type": "check",
+              "body": "If $\\Delta(1/t_F)$ values are $0.0108$, $0.0215$, $0.0107$, what $n'$ sequence do you assign, and what GCD do you report?"
+            }
+          ]
+        },
+        {
+          "id": "s8-4",
+          "label": "¶ consistency",
+          "left": [
+            "It will be seen from the means at the bottom of the eighth and the tenth columns that in the case of this drop the two ways discussed in § 6 of obtaining the number which when multiplied by $mg t_g/F$ is the elementary electrical charge yield absolutely identical results.",
+            "In order to show the sort of consistency attained in this work the complete records are given in Tables V., VI., VII., VIII. and IX. of five drops of practically the same size, taken at very nearly the same pressures. These are the only drops of this size which were observed with the present arrangement so that they represent the regular run of observations rather than a selected group."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Millikan emphasizes that these matched-size drops are *not* a hand-picked showcase — relevant to later debates about which runs entered the final average."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-10",
+      "heading": "§ 10. Results: $e$ and $N$",
+      "intro": "Linear $e_1^{2/3}$ vs $1/(pa)$ extrapolation; final elementary charge and Avogadro constant.",
+      "blocks": [
+        {
+          "id": "s10-1",
+          "label": "¶ intercept",
+          "left": [
+            "It will be seen at once from equation (4) that the value of $e$ is simply the value of $e_1$ for which $l/a=0$, so that if successive values of $e_1^{2/3}$ are plotted … the intercept of the resulting curve on the $e_1^{2/3}$ axis is $e^{2/3}$. Furthermore if $A$ is a constant then the curve in question is a straight line …",
+            "In view of the uncertainty in $l$ due to the fact that $k$ in the equation $\\eta=knm\\bar{c}\\,l$ has never been exactly evaluated, it was thought preferable to write the correction term to Stokes’s law (see (2) and (3)) in the form $(1+b/pa)^{-1}$ instead of in the form $(1+A l/a)^{-1}$ and then to plot $e_1^{2/3}$ against $1/pa$. … It will be seen that there is not the slightest indication of a departure from a linear relation between $e_1^{2/3}$ and $1/pa$ up to the value $1/pa=620.2$ which corresponds to a value of $l/a$ of $0.4439$ …. It is to be remarked, too, that this is not a selected group of drops but represents all of the drops experimented upon during 60 consecutive days…"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "True $e$ is the $p\\to\\infty$ (or $l/a\\to 0$) intercept of the slip-corrected plot. Linearity validates first-order slip over the working range."
+            },
+            {
+              "type": "why",
+              "body": "Same $1/pa$ for heavily vs lightly charged drops (e.g. drops 27 vs 28, 52 vs 56 in his discussion) tests charge-independent drag and size-independent density simultaneously."
+            }
+          ]
+        },
+        {
+          "id": "s10-2",
+          "label": "¶ e and N",
+          "left": [
+            "The values of $e^{2/3}$ and $b$ obtained graphically from the $y$-intercept and the slope in Fig. 2 are $e^{2/3}=61.13\\times 10^{-8}$ and $b=.0006254$ …. When correction is made for the fact that the numbers in Table XX. were obtained on the basis of the assumption $\\eta_{23}=.0001825$, instead of $\\eta_{23}=.0001824$ … the final mean value of $e^{2/3}$ obtained from the first 23 drops is $61.085\\times 10^{-8}$. This corresponds to\n\n$$e=4.774\\times 10^{-10}\\ \\text{electrostatic units.}$$\n\nSince the value of the Faraday constant has now been fixed virtually by international agreement at $9{,}650$ absolute electromagnetic units and since this is the number $N$ of molecules in a gram molecule times the elementary electrical charge, we have\n\n$$N\\times 4.774\\times 10^{-10}=9{,}650\\times 2.9990\\times 10^{10};$$\n\n$$N=6.062\\times 10^{23}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Esu charge: $1\\ \\mathrm{C} \\approx 2.998\\times 10^9\\ \\mathrm{statC}$. Millikan’s $e=4.774\\times 10^{-10}\\ \\mathrm{statC}$. Faraday $F=Ne$ links electrochemistry to molecular counting — here $N$ is Avogadro’s number (his “gram molecule”)."
+            },
+            {
+              "type": "check",
+              "body": "Verify $(61.085\\times 10^{-8})^{3/2}\\approx 4.774\\times 10^{-10}$. Then check $N=F/e$ with $F=9650\\times 2.9990\\times 10^{10}$ esu-compatible units as written."
+            },
+            {
+              "type": "forward",
+              "title": "Modern $e$",
+              "body": "CODATA $e\\approx 4.803\\times 10^{-10}\\ \\mathrm{statC}$ ($1.602\\times 10^{-19}\\ \\mathrm{C}$) — about $0.6\\%$ above Millikan’s 1913 value. The gap is understood mainly through improved $\\eta_{\\mathrm{air}}$ and continuum/slip hydrodynamics, not through failure of charge quantization."
+            }
+          ]
+        },
+        {
+          "id": "s10-3",
+          "label": "¶ uncertainty",
+          "left": [
+            "Although the probable error in this number computed by the method of least squares from Table XX. is but one part in 3,000 it would be erroneous to infer that $e$ and $N$ are now known with that degree of precision, for there are four constant factors entering into all of the results in Table XX. and introducing uncertainties as follows. The coefficient of viscosity $\\eta$ which appears in the $3/2$ power introduces into $e$ and $N$ a maximum possible uncertainty of 0.1 percent. The distance between the condenser plates (16.00 mm.) … voltmeter readings … cross-hair distance … Following the usual procedure we may estimate the uncertainty in $e$ and $N$ as the square root of the sum of the squares of these four uncertainties, that is, as 2 parts in 1,000. We have then finally:\n\n$$e=4.774\\pm.009\\times 10^{-10}$$\n\nand\n\n$$N=6.062\\pm.012\\times 10^{23}.$$",
+            "The difference between these numbers and those originally found by the oil-drop method, viz., $e=4.891$ and $N=5.992$ is due to the fact that this much more elaborate and prolonged study has had the effect of changing every one of the three factors $\\eta$, $A$, and $d$ (= cross-hair distance) in such a way as to lower $e$ and to raise $N$. The chief change however has been due to the elimination of the faults of the original optical system."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "Four independent $0.1\\%$ ceilings → $\\sqrt{4\\times(0.001)^2}=0.002$ (2 parts in 1000). Does Millikan’s $\\pm.009$ on $4.774\\times 10^{-10}$ match that percentage?"
+            },
+            {
+              "type": "context",
+              "body": "He distinguishes statistical scatter among drops from shared systematics ($\\eta$, $d$, volts, path). That is still the right error budget for a constants experiment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-13",
+      "heading": "§ 13. Summary",
+      "intro": "Headline constants from Table XXI.",
+      "blocks": [
+        {
+          "id": "s13-1",
+          "label": "Table XXI",
+          "left": [
+            "The results of this work may be summarized in the following table in which the numbers in the error column represent in the case of the first six numbers estimated limits of uncertainty rather than the so-called “probable errors” which would be much smaller.",
+            "Elementary electrical charge…………………… $e=4.774\\pm.009\\times 10^{-10}$\n\nNumber of molecules per gram molecule……… $N=6.062\\pm.012\\times 10^{23}$",
+            "Ryerson Physical Laboratory, University of Chicago."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "From Thomson’s $e/m$ (`thomson-1897-cathode-rays`) to Millikan’s $e$: the electron’s charge and mass are separately known. Avogadro’s $N$ from $F/e$ underwrites kinetic theory and radiation-constant reductions in the same paper’s later sections (omitted here)."
+            },
+            {
+              "type": "check",
+              "body": "Convert $e=4.774\\times 10^{-10}\\ \\mathrm{statC}$ to coulombs ($\\times 1/(10\\,c)$ with $c$ in cm/s). How close is Millikan’s figure to $1.602\\times 10^{-19}\\ \\mathrm{C}$?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

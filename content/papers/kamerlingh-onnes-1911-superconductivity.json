@@ -2,7 +2,250 @@
   "id": "kamerlingh-onnes-1911-superconductivity",
   "title": "On the Sudden Change in the Rate at which the Resistance of Mercury Disappears",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original of Leiden Comm. N°. 124c / Proc. KNAW 14 (1911–12) 818–821, cleaned from the KNAW Digital Library PDF. Temperatures keep Onnes’s notation (e.g. 4°.21 K = 4.21 K on his scale with helium boiling at 4°.25 K). Plate figures are omitted; the resistance–temperature drop is described in the text. A short labeled prelude from Comm. 122b (May 1911) supplies the earlier upper-limit story that 124c then resolves into a sharp transition. In the 122b prelude, the solid-mercury $0^\\circ\\mathrm{C}$ reference is given as $39.7\\,\\Omega$ (consistent with his stated ratio $0.084/0.0021$); one web OCR of that passage misread the figure as 89.7.",
+  "sections": [
+    {
+      "id": "prelude-122b",
+      "heading": "Prelude — Comm. 122b (May 1911): disappearance of the resistance of mercury",
+      "intro": "Not part of 124c. Selected paragraphs from the earlier note that first pushed the residual resistance of mercury below measurable bounds and located the recovery of resistance slightly above 4°.2 K. Hosted and labeled so the pedagogical path to the November “sudden change” is clear.",
+      "blocks": [
+        {
+          "id": "p122b-1",
+          "label": "122b ¶",
+          "left": [
+            "*[From Comm. N°. 122b, May 1911 — not 124c.]* As mentioned in a former Communication (April 1911) I have made a more accurate examination of the resistance of pure mercury at helium temperatures, in which I have once more had the assistance of Messrs. Dorsman and Horst. The resistance was now measured with the differential galvanometer by the method of overlapping shunts (Kohlrausch) and also by the method of the measurement of current strength and of potential difference. By this it was confirmed that at 3° K. the value of the resistance sinks to below 0.0001 times the value of the resistance of solid mercury at 0° C. extrapolated from the melting point. But from the present measurements it has also been ascertained that the actual value of the resistance is very much smaller than this upper limit which I was able to ascribe to it from my former measurements."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Liquid helium at Leiden",
+              "body": "Kamerlingh Onnes liquefied $^4\\mathrm{He}$ in 1908. By 1911 his lab could transfer liquid helium into a *cryostat* and hold metal samples at a few kelvin — colder than any other laboratory. Comm. 120b (April) and 122b (May) are the first resistance notes at those temperatures; 124c (November) is the careful map of the *sudden* drop."
+            },
+            {
+              "type": "notation",
+              "body": "Relative resistance $R(T)/R_0$ with $R_0$ the solid-mercury value extrapolated to $0^\\circ\\mathrm{C}$. At $3\\,\\mathrm{K}$ he already quotes $R/R_0 \\lt 10^{-4}$, then a still tighter instrumental upper bound (below)."
+            },
+            {
+              "type": "why",
+              "body": "The pedagogical point of 122b: resistance of *pure* mercury does not level off at a residual value — it falls below anything the galvanometer can resolve. That is what later gets named superconductivity."
+            }
+          ]
+        },
+        {
+          "id": "p122b-2",
+          "label": "122b ¶",
+          "left": [
+            "*[From Comm. N°. 122b.]* The value of the mercury resistance used was $172.7\\,\\Omega$ in the liquid condition at $0^\\circ\\mathrm{C}$; extrapolation from the melting point to $0^\\circ\\mathrm{C}$ by means of the temperature coefficient of solid mercury gives a resistance corresponding to this of $39.7\\,\\Omega$ in the solid state. At $4°.3\\,\\mathrm{K}$ this had sunk to $0.084\\,\\Omega$, that is, to $0.0021$ times the resistance which the solid mercury would have at $0^\\circ\\mathrm{C}$. At $3^\\circ\\,\\mathrm{K}$ the resistance was found to have fallen below $3\\times 10^{-6}\\,\\Omega$, that is, to one ten-millionth of the value which it would have at $0^\\circ\\mathrm{C}$. As the temperature sank further to $1°.5\\,\\mathrm{K}$ this value remained the upper limit of the resistance.",
+            "*[From Comm. N°. 122b.]* The next step was obviously to look for the point at which the resistance first becomes measurable as the temperature is raised. The temperature of this point was found to be slightly more than $4°.2\\,\\mathrm{K}$, at which the resistance was found to be $230$ micro-ohms or one hundred thousandth of the resistance (solid) at $0^\\circ\\mathrm{C}$. As the temperature was raised to that of the boiling point ($4°.3\\,\\mathrm{K}$) the resistance rose once more to $0.084\\,\\Omega$. This change took place more quickly than the rate of change to which the formula given in the December (February) Communication leads — exactly how much more quickly is not yet known but it certainly seems to increase very much more rapidly."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "On his scale, helium boils near $4°.3\\,\\mathrm{K}$. Just above $\\sim 4°.2\\,\\mathrm{K}$, $R\\approx 230\\,\\mu\\Omega\\approx 10^{-5}R_0$; at the boiling point, $R\\approx 0.084\\,\\Omega\\approx 0.002\\,R_0$; below $\\sim 3\\,\\mathrm{K}$, only an upper bound $R\\lt 3\\times 10^{-6}\\,\\Omega\\approx 10^{-7}R_0$."
+            },
+            {
+              "type": "forward",
+              "title": "Toward $T_c$",
+              "body": "122b already smells a sharp recovery of resistance near $4°.2\\,\\mathrm{K}$ but lacks a dense temperature sweep. Comm. 124c supplies that sweep and pins the disappearance between $4°.21\\,\\mathrm{K}$ and $4°.19\\,\\mathrm{K}$."
+            },
+            {
+              "type": "check",
+              "body": "Modern mercury $T_c\\approx 4.15\\,\\mathrm{K}$. Onnes’s boiling-point zero was $4°.25\\,\\mathrm{K}$ (124c) or $\\sim 4°.3\\,\\mathrm{K}$ (122b). How large is the offset between his reported transition and today’s $T_c$ once you allow for that scale choice?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. Introduction",
+      "intro": "Comm. 124c opens by reminding the Academy that 122b already saw an anomalously steep fall of $R(T)$ just before resistance vanished.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1",
+          "left": [
+            "In Comm. N°. 122b (Proc. May 1911) I mentioned that just before this resistance disappeared practically altogether, its rate of diminution with falling temperature became much greater than that given by the formula of Comm. N°. 119. In the present paper a closer investigation is made of this phenomenon."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Comm. 119 had fitted solid-mercury resistance to a “resistance vibrator” / Planck-frequency picture (Einstein–Nernst style). 122b already noted that near helium temperatures the drop outruns that formula; 124c measures *how* abruptly."
+            },
+            {
+              "type": "why",
+              "body": "The scientific claim upgrades from “$R$ becomes immeasurably small” to “there is a *sudden change in the rate*” — the signature of a transition, not a smooth residual fade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. Arrangement of the resistance",
+      "intro": "A stirred liquid-helium cryostat (Comm. 123) and an all-mercury sample with mercury leads make well-defined kelvin-scale resistance measurements possible.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶1",
+          "left": [
+            "A description was given in Comm. N°. 123 (Proc. June 1911) of the cryostat which, by allowing the contained liquid to be stirred, enabled me to keep resistances at uniform well-defined temperatures; and in that paper I also mentioned that measurements of the resistance of mercury at the lowest possible temperatures had been repeated using a mercury resistance with mercury leads. The immersion of a resistance with such leads in a bath of liquid helium was rendered possible only by the successful construction of that cryostat."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Stirred helium cryostat",
+              "body": "Without stirring, a helium bath stratifies and the sample temperature is ill-defined. Comm. 123’s cryostat (with stirring pump) is the enabling technology: mercury wires *and* mercury potential leads can sit fully in the bath. Contact metals other than Hg would risk spurious thermoelectric junctions and impurity scattering."
+            },
+            {
+              "type": "why",
+              "body": "The experimental thesis: if resistance really vanishes, you must not introduce foreign metal leads that themselves stay resistive. An all-mercury circuit is the cleanest test."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "¶2–3",
+          "left": [
+            "The accompanying Plate, which should be compared with the Plate of Comm. N°. 123, shows the mercury resistance with a portion of the leads; it is represented diagrammatically in fig. 1. Seven glass U-tubes of about $0.005$ sq. mm. cross section are joined together at their upper ends by inverted Y-pieces which are sealed off above, and are not quite filled with mercury; this gives the mercury an opportunity to contract or expand on freezing or liquefying without breaking the glass and without breaking the continuity of the mercury thread formed in the seven U-tubes. To the Y-pieces $b_1$ and $b_2$ are attached two leading tubes $\\mathrm{Hg}_1$, $\\mathrm{Hg}_2$ and $\\mathrm{Hg}_3$, $\\mathrm{Hg}_4$ (whose lower portions are shown at $\\mathrm{Hg}_{10}$, $\\mathrm{Hg}_{20}$, $\\mathrm{Hg}_{30}$, $\\mathrm{Hg}_{40}$) filled with mercury which, on solidification, forms four leads of solid mercury. To the connector $b_4$ is attached a single tube $\\mathrm{Hg}_5$, whose lower part is shown at $\\mathrm{Hg}_{50}$. At $b_1$ and $b_5$ current enters and leaves through the tubes $\\mathrm{Hg}_1$ and $\\mathrm{Hg}_4$; the tubes $\\mathrm{Hg}_2$ and $\\mathrm{Hg}_3$ can be used for the same purpose or also for determining the potential difference between the ends of the mercury thread. The mercury filled tube $\\mathrm{Hg}_5$ can be used for measuring the potential at the point $b_4$.",
+            "To take up less space in the cryostat and to find room alongside the stirring pump $\\mathrm{Sb}$, the tubes which are shown in one plane in fig. 1 were closed together in the manner shown in fig. 2. The position in the cryostat is to be seen from fig. 4 where the other parts are indicated by the same letters as were used in the Plate of Comm. N°. 123. The leads project above the cover $\\mathrm{Sb}_1$ in a manner shown in perspective in fig. 3. They too are provided with expansion spaces, while in the bent side pieces are fused platinum wires $\\mathrm{Hg}_1'$, $\\mathrm{Hg}_2'$, $\\mathrm{Hg}_3'$, $\\mathrm{Hg}_4'$, $\\mathrm{Hg}_5'$ which are connected to the measuring apparatus. The apparatus was filled with mercury distilled over in vacuo at a temperature of $60^\\circ$ to $70^\\circ\\mathrm{C}$ while the cold portion of the distilling apparatus was immersed in liquid air."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Seven U-tubes in series ≈ a long fine Hg filament (cross section $\\sim 0.005\\,\\mathrm{mm}^2$). Four solid-Hg leads: two for current, two for potential (four-terminal style). Expansion voids above the Y-pieces absorb the volume change on freeze/thaw so the glass does not crack and the thread stays continuous."
+            },
+            {
+              "type": "context",
+              "body": "Vacuum distillation into glass at liquid-air cold fingers is the purity step: residual gas and dissolved impurities were already known to raise low-$T$ resistance. Platinum only appears *above* the bath, fused into the side arms."
+            },
+            {
+              "type": "why",
+              "body": "Figures 1–4 (plate) are not redrawn here; what matters pedagogically is the all-mercury four-terminal geometry inside a stirred helium bath."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Results of the measurements",
+      "intro": "Thermoelectric offsets are cancelled; then $R(T)$ is mapped from hydrogen temperatures through the helium boiling point — revealing a nearly discontinuous disappearance near $4°.2\\,\\mathrm{K}$.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "¶1–2",
+          "left": [
+            "The junctions of the platinum wires with the copper leads of the measuring apparatus were protected as effectively as possible from temperature variation. The mercury resistance itself with the mercury leads, which served for the measurement of the fall of potential seemed, however, on immersion in liquid helium to be the seat of a considerable thermo-electric force in spite of the care taken to fill it with perfectly pure mercury. The magnitude of this thermo-electric effect did not change much when the resistance was immersed in liquid hydrogen or in liquid air instead of in liquid helium, and we may therefore conclude that it is intimately connected with phenomena which occur in the neighbourhood of the transition of solid to liquid mercury. A closer investigation of the true state of affairs was postponed for the meantime, and the thermoelectric force was directly annulled during the measurements by an opposed electromotive force taken from an auxiliary circuit. The magnitude of this thermoelectric force, which for one pair of the leads came to about half a millivolt, made it impracticable to reverse the auxiliary current as is usually done in the compensation method. The resistance of the mercury thread was then obtained from the differences between the deflections of the galvanometer placed in circuit with $\\mathrm{Hg}_2$ and $\\mathrm{Hg}_3$ and the compensating electromotive force, when the main current passing through the resistance was reversed. The galvanometer was calibrated for this purpose."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Even “pure” Hg shows ~0.5 mV thermoelectric offsets once solid–liquid interfaces and dissimilar junctions sit in gradients. Onnes cancels the offset with an auxiliary emf and extracts $R$ from the *change* of galvanometer deflection when the measuring current is reversed — a difference method that rejects a steady thermal emf."
+            },
+            {
+              "type": "why",
+              "body": "At vanishing $R$, any uncancelled thermal voltage swamps the ohmic signal. Careful nulling is not pedantry; it is what makes a claim of “resistance disappeared” credible."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "¶3 + note",
+          "left": [
+            "In the accompanying figure is given a graphical representation of the resistances observed.",
+            "*[Footnote / note added in the translation.]* For the resistance of the solid mercury at $0^\\circ\\mathrm{C}$ extrapolated from the melting point nearly $60\\,\\Omega$ can be accepted. In the solidifying process differences occur which make necessary special measurements to be able to give the exact proportion of the resistance of the wire at helium temperatures to that at $0^\\circ\\mathrm{C}$ (solid extrapolated from the melting point). Therefore the resistances themselves are given here."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "The published curve (not reproduced) plots absolute ohms vs temperature near the helium boiling point, with a precipitous fall to essentially zero over a few hundredths of a kelvin — the iconic first $R$–$T$ superconducting transition plot."
+            },
+            {
+              "type": "why",
+              "body": "He reports *absolute* $R$ rather than $R/R_0$ because freeze-in strain makes the solid-$0^\\circ\\mathrm{C}$ reference sample-dependent. The physics claim does not need a precise ratio — only that $R$ collapses."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "¶4–5",
+          "left": [
+            "As a former experiment showed that there was a pretty rapid diminution of the resistance just below the boiling point of helium, there arose in the first place a question as to whether there exists between the melting point of hydrogen and the boiling point of helium a point of inflection in the curve which represents the resistance as a function of the temperature. The temperature of the bath was therefore raised above the boiling point by allowing the pressure under which the liquid evaporated to increase, an operation possible with this cryostat by closing the tap $\\mathrm{Eak}_2$ leading to the liquefier. The excess pressure was read on an oil manometer connected to $\\mathrm{S}_3$. These measurements showed that from the melting point of hydrogen to the neighbourhood of the boiling point of helium the curve exhibited the ordinary gradual lessening of the rate of diminution of resistance, practically the same as given by the formula of Comm. N°. 119. A little above and a little below the boiling point, from $4°.29\\,\\mathrm{K}$ to $4°.21\\,\\mathrm{K}$ the same gradual change was clearly evident (cf. the fig.), but between $4°.21\\,\\mathrm{K}$ and $4°.19\\,\\mathrm{K}$ the resistance diminished very rapidly and disappeared at $4°.19\\,\\mathrm{K}$. (Temperature measurements are here given with $4°.25\\,\\mathrm{K}$ as the boiling point of helium)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "The drop near $4.2\\,\\mathrm{K}$",
+              "body": "Onnes’s scale: He boiling point $=4°.25\\,\\mathrm{K}$. Smooth metallic $R(T)$ from $T_{\\mathrm{m}}(\\mathrm{H}_2)$ down through $4°.29\\to 4°.21\\,\\mathrm{K}$; then between $4°.21\\,\\mathrm{K}$ and $4°.19\\,\\mathrm{K}$ resistance *disappears*. Modern mercury $T_c\\approx 4.15\\,\\mathrm{K}$ (at zero field) — consistent once scale and purity are allowed for."
+            },
+            {
+              "type": "context",
+              "body": "Pressurizing the bath raises the boiling temperature so he can sit *above* $4°.25\\,\\mathrm{K}$ without leaving liquid helium — essential to show the gradual branch on both sides of the boiling point before the cliff."
+            },
+            {
+              "type": "forward",
+              "body": "This paragraph is the discovery moment of superconductivity as a sharp transition. The word *supraconductivity* / *supraconductivity* is not used in 124c; Kamerlingh Onnes introduces that name in later Leiden communications (commonly cited around Comm. 133, 1913). Modern BCS (1957) and the Meissner effect (1933) come much later."
+            },
+            {
+              "type": "check",
+              "body": "Convert his points to a modern mental picture: if $T_{\\mathrm{boil}}^{(\\mathrm{He})}=4.25\\,\\mathrm{K}$ on his scale, the transition window $4.21$–$4.19\\,\\mathrm{K}$ is only $\\sim 20\\,\\mathrm{mK}$ wide. Why does a narrow width plus $R\\to 0$ argue against a smooth residual-resistance fade?"
+            }
+          ]
+        },
+        {
+          "id": "s3-4",
+          "label": "¶6",
+          "left": [
+            "During the discussion initiated by the communication of these results to the Brussels \"Conseil Solvay\" (2 Nov. 1911) M. LANGEVIN asked if other properties of the substance displayed similar sudden changes, as would be the case if mercury underwent a structural modification at $4°.20\\,\\mathrm{K}$. Experiments with the object of settling this point were, of course, immediately planned when this phenomenon was observed, but they have not yet been concluded. It can well be, however, that, should there exist such a new modification, it would differ from ordinary mercury at higher temperatures chiefly by the property that the frequency of the vibrators in the new state has become greater, and therefore the conductivity rises to the extremely large value exhibited below $4°.19\\,\\mathrm{K}$."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "First Solvay Council",
+              "body": "The 1911 Conseil Solvay (Brussels) gathered Einstein, Lorentz, Planck, Madame Curie, Langevin, and others. Onnes reported the mercury result; Langevin’s question — is this a structural phase change? — is exactly the right first hypothesis before a distinct electronic ordered state is conceived."
+            },
+            {
+              "type": "why",
+              "body": "Onnes’s own tentative answer still speaks the language of Comm. 119: higher vibrator frequency ⇒ less scattering ⇒ huge conductivity. That classical/quantum-oscillator picture does not survive; the phenomenon is an electronic condensate, not a new lattice allotrope of mercury."
+            },
+            {
+              "type": "forward",
+              "body": "Structural-modification tests eventually fail; the Meissner effect (1933) and later BCS pairing establish a distinct thermodynamic superconducting phase. Continue the cryogenic path with Einstein’s 1907 specific heats (quantum solid) and the 1938 helium-II flow letters of Kapitsa and Allen–Misener."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. The motion of electricity through mercury at temperatures below 4°.19 K",
+      "intro": "A strong-current upper-limit programme is announced — and deferred to a modified apparatus when unexpected behaviour appears.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "¶1",
+          "left": [
+            "The next step was as in the earlier experiments to try by sending a comparatively strong current through the resistance, to obtain an upper limit to the value which must be ascribed to the resistance when this has practically vanished, as is the case at $3°.5\\,\\mathrm{K}$. The peculiarities of the phenomena which then occur make it desirable to experiment first with a modified apparatus before proceeding further."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "If $V=IR$ falls below the galvanometer floor at modest $I$, raise $I$ to tighten the upper bound on $R$. At $3°.5\\,\\mathrm{K}$ the thread is already in the “practically vanished” state of §§1–3."
+            },
+            {
+              "type": "forward",
+              "title": "Critical current (ahead)",
+              "body": "The “peculiarities” are the first brush with *critical current*: above a threshold the zero-resistance state collapses. Later Leiden work maps persistent currents, magnetic thresholds, and — much later — the full critical-surface $(T,H,I)$ of superconductors. On the condensed-matter low-temperature path, continue with `einstein-1907-specific-heats`, then `kapitsa-1938-helium` and `allen-misener-1938-helium`."
+            },
+            {
+              "type": "check",
+              "body": "If a nanovoltmeter resolves $10\\,\\mathrm{nV}$ and you drive $1\\,\\mathrm{A}$ through a “zero” sample, what upper bound on $R$ do you set? Compare with Onnes’s $10^{-7}R_0$ spirit of claim."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -1,8 +1,391 @@
 {
   "id": "rontgen-1895-x-rays",
   "title": "On a New Kind of Rays",
-  "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "textMode": "hosted",
+  "status": "complete",
+  "readerNote": "Arthur Stanton's English translation (Nature 53, 23 Jan. 1896, 274–276) of Röntgen's December 1895 Würzburg Sitzungsberichte preliminary communication. US public domain (1896). Text cleaned from Internet Archive OCR of the Nature pages and cross-checked against the Science reprint of the same Stanton translation and the German original; OCR errors (e.g. FA VS→RAYS) corrected; numbered §§ 1–17 restored; table numerals normalized. Spelling follows Nature (kathode, platino-cyanide, British forms).",
+  "sections": [
+    {
+      "id": "discovery",
+      "heading": "§§ 1–2. Discovery and penetration",
+      "intro": "A cardboard-wrapped discharge tube lights a fluorescent screen through opaque paper — and casts bone shadows. Röntgen names the agent X-rays.",
+      "blocks": [
+        {
+          "id": "s1",
+          "label": "§1",
+          "left": [
+            "A discharge from a large induction coil is passed through a Hittorf's vacuum tube, or through a well-exhausted Crookes' or Lenard's tube. The tube is surrounded by a fairly close-fitting shield of black paper; it is then possible to see, in a completely darkened room, that paper covered on one side with barium platino-cyanide lights up with brilliant fluorescence when brought into the neighbourhood of the tube, whether the painted side or the other be turned towards the tube. The fluorescence is still visible at two metres distance. It is easy to show that the origin of the fluorescence lies within the vacuum tube."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Cathode rays and Lenard",
+              "body": "By late 1895, Crookes–Hittorf tubes and Lenard's aluminium-window experiments had made cathode (\"kathode\") rays a hot topic: charged streams in vacuum that excite fluorescence and can leave the tube through thin metal. Röntgen wraps the whole tube in black paper so *no ordinary light* escapes, then watches a barium platino-cyanide screen nearby — the classic accidental setup of 8 November 1895."
+            },
+            {
+              "type": "why",
+              "body": "Opaque black paper rules out ordinary light (including UV that might leak from the tube glow). Fluorescence on *either* face of the painted paper shows the new agent penetrates the cardboard and acts after transmission, not by surface illumination alone."
+            },
+            {
+              "type": "check",
+              "body": "Why does wrapping the tube matter methodologically? What would a control look like if the screen fluoresced only when facing a crack in the paper?"
+            }
+          ]
+        },
+        {
+          "id": "s2a",
+          "label": "§2 (penetration)",
+          "left": [
+            "It is seen, therefore, that some agent is capable of penetrating black cardboard which is quite opaque to ultra-violet light, sunlight, or arc-light. It is therefore of interest to investigate how far other bodies can be penetrated by the same agent. It is readily shown that all bodies possess this same transparency, but in very varying degrees. For example, paper is very transparent; the fluorescent screen will light up when placed behind a book of a thousand pages; printer's ink offers no marked resistance. Similarly the fluorescence shows behind two packs of cards; a single card does not visibly diminish the brilliancy of the light. So, again, a single thickness of tinfoil hardly casts a shadow on the screen; several have to be superposed to produce a marked effect. Thick blocks of wood are still transparent. Boards of pine two or three centimetres thick absorb only very little. A piece of sheet aluminium, 15 mm. thick, still allowed the X-rays (as I will call the rays, for the sake of brevity) to pass, but greatly reduced the fluorescence. Glass plates of similar thickness behave similarly; lead glass is, however, much more opaque than glass free from lead. Ebonite several centimetres thick is transparent. If the hand be held before the fluorescent screen, the shadow shows the bones darkly, with only faint outlines of the surrounding tissues."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Naming X-rays",
+              "body": "Röntgen introduces \"X-rays\" casually mid-paragraph — \"X\" for unknown — while building an empirical penetration series. Soft organic materials (paper, wood, flesh) transmit; denser metals and bone absorb more. Lead glass vs ordinary glass already hints that *composition* (Pb) matters beyond bulk thickness."
+            },
+            {
+              "type": "forward",
+              "body": "The hand-shadow observation launches medical radiography within weeks. Becquerel (1896) will chase whether similar plate-blackening can arise from phosphorescent salts after sun exposure — and find uranium radiation instead: see the next paper on this path, `becquerel-1896-uranium-radiation`."
+            },
+            {
+              "type": "check",
+              "body": "Rank paper, Al (15 mm), pine (2–3 cm), and bone for expected transmission. Does \"opaque to UV\" already separate X-rays from ordinary ultra-violet?"
+            }
+          ]
+        },
+        {
+          "id": "s2b",
+          "label": "§2 (metals)",
+          "left": [
+            "Water and several other fluids are very transparent. Hydrogen is not markedly more permeable than air. Plates of copper, silver, lead, gold, and platinum also allow the rays to pass, but only when the metal is thin. Platinum 0.2 mm. thick allows some rays to pass; silver and copper are more transparent. Lead 1.5 mm. thick is practically opaque. If a square rod of wood 20 mm. in the side be painted on one face with white lead, it casts little shadow when it is so turned that the painted face is parallel to the X-rays, but a strong shadow if the rays have to pass through the painted side. The salts of the metals, either solid or in solution, behave generally as the metals themselves."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "White-lead paint on wood is a neat orientation test: absorption tracks path length through the dense Pb layer, not the wood alone. Metal salts \"behave generally as the metals\" — foreshadowing that atomic number / electron density, not chemical form, dominates X-ray absorption."
+            },
+            {
+              "type": "notation",
+              "body": "Modern mass attenuation: transmitted intensity $I = I_0 e^{-\\mu x}$ with $\\mu/\\rho$ depending strongly on photon energy and $Z$. Soft diagnostic X-rays (~tens of keV) already contrast bone vs soft tissue; Röntgen's tube spectrum was broad and soft by modern standards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "density",
+      "heading": "§§ 3–5. Density, thickness, and equivalent foils",
+      "intro": "Density is the main guide to opacity — but not a complete law. Equal attenuation needs very different thicknesses of Pt, Pb, Zn, and Al.",
+      "blocks": [
+        {
+          "id": "s3",
+          "label": "§3",
+          "left": [
+            "The preceding experiments lead to the conclusion that the density of the bodies is the property whose variation mainly affects their permeability. At least no other property seems so marked in this connection. But that the density alone does not determine the transparency is shown by an experiment wherein plates of similar thickness of Iceland spar, glass, aluminium, and quartz were employed as screens. Then the Iceland spar showed itself much less transparent than the other bodies, though of approximately the same density. I have not remarked any strong fluorescence of Iceland spar compared with glass (see below, No. 4)."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "First-order rule: denser ⇒ more opaque. Counterexample (Iceland spar / calcite vs glass–Al–quartz at equal thickness) warns that chemistry and crystal structure can matter — here partly because calcite's effective absorption differs, not because of strong fluorescence confounding the screen."
+            },
+            {
+              "type": "context",
+              "body": "\"Iceland spar\" is calcite (CaCO$_3$), familiar from double refraction. Röntgen's parenthetical points ahead to §6 fluorescence list; he is already separating absorption from secondary light emission."
+            }
+          ]
+        },
+        {
+          "id": "s4-5",
+          "label": "§§4–5",
+          "left": [
+            "Increasing thickness increases the hindrance offered to the rays by all bodies. A picture has been impressed on a photographic plate of a number of superposed layers of tinfoil, like steps, presenting thus a regularly increasing thickness. This is to be submitted to photometric processes when a suitable instrument is available.",
+            "Pieces of platinum, lead, zinc, and aluminium foil were so arranged as to produce the same weakening of the effect. The annexed table shows the relative thickness and density of the equivalent sheets of metal.\n\n- Platinum: thickness $0.018$ mm, relative thickness $1$, density $21.5$\n- Lead: $0.050$ mm, relative $3$, density $11.3$\n- Zinc: $0.100$ mm, relative $6$, density $7.1$\n- Aluminium: $3.500$ mm, relative $200$, density $2.6$\n\nFrom these values it is clear that in no case can we obtain the transparency of a body from the product of its density and thickness. The transparency increases much more rapidly than the product decreases."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Why $\\rho x$ is not enough",
+              "body": "If attenuation depended only on areal density $\\rho x$, equal effect would mean equal $\\rho x$. Relative thicknesses $1:3:6:200$ with densities $21.5$, $11.3$, $7.1$, $2.6$ give $\\rho x$ ratios nowhere near constant — aluminium needs far more mass path than a simple $\\rho x$ rule predicts. Modern reading: $\\mu/\\rho$ itself varies strongly with $Z$ and energy (photoelectric $\\propto Z^{n}/E^{3}$ roughly)."
+            },
+            {
+              "type": "check",
+              "body": "Compute $\\rho x$ (relative) for each foil from the table. By what factor does aluminium's $\\rho x$ exceed platinum's for the *same* weakening?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detection",
+      "heading": "§ 6. Fluorescence, photography, and the eye",
+      "intro": "Screens and dry plates make the rays recordable; the retina does not see them directly.",
+      "blocks": [
+        {
+          "id": "s6a",
+          "label": "§6 (plates)",
+          "left": [
+            "The fluorescence of barium platino-cyanide is not the only noticeable action of the X-rays. It is to be observed that other bodies exhibit fluorescence, e.g. calcium sulphide, uranium glass, Iceland spar, rock-salt, &c.",
+            "Of special interest in this connection is the fact that photographic dry plates are sensitive to the X-rays. It is thus possible to exhibit the phenomena so as to exclude the danger of error. I have thus confirmed many observations originally made by eye observation with the fluorescent screen. Here the power of the X-rays to pass through wood or cardboard becomes useful. The photographic plate can be exposed to the action without removal of the shutter of the dark slide or other protecting case, so that the experiment need not be conducted in darkness. Manifestly, unexposed plates must not be left in their box near the vacuum tube.",
+            "It seems now questionable whether the impression on the plate is a direct effect of the X-rays, or a secondary result induced by the fluorescence of the material of the plate. Films can receive the impression as well as ordinary dry plates."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Photography is the crucial independent detector: same shadows without relying on the eye at a glowing screen. Leaving plates in the dark slide (wooden shutter closed) exploits penetration — and invents the practical workflow of radiography."
+            },
+            {
+              "type": "context",
+              "body": "Röntgen wisely leaves open whether silver halide is hit directly or via fluorescence in the emulsion/glass. Both channels can contribute; intensifying screens later exploit fluorescent conversion deliberately. \"Uranium glass\" on the fluorescer list is an ironic foreshadowing of Becquerel's uranium work months later."
+            },
+            {
+              "type": "forward",
+              "body": "Becquerel starts from phosphorescent uranium salts and wrapped plates — the Röntgen–photography connection — then discovers spontaneous emission: `becquerel-1896-uranium-radiation`."
+            }
+          ]
+        },
+        {
+          "id": "s6b",
+          "label": "§6 (heat, eye)",
+          "left": [
+            "I have not been able to show experimentally that the X-rays give rise to any calorific effects. These, however, may be assumed, for the phenomena of fluorescence show that the X-rays are capable of transformation. It is also certain that all the X-rays falling on a body do not leave it as such.",
+            "The retina of the eye is quite insensitive to these rays: the eye placed close to the apparatus sees nothing. It is clear from the experiments that this is not due to want of permeability on the part of the structures of the eye."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Energy is deposited (fluorescence, ionization, eventual heat) even when a bulk temperature rise is too small to measure with 1895 apparatus. Modern absorbed dose makes the \"calorific\" effect precise — and medically serious."
+            },
+            {
+              "type": "why",
+              "body": "The eye is transparent enough that opacity is *not* the reason one \"sees nothing\": the retina simply has no receptors for this band. X-ray vision requires a converter (screen or plate)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "optics",
+      "heading": "§§ 7–9. Refraction, reflection, and crystals",
+      "intro": "Prisms, powders, and lenses behave as if refractive index ≈ 1; apparent metal \"reflection\" is reinterpreted as turbidity.",
+      "blocks": [
+        {
+          "id": "s7",
+          "label": "§7",
+          "left": [
+            "After my experiments on the transparency of increasing thicknesses of different media, I proceeded to investigate whether the X-rays could be deflected by a prism. Investigations with water and carbon bisulphide in mica prisms of 30° showed no deviation either on the photographic or the fluorescent plate. For comparison, light rays were allowed to fall on the prism as the apparatus was set up for the experiment. They were deviated 10 mm. and 20 mm. respectively in the case of the two prisms.",
+            "With prisms of ebonite and aluminium, I have obtained images on the photographic plate, which point to a possible deviation. It is, however, uncertain, and at most would point to a refractive index 1.05. No deviation can be observed by means of the fluorescent screen. Investigations with the heavier metals have not as yet led to any result, because of their small transparency and the consequent enfeebling of the transmitted rays.",
+            "On account of the importance of the question it is desirable to try in other ways whether the X-rays are susceptible of refraction. Finely powdered bodies allow in thick layers but little of the incident light to pass through, in consequence of refraction and reflection. In the case of the X-rays, however, such layers of powder are for equal masses of substance equally transparent with the coherent solid itself. Hence we cannot conclude any regular reflection or refraction of the X-rays. The research was conducted by the aid of finely-powdered rock-salt, fine electrolytic silver powder, and zinc dust already many times employed in chemical work. In all these cases the result, whether by the fluorescent screen or the photographic method, indicated no difference in transparency between the powder and the coherent solid.",
+            "It is, hence, obvious that lenses cannot be looked upon as capable of concentrating the X-rays; in effect, both an ebonite and a glass lens of large size prove to be without action. The shadow photograph of a round rod is darker in the middle than at the edge; the image of a cylinder filled with a body more transparent than its walls exhibits the middle brighter than the edge."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Optical light is strongly refracted in the same prisms (10–20 mm deviation); X-rays show none for liquid prisms and only a doubtful hint ($n\\approx 1.05$) for ebonite/Al. Powder vs solid equality kills ordinary multiple reflection/refraction as an explanation of opacity."
+            },
+            {
+              "type": "notation",
+              "body": "In modern X-ray optics, $n = 1-\\delta$ with $\\delta\\sim 10^{-5}$–$10^{-6}$ — refractive index *less than* 1 by a tiny amount. Röntgen's null/near-null result is exactly what short-wavelength electromagnetism predicts; focusing needs grazing-incidence mirrors or zone plates, not glass lenses."
+            },
+            {
+              "type": "check",
+              "body": "Why is a round rod's radiograph darker in the middle? (Path length through absorbing material.)"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "label": "§8",
+          "left": [
+            "The preceding experiments, and others which I pass over, point to the rays being incapable of regular reflection. It is, however, well to detail an observation which at first sight seemed to lead to an opposite conclusion.",
+            "I exposed a plate, protected by a black paper sheath, to the X-rays, so that the glass side lay next to the vacuum tube. The sensitive film was partly covered with star-shaped pieces of platinum, lead, zinc, and aluminium. On the developed negative the star-shaped impression showed dark under platinum, lead, and, more markedly, under zinc; the aluminium gave no image. It seems, therefore, that these three metals can reflect the X-rays; as, however, another explanation is possible, I repeated the experiment with this only difference, that a film of thin aluminium foil was interposed between the sensitive film and the metal stars. Such an aluminium plate is opaque to ultra-violet rays, but transparent to X-rays. In the result the images appeared as before, this pointing still to the existence of reflection at metal surfaces.",
+            "If one considers this observation in connection with others, namely, on the transparency of powders, and on the state of the surface not being effective in altering the passage of the X-rays through a body, it leads to the probable conclusion that regular reflection does not exist, but that bodies behave to the X-rays as turbid media to light.",
+            "Since I have obtained no evidence of refraction at the surface of different media, it seems probable that the X-rays move with the same velocity in all bodies, and in a medium which penetrates everything, and in which the molecules of bodies are embedded. The molecules obstruct the X-rays, the more effectively as the density of the body concerned is greater."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The star test excludes UV fluorescence of the metals as the cause (Al foil blocks UV, transmits X-rays). Röntgen still rejects *specular* X-ray mirrors: scattering in a turbid medium fits powder transparency and surface-independence better. (Secondary radiation / fluorescence of the metal stars is a modern rival reading of \"dark under zinc.\")"
+            },
+            {
+              "type": "context",
+              "body": "The ether-filling-all-space picture was standard 1895 continuum physics: rays speed along as if in one universal medium; molecules only *obstruct*. Velocity equality was an over-strong inference from null refraction — but the molecular-obstruction language already sounds like absorption/scattering centers."
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "label": "§9",
+          "left": [
+            "It seemed possible that the geometrical arrangement of the molecules might affect the action of a body upon the X-rays, so that, for example, Iceland spar might exhibit different phenomena according to the relation of the surface of the plate to the axis of the crystal. Experiments with quartz and Iceland spar on this point lead to a negative result."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Crystal orientation *does* matter once Bragg diffraction (1912–13) resolves wavelengths comparable to lattice spacings. Röntgen's null result means his broadband, poorly collimated beam showed no easy birefringence-like effect — not that crystals are irrelevant to X-rays."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vs-cathode",
+      "heading": "§§ 10–13. Distinction from kathode rays",
+      "intro": "Weaker absorption than Lenard's cathode rays, no magnetic deflection, and origin where cathode rays hit the tube wall.",
+      "blocks": [
+        {
+          "id": "s10",
+          "label": "§10",
+          "left": [
+            "It is known that Lenard, in his investigations on kathode rays, has shown that they belong to the ether, and can pass through all bodies. Concerning the X-rays the same may be said.",
+            "In his latest work, Lenard has investigated the absorption coefficients of various bodies for the kathode rays, including air at atmospheric pressure, which gives 4.10, 3.40, 3.10 for 1 cm., according to the degree of exhaustion of the gas in discharge tube. To judge from the nature of the discharge, I have worked at about the same pressure, but occasionally at greater or smaller pressures. I find, using a Weber's photometer, that the intensity of the fluorescent light varies nearly as the inverse square of the distance between screen and discharge tube. This result is obtained from three very consistent sets of observations at distances of 100 and 200 mm. Hence air absorbs the X-rays much less than the kathode rays. This result is in complete agreement with the previously described result, that the fluorescence of the screen can be still observed at 2 metres from the vacuum tube. In general, other bodies behave like air; they are more transparent for the X-rays than for the kathode rays."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Lenard's absorption",
+              "body": "Philipp Lenard's cathode rays leaving through an Al window were strongly absorbed in a few centimetres of air (coefficients ~3–4 cm$^{-1}$). Röntgen's $1/r^{2}$ fluorescence law between 10 and 20 cm implies air absorption far smaller — consistent with visibility at 2 m. Same vacuum-tube culture, different penetrating power."
+            },
+            {
+              "type": "notation",
+              "body": "Inverse-square intensity for a pointlike source in a non-absorbing medium: $I\\propto 1/r^{2}$. Significant air absorption would steepen the falloff beyond $1/r^{2}$."
+            },
+            {
+              "type": "check",
+              "body": "If air's cathode-ray attenuation is $\\sim e^{-3.4 x}$ per cm, what fraction survives 10 cm? Compare with an X-ray beam that still follows $1/r^{2}$ out to 2 m."
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "label": "§11",
+          "left": [
+            "A further distinction, and a noteworthy one, results from the action of a magnet. I have not succeeded in observing any deviation of the X-rays even in very strong magnetic fields.",
+            "The deviation of kathode rays by the magnet is one of their peculiar characteristics; it has been observed by Hertz and Lenard, that several kinds of kathode rays exist, which differ by their power of exciting phosphorescence, their susceptibility of absorption, and their deviation by the magnet; but a notable deviation has been observed in all cases which have yet been investigated, and I think that such deviation affords a characteristic not to be set aside lightly."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Magnetic deflection is the signature of charged cathode-ray particles (electrons). Null deflection of X-rays is decisive: they are not merely cathode rays that leaked through glass."
+            },
+            {
+              "type": "forward",
+              "body": "Thomson (1897) will measure $e/m$ for cathode rays and establish the electron. X-rays remain undeflected — electromagnetic radiation, as Bragg, von Laue, and Compton later prove in detail."
+            }
+          ]
+        },
+        {
+          "id": "s12-13",
+          "label": "§§12–13",
+          "left": [
+            "As the result of many researches, it appears that the place of most brilliant phosphorescence of the walls of the discharge-tube is the chief seat whence the X-rays originate and spread in all directions; that is, the X-rays proceed from the front where the kathode rays strike the glass. If one deviates the kathode rays within the tube by means of a magnet, it is seen that the X-rays proceed from a new point, i.e. again from the end of the kathode rays.",
+            "Also for this reason the X-rays, which are not deflected by a magnet, cannot be regarded as kathode rays which have passed through the glass, for that passage cannot, according to Lenard, be the cause of the different deflection of the rays. Hence I conclude that the X-rays are not identical with the kathode rays, but are produced from the kathode rays at the glass wall of the tube.",
+            "The rays are generated not only in glass. I have obtained them in an apparatus closed by an aluminium plate 2 mm. thick. I purpose later to investigate the behaviour of other substances."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Causal chain: cathode rays → impact on wall → X-rays outward. Steering the cathode beam with a magnet moves the X-ray source spot. That is already the principle of a focus/anticathode."
+            },
+            {
+              "type": "notation",
+              "body": "Modern: decelerating electrons in the target produce bremsstrahlung continuum; if electron energy exceeds shell binding energies, characteristic line radiation appears. Glass or Al both work as targets; later tubes use heavy-metal anticathodes (W, Mo) for intensity and spectrum control."
+            },
+            {
+              "type": "context",
+              "body": "Nature/Stanton: \"I purpose later…\"; Science reprint often modernizes to \"I propose.\" Same meaning — programme for further targets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "heading": "§§ 14–17. Rays, nulls, and a hypothesis",
+      "intro": "Shadows justify calling them rays; interference and electrostatic tests are inconclusive; ultra-violet is rejected; longitudinal ether waves are ventured cautiously.",
+      "blocks": [
+        {
+          "id": "s14",
+          "label": "§14",
+          "left": [
+            "The justification of the term \"rays,\" applied to the phenomena, lies partly in the regular shadow pictures produced by the interposition of a more or less permeable body between the source and a photographic plate or fluorescent screen.",
+            "I have observed and photographed many such shadow pictures. Thus, I have an outline of part of a door covered with lead paint; the image was produced by placing the discharge-tube on one side of the door, and the sensitive plate on the other. I have also a shadow of the bones of the hand (Fig. 1), of a wire wound upon a bobbin, of a set of weights in a box, of a compass card and needle completely enclosed in a metal case (Fig. 2), of a piece of metal where the X-rays show the want of homogeneity, and of other things.",
+            "For the rectilinear propagation of the rays, I have a pin-hole photograph of the discharge apparatus covered with black paper. It is faint but unmistakable."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Iconic shadows",
+              "body": "Hand with ring, weights in a box, compass in a metal case, door with lead paint — the demos that made the discovery world news in January 1896. Pinhole imaging of the wrapped tube argues for roughly rectilinear propagation from a localized source."
+            },
+            {
+              "type": "forward",
+              "body": "Industrial and medical imaging, non-destructive testing (\"want of homogeneity\" in metal), and baggage scanners are direct descendants of these shadowgraphs."
+            }
+          ]
+        },
+        {
+          "id": "s15-16",
+          "label": "§§15–16",
+          "left": [
+            "I have sought for interference effects of the X-rays, but possibly, in consequence of their small intensity, without result.",
+            "Researches to investigate whether electrostatic forces act on the X-rays are begun but not yet concluded."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Interference would have clinched a short-wavelength wave picture; intensity and coherence were inadequate in 1895. von Laue, Friedrich, and Knipping (1912) finally see crystal diffraction. Electrostatic nulls (when finished) would again separate X-rays from charged cathode rays."
+            },
+            {
+              "type": "check",
+              "body": "If X-rays were charged particles slower than cathode rays, would you expect magnetic or electric deflection to be easier to detect? What does Röntgen already know from §11?"
+            }
+          ]
+        },
+        {
+          "id": "s17a",
+          "label": "§17 (not UV)",
+          "left": [
+            "If one asks, what then are these X-rays; since they are not kathode rays, one might suppose, from their power of exciting fluorescence and chemical action, them to be due to ultra-violet light. In opposition to this view a weighty set of considerations presents itself. If X-rays be indeed ultra-violet light, then that light must possess the following properties.",
+            "(a) It is not refracted in passing from air into water, carbon bisulphide, aluminium, rock-salt, glass or zinc.\n\n(b) It is incapable of regular reflection at the surfaces of the above bodies.\n\n(c) It cannot be polarised by any ordinary polarising media.\n\n(d) The absorption by various bodies must depend chiefly on their density.",
+            "That is to say, these ultra-violet rays must behave quite differently from the visible, infra-red, and hitherto known ultra-violet rays.",
+            "These things appear so unlikely that I have sought for another hypothesis."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Fluorescence + chemistry *suggest* light, but (a)–(d) would force \"UV\" to violate every optical habit of known UV. Röntgen refuses that verbal rescue — correctly sensing a genuinely new regime (even though the true answer *is* extremely short-wavelength EM radiation)."
+            },
+            {
+              "type": "context",
+              "body": "Known UV in 1895 refracts, reflects, and polarizes. Soft X-rays barely refract ($n\\approx 1$), specular reflection is negligible except at grazing incidence, polarization is subtle, and absorption tracks density/$Z$ far more than optical colour chemistry."
+            }
+          ]
+        },
+        {
+          "id": "s17b",
+          "label": "§17 (ether waves)",
+          "left": [
+            "A kind of relationship between the new rays and light rays appears to exist; at least the formation of shadows, fluorescence, and the production of chemical action point in this direction. Now it has been known for a long time that, besides the transverse vibrations which account for the phenomena of light, it is possible that longitudinal vibrations should exist in the ether, and, according to the view of some physicists, must exist. It is granted that their existence has not yet been made clear, and their properties are not experimentally demonstrated. Should not the new rays be ascribed to longitudinal waves in the ether?",
+            "I must confess that I have in the course of this research made myself more and more familiar with this thought, and venture to put the opinion forward, while I am quite conscious that the hypothesis advanced still requires a more solid foundation."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Longitudinal ether waves?",
+              "body": "Maxwellian light was transverse. Some 19th-century writers (and earlier elastic-ether models) entertained longitudinal modes. Röntgen's hesitant suggestion tries to keep a wave kinship with light while explaining the missing refraction/polarization. It did not survive: X-rays are transverse EM waves of ångström-scale wavelength."
+            },
+            {
+              "type": "forward",
+              "body": "Within months the rays are reproduced worldwide; within two decades diffraction and spectroscopy fix their nature. The next surprise on this path is not a new ether mode but Becquerel's uranium radiation — spontaneous, non-tube radioactivity — in `becquerel-1896-uranium-radiation`."
+            },
+            {
+              "type": "check",
+              "body": "List one observation in this paper that fits *both* \"strange UV\" and \"new ether wave,\" and one that (with later knowledge) requires photon energies far above optical UV."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

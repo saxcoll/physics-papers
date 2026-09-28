@@ -2,7 +2,434 @@
   "id": "thomson-1897-cathode-rays",
   "title": "Cathode Rays",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original from Philosophical Magazine 44 (1897), 293–316 (US public domain), cleaned from the Wikisource text of *Cathode Rays*. Page markers and HTML artifacts removed; display equations restored in KaTeX from the printed forms (Wikisource/OCR often split fractions across lines). Numerical tables are reconstructed with the published powers of ten (e.g. $m/e\\sim 10^{-7}$ emu). This is a selected reading of the essential argument: nature of the rays; electrostatic and magnetic deflection; two methods for $m/e$ and $v$; the corpuscle conclusion and comparison with the hydrogen ion. Omitted: most of the conductivity-of-gas measurements (figs. 3 and detail), Mayer floating-magnet / periodic-law speculation, the velocity-of-rays retrospect vs 1894, and the electrode-material potential table — see section intros. Figures are not redrawn.",
+  "sections": [
+    {
+      "id": "intro",
+      "heading": "Introduction — What are cathode rays?",
+      "intro": "Thomson frames the ether-wave vs charged-particle debate and stakes the paper on testing the particle theory.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "The experiments discussed in this paper were undertaken in the hope of gaining some information as to the nature of the Cathode Rays. The most diverse opinions are held as to these rays; according to the almost unanimous opinion of German physicists they are due to some process in the æther to which—inasmuch as in a uniform magnetic field their course is circular and not rectilinear—no phenomenon hitherto observed is analogous: another view of these rays is that, so far from being wholly ætherial, they are in fact wholly material, and that they mark the paths of particles of matter charged with negative electricity. It would seem at first sight that it ought not to be difficult to discriminate between views so different, yet experience shows that this is the case, as amongst the physicists who have most deeply studied the subject can be found supporters of either theory."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "1890s standoff",
+              "body": "Hertz, Lenard, and many German physicists treated cathode rays as an ether disturbance (\"cathode light\"). Crookes, Perrin, and British workers favoured negatively charged particles. Magnetic curvature was awkward for a pure wave picture — waves in free space do not bend into circles in a uniform $\\mathbf{B}$."
+            },
+            {
+              "type": "why",
+              "body": "The paper's job is discrimination: if the rays are charged particles, charge, $\\mathbf{E}$-deflection, and $\\mathbf{B}$-deflection must travel together, and $m/e$ can be measured."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2–3",
+          "left": [
+            "The electrified-particle theory has for purposes of research a great advantage over the ætherial theory, since it is definite and its consequences can be predicted; with the ætherial theory it is impossible to predict what will happen under any given circumstances, as on this theory we are dealing with hitherto unobserved phenomena in the æther, of whose laws we are ignorant.",
+            "The following experiments were made to test some of the consequences of the electrified-particle theory."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Methodological: a particle model makes quantitative predictions ($q$, $m/e$, $\\mathbf{v}\\times\\mathbf{B}$). An unspecified ether process does not — so the particle theory can be falsified or confirmed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charge",
+      "heading": "Charge carried by the Cathode Rays",
+      "intro": "Perrin showed negative charge arrives with the rays; Thomson's variant ties that charge to the phosphorescent path under magnetic bending.",
+      "blocks": [
+        {
+          "id": "charge-1",
+          "label": "¶1–2",
+          "left": [
+            "If these rays are negatively electrified particles, then when they enter an enclosure they ought to carry into it a charge of negative electricity. This has been proved to be the case by Perrin, who placed in front of a plane cathode two coaxial metallic cylinders which were insulated from each other: the outer of these cylinders was connected with the earth, the inner with a gold-leaf electroscope. These cylinders were closed except for two small holes, one in each cylinder, placed so that the cathode rays could pass through them into the inside of the inner cylinder. Perrin found that when the rays passed into the inner cylinder the electroscope received a charge of negative electricity, while no charge went to the electroscope when the rays were deflected by a magnet so as no longer to pass through the hole.",
+            "This experiment proves that something charged with negative electricity is shot off from the cathode, travelling at right angles to it, and that this something is deflected by a magnet; it is open, however, to the objection that it does not prove that the cause of the electrification in the electroscope has anything to do with the cathode rays. Now the supporters of the ætherial theory do not deny that electrified particles are shot off from the cathode; they deny, however, that these charged particles have any more to do with the cathode rays than a rifle-ball has with the flash when a rifle is fired. I have therefore repeated Perrin's experiment in a form which is not open to this objection."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Perrin 1895",
+              "body": "Jean Perrin's Faraday-cup experiment showed cathode rays deliver negative charge. Ether theorists could still claim the charge-carriers were a separate \"bullet\" accompanying an ether \"flash.\""
+            },
+            {
+              "type": "why",
+              "body": "Thomson needs co-location: wherever the phosphorescent ray goes under $\\mathbf{B}$, the negative charge must go. That kills the rifle-ball / flash split."
+            }
+          ]
+        },
+        {
+          "id": "charge-2",
+          "label": "¶3",
+          "left": [
+            "The arrangement used was as follows:— Two coaxial cylinders (fig. 1) with slits in them are placed in a bulb connected with the discharge-tube; the cathode rays from the cathode A pass into the bulb through a slit in a metal plug fitted into the neck of the tube; this plug is connected with the anode and is put to earth. The cathode rays thus do not fall upon the cylinders unless they are deflected by a magnet. The outer cylinder is connected with the earth, the inner with the electrometer. When the cathode rays (whose path was traced by the phosphorescence on the glass) did not fall on the slit, the electrical charge sent to the electrometer when the induction-coil producing the rays was set in action was small and irregular; when, however, the rays were bent by a magnet so as to fall on the slit there was a large charge of negative electricity sent to the electrometer. I was surprised at the magnitude of the charge; on some occasions enough negative electricity went through the narrow slit into the inner cylinder in one second to alter the potential of a capacity of 1.5 microfarads by 20 volts. If the rays were so much bent by the magnet that they overshot the slits in the cylinder, the charge passing into the cylinder fell again to a very small fraction of its value when the aim was true. Thus this experiment shows that however we twist and deflect the cathode rays by magnetic forces, the negative electrification follows the same path as the rays, and that this negative electrification is indissolubly connected with the cathode rays."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Charge collected: $\\Delta Q = C\\,\\Delta V$. With $C=1.5\\,\\mu\\mathrm{F}$ and $\\Delta V=20\\,\\mathrm{V}$ in one second, $\\Delta Q\\approx 30\\,\\mu\\mathrm{C}$ — a large beam current for a narrow slit."
+            },
+            {
+              "type": "why",
+              "body": "Overshoot null: too little or too much magnetic bend both kill the electrometer signal. Charge tracks the visible ray path."
+            },
+            {
+              "type": "check",
+              "body": "If the beam current were constant at $30\\,\\mu\\mathrm{C/s}$, how many elementary charges per second is that (use $e\\approx 1.6\\times 10^{-19}\\,\\mathrm{C}$)? Does \"surprised at the magnitude\" make sense for a laboratory induction coil?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrostatic",
+      "heading": "Deflexion of the Cathode Rays by an Electrostatic Field",
+      "intro": "Hertz saw no electrostatic deflection; Thomson shows that gas conductivity screens the plates unless the vacuum is hard enough.",
+      "blocks": [
+        {
+          "id": "es-1",
+          "label": "¶1",
+          "left": [
+            "An objection very generally urged against the view that the cathode rays are negatively electrified particles, is that hitherto no deflexion of the rays has been observed under a small electrostatic force, and though the rays are deflected when they pass near electrodes connected with sources of large differences of potential, such as induction-coils or electrical machines, the deflexion in this case is regarded by the supporters of the ætherial theory as due to the discharge passing between the electrodes, and not primarily to the electrostatic field. Hertz made the rays travel between two parallel plates of metal placed inside the discharge-tube, but found that they were not deflected when the plates were connected with a battery of storage-cells; on repeating this experiment I at first got the same result, but subsequent experiments showed that the absence of deflexion is due to the conductivity conferred on the rarefied gas by the cathode rays. On measuring this conductivity it was found that it diminished very rapidly as the exhaustion increased; it seemed then that on trying Hertz's experiment at very high exhaustions there might be a chance of detecting the deflexion of the cathode rays by an electrostatic force."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Hertz's null",
+              "body": "Hertz's failure to deflect cathode rays electrically was a main argument for the ether theory. Thomson diagnoses it as plasma screening: rays ionize the residual gas, which shorts the plates."
+            },
+            {
+              "type": "why",
+              "body": "Better vacuum ⇒ less conductivity ⇒ net $\\mathbf{E}$ between plates survives ⇒ particle deflection becomes visible. Technique, not metaphysics, decides the debate."
+            }
+          ]
+        },
+        {
+          "id": "es-2",
+          "label": "¶2–3",
+          "left": [
+            "The apparatus used is represented in fig. 2. The rays from the cathode C pass through a slit in the anode A, which is a metal plug fitting tightly into the tube and connected with the earth; after passing a second slit in another earth-connected metal plug B, they travel between two parallel aluminium plates about 5 cm. long by 2 broad and at a distance of 1.5 cm. apart; they then fall on the end of the tube and produce a narrow well-defined phosphorescent patch. A scale pasted on the outside of the tube serves to measure the deflexion of this patch.",
+            "At high exhaustions the rays were deflected when the two aluminium plates were connected with the terminals of a battery of small storage-cells; the rays were depressed when the upper plate was connected with the negative pole of the battery, the lower with the positive, and raised when the upper plate was connected with the positive, the lower with the negative pole. The deflexion was proportional to the difference of potential between the plates, and I could detect the deflexion when the potential-difference was as small as two volts."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern CRT geometry: collimated beam, parallel-plate deflectors of length $\\ell\\approx 5\\,\\mathrm{cm}$, gap $d\\approx 1.5\\,\\mathrm{cm}$, then a field-free drift to a fluorescent screen. Sign: negative particles accelerate toward the positive plate — \"depressed\" when upper plate is negative matches $q\\lt 0$."
+            },
+            {
+              "type": "check",
+              "body": "For a particle of speed $v$ crossing plates of length $\\ell$ in field $E=V/d$, the transverse kick is $\\Delta v_\\perp=(e/m)E(\\ell/v)$ and the exit angle is $\\theta\\approx\\Delta v_\\perp/v$. Why does smaller deflection at higher tube voltage (lower pressure) make sense?"
+            }
+          ]
+        },
+        {
+          "id": "es-3",
+          "label": "¶4",
+          "left": [
+            "It was only when the vacuum was a good one that the deflexion took place, but that the absence of deflexion is due to the conductivity of the medium is shown by what takes place when the vacuum has just arrived at the stage at which the deflexion begins. At this stage there is a deflexion of the rays when the plates are first connected with the terminals of the battery, but if this connexion is maintained the patch of phosphorescence gradually creeps back to its undeflected position. This is just what would happen if the space between the plates were a conductor, though a very bad one, for then the positive and negative ions between the plates would slowly diffuse, until the positive plate became coated with negative ions, the negative plate with positive ones; thus the electric intensity between the plates would vanish and the cathode rays be free from electrostatic force."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Screening",
+              "body": "Ions drift until the plates are polarized and $\\mathbf{E}\\to 0$ in the gap (Debye-like shielding / RC discharge of the gap). Transient deflection then decay is a smoking gun for conductivity, not for \"no electric force on ether waves.\""
+            },
+            {
+              "type": "context",
+              "body": "*[Editorial.]* The following subsection on measuring that conductivity (fig. 3 and saturation curves) is omitted from this selected reading; the physics needed later is only that high exhaustion restores a usable electrostatic field."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnetic",
+      "heading": "Magnetic Deflexion — Independence of the Gas",
+      "intro": "Magnetic paths (and Birkeland's \"magnetic spectrum\") are the same in gases of very different density when the tube voltage is matched — a first hint that the carriers are not gas ions.",
+      "blocks": [
+        {
+          "id": "mag-1",
+          "label": "¶1–2 (abridged)",
+          "left": [
+            "The deflexion of the cathode rays by the magnetic field was studied with the aid of the apparatus shown in fig. 4. The cathode was placed in a side-tube fastened on to a bell-jar; the opening between this tube and the bell-jar was closed by a metallic plug with a slit in it; this plug was connected with the earth and was used as the anode. The cathode rays passed through the slit in this plug into the bell-jar, passing in front of a vertical plate of glass ruled into small squares. The bell-jar was placed between two large parallel coils arranged as a Helmholtz galvanometer. The course of the rays was determined by taking photographs of the bell-jar when the cathode rays were passing through it; the divisions on the plate enabled the path of the rays to be determined. Under the action of the magnetic field the narrow beam of cathode rays spreads out into a broad fan-shaped luminosity in the gas.",
+            "One very interesting point brought out by the photographs is that in a given magnetic field, and with a given mean potential-difference between the terminals, the path of the rays is independent of the nature of the gas. Photographs were taken of the discharge in hydrogen, air, carbonic acid, methyl iodide, i.e., in gases whose densities range from 1 to 70, and yet, not only were the paths of the most deflected rays the same in all cases, but even the details, such as the distribution of the bright and dark spaces, were the same; in fact, the photographs could hardly be distinguished from each other. It is to be noted that the pressures were not the same; the pressures in the different gases were adjusted so the mean potential-differences between the cathode and the anode were the same in all the gases."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In a uniform $\\mathbf{B}$, charge $e$ of speed $v$ has cyclotron radius $$\\rho=\\frac{mv}{|e|B}\\qquad\\Leftrightarrow\\qquad \\frac{m}{e}=\\frac{B\\rho}{v}.$$ Same path at fixed $B$ and tube voltage ⇒ same $m/e$ (and similar $v$), independent of which gas fills the tube."
+            },
+            {
+              "type": "why",
+              "body": "If the carriers were ions of the residual gas, $m$ (hence $\\rho$) would change from H$_2$ to methyl iodide. It does not — so the carriers are not gas-species ions."
+            },
+            {
+              "type": "context",
+              "body": "\"Magnetic spectrum\" (Birkeland): energy/velocity spread fans the beam into bright/dark bands — an early hint of a velocity distribution, not of many chemical species."
+            }
+          ]
+        },
+        {
+          "id": "mag-2",
+          "label": "¶3",
+          "left": [
+            "As the cathode rays carry a charge of negative electricity, are deflected by an electrostatic force as if they were negatively electrified, and are acted on by a magnetic force in just the way in which this force would act on a negatively electrified body moving along the path of these rays, I can see no escape from the conclusion that they are charges of negative electricity carried by particles of matter. The question next arises, What are these particles? are they atoms, or molecules, or matter in a still finer state of subdivision? To throw some light on this point, I have made a series of measurements of the ratio of the mass of these particles to the charge carried by it. To determine this quantity, I have used two independent methods."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Triple coincidence — charge, $\\mathbf{E}$ deflection, $\\mathbf{B}$ deflection — settles the particle nature. The remaining question is size/mass: atoms, molecules, or something smaller? That is what $m/e$ decides."
+            },
+            {
+              "type": "forward",
+              "body": "The answer — corpuscles far lighter than H — seeds the electron; Millikan later fixes $e$ so $m$ follows from $e/(m/e)$. See millikan-1913-electron-charge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "method1",
+      "heading": "First method: heat, charge, and magnetic curvature",
+      "intro": "Measure beam charge $Q$, kinetic energy $W$ from heating, and $I=H\\rho$ from magnetic bending; solve for $v$ and $m/e$.",
+      "blocks": [
+        {
+          "id": "m1-1",
+          "label": "eqs. (heat method)",
+          "left": [
+            "Suppose we consider a bundle of homogeneous cathode rays. Let $m$ be the mass of each of the particles, $e$ the charge carried by it. Let $N$ be the number of particles passing across any section of the beam in a given time; then $Q$ the quantity of electricity carried by these particles is given by the equation\n\n$$Ne = Q.$$",
+            "We can measure $Q$ if we receive the cathode rays in the inside of a vessel connected with an electrometer. When these rays strike against a solid body, the temperature of the body is raised; the kinetic energy of the moving particles being converted into heat; if we suppose that all this energy is converted into heat, then if we measure the increase in the temperature of a body of known thermal capacity caused by the impact of these rays, we can determine $W$, the kinetic energy of the particles, and if $v$ is the velocity of the particles,\n\n$$\\tfrac12 N m v^2 = W.$$",
+            "If $\\rho$ is the radius of curvature of the path of these rays in a uniform magnetic field $H$, then\n\n$$\\frac{mv}{e} = H\\rho = I,$$\n\nwhere $I$ is written for $H\\rho$ for the sake of brevity. From these equations we get\n\n$$\\frac{W}{Q} = \\tfrac12\\frac{m}{e}v^2,\\qquad v = \\frac{2W}{QI},\\qquad \\frac{m}{e} = \\frac{I^2 Q}{2W}.$$\n\nThus, if we know the values of $Q$, $W$, and $I$, we can deduce the values of $v$ and $m/e$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Eliminate $N$",
+              "body": "From $Q=Ne$ and $W=\\tfrac12 Nmv^2$: $$\\frac{W}{Q}=\\tfrac12\\frac{m}{e}v^2.$$ Magnetic: $I=mv/e$, so $v=I/(m/e)$. Substitute: $$\\frac{W}{Q}=\\tfrac12 I v \\quad\\Rightarrow\\quad v=\\frac{2W}{QI},\\quad \\frac{m}{e}=\\frac{I}{v}=\\frac{I^2 Q}{2W}.$$ *(KaTeX restored from split Wikisource OCR.)*"
+            },
+            {
+              "type": "notation",
+              "body": "Thomson's $H$ is magnetic field strength in emu/gauss; $e$ is charge in emu. Modern SI: $p=mv=|q|B\\rho$ with $B$ in tesla. His $m/e$ is the reciprocal of today's $e/m$ (charge-to-mass)."
+            },
+            {
+              "type": "check",
+              "body": "Assumption: all kinetic energy becomes heat in the thermocouple. Name two loss channels that would bias $W$ low and therefore $m/e$ high or low."
+            }
+          ]
+        },
+        {
+          "id": "m1-2",
+          "label": "¶ apparatus (abridged)",
+          "left": [
+            "To measure these quantities, I have used tubes of three different types. The first I tried is like that represented in fig. 2, except that the plates E and D are absent, and two coaxial cylinders are fastened to the end of the tube. The rays from the cathode C fall on the metal plug B, which is connected with the earth, and serves for the anode; a horizontal slit is cut in this plug. The cathode rays pass through this slit, and then strike against the two coaxial cylinders at the end of the tube; slits are cut in these cylinders, so that the cathode rays pass into the inside of the inner cylinder. The outer cylinder is connected with the earth, the inner cylinder, which is insulated from the outer one, is connected with an electrometer, the deflexion of which measures $Q$, the quantity of electricity brought into the inner cylinder by the rays. A thermo-electric couple is placed behind the slit in the inner cylinder; this couple is made of very thin strips of iron and copper fastened to very fine iron and copper wires. … If we assume that the cathode rays which strike against the junction give their energy up to it, the deflexion of the galvanometer gives us $W$ or $\\tfrac12 Nmv^2$.",
+            "The value of $I$, i.e., $H\\rho$, where $\\rho$ is the curvature of the path of the rays in a magnetic field of strength $H$ was found as follows:— The tube was fixed between two large circular coils placed parallel to each other, and separated by a distance equal to the radius of either; these coils produce a uniform magnetic field, the strength of which is got by measuring with an ammeter the strength of the current passing through them. The cathode rays are thus in a uniform field, so that their path is circular. Suppose that the rays, when deflected by a magnet, strike against the glass of the tube at E (fig. 5), then, if $\\rho$ is the radius of the circular path of the rays,\n\n$$2\\rho = \\frac{\\mathrm{CE}^2}{\\mathrm{AC}} + \\mathrm{AC};$$\n\nthus, if we measure CE and AC we have the means of determining the radius of curvature of the path of the rays."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Helmholtz pair: coil separation $=$ radius ⇒ nearly uniform $B$ on axis. Geometry: chord CE of a circle with sagitta related to AC gives $\\rho$ from intersecting-chord / circle geometry (restored equation)."
+            },
+            {
+              "type": "context",
+              "body": "Thomson notes $\\sim 20\\%$ uncertainty in $\\rho$ from the spread phosphorescent patch, and leakage of $Q$ because rays make the gas conducting — systematic errors that push Tube 1–2 $m/e$ values low."
+            },
+            {
+              "type": "context",
+              "body": "*[Editorial.]* Mid-sentence ellipsis omits weighing of the junction and tube-to-tube construction details; the restored circle formula for $\\rho$ is the essential geometry."
+            }
+          ]
+        },
+        {
+          "id": "m1-3",
+          "label": "results",
+          "left": [
+            "It will be noticed that the value of $m/e$ is considerably greater for Tube 3, where the opening is a small hole, than for Tubes 1 and 2, where the opening is a slit of much greater area. I am of opinion that the values of $m/e$ got from Tubes 1 and 2 are too small, in consequence of the leakage from the inner cylinder to the outer by the gas being rendered a conductor by the passage of the cathode rays.",
+            "It will be seen from these tables that the value of $m/e$ is independent of the nature of the gas. Thus, for the first tube the mean for air is $.40\\times 10^{-7}$, for hydrogen $.42\\times 10^{-7}$, and for carbonic acid gas $.4\\times 10^{-7}$; for the second tube the mean for air is $.52\\times 10^{-7}$, for hydrogen $.50\\times 10^{-7}$, and for carbonic acid gas $.54\\times 10^{-7}$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Order of magnitude",
+              "body": "Values are in electromagnetic units: $m/e\\sim (0.4$–$1)\\times 10^{-7}$. Modern $e/m\\approx 1.76\\times 10^{7}\\,\\mathrm{emu\\,g}^{-1}$ so $m/e\\approx 5.7\\times 10^{-8}$ — Thomson is within a factor of $\\sim 2$ once Tube 3 / electric method is preferred. Speeds $v\\sim 10^{9}$–$10^{10}\\,\\mathrm{cm\\,s}^{-1}$ ($0.03$–$0.3\\,c$)."
+            },
+            {
+              "type": "why",
+              "body": "Same $m/e$ in air, H$_2$, CO$_2$ is the quantitative version of the magnetic-path result: one species of carrier."
+            },
+            {
+              "type": "check",
+              "body": "Leakage makes measured $|Q|$ too small. In $m/e=I^2 Q/(2W)$, does that bias $m/e$ high or low? Does that match Thomson's Tube 1–2 vs Tube 3 comment?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "method2",
+      "heading": "Second method: electric and magnetic deflection",
+      "intro": "Crossed (or matched) $\\mathbf{E}$ and $\\mathbf{B}$ over the same path length $l$ yield $v$ and $m/e$ without calorimetry — the standard textbook route.",
+      "blocks": [
+        {
+          "id": "m2-1",
+          "label": "eqs. (E and B)",
+          "left": [
+            "Before proceeding to discuss the results of these measurements I shall describe another method of measuring the quantities $m/e$ and $v$ of an entirely different kind from the preceding; this method is based upon the deflexion of the cathode rays in an electrostatic field. If we measure the deflexion experienced by the rays when traversing a given length under a uniform electric intensity, and the deflexion of the rays when they traverse a given distance under a uniform magnetic field, we can find the values of $m/e$ and $v$ in the following way:—",
+            "Let the space passed over by the rays under a uniform electric intensity $F$ be $l$, the time taken for the rays to traverse this space is $l/v$, the velocity in the direction of $F$ is therefore\n\n$$\\frac{F e}{m}\\cdot\\frac{l}{v},$$\n\nso that $\\theta$, the angle through which the rays are deflected when they leave the electric field and enter a region free from electric force, is given by the equation\n\n$$\\theta = \\frac{F e}{m}\\cdot\\frac{l}{v^2}.$$",
+            "If, instead of the electric intensity, the rays are acted on by a magnetic force $H$ at right angles to the rays, and extending across the distance $l$, the velocity at right angles to the original path of the rays is\n\n$$\\frac{H e}{m}v\\cdot\\frac{l}{v} = \\frac{H e}{m}l,$$\n\nso that $\\phi$, the angle through which the rays are deflected when they leave the magnetic field, is given by the equation\n\n$$\\phi = \\frac{H e}{m}\\cdot\\frac{l}{v}.$$",
+            "From these equations we get\n\n$$v = \\frac{\\phi}{\\theta}\\cdot\\frac{F}{H},\\qquad \\frac{m}{e} = \\frac{H^2 l\\,\\theta}{F\\,\\phi^2}.$$\n\nIn the actual experiments $H$ was adjusted so that $\\phi=\\theta$; in this case the equations become\n\n$$v = \\frac{F}{H},\\qquad \\frac{m}{e} = \\frac{H^2 l}{F\\,\\theta}.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Modern E×B language",
+              "body": "Acceleration $a=eF/m$ for time $t=l/v$ ⇒ $\\Delta v_\\perp=a t$, exit angle $\\theta\\approx\\Delta v_\\perp/v=(e/m)F l/v^2$. Magnetic: $|\\mathbf{a}|=(e/m)vH$ (force $evH$), same $t$ ⇒ $\\phi=(e/m)H l/v$. Ratio: $$\\frac{\\phi}{\\theta}=\\frac{Hv}{F}\\quad\\Rightarrow\\quad v=\\frac{\\phi}{\\theta}\\frac{F}{H}.$$ Matched deflections $\\phi=\\theta$ are a velocity selector: $v=F/H$ (emu). Then $m/e=H^2 l/(F\\theta)$."
+            },
+            {
+              "type": "why",
+              "title": "Why crossed fields?",
+              "body": "Electric and magnetic forces probe different combinations of $e/m$ and $v$. Matching angles (or nulling with simultaneous crossed fields) isolates $v=F/H$ without needing heat or absolute $Q$."
+            },
+            {
+              "type": "notation",
+              "body": "Thomson's $F$ is electric intensity (emu); with $H\\sim 5$ and $v\\sim 3\\times 10^{9}\\,\\mathrm{cm\\,s}^{-1}$, $F=vH\\sim 1.5\\times 10^{10}$ — matching his table. SI: $v=E/B$ for a velocity filter with $\\mathbf{E}\\perp\\mathbf{B}\\perp\\mathbf{v}$."
+            }
+          ]
+        },
+        {
+          "id": "m2-2",
+          "label": "¶ apparatus",
+          "left": [
+            "The apparatus used to measure $v$ and $m/e$ by this means is that represented in fig. 2. The electric field was produced by connecting the two aluminium plates to the terminals of a battery of storage-cells. The phosphorescent patch at the end of the tube was deflected, and the deflexion measured by a scale pasted to the end of the tube. As it was necessary to darken the room to see the phosphorescent patch, a needle coated with luminous paint was placed so that by a screw it could be moved up and down the scale; this needle could be seen when the room was darkened, and it was moved until it coincided with the phosphorescent patch. Thus, when light was admitted, the deflexion of the phosphorescent patch could be measured.",
+            "The magnetic field was produced by placing outside the tube two coils whose diameter was equal to the length of the plates; the coils were placed so that they covered the space occupied by the plates, the distance between the coils was equal to the radius of either. The mean value of the magnetic force over the length $l$ was determined [by a search coil and ballistic galvanometer]…. A series of experiments was made to see if the electrostatic deflexion was proportional to the electric intensity between the plates; this was found to be the case. In the following experiments the current through the coils was adjusted so that the electrostatic deflexion was the same as the magnetic."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Same fig. 2 tube as the electrostatic discovery. Helmholtz-style coils sized to the plate length so $H$ and $F$ act over the same $l$."
+            },
+            {
+              "type": "check",
+              "body": "If $\\theta\\propto F$ at fixed $v$, what does that say about $e/m$ being constant across the beam (vs a mix of charge states)?"
+            }
+          ]
+        },
+        {
+          "id": "m2-3",
+          "label": "table (selected rows)",
+          "left": [
+            "Representative determinations (powers of ten restored from the Phil. Mag. table). Air: $\\theta=8/110$, $H=5.5$, $F=1.5\\times 10^{10}$, $l=5$, giving $m/e=1.3\\times 10^{-7}$, $v=2.8\\times 10^{9}$. Air: $\\theta=9.5/110$, $H=5.4$, same $F$ and $l$, giving $m/e=1.1\\times 10^{-7}$, $v=2.8\\times 10^{9}$. Hydrogen: $\\theta=9/110$, $H=6.3$, $m/e=1.5\\times 10^{-7}$, $v=2.5\\times 10^{9}$. Carbonic acid: $\\theta=11/110$, $H=6.9$, $m/e=1.5\\times 10^{-7}$, $v=2.2\\times 10^{9}$. (Further air/Pt-cathode rows in the original give $m/e$ of the same order.)",
+            "The cathode in the first five experiments was aluminium, in the last two experiments it was made of platinum; in the last experiment Sir William Crookes's method of getting rid of the mercury vapour by inserting tubes of pounded sulphur, sulphur iodide, and copper filings between the bulb and the pump was adopted. In the calculation of $m/e$ and $v$ no allowance has been made for the magnetic force due to the coil in the region outside the plates; in this region the magnetic force will be in the opposite direction to that between the plates, and will tend to bend the cathode rays in the opposite direction: thus the effective value of $H$ will be smaller than the value used in the equations so that the values of $m/e$ are larger, and those of $v$ less than would be if this correction were applied. This method of determining the values of $m/e$ and $v$ is much less laborious and probably more accurate than the former method; it cannot, however, be used over so wide a range of pressures."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "title": "Units / orders",
+              "body": "Verify $v=F/H$: $1.5\\times 10^{10}/5.5\\approx 2.7\\times 10^{9}\\,\\mathrm{cm\\,s}^{-1}$. Verify $m/e=H^2 l/(F\\theta)$ for the first row with $\\theta=8/110$. Compare $m/e\\sim 1.3\\times 10^{-7}$ to the modern $\\sim 5.7\\times 10^{-8}$ emu — factor $\\sim 2$."
+            },
+            {
+              "type": "notation",
+              "body": "Inverting: Thomson's $e/m\\sim 8\\times 10^{6}\\,\\mathrm{emu\\,g}^{-1}$ vs modern $1.76\\times 10^{7}$. Still $\\sim 10^{3}$ times the electrolytic H$^+$ value of $e/m$ — enough to force a new particle."
+            }
+          ]
+        },
+        {
+          "id": "m2-4",
+          "label": "¶ vs hydrogen ion",
+          "left": [
+            "From these determinations we see that the value of $m/e$ is independent of the nature of the gas, and that its value $10^{-7}$ is very small compared with the value $10^{-4}$, which is the smallest value of this quantity previously known, and which is the value for the hydrogen ion in electrolysis.",
+            "Thus for the carriers of the electricity in the cathode rays $m/e$ is very small compared with its value in electrolysis. The smallness of $m/e$ may be due to the smallness of $m$ or the largeness of $e$, or to a combination of these two. That the carriers of the charges in the cathode rays are small compared with ordinary molecules is shown, I think, by Lenard's results as to the rate at which the brightness of the phosphorescence produced by these rays diminishes with the length of path travelled by the ray. … Now Lenard found that this distance depends solely upon the density of the medium, and not upon its chemical nature or physical state. In air at atmospheric pressure the distance was about half a centimetre, and this must be comparable with the mean free path of the carriers through air at atmospheric pressure. But the mean free path of the molecules of air is a quantity of quite a different order. The carrier, then, must be small compared with ordinary molecules."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Electrolytic H$^+$: $m/e\\sim 10^{-4}$ emu. Cathode-ray carrier: $\\sim 10^{-7}$. Ratio $\\sim 10^{3}$: if $|e|$ is the same order as the electrolytic quantum, then $m$ is $\\sim 10^{3}$ times smaller than the hydrogen atom — Thomson's later \"about one thousandth.\""
+            },
+            {
+              "type": "why",
+              "body": "Two independent clues for \"smaller than molecules\": (1) tiny $m/e$ vs H ion; (2) Lenard absorption mean free path $\\gg$ molecular mfp at STP, hence tiny geometric cross section."
+            },
+            {
+              "type": "forward",
+              "body": "Separating \"small $m$\" from \"large $e$\" needs an absolute $e$. Millikan's oil drop (millikan-1913-electron-charge) supplies $e$; with Thomson's $e/m$ one gets $m_e$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corpuscles",
+      "heading": "Corpuscles — matter in a new state",
+      "intro": "Thomson names the carriers corpuscles: universal primordial constituents, far subdivided beyond ordinary atoms.",
+      "blocks": [
+        {
+          "id": "corp-1",
+          "label": "¶1–2",
+          "left": [
+            "The two fundamental points about these carriers seem to me to be (1) these carriers are the same whatever the gas through which the discharge passes, (2) that the mean free paths depend upon nothing but the density of the medium traversed by these rays.",
+            "The explanation which seems to me to account in the most simple and straightforward manner for the facts is founded on a view of the constitution of the chemical elements which has been favourably entertained by many chemists: this view is that the atoms of the different chemical elements are different aggregations of atoms of the same kind. In the form in which this hypothesis was enunciated by Prout, the atoms of the different elements were hydrogen atoms; in this precise form the hypothesis is not tenable, but if we substitute for hydrogen some unknown primordial substance X, there is nothing known which is inconsistent with this hypothesis…."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Prout → corpuscles",
+              "body": "Prout (1815) guessed elements are condensations of hydrogen. Thomson keeps the *aggregation* idea but replaces H by a lighter primordial X — his corpuscle, soon renamed the electron."
+            },
+            {
+              "type": "why",
+              "body": "Universality + density-only absorption are explained if every atom is built from the same small charged pieces."
+            }
+          ]
+        },
+        {
+          "id": "corp-2",
+          "label": "¶3–4",
+          "left": [
+            "If, in the very intense electric field in the neighbourhood of the cathode, the molecules of the gas are dissociated and are split up, not into the ordinary chemical atoms, but into these primordial atoms, which we shall for brevity call corpuscles; and if these corpuscles are charged with electricity and projected from the cathode by the electric field, they would behave exactly like the cathode rays. They would evidently give a value of $m/e$ which is independent of the nature of the gas and its pressure, for the carriers are the same whatever the gas may be; again, the mean free paths of these corpuscles would depend upon the density of the medium through which they pass. … the mean free path will depend only on the density of the medium traversed by the corpuscles, and will be independent of its chemical nature and physical state: this from Lenard's very remarkable measurements of the absorption of the cathode rays by various media, must be a property possessed by the carriers of the charges in the cathode rays.",
+            "Thus on this view we have in cathode rays matter in a new state, a state in which the subdivision of matter is carried very much further than in the ordinary gaseous state: a state in which all matter — that is, matter derived from different sources such as hydrogen, oxygen, &c. — is of one and the same kind; this matter being the substance from which all the chemical elements are built up."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Birth announcement of the electron (as \"corpuscle\"): not a gas ion, but a universal subatomic building block. Cathode rays are beams of that matter."
+            },
+            {
+              "type": "forward",
+              "body": "Thomson's later \"plum pudding\" atom embeds many corpuscles in positive jelly — the model Rutherford overturns in rutherford-1911-scattering. The corpuscle itself survives as the electron."
+            },
+            {
+              "type": "context",
+              "body": "*[Editorial.]* Omitted from this selection: electromagnetic \"quasi-mass\" aside; argument that corpuscular charge might exceed the electrolytic quantum (from dielectric constants); Mayer floating-magnet models of the periodic law; retrospect on 1894 velocity measurements; electrode-material potential table. Closing acknowledgements: Cambridge, Aug. 7, 1897."
+            }
+          ]
+        },
+        {
+          "id": "corp-3",
+          "label": "¶ yield",
+          "left": [
+            "With appliances of ordinary magnitude, the quantity of matter produced by means of the dissociation at the cathode is so small as to almost to preclude the possibility of any direct chemical investigation of its properties. Thus the coil I used would, I calculate, if kept going uninterruptedly night and day for a year, produce only about one three-millionth part of a gramme of this substance."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "$\\sim 3\\times 10^{-7}\\,\\mathrm{g}$ per year. With $m_e\\approx 9\\times 10^{-28}\\,\\mathrm{g}$, how many electrons is that? Why is \"chemical investigation\" hopeless even if the identification is right?"
+            },
+            {
+              "type": "forward",
+              "body": "Identification proceeds by $e$, $e/m$, spectra, and scattering — not by weighing cathode-ray \"ash.\" Next quantitative milestones: Millikan $e$; Rutherford nuclear atom built from Thomson's electrons plus a tiny nucleus."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

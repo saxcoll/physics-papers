@@ -2,7 +2,261 @@
   "id": "curie-curie-1898-polonium",
   "title": "On a New Radioactive Substance Contained in Pitchblende",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of P. and M. Curie, Comptes rendus 127 (1898), 175–178 (US public domain French), written for this project from the French Wikisource text of Œuvres de Pierre Curie/23 (Gauthier-Villars 1908 reprint of the Comptes rendus note). It is not copied from any modern copyrighted translation. Footnotes are folded into the commentary.",
+  "sections": [
+    {
+      "id": "minerals-more-active",
+      "heading": "Pitchblende more active than uranium",
+      "intro": "The Curies start from Marie Curie's earlier finding that some uranium ores outshine pure uranium, and argue that radioactivity tracks the active metal itself — so an unknown, more active constituent must be present.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "¶1",
+          "left": [
+            "Certain minerals containing uranium and thorium (pitchblende, chalcolite, uranite) are very active as regards the emission of Becquerel rays. In an earlier paper, one of us showed that their activity is even greater than that of uranium and of thorium, and expressed the opinion that this effect was due to some other very active substance enclosed in small quantity in these minerals."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Marie's April 1898 note",
+              "body": "\"One of us\" is Marie Skłodowska Curie, *Comptes rendus* 126 (1898), 1101 — the survey of uranium and thorium compounds and minerals that measured ionizing activity with the Curie electrometer–piezoelectric quartz method. Pitchblende and chalcolite (autunite) topped the list."
+            },
+            {
+              "type": "why",
+              "body": "The puzzle is quantitative: if Becquerel activity scaled only with uranium (or thorium) content, no ore should beat the pure metal. Excess activity is therefore evidence for a *different* emitter, not for a special mineral state of uranium."
+            },
+            {
+              "type": "forward",
+              "body": "Becquerel's 1896 discovery that uranium salts fog plates without sunlight is the prerequisite radiation (catalog id `becquerel-1896-uranium-radiation`). This July note begins the *chemical* hunt that radioactivity made possible."
+            }
+          ]
+        },
+        {
+          "id": "open-2",
+          "label": "¶2",
+          "left": [
+            "The study of the compounds of uranium and of thorium had shown, indeed, that the property of emitting rays which render air conducting and which act on photographic plates is a specific property of uranium and of thorium that is found again in all the compounds of these metals, weakened the more the proportion of the active metal in the compound is itself smaller. The physical state of the substances seems to be of quite secondary importance. Various experiments have shown that the state of mixture of the substances seems to act only by varying the proportion of the active bodies and the absorption produced by the inert substances. Certain causes (such as the presence of impurities) that act so powerfully on phosphorescence or fluorescence are therefore here altogether without action. It then becomes highly probable that if certain minerals are more active than uranium and thorium, it is because they contain a substance more active than these metals."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Radioactivity as an atomic property",
+              "body": "This is the methodological hinge of early radioactivity: activity scales with the amount of U or Th present, independent of chemical combination, physical form, or the impurity effects that dominate luminescence. In modern language, radioactivity is an *atomic* (nuclear) property of the element — not a molecular excitation like fluorescence."
+            },
+            {
+              "type": "context",
+              "body": "Becquerel's rays were still mysterious in 1898; \"atomic\" here means belonging to the metal as such in every compound, not yet \"nuclear.\" The contrast with phosphorescence/fluorescence deliberately separates the new phenomenon from optical after-glow."
+            },
+            {
+              "type": "check",
+              "body": "If a uranium salt diluted tenfold in an inert matrix showed *unchanged* ionizing activity, what would that do to the Curies' argument? What does their actual dilution behavior imply instead?"
+            }
+          ]
+        },
+        {
+          "id": "open-3",
+          "label": "¶3",
+          "left": [
+            "We have sought to isolate this substance in pitchblende, and experiment has come to confirm the forecasts that precede."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "One sentence of programme: take the most over-active ore (pitchblende) and *chemically* chase the excess activity until it concentrates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assay-and-fractionation",
+      "heading": "Activity-guided chemistry",
+      "intro": "Every separation step is scored by ionization current. The active unknown tracks the sulfide precipitate and ends with bismuth.",
+      "blocks": [
+        {
+          "id": "method-1",
+          "label": "¶4",
+          "left": [
+            "Our chemical researches have been constantly guided by the inspection of the radiant activity of the products separated at each operation. Each product is placed on one of the plates of a condenser, and the conductivity acquired by the air is measured by means of an electrometer and a piezoelectric quartz, as in the work cited above. One thus has not only an indication but a number that accounts for the richness of the product in active substance."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Chemical search strategy",
+              "body": "Radioactivity is used as a *quantitative assay* for an unknown element present in traces too small for ordinary wet analysis or spectrum lines. Fractionate → measure ionization → keep the hot fraction. That feedback loop is the real invention of this note, as much as the name \"polonium.\""
+            },
+            {
+              "type": "notation",
+              "body": "Curie ionizing chamber: sample on one plate of a parallel-plate condenser; air ionization discharges the electrometer. Piezoelectric quartz supplies a known compensating charge so the deflection becomes a calibrated current — activity reported relative to a uranium standard."
+            },
+            {
+              "type": "context",
+              "body": "Pierre Curie's piezoelectric quartz electrometer (developed with Jacques Curie) made *numbers* possible; photographic fogging alone would not have ranked fractions cleanly enough for this chemistry."
+            }
+          ]
+        },
+        {
+          "id": "chem-1",
+          "label": "¶5–6",
+          "left": [
+            "The pitchblende that we analysed was about two and a half times more active than uranium in our plate apparatus. We attacked it with acids, and we treated the liquor obtained with hydrogen sulphide. Uranium and thorium remain in the liquor. We recognised the following facts:",
+            "The precipitated sulphides contain a very active substance together with lead, bismuth, copper, arsenic, and antimony.",
+            "This substance is entirely insoluble in ammonium sulphide, which separates it from arsenic and antimony."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Where the activity goes",
+              "body": "Acid attack → H$_2$S precipitation: U and Th stay dissolved (discarded for this hunt). Active fraction co-precipitates with Group II sulphides (Pb, Bi, Cu, As, Sb).\n\n- Ammonium sulphide dissolves As and Sb sulphides; activity stays in the *insoluble* residue.\n- Nitric acid dissolves that residue; H$_2$SO$_4$ drops Pb as PbSO$_4$; dilute acid wash recovers most activity from the sulphate.\n- Ammonia precipitates Bi (and the activity) while Cu stays in solution as ammine complexes.\n\nEndpoint: activity rides with **bismuth**."
+            },
+            {
+              "type": "context",
+              "body": "Classical qualitative analysis groups, scored by electrometer rather than by visible precipitate size. The unknown is already behaving like a heavy metal near Bi — foreshadowing its place in the periodic table (polonium is under Te/Bi in modern Group 16)."
+            },
+            {
+              "type": "check",
+              "body": "Why does leaving uranium and thorium in the H$_2$S liquor *strengthen* the claim that the excess activity is a new substance rather than \"activated\" uranium?"
+            }
+          ]
+        },
+        {
+          "id": "chem-1b",
+          "label": "¶5–6 (cont.)",
+          "left": [
+            "The sulphides insoluble in ammonium sulphide being dissolved in nitric acid, the active substance can be incompletely separated from lead by sulphuric acid. By exhausting the lead sulphate with dilute sulphuric acid, one succeeds in dissolving for the most part the active substance carried down with the lead sulphate.",
+            "The active substance, being in solution with bismuth and copper, is completely precipitated by ammonia, which separates it from copper.",
+            "Finally the active body remains with the bismuth."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The fractionation ladder is: dissolve → sulphide precipitate → strip As/Sb with ammonium sulphide → nitric acid → ammonia precipitates Bi (+ activity) away from Cu → activity stays with Bi. Radioactivity is being used as a *chemical indicator*."
+            },
+            {
+              "type": "check",
+              "body": "If the active species followed copper rather than bismuth in the ammonia step, what would that do to the claim that it is a new element near Bi?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enrichment",
+      "heading": "Incomplete separations and 400-fold enrichment",
+      "intro": "Wet chemistry cannot yet strip the activity cleanly from bismuth; volatility of the sulphides does better. Enrichment reaches hundreds of times uranium.",
+      "blocks": [
+        {
+          "id": "sep-1",
+          "label": "¶7–8",
+          "left": [
+            "We have not yet found any exact process for separating the active substance from bismuth by the wet way. We have nevertheless carried out incomplete separations based on the following facts:",
+            "In the dissolution of the sulphides by nitric acid, the portions easiest to dissolve are the least active.",
+            "In the precipitation of the salts by water, the first portions precipitated are by far the most active."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Honest admission: co-precipitation with Bi is not yet a clean elemental separation. Differential solubility and fractional precipitation only *enrich* the active fraction — enough to prove something rides with Bi, not enough to isolate a weighable new metal."
+            },
+            {
+              "type": "notation",
+              "body": "Modern reading: polonium sulphide / salts often precipitate preferentially ahead of bulk bismuth carriers — classic radiochemistry \"carrier\" behaviour. In 1898 they observe the fractionation empirically without isotopes or half-lives."
+            }
+          ]
+        },
+        {
+          "id": "sep-2",
+          "label": "¶9–10",
+          "left": [
+            "We had observed that on heating pitchblende one obtained by sublimation very active products. This remark led us to a process of separation founded on the difference of volatility of the active sulphide and of bismuth sulphide. One heats the sulphides in vacuum in a tube of Bohemian glass toward $700°$. The active sulphide deposits in the form of a black coating in the regions of the tube that are at $250°$–$300°$, while the bismuth sulphide remains in the hotter regions.",
+            "By carrying out these various operations, one obtains products more and more active. Finally we have obtained a substance whose activity is about 400 times greater than that of uranium."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Vacuum sublimation in hard Bohemian glass: a dry separation when wet methods stall. The active sulphide is more volatile than Bi$_2$S$_3$ under these conditions and condenses in a cooler zone — a black film they can scrape and re-assay."
+            },
+            {
+              "type": "notation",
+              "body": "Relative activity $\\sim 400\\times$ uranium (same plate geometry). Still a mixture: true polonium metal would be vastly more active per gram; they are concentrating a trace emitter in a Bi-rich matrix."
+            },
+            {
+              "type": "forward",
+              "body": "Months later (Dec. 1898) Pierre Curie, Marie Curie, and Gustave Bémont report a second active substance from pitchblende that follows *barium* chemically — radium — in *Comptes rendus* 127 (1898), 1215–1217. That radium note is not yet a separate annotated entry in this catalog; historically it is the sibling paper to this polonium announcement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naming",
+      "heading": "A new metal? Polonium",
+      "intro": "A survey of known elements finds only U and Th frankly active. The Curies propose the name polonium — with Demarçay's spectrum as a caution, and Becquerel rays as the method of discovery.",
+      "blocks": [
+        {
+          "id": "name-1",
+          "label": "¶11–12",
+          "left": [
+            "We have sought, among the bodies at present known, whether any of them are active. We have examined compounds of nearly all the simple bodies; thanks to the great obligingness of several chemists, we have had samples of the rarest substances. Uranium and thorium alone are frankly active; tantalum is perhaps so very weakly.",
+            "We therefore believe that the substance which we have extracted from pitchblende contains a metal not yet reported, neighbouring bismuth by its analytical properties. If the existence of this new metal is confirmed, we propose to call it *polonium*, from the name of the country of origin of one of us."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Negative survey: if no known element but U/Th (and maybe a hint of Ta) is active, the Bi-tracking activity is not a known impurity. Naming is conditional — \"if confirmed\" — but the chemical analogy to Bi plus excess ionizing power is already their case."
+            },
+            {
+              "type": "context",
+              "title": "Poland",
+              "body": "\"One of us\" is Marie Skłodowska Curie; *polonium* honours Poland, then partitioned and absent from the map of independent states. The name stuck; the element is $^{84}\\mathrm{Po}$."
+            },
+            {
+              "type": "forward",
+              "body": "Polonium was later identified as a decay product in the uranium–radium series (mainly $^{210}\\mathrm{Po}$ from radon/RaA–RaF). The July 1898 claim is chemical + radiometric, not yet a decay-chain assignment."
+            }
+          ]
+        },
+        {
+          "id": "name-2",
+          "label": "¶13",
+          "left": [
+            "M. Demarçay kindly examined the spectrum of the body we are studying. He could distinguish in it no characteristic line beyond those due to the impurities. This fact is not favourable to the idea of the existence of a new metal. However M. Demarçay remarked to us that uranium, thorium, and tantalum offer peculiar spectra, formed of innumerable very fine lines, difficult to perceive."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Eugène-Anatole Demarçay: leading spark-spectrum analyst in Paris. Absence of new lines is a real objection in 1898 spectroscopy — the usual certificate of a new element. The Curies record the objection honestly."
+            },
+            {
+              "type": "why",
+              "body": "Trace concentration explains the missing lines: not enough free atoms of the new metal for a visible arc/spark spectrum, while the electrometer still sees the radiation. Radioactivity outruns optical detection for ultra-trace species — Demarçay's caveat about U/Th/Ta line forests softens the negative result without removing it."
+            }
+          ]
+        },
+        {
+          "id": "name-3",
+          "label": "¶14",
+          "left": [
+            "Permit us to remark that, if the existence of a new simple body is confirmed, this discovery will be due solely to the new method of investigation that the Becquerel rays furnish us."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Closing thesis: Becquerel radiation is not only a new phenomenon — it is a *search tool* for new elements. Chemical identity is inferred from how activity partitions, not from weighable precipitates or spectrum lines."
+            },
+            {
+              "type": "forward",
+              "body": "That programme continues through radium (Dec. 1898), actinium (Debierne 1899), and the later radiochemistry of Rutherford and Soddy. Ionization-guided fractionation becomes the standard path to natural radioelements."
+            },
+            {
+              "type": "context",
+              "title": "Laboratory and thanks",
+              "body": "Footnote in the original: the work was done at the École municipale de Physique et de Chimie industrielles (Paris); they thank Gustave Bémont, head of chemical practical work — co-author a few months later on the radium note — for advice and help."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

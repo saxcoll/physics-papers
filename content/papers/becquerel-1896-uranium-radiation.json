@@ -1,8 +1,190 @@
 {
   "id": "becquerel-1896-uranium-radiation",
-  "title": "On the Radiations Emitted by Phosphorescence",
+  "title": "On the Invisible Radiations Emitted by Phosphorescent Bodies",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Becquerel's short Comptes rendus note of 2 March 1896 (CR 122, 501–503), written for this project from the public-domain French text on Wikisource. It is not copied from any modern English translation. This is the famous cloudy-weather note in which uranium-salt radiation continues without solar excitation — the opening of radioactivity as a phenomenon distinct from phosphorescence.",
+  "sections": [
+    {
+      "id": "the-note",
+      "heading": "Physics. — On the invisible radiations emitted by phosphorescent bodies",
+      "intro": "Note by M. Henri Becquerel, read 2 March 1896. He extends sun-excited plate experiments with a uranium salt, then reports the accidental discovery that the same plates blacken in the dark.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "¶1–2",
+          "left": [
+            "At the last meeting I briefly indicated the experiments I had been led to make in order to bring out the invisible radiations emitted by certain phosphorescent bodies — radiations that pass through various bodies opaque to light.",
+            "I have been able to extend these observations, and although I propose to continue and develop the study of these phenomena, their topical interest leads me to set out today the first results I have obtained."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "After Röntgen",
+              "body": "Röntgen's December 1895 announcement of X-rays (`rontgen-1895-x-rays`) set off a rush of \"invisible radiation\" experiments. Becquerel's previous CR note (24 Feb 1896, pp. 420–421) had linked phosphorescent substances to penetrating rays that fog plates through black paper — still framed as a phosphorescence / sunlight story."
+            },
+            {
+              "type": "why",
+              "body": "This 2 March note is the sequel: same method, uranium salt, then the accidental dark-drawer result that breaks the sunlight–phosphorescence narrative."
+            }
+          ]
+        },
+        {
+          "id": "salt-1",
+          "label": "¶3",
+          "left": [
+            "The experiments I shall report were made with the radiations emitted by crystalline lamellae of the double sulfate of uranyl and potassium $$[\\mathrm{SO}_4(\\mathrm{UO})\\mathrm{K}+\\mathrm{H}_2\\mathrm{O}],$$ a body whose phosphorescence is very vivid and whose luminous persistence lasts less than $1/100$ of a second. The characters of the luminous radiations emitted by this substance were studied formerly by my father, and I have since had occasion to point out some interesting peculiarities that these luminous radiations present."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Why uranium matter",
+              "body": "Henri's father, Edmond Becquerel, had catalogued phosphors; uranium compounds were among the brightest. Henri chose a familiar, strongly phosphorescent crystal — expecting sunlight to \"charge\" it like other phosphors — not yet knowing uranium would matter chemically as the source of the radiation."
+            },
+            {
+              "type": "notation",
+              "body": "Historical formula as printed; modern potassium uranyl sulfate is often written $\\mathrm{K}_2\\mathrm{UO}_2(\\mathrm{SO}_4)_2\\cdot n\\mathrm{H}_2\\mathrm{O}$. The short luminous lifetime ($\\lt 10\\,\\mathrm{ms}$) is crucial later: ordinary afterglow cannot explain hours of plate fogging in the dark."
+            },
+            {
+              "type": "forward",
+              "body": "Within two years the Curies (`curie-curie-1898-polonium`) will treat radioactivity as a property of *matter* to be concentrated chemically — guided by Becquerel's uranium baseline."
+            }
+          ]
+        },
+        {
+          "id": "sun-plate-1",
+          "label": "¶4–5",
+          "left": [
+            "One can verify very simply that the radiations emitted by this substance, when it is exposed to the sun or to the diffuse light of day, pass not only through sheets of black paper but also through various metals — for example an aluminium plate and a thin copper foil. I made in particular the following experiment:",
+            "A Lumière plate, with silver gelatin-bromide, was enclosed in an opaque frame of black cloth, closed on one side by an aluminium plate; if one exposed the frame in full sunlight, even for an entire day, the plate would not be veiled; but if one fixes on the aluminium plate, on the outside, a lamella of the uranium salt — which one may, for example, fasten with strips of paper — and if one exposes the whole for several hours to the sun, one finds, when the plate is afterwards developed by the ordinary methods, that the silhouette of the crystalline lamella appears in black on the sensitive plate and that the silver salt has been reduced opposite the phosphorescent lamella. If the aluminium sheet is a little thick, the intensity of the action is less than through two sheets of black paper."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Photographic plate method",
+              "body": "Same detector family as Röntgen: a commercial silver gelatin-bromide plate (here Lumière) wrapped so ordinary light cannot reach it. Penetrating radiation is inferred from developed blackening that matches the outline of the salt through aluminium or black paper."
+            },
+            {
+              "type": "why",
+              "body": "Control: aluminium-covered plate alone survives a full day of sun without fogging; add the uranium salt outside and a silhouette appears. That pins the \"active\" agent on the salt (or radiation from it), not on leakage of sunlight."
+            },
+            {
+              "type": "check",
+              "body": "Why does a thicker aluminium sheet weaken the image? What does that suggest about absorption of the unknown radiation compared with visible light?"
+            }
+          ]
+        },
+        {
+          "id": "copper-1",
+          "label": "¶6–7",
+          "left": [
+            "If, between the lamella of uranium salt and the aluminium sheet or the black paper, one interposes a screen formed of a copper plate about $0.10\\,\\mathrm{mm}$ thick — for example in the shape of a cross — one observes in the image the silhouette of this cross, lighter, but with a tint showing nevertheless that the radiations have passed through the copper plate. In another experiment a thinner copper plate ($0.04\\,\\mathrm{mm}$) weakened the active radiations much less.",
+            "Phosphorescence excited not by direct solar rays but by solar radiations reflected from the metallic mirror of a heliostat, then refracted by a prism and a quartz lens, gave rise to the same phenomena."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The copper-cross shadow is a classic absorption image: denser or thicker metal attenuates more, like bone shadows in Röntgen plates — still read as \"Röntgen-like\" penetrating rays from a phosphor."
+            },
+            {
+              "type": "context",
+              "body": "The heliostat–prism–quartz path shows he still thinks in terms of *optical excitation* of phosphorescence (selected wavelengths), not spontaneous emission from the salt itself."
+            }
+          ]
+        },
+        {
+          "id": "dark-discovery-1",
+          "label": "¶8",
+          "left": [
+            "I shall insist particularly on the following fact, which seems to me altogether important and outside the phenomena one might have expected to observe: the same crystalline lamellae, placed facing photographic plates, under the same conditions and through the same screens, but sheltered from the excitation of incident radiations and kept in darkness, still produce the same photographic impressions. Here is how I was led to make this observation: among the preceding experiments, some had been prepared on Wednesday the 26th and Thursday the 27th of February, and as on those days the sun showed itself only intermittently, I had kept the experiments all prepared and put the frames away in the dark in a piece of furniture's drawer, leaving the uranium-salt lamellae in place. The sun not having shown itself again on the following days, I developed the photographic plates on the 1st of March, expecting to find very weak images. The silhouettes appeared, on the contrary, with great intensity. I thought at once that the action must have continued in the dark, and I arranged the following experiment:"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Phosphorescence vs radioactivity",
+              "body": "Phosphorescence needs prior light excitation and then fades on a short timescale. Here the plates, stored without useful sunlight and developed days later, show *strong* silhouettes — so the salt is acting without the expected optical \"charge.\" Historically this cloudy-week accident is the pivot from \"invisible phosphorescence\" toward spontaneous radioactivity (a word coined later)."
+            },
+            {
+              "type": "context",
+              "body": "Dates: prepared 26–27 Feb 1896; developed 1 March; note presented 2 March. The weather forced a control Becquerel had not planned."
+            },
+            {
+              "type": "forward",
+              "body": "Later March notes will push further (radiation persists for months; metallic uranium itself is active). This paragraph is already enough to separate the effect from ordinary afterglow."
+            }
+          ]
+        },
+        {
+          "id": "dark-setup-1",
+          "label": "¶9",
+          "left": [
+            "At the bottom of an opaque cardboard box I placed a photographic plate; then, on the sensitive face, I laid a lamella of the uranium salt — a convex lamella that touched the gelatin-bromide only at a few points; then, beside it, on the same plate, I arranged another lamella of the same salt, separated from the gelatin-bromide surface by a thin glass plate; this operation being carried out in the darkroom, the box was closed, then enclosed in another cardboard box, then in a drawer."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Deliberate dark control: no sunlight, double cardboard enclosure, drawer. Contact vs glass-separated lamellae test whether ordinary contact chemistry or short-range light is required — both still leave images."
+            }
+          ]
+        },
+        {
+          "id": "dark-result-1",
+          "label": "¶10",
+          "left": [
+            "I proceeded in the same way with the frame closed by an aluminium plate, in which I put a photographic plate, then on the outside a lamella of the uranium salt. The whole was enclosed in an opaque carton, then in a drawer. After five hours I developed the plates, and the silhouettes of the crystalline lamellae appeared in black, as in the preceding experiments and as if they had been rendered phosphorescent by light. For the lamella laid directly on the gelatin, there was scarcely any difference of action between the points of contact and the parts of the lamella that stood about a millimetre off the gelatin; the difference may be attributed to the different distance of the sources of the active radiations. The action of the lamella placed on a glass plate was very slightly weakened, but the shape of the lamella was very well reproduced. Finally, through the aluminium sheet, the action was considerably weaker, yet still very distinct."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Five hours in total darkness still yields crisp silhouettes through glass and aluminium. Distance of order $1\\,\\mathrm{mm}$ barely matters; aluminium attenuates but does not stop the effect — consistent with a penetrating radiation, not with contact chemistry alone."
+            },
+            {
+              "type": "check",
+              "body": "If the agent were only visible phosphorescent light, would you expect a clear image through aluminium after the luminous afterglow has died in $\\lt 0.01\\,\\mathrm{s}$?"
+            }
+          ]
+        },
+        {
+          "id": "not-glow-1",
+          "label": "¶11",
+          "left": [
+            "It is important to observe that this phenomenon does not appear attributable to luminous radiations emitted by phosphorescence, since after $1/100$ of a second those radiations have become so weak that they are scarcely perceptible any longer."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Ruling out visible afterglow",
+              "body": "Becquerel's own lifetime measurement for the *visible* phosphorescence kills the simplest rival explanation: leftover glow cannot blacken plates hours later through metal."
+            },
+            {
+              "type": "forward",
+              "body": "What remains — penetrating radiation from uranium compounds without excitation — is the seed of radioactivity. The Curies (`curie-curie-1898-polonium`) will measure intensity electrically and hunt new elements more active than uranium."
+            }
+          ]
+        },
+        {
+          "id": "close-1",
+          "label": "¶12",
+          "left": [
+            "A hypothesis that presents itself rather naturally to the mind would be to suppose that these radiations, whose effects have a great analogy with the effects produced by the radiations studied by MM. Lenard and Röntgen, are invisible radiations emitted by phosphorescence, and whose duration of persistence would be infinitely greater than the duration of persistence of the luminous radiations emitted by these bodies. The present experiments, however, while not contrary to that hypothesis, do not authorize one to formulate it. The experiments I am pursuing at this moment will, I hope, bring some clarification to this new order of phenomena."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Lenard and Röntgen",
+              "body": "Philipp Lenard had studied cathode rays emerging through thin windows; Röntgen (`rontgen-1895-x-rays`) the penetrating X-rays from a discharge tube. Becquerel still frames his rays as possibly a long-lived *invisible phosphorescence* analogous to those effects — cautious, and not yet \"radioactivity\" as a new intrinsic property of matter."
+            },
+            {
+              "type": "why",
+              "body": "He refuses to over-claim: dark action is established; the phosphorescence analogy is only a working guess. Later notes abandon the need for prior excitation entirely."
+            },
+            {
+              "type": "forward",
+              "body": "Programme continuation: identify which substances work, whether metallic uranium is active, how long the effect lasts — the path that leads through the Curies' polonium/radium separations (`curie-curie-1898-polonium`) to nuclear physics."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

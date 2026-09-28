@@ -1146,33 +1146,34 @@
       "citation": "Annalen der Physik 34 (1888), 609–623",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Hertz generates and detects free electromagnetic waves with spark-gap oscillators, measuring wavelength and demonstrating reflection — experimental confirmation of Maxwell's electromagnetic theory of light.",
       "prerequisites": [
         "maxwell-1865-electromagnetic"
       ],
-      "estimatedMinutes": 60,
+      "estimatedMinutes": 50,
       "difficulty": 2,
       "tags": [
         "electromagnetism",
         "waves",
         "maxwell"
       ],
-      "textMode": "working-translation",
+      "textMode": "hosted",
       "file": "papers/hertz-1888-electric-waves.json",
       "license": {
         "originalStatus": "public-domain",
-        "hostedText": "working-translation",
-        "translator": "Working translation (this project)",
+        "hostedText": "public-domain-translation",
+        "translator": "D. E. Jones (1893)",
         "source": {
-          "name": "Annalen der Physik (Internet Archive)",
-          "url": "https://archive.org/details/annalenderphysi38unkngoog",
-          "edition": "34 (1888), 609–623"
+          "name": "Electric Waves (Macmillan, 1893) — Internet Archive",
+          "url": "https://archive.org/details/electricwavesbe00hertgoog",
+          "edition": "D. E. Jones translation; Chapter VIII (Wiedemann's Ann. 34, 1888, p. 610)"
         },
-        "attribution": "Working translation from Hertz's 1888 German text (US PD).",
-        "notes": "Original German US PD (1888). Fresh working translation.",
+        "attribution": "English text: D. E. Jones, Electric Waves (Macmillan, 1893). US public domain.",
+        "notes": "Full text of Chapter VIII of Jones's 1893 translation (Electric Waves), corresponding to Hertz's 1888 Annalen paper on electromagnetic waves in air and their reflection. Published 1893 (before 1930), so public domain in the US. Original German (1888) is also PD; this site hosts the PD English translation, not a modern copyrighted one. OCR cleaned from the Internet Archive scan electricwavesbe00hertgoog; Fig. 26 described in commentary rather than redrawn.",
         "scope": "full"
-      }
+      },
+      "blockCount": 19
     },
     {
       "id": "rontgen-1895-x-rays",
@@ -1185,7 +1186,7 @@
       "citation": "Sitzungsberichte der Physikalisch-medizinischen Gesellschaft zu Würzburg (1895), 132–141",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Röntgen announces X-rays: penetrating radiation from a cathode-ray tube that blackens photographic plates and casts shadows of bones. The discovery opens medical imaging and a new probe of matter.",
       "prerequisites": [],
       "estimatedMinutes": 40,
@@ -1195,35 +1196,36 @@
         "discovery",
         "radiation"
       ],
-      "textMode": "working-translation",
+      "textMode": "hosted",
       "file": "papers/rontgen-1895-x-rays.json",
       "license": {
         "originalStatus": "public-domain",
-        "hostedText": "working-translation",
-        "translator": "Working translation (this project)",
+        "hostedText": "public-domain-translation",
+        "translator": "Arthur Stanton (Nature, 1896)",
         "source": {
-          "name": "Würzburg Sitzungsberichte / Wikisource",
-          "url": "https://de.wikisource.org/wiki/%C3%9Cber_eine_neue_Art_von_Strahlen",
-          "edition": "1895 preliminary communication"
+          "name": "Nature (Internet Archive)",
+          "url": "https://archive.org/details/paper-doi-10_1038_053274b0",
+          "edition": "Nature 53 (23 Jan. 1896), 274–276; Stanton translation of Würzburg Sitzungsberichte 1895"
         },
-        "attribution": "Working translation from Röntgen's 1895 German text (US PD).",
-        "notes": "Original German US PD (1895). Fresh working translation.",
+        "attribution": "Translation by Arthur Stanton, Nature 1896. US public domain.",
+        "notes": "Full English text of Arthur Stanton's 1896 Nature translation of Röntgen's December 1895 preliminary communication (Sitzungsberichte der Physikalisch-medizinischen Gesellschaft zu Würzburg). Both the 1895 German original and the 1896 Nature translation are US public domain (published before 1930). Hosted from Internet Archive OCR of the Nature pages, cleaned and cross-checked against the Science reprint of the same Stanton translation (JSTOR/IA) and the German original.",
         "scope": "full"
-      }
+      },
+      "blockCount": 17
     },
     {
       "id": "becquerel-1896-uranium-radiation",
-      "title": "On the Radiations Emitted by Phosphorescence",
-      "originalTitle": "Sur les radiations émises par phosphorescence",
+      "title": "On the Invisible Radiations Emitted by Phosphorescent Bodies",
+      "originalTitle": "Sur les radiations invisibles émises par les corps phosphorescents",
       "authors": [
         "Henri Becquerel"
       ],
       "year": 1896,
-      "citation": "Comptes rendus de l'Académie des Sciences 122 (1896), 420–421",
+      "citation": "Comptes rendus de l'Académie des Sciences 122 (1896), 501–503",
       "language": "fr",
       "tier": 2,
-      "status": "stub",
-      "overview": "Becquerel finds that uranium salts fog photographic plates without prior sun exposure — spontaneous radioactivity, distinct from phosphorescence and from Röntgen's X-rays.",
+      "status": "complete",
+      "overview": "Becquerel's 2 March 1896 Comptes rendus note: uranium-salt crystals fog photographic plates through black paper, aluminium, and thin copper — and, after a cloudy week, do so just as strongly when kept in darkness without solar excitation. Spontaneous penetrating radiation from uranium matter, distinct from ordinary phosphorescence and only analogized to Lenard/Röntgen rays.",
       "prerequisites": [
         "rontgen-1895-x-rays"
       ],
@@ -1241,14 +1243,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Comptes rendus (Gallica / Wikisource)",
-          "url": "https://fr.wikisource.org/wiki/Sur_les_radiations_%C3%A9mises_par_phosphorescence",
-          "edition": "122 (1896), 420–421"
+          "name": "Comptes rendus (Wikisource)",
+          "url": "https://fr.wikisource.org/wiki/Sur_les_radiations_invisibles_%C3%A9mises_par_les_corps_phosphorescents",
+          "edition": "122 (1896), 501–503; séance du 2 mars 1896"
         },
-        "attribution": "Working translation from Becquerel's 1896 French text (US PD).",
-        "notes": "Original French US PD (1896). Fresh working translation.",
+        "attribution": "Working translation from Becquerel's 1896 French Comptes rendus text (US PD).",
+        "notes": "Original French US public domain (1896). Left column is a fresh working translation for this project from the French Wikisource text of CR 122, 501–503 (https://fr.wikisource.org/wiki/Sur_les_radiations_invisibles_%C3%A9mises_par_les_corps_phosphorescents), cross-checked against content/_raw/becquerel-fr.txt — not copied from modern English translations or any CC-BY-SA English Wikisource page. Scope: full short note including the dark-drawer / spontaneous-emission paragraphs. Catalog citation corrected from the earlier 24 Feb note (420–421) to this 2 March note actually translated.",
         "scope": "full"
-      }
+      },
+      "blockCount": 9
     },
     {
       "id": "curie-curie-1898-polonium",
@@ -1262,8 +1265,8 @@
       "citation": "Comptes rendus de l'Académie des Sciences 127 (1898), 175–178",
       "language": "fr",
       "tier": 2,
-      "status": "stub",
-      "overview": "The Curies chemically concentrate a new radioactive substance from pitchblende, more active than uranium, and name it polonium. Chemical search guided by radioactivity measurement begins.",
+      "status": "complete",
+      "overview": "Pitchblende outshines uranium; the Curies fractionate it by following ionization activity with an electrometer, concentrate a bismuth-like radioactive substance about 400 times more active than uranium, and name it polonium. Radioactivity is treated as an atomic property and as a chemical search tool — the programme that soon yields radium.",
       "prerequisites": [
         "becquerel-1896-uranium-radiation"
       ],
@@ -1281,14 +1284,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Comptes rendus (Gallica)",
-          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k3082d/f177.item",
-          "edition": "127 (1898), 175–178"
+          "name": "Wikisource (fr) / Œuvres de Pierre Curie",
+          "url": "https://fr.wikisource.org/wiki/%C5%92uvres_de_Pierre_Curie/23",
+          "edition": "Comptes rendus 127 (1898), 175–178; text from Œuvres de Pierre Curie (Gauthier-Villars, 1908), ch. 23"
         },
-        "attribution": "Working translation from the Curies' 1898 French text (US PD).",
-        "notes": "Original French US PD (1898). Fresh working translation.",
+        "attribution": "Working translation from the Curies' 1898 French Comptes rendus text (US PD). French source: Wikisource Œuvres de Pierre Curie/23.",
+        "notes": "Original French US public domain (1898). Left column is a fresh full working translation written for this project from the French Wikisource text of Sur une substance nouvelle radioactive, contenue dans la pechblende (Œuvres de Pierre Curie/23); not copied from any modern copyrighted translation. Gallica ark of the Comptes rendus volume: https://gallica.bnf.fr/ark:/12148/bpt6k3082d/f177.item.",
         "scope": "full"
-      }
+      },
+      "blockCount": 11
     },
     {
       "id": "thomson-1897-cathode-rays",
@@ -1301,7 +1305,7 @@
       "citation": "Philosophical Magazine 44 (1897), 293–316",
       "language": "en",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Thomson measures e/m for cathode rays and argues they are corpuscles far lighter than atoms — the electron. Deflection by electric and magnetic fields settles the particle nature of the rays.",
       "prerequisites": [],
       "estimatedMinutes": 70,
@@ -1317,14 +1321,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "Philosophical Magazine (Internet Archive)",
-          "url": "https://archive.org/details/londonedinburghd4445lond",
-          "edition": "Series 5, Vol. 44 (1897)"
+          "name": "Philosophical Magazine (Wikisource)",
+          "url": "https://en.wikisource.org/wiki/Cathode_Rays",
+          "edition": "Series 5, Vol. 44 (1897), 293–316"
         },
         "attribution": "Original English, 1897. US public domain.",
-        "notes": "English original 1897. Hosted from public-domain sources.",
-        "scope": "full"
-      }
+        "notes": "Selected English original of Thomson, Phil. Mag. 44 (1897), 293–316. Hosted from the Wikisource public-domain text of Cathode Rays; equations and table powers of ten restored in KaTeX where OCR/HTML mangled fractions. Scope is selected: introduction and nature of the rays; charge / Perrin-style experiment; electrostatic deflection; magnetic deflection and gas independence; both m/e methods (heat+magnetic and electric+magnetic); corpuscle conclusion and comparison with the hydrogen ion. Omitted: detailed gas-conductivity curves, Mayer magnet / periodic-law speculation, 1894 velocity retrospect, and electrode-material potential table.",
+        "scope": "selected"
+      },
+      "blockCount": 19
     },
     {
       "id": "wien-1896-distribution",
@@ -1769,11 +1774,11 @@
         "Heike Kamerlingh Onnes"
       ],
       "year": 1911,
-      "citation": "Communications from the Physical Laboratory at the University of Leiden No. 122b (1911); Proc. KNAW 14 (1911), 113–115",
+      "citation": "Communications from the Physical Laboratory at the University of Leiden No. 124c (1911); Proc. KNAW 14 (1911–12), 818–821",
       "language": "en",
       "tier": 2,
-      "status": "stub",
-      "overview": "Kamerlingh Onnes reports that the electrical resistance of mercury drops abruptly near 4.2 K — the discovery of superconductivity, made possible by liquid-helium temperatures.",
+      "status": "complete",
+      "overview": "Kamerlingh Onnes maps the electrical resistance of mercury through the liquid-helium range and finds that between 4°.21 K and 4°.19 K the resistance falls abruptly to an immeasurably small value — the discovery of superconductivity. A short labeled prelude from Comm. 122b supplies the earlier upper-limit measurements.",
       "prerequisites": [],
       "estimatedMinutes": 35,
       "difficulty": 1,
@@ -1788,14 +1793,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "KNAW Proceedings / Leiden Communications",
-          "url": "https://www.dwc.knaw.nl/DL/publications/PU00013005.pdf",
-          "edition": "Proc. KNAW 14 (1911)"
+          "name": "KNAW Digital Library (Proc. / Leiden Comm. 124c)",
+          "url": "https://dwc.knaw.nl/DL/publications/PU00013242.pdf",
+          "edition": "Proc. KNAW 14 (1911–12), 818–821; Comm. Phys. Lab. Leiden No. 124c"
         },
         "attribution": "Original English, 1911. US public domain.",
-        "notes": "English original 1911. Hosted from public-domain sources.",
-        "scope": "full"
-      }
+        "notes": "English original of Comm. 124c hosted from the KNAW PDF (PU00013242). OCR cleaned for temperatures (4°.21 K etc.) and apparatus labels. Full 124c text covered; selected labeled paragraphs from Comm. 122b included as a prelude for the pedagogical story. In that prelude, solid-mercury R(0°C) is given as 39.7 Ω (matches Onnes’s stated 0.084/0.0021 ratio; one OCR dump misread 89.7). Plate figures omitted.",
+        "scope": "selected"
+      },
+      "blockCount": 10
     },
     {
       "id": "millikan-1913-electron-charge",
@@ -1808,12 +1814,12 @@
       "citation": "Physical Review 2 (1913), 109–143",
       "language": "en",
       "tier": 2,
-      "status": "stub",
-      "overview": "Millikan's oil-drop determination of the elementary charge e and Avogadro's number. Discrete drops in charge establish the atomicity of electricity with high precision.",
+      "status": "complete",
+      "overview": "Millikan’s definitive oil-drop measurement of the elementary charge $e$ and Avogadro’s number $N$. Successive ion captures on a single drop show exact charge multiples (atomicity of electricity); a slip-corrected Stokes law plus viscosity and optical metrology yield $e=4.774\\times 10^{-10}$ esu and $N=6.062\\times 10^{23}$.",
       "prerequisites": [
         "thomson-1897-cathode-rays"
       ],
-      "estimatedMinutes": 80,
+      "estimatedMinutes": 55,
       "difficulty": 2,
       "tags": [
         "electron",
@@ -1826,14 +1832,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "Physical Review (APS)",
-          "url": "https://doi.org/10.1103/PhysRev.2.109",
-          "edition": "2 (1913), 109–143"
+          "name": "Physical Review (Internet Archive)",
+          "url": "https://archive.org/details/sim_physical-review_1913-08_2_2",
+          "edition": "Series 2, Vol. 2 No. 2 (August 1913), pp. 109–143; also DOI 10.1103/PhysRev.2.109"
         },
         "attribution": "Original English, 1913. US public domain.",
-        "notes": "English original 1913. Hosted from public-domain sources.",
-        "scope": "full"
-      }
+        "notes": "Selected English original of Millikan, Phys. Rev. 2 (1913) 109–143. Cleaned from the Internet Archive issue scan sim_physical-review_1913-08_2_2 (OCR in content/_raw/millikan-1913.txt); KaTeX restorations of broken OCR equations. Scope selected: intro/method, Stokes + slip correction, v1/v2 balancing, quantization evidence, final e and N. US public domain (published 1913).",
+        "scope": "selected"
+      },
+      "blockCount": 18
     },
     {
       "id": "bragg-1913-crystal-xrays",
