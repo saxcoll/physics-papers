@@ -2,7 +2,519 @@
   "id": "gibbs-1876-equilibria",
   "title": "On the Equilibrium of Heterogeneous Substances (selected)",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original from Trans. Conn. Acad. 3 (1876–1878), hosted from the public-domain 1906 *Scientific Papers of J. Willard Gibbs*, Vol. I, as proofread on Wikisource (Chapter IIIa). Selected: opening criteria of equilibrium, the fundamental equation with chemical potentials, equality of $t$, $p$, and $\\mu$ across phases, and the phase rule ($n+2-r$ variations). Greek $\\varepsilon$ (energy) and $\\eta$ (entropy) follow Gibbs; Wikisource OCR often flattened subscripts ($\\mu_1\\to\\mu1$) and occasionally dropped differentials ($\\mu_1\\,dm_1\\to\\mu_1 m_1$)—equations are restored in KaTeX from the surrounding prose and standard reprints. Inequalities use $\\lt$/$\\gt$ where needed for the renderer.",
+  "missing": "Announced selection is complete. Omitted from this side-by-side (present in the full memoir): capillarity and curved surfaces; gravity, electricity, and solid strain; diaphragms and osmosis; electrochemical cells; detailed stability and geometric constructions with the $\\zeta$-surface; most applications (vapor densities, dissociation, etc.); and essentially all of the 1878 continuation (pp. 343–524) beyond the phase-rule paragraphs hosted here. Short editorial markers note major cuts.",
+  "sections": [
+    {
+      "id": "opening",
+      "heading": "Opening",
+      "intro": "Gibbs opens with Clausius's statement of the two laws and argues that energy and entropy jointly govern equilibrium for thermodynamic systems, as potential energy does for purely mechanical ones.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "Epigraph + ¶1",
+          "left": [
+            "\"Die Energie der Welt ist constant. Die Entropie der Welt strebt einem Maximum zu.\" — Clausius.",
+            "The comprehension of the laws which govern any material system is greatly facilitated by considering the energy and entropy of the system in the various states of which it is capable. As the differences of the values of the energy for any two states represents the combined amount of work and heat received or yielded by the system when it is brought from one state to the other, and the difference of entropy is the limit of all the possible values of the integral $\\int \\mathrm{d}Q/t$, ($\\mathrm{d}Q$ denoting the element of heat received from external sources, and $t$ the temperature of the part of the system receiving it,) the varying values of the energy and entropy characterize in all that is essential the effects producible by the system in passing from one state to another. For by mechanical and thermodynamic contrivances, supposed theoretically perfect, any supply of work and heat may be transformed into any other which does not differ from it either in the amount of work and heat taken together or in the value of the integral $\\int \\mathrm{d}Q/t$. But it is not only in respect to the external relations of a system that its energy and entropy are of predominant importance. As in the case of simply mechanical systems, (such as are discussed in theoretical mechanics,) which are capable of only one kind of action upon external systems, viz., the performance of mechanical work, the function which expresses the capability of the system for this kind of action also plays the leading part in the theory of equilibrium, the condition of equilibrium being that the variation of this function shall vanish, so in a thermodynamic system, (such as all material systems actually are,) which is capable of two different kinds of action upon external systems, the two functions which express the twofold capabilities of the system afford an almost equally simple criterion of equilibrium."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Clausius's motto",
+              "body": "Rudolf Clausius, *Pogg. Ann.* 125 (1865): \"The energy of the world is constant. The entropy of the world tends to a maximum.\" Gibbs takes that as the programme for *chemical* as well as thermal equilibrium."
+            },
+            {
+              "type": "notation",
+              "body": "Gibbs writes energy $\\varepsilon$ and entropy $\\eta$ (eta), absolute temperature $t$, pressure $p$. Modern: $U$ or $E$, $S$, $T$, $P$. His heat element $\\mathrm{d}Q$ is exchanged at temperature $t$ of the receiving part — Clausius's $\\mathrm{d}Q/T$ definition of entropy change for reversible heat."
+            },
+            {
+              "type": "why",
+              "body": "Analogy with mechanics: one potential $\\Rightarrow$ one equilibrium condition $\\delta V=0$. Thermodynamics has *two* exchangeables (work and heat) $\\Rightarrow$ two state functions $(\\varepsilon,\\eta)$ and a two-sided criterion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "criteria",
+      "heading": "Criteria of Equilibrium and Stability",
+      "intro": "Isolated systems: maximum entropy at fixed energy, or minimum energy at fixed entropy. Stability is read off the sign of finite variations $\\Delta$.",
+      "blocks": [
+        {
+          "id": "crit-1",
+          "label": "Criteria I–II",
+          "left": [
+            "The criterion of equilibrium for a material system which is isolated from all external influences may be expressed in either of the following entirely equivalent forms:—",
+            "I. For the equilibrium of any isolated system it is necessary and sufficient that in all possible variations of the state of the system which do not alter its energy, the variation of its entropy shall either vanish or be negative. If $\\varepsilon$ denote the energy, and $\\eta$ the entropy of the system, and we use a subscript letter after a variation to indicate a quantity of which the value is not to be varied, the condition of equilibrium may be written\n\n$$(\\delta\\eta)_{\\varepsilon}\\leqq 0.\\tag{1}$$",
+            "II. For the equilibrium of any isolated system it is necessary and sufficient that in all possible variations in the state of the system which do not alter its entropy, the variation of its energy shall either vanish or be positive. This condition may be written\n\n$$(\\delta\\varepsilon)_{\\eta}\\geqq 0.\\tag{2}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern textbook forms: at fixed $U$, $S$ is a maximum; at fixed $S$, $U$ is a minimum. Gibbs's $\\leqq$/$\\geqq$ include the irreversible case (entropy cannot increase at constant energy under isolation; energy cannot decrease at constant entropy)."
+            },
+            {
+              "type": "why",
+              "body": "These are the *global* criteria. Everything later — equal $t$, equal $p$, equal chemical potentials — is what you get when you expand $\\delta\\varepsilon$ in terms of local variables and impose constraints."
+            },
+            {
+              "type": "check",
+              "body": "If an isolated system can undergo a process with $\\delta\\varepsilon=0$ and $\\delta\\eta\\gt 0$, which criterion fails, and why is that process allowed by the second law?"
+            }
+          ]
+        },
+        {
+          "id": "crit-2",
+          "label": "Equivalence of I and II",
+          "left": [
+            "That these two theorems are equivalent will appear from the consideration that it is always possible to increase both the energy and the entropy of the system, or to decrease both together, viz., by imparting heat to any part of the system or by taking it away. For, if condition (1) is not satisfied, there must be some variation in the state of the system for which\n\n$$\\delta\\eta\\gt 0\\quad\\text{and}\\quad\\delta\\varepsilon=0;$$\n\ntherefore, by diminishing both the energy and the entropy of the system in its varied state, we shall obtain a state for which (considered as a variation from the original state)\n\n$$\\delta\\eta=0\\quad\\text{and}\\quad\\delta\\varepsilon\\lt 0;$$\n\ntherefore condition (2) is not satisfied. Conversely, if condition (2) is not satisfied, there must be a variation in the state of the system for which\n\n$$\\delta\\varepsilon\\lt 0\\quad\\text{and}\\quad\\delta\\eta=0;$$\n\nhence there must also be one for which\n\n$$\\delta\\varepsilon=0\\quad\\text{and}\\quad\\delta\\eta\\gt 0;$$\n\ntherefore condition (1) is not satisfied."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Heat exchange at fixed composition changes $\\varepsilon$ and $\\eta$ in the same sense ($\\mathrm{d}\\varepsilon=t\\,\\mathrm{d}\\eta$ for a simple system). So a forbidden $(\\delta\\eta\\gt 0)_{\\varepsilon}$ can be turned into a forbidden $(\\delta\\varepsilon\\lt 0)_{\\eta}$ by subtracting a little heat, and conversely."
+            },
+            {
+              "type": "forward",
+              "body": "Later Gibbs prefers form II — energy minimum at fixed entropy — because it treats $\\eta$ as an independent variable alongside $v$ and the $m_i$, matching the fundamental relation $\\mathrm{d}\\varepsilon=t\\,\\mathrm{d}\\eta-p\\,\\mathrm{d}v+\\sum\\mu_i\\,\\mathrm{d}m_i$."
+            }
+          ]
+        },
+        {
+          "id": "crit-3",
+          "label": "Stability vs neutrality",
+          "left": [
+            "The equations which express the condition of equilibrium, as also its statement in words, are to be interpreted in accordance with the general usage in respect to differential equations, that is, infinitesimals of higher orders than the first relatively to those which express the amount of change of the system are to be neglected. But to distinguish the different kinds of equilibrium in respect to stability, we must have regard to the absolute values of the variations. We will use the $\\Delta$ as the sign of variation in those equations which are to be construed strictly, i.e., in which infinitesimals of the higher orders are not to be neglected. With this understanding, we may express the necessary and sufficient conditions of the different kinds of equilibrium as follows;—for stable equilibrium\n\n$$(\\Delta\\eta)_{\\varepsilon}\\lt 0,\\quad\\text{i.e.,}\\quad(\\Delta\\varepsilon)_{\\eta}\\gt 0;\\tag{3}$$\n\nfor neutral equilibrium there must be some variations in the state of the system for which\n\n$$(\\Delta\\eta)_{\\varepsilon}=0,\\quad\\text{i.e.,}\\quad(\\Delta\\varepsilon)_{\\eta}=0;\\tag{4}$$\n\nwhile in general\n\n$$(\\Delta\\eta)_{\\varepsilon}\\leqq 0,\\quad\\text{i.e.,}\\quad(\\Delta\\varepsilon)_{\\eta}\\geqq 0;\\tag{5}$$\n\nand for unstable equilibrium there must be some variations for which\n\n$$(\\Delta\\eta)_{\\varepsilon}\\gt 0,\\tag{6}$$\n\ni.e., there must be some for which\n\n$$(\\Delta\\varepsilon)_{\\eta}\\lt 0,\\tag{7}$$\n\nwhile in general (5) still holds."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "$\\delta$ = first-order (linear) variation; $\\Delta$ = finite displacement kept exact. Stability needs the *strict* inequality for all nonzero finite allowed moves — a flat direction ($\\Delta=0$) is neutral (phase coexistence)."
+            },
+            {
+              "type": "context",
+              "body": "\"Possible variations\" exclude finite transport of matter between disconnected pieces of the same substance, and (when thermal contact is incomplete) entropy decreases of thermally isolated parts. Passive resistances (friction, metastability of allotropes) further restrict what counts as possible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heterogeneous-setup",
+      "heading": "Heterogeneous Masses in Contact",
+      "intro": "Simplest chemical case: matter in a rigid, impermeable, adiabatic envelope; no gravity, electricity, solid anisotropy, or capillarity.",
+      "blocks": [
+        {
+          "id": "het-1",
+          "label": "Setup",
+          "left": [
+            "The Conditions of Equilibrium for Heterogeneous Masses in Contact when Uninfluenced by Gravity, Electricity, Distortion of the Solid Masses, or Capillary Tensions.",
+            "In order to arrive as directly as possible at the most characteristic and essential laws of chemical equilibrium, we will first give our attention to a case of the simplest kind. We will examine the conditions of equilibrium of a mass of matter of various kinds enclosed in a rigid and fixed envelop, which is impermeable to and unalterable by any of the substances enclosed, and perfectly non-conducting to heat. We will suppose that the case is not complicated by the action of gravity, or by any electrical influences, and that in the solid portions of the mass the pressure is the same in every direction. We will farther simplify the problem by supposing that the variations of the parts of the energy and entropy which depend upon the surfaces separating heterogeneous masses are so small in comparison with the variations of the parts of the energy and entropy which depend upon the quantities of these masses, that the former may be neglected by the side of the latter; in other words, we will exclude the considerations which belong to the theory of capillarity.",
+            "It will be observed that the supposition of a rigid and non-conducting envelop enclosing the mass under discussion involves no real loss of generality, for if any mass of matter is in equilibrium, it would also be so, if the whole or any part of it were enclosed in an envelop as supposed; therefore the conditions of equilibrium for a mass thus enclosed are the general conditions which must always be satisfied in case of equilibrium."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Constraints fix total $\\eta$, total $v$, and total amounts of each independent component — so the isolated-system criterion $(\\delta\\varepsilon)_{\\eta}\\geqq 0$ becomes a constrained variational problem on the phases."
+            },
+            {
+              "type": "context",
+              "body": "Capillarity, gravity, and electrochemistry return later in the memoir. The \"envelope argument\" is Gibbs's way of saying: local equilibrium conditions are universal; the envelope just makes the constraints explicit."
+            },
+            {
+              "type": "forward",
+              "body": "Surface excesses and the Gibbs adsorption equation come from reinstating the surface terms omitted here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fundamental-equation",
+      "heading": "The Fundamental Equation",
+      "intro": "Energy of a homogeneous phase as a function of entropy, volume, and component amounts — the introduction of chemical potentials $\\mu_i$.",
+      "blocks": [
+        {
+          "id": "fund-1",
+          "label": "eq. (11)",
+          "left": [
+            "Conditions relating to the Equilibrium between the initially existing Homogeneous Parts of the given Mass.",
+            "Let us first consider the energy of any homogeneous part of the given mass, and its variation for any possible variation in the composition and state of this part. (By homogeneous is meant that the part in question is uniform throughout, not only in chemical composition, but also in physical state.) If we consider the amount and kind of matter in this homogeneous mass as fixed, its energy $\\varepsilon$ is a function of its entropy $\\eta$, and its volume $v$, and the differentials of these quantities are subject to the relation\n\n$$\\mathrm{d}\\varepsilon = t\\,\\mathrm{d}\\eta - p\\,\\mathrm{d}v,\\tag{11}$$\n\n$t$ denoting the (absolute) temperature of the mass, and $p$ its pressure. For $t\\,\\mathrm{d}\\eta$ is the heat received, and $p\\,\\mathrm{d}v$ the work done, by the mass during its change of state."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Combined first and second laws for a closed simple system (no composition change): $$\\mathrm{d}U = T\\,\\mathrm{d}S - P\\,\\mathrm{d}V.$$ Gibbs's sign for work is $+$ for work *done by* the system ($p\\,\\mathrm{d}v$ subtracted from $\\mathrm{d}\\varepsilon$)."
+            },
+            {
+              "type": "check",
+              "body": "From (11), read off $$t=(\\partial\\varepsilon/\\partial\\eta)_{v},\\qquad p=-(\\partial\\varepsilon/\\partial v)_{\\eta}.$$ What is Maxwell's relation $(\\partial t/\\partial v)_{\\eta}=-(\\partial p/\\partial\\eta)_{v}$?"
+            }
+          ]
+        },
+        {
+          "id": "fund-2",
+          "label": "eq. (12) — chemical potentials",
+          "left": [
+            "But if we consider the matter in the mass as variable, and write $m_1,m_2,\\ldots,m_n$ for the quantities of the various substances $S_1,S_2,\\ldots,S_n$ of which the mass is composed, $\\varepsilon$ will evidently be a function of $\\eta,v,m_1,m_2,\\ldots,m_n$, and we shall have for the complete value of the differential of $\\varepsilon$\n\n$$\\mathrm{d}\\varepsilon = t\\,\\mathrm{d}\\eta - p\\,\\mathrm{d}v + \\mu_1\\,\\mathrm{d}m_1 + \\mu_2\\,\\mathrm{d}m_2 + \\cdots + \\mu_n\\,\\mathrm{d}m_n,\\tag{12}$$\n\n$\\mu_1,\\mu_2,\\ldots,\\mu_n$ denoting the differential coefficients of $\\varepsilon$ taken with respect to $m_1,m_2,\\ldots,m_n$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Chemical potential",
+              "body": "$$\\mu_i = \\left(\\frac{\\partial\\varepsilon}{\\partial m_i}\\right)_{\\eta,v,m_{j\\neq i}}.$$ Modern notation usually uses $U(S,V,N_1,\\ldots,N_n)$ with mole numbers $N_i$; then $\\mu_i=(\\partial U/\\partial N_i)_{S,V,N_{j\\neq i}}$. Same object for mass or mole measures up to a unit choice."
+            },
+            {
+              "type": "why",
+              "body": "This is the *fundamental equation* of chemical thermodynamics: one differential that packages thermal, mechanical, and compositional work. Equilibrium between phases will force equality of the intensive conjugates $t$, $p$, and each $\\mu_i$."
+            },
+            {
+              "type": "forward",
+              "body": "Equation (12) is the origin of the modern Gibbs–Duhem relation (his (97) below) and of the Gibbs free energy $G=\\sum\\mu_i N_i$."
+            },
+            {
+              "type": "check",
+              "body": "Dimensionally, $\\mu_i$ has units of energy per unit of $m_i$. If $m_i$ is in moles, $\\mu_i$ is J/mol — the usual chemical-potential unit."
+            }
+          ]
+        },
+        {
+          "id": "fund-3",
+          "label": "Choice of components",
+          "left": [
+            "The substances $S_1,S_2,\\ldots,S_n$, of which we consider the mass composed, must of course be such that the values of the differentials $\\mathrm{d}m_1,\\mathrm{d}m_2,\\ldots,\\mathrm{d}m_n$ shall be independent, and shall express every possible variation in the composition of the homogeneous mass considered, including those produced by the absorption of substances different from any initially present. It may therefore be necessary to have terms in the equation relating to component substances which do not initially occur in the homogeneous mass considered, provided, of course, that these substances, or their components, are to be found in some part of the whole given mass.",
+            "If the conditions mentioned are satisfied, the choice of the substances which we are to regard as the components of the mass considered, may be determined entirely by convenience, and independently of any theory in regard to the internal constitution of the mass. The number of components will sometimes be greater, and sometimes less, than the number of chemical elements present. For example, in considering the equilibrium in a vessel containing water and free hydrogen and oxygen, we should be obliged to recognize three components in the gaseous part. But in considering the equilibrium of dilute sulphuric acid with the vapor which it yields, we should have only two components to consider in the liquid mass, sulphuric acid (anhydrous, or of any particular degree of concentration) and (additional) water.",
+            "For brevity's sake, we may call a substance $S_a$ an *actual* component of any homogeneous mass, to denote that the quantity $m_a$ of that substance in the given mass may be either increased or diminished (although we may have so chosen the other component substances that $m_a=0$); and we may call a substance $S_b$ a *possible* component to denote that it may be combined with, but cannot be subtracted from the homogeneous mass in question. In this case, as we have seen in the above example, we must so choose the component substances that $m_b=0$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Independently variable components** $=$ Gibbs's $n$ (modern \"$C$\" in the phase rule). Not the same as the number of chemical elements: reactions and stoichiometric constraints reduce $n$; free $\\mathrm{H}_2$ and $\\mathrm{O}_2$ alongside $\\mathrm{H}_2\\mathrm{O}$ *increase* it relative to \"just water.\""
+            },
+            {
+              "type": "why",
+              "body": "Actual vs possible: if a phase can only *gain* a species (cannot go negative), the equilibrium condition on $\\mu$ becomes an inequality — foreshadowing saturation and precipitation."
+            },
+            {
+              "type": "context",
+              "body": "Gibbs is deliberately agnostic about molecular constitution. Components are bookkeeping variables for open-system thermodynamics, not a commitment to atomic theory (still contested in 1876)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equilibrium-conditions",
+      "heading": "Conditions of Equilibrium between Homogeneous Parts",
+      "intro": "Varying the phases under fixed total entropy, volume, and component amounts yields equal temperature, pressure, and chemical potentials.",
+      "blocks": [
+        {
+          "id": "eq-1",
+          "label": "General variation (14)–(18)",
+          "left": [
+            "We will now suppose that the whole mass is divided into parts so that each part is homogeneous, and consider such variations in the energy of the system as are due to variations in the composition and state of the several parts remaining (at least approximately) homogeneous, and together occupying the whole space within the envelop. We will at first suppose the case to be such that the component substances are the same for each of the parts, each of the substances $S_1,S_2,\\ldots,S_n$ being an actual component of each part. If we distinguish the letters referring to the different parts by accents, the variation in the energy of the system may be expressed by $\\delta\\varepsilon'+\\delta\\varepsilon''+\\mathrm{etc.}$, and the general condition of equilibrium requires that\n\n$$\\delta\\varepsilon'+\\delta\\varepsilon''+\\mathrm{etc.}\\geqq 0\\tag{14}$$\n\nfor all variations which do not conflict with the equations of condition. These equations must express that the entropy of the whole given mass does not vary, nor its volume, nor the total quantities of any of the substances $S_1,S_2,\\ldots,S_n$. We will suppose that there are no other equations of condition. It will then be necessary for equilibrium that\n\n$$\\sum\\bigl(t\\,\\delta\\eta - p\\,\\delta v + \\mu_1\\,\\delta m_1 + \\cdots + \\mu_n\\,\\delta m_n\\bigr)\\geqq 0\\tag{15}$$\n\nfor any values of the variations for which\n\n$$\\sum\\delta\\eta=0,\\qquad\\sum\\delta v=0,\\qquad\\sum\\delta m_i=0\\quad(i=1,\\ldots,n).\\tag{16--18}$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Substitute (12) into each phase's $\\delta\\varepsilon$, sum, and constrain totals. Lagrange multipliers (or inspection) then force the intensive coefficients to match across phases."
+            },
+            {
+              "type": "why",
+              "body": "This is the master variational statement of multiphase chemical equilibrium under isolation."
+            }
+          ]
+        },
+        {
+          "id": "eq-2",
+          "label": "eqs. (19)–(21)",
+          "left": [
+            "For this it is evidently necessary and sufficient that\n\n$$t'=t''=t'''=\\mathrm{etc.},\\tag{19}$$\n\n$$p'=p''=p'''=\\mathrm{etc.},\\tag{20}$$\n\n$$\\mu_1'=\\mu_1''=\\mu_1'''=\\mathrm{etc.},\\quad \\mu_2'=\\mu_2''=\\cdots,\\quad \\ldots,\\quad \\mu_n'=\\mu_n''=\\cdots.\\tag{21}$$\n\nEquations (19) and (20) express the conditions of thermal and mechanical equilibrium, viz., that the temperature and the pressure must be constant throughout the whole mass. In equations (21) we have the conditions characteristic of chemical equilibrium. If we call a quantity $\\mu_x$ as defined by such an equation as (12), the *potential* for the substance $S_x$ in the homogeneous mass considered, these conditions may be expressed as follows:—",
+            "The potential for each component substance must be constant throughout the whole mass.",
+            "It will be remembered that we have supposed that there is no restriction upon the freedom of motion or combination of the component substances, and that each is an actual component of all parts of the given mass."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern phase-equilibrium conditions for coexisting phases $\\alpha,\\beta,\\ldots$: $$T^{(\\alpha)}=T^{(\\beta)}=\\cdots,\\quad P^{(\\alpha)}=P^{(\\beta)}=\\cdots,\\quad \\mu_i^{(\\alpha)}=\\mu_i^{(\\beta)}=\\cdots.$$\n\nGibbs invented the name **potential** for $\\mu$ in this chemical sense."
+            },
+            {
+              "type": "why",
+              "body": "Thermal equilibrium $\\leftrightarrow$ equal $t$; mechanical $\\leftrightarrow$ equal $p$; chemical $\\leftrightarrow$ equal $\\mu_i$. One intensive conjugate per extensive exchangeable."
+            },
+            {
+              "type": "forward",
+              "body": "Van't Hoff, Roozeboom, and Duhem built physical chemistry on these equalities. Electrochemical potentials later add $z_i F\\phi$ terms when charges and voltages appear."
+            },
+            {
+              "type": "check",
+              "body": "For ice–water–vapor at the triple point, how many independent $\\mu$ equalities are there for a one-component system, and what do they fix?"
+            }
+          ]
+        },
+        {
+          "id": "eq-3",
+          "label": "Possible components",
+          "left": [
+            "But if any of the substances $S_1,S_2,\\ldots,S_n$ are only possible components of some parts of the given mass, the variation $\\delta m$ of the quantity of such a substance in such a part cannot have a negative value, so that the general condition of equilibrium (15) does not require that the potential for that substance in that part should be equal to the potential for the same substance in the parts of which it is an actual component, but only that it shall not be less. In this case instead of (21) we may write $\\mu_1=M_1$ for all parts of which $S_1$ is an actual component, and $\\mu_1\\geqq M_1$ for all parts of which $S_1$ is a possible (but not actual) component — and likewise for each of the other substances — $M_1,M_2$, etc., denoting constants of which the value is only determined by these equations.",
+            "Whenever, therefore, each of the different homogeneous parts of the given mass may be regarded as composed of some or of all of the same set of substances, no one of which can be formed out of the others, the condition which (with equality of temperature and pressure) is necessary and sufficient for equilibrium between the different parts of the given mass may be expressed as follows:—",
+            "The potential for each of the component substances must have a constant value in all parts of the given mass of which that substance is an actual component, and have a value not less than this in all parts of which it is a possible component."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "If species $i$ is absent from phase $\\alpha$ but could enter: $$\\mu_i^{(\\alpha)}\\geqq \\mu_i^{\\mathrm{(bulk\\,where\\,present)}}.$$ Equality holds when the species is present (actual). Strict inequality means the phase is unsaturated with respect to absorbing that species."
+            },
+            {
+              "type": "why",
+              "body": "This is the thermodynamic content of \"solubility product\" / saturation: you cannot force $\\mu$ equality for a species that is not actually present; you only forbid $\\mu$ from being *lower* in a place that could absorb it (which would make absorption spontaneous)."
+            }
+          ]
+        },
+        {
+          "id": "eq-4",
+          "label": "Reaction constraint (29)",
+          "left": [
+            "We will now suppose that the substances $S_1,S_2,\\ldots,S_n$ are not all independent of each other, i.e., that some of them can be formed out of others. We will first consider a very simple case. Let $S_3$ be composed of $S_1$ and $S_2$ combined in the ratio of $a$ to $b$, $S_1$ and $S_2$ occurring as actual components in some parts of the given mass, and $S_3$ in other parts, which do not contain $S_1$ and $S_2$ as separately variable components. The general condition of equilibrium will still have the form of (15) with certain of the terms of the form $\\mu\\,\\delta m$ omitted. It may be written more briefly\n\n$$\\sum(t\\,\\delta\\eta)-\\sum(p\\,\\delta v)+\\sum(\\mu_1\\,\\delta m_1)+\\sum(\\mu_2\\,\\delta m_2)+\\cdots+\\sum(\\mu_n\\,\\delta m_n)\\geqq 0.\\tag{23}$$",
+            "But instead of three separate conservation conditions for $m_1$, $m_2$, and $m_3$, stoichiometry supplies two:\n\n$$\\sum\\delta m_1 + \\frac{a}{a+b}\\sum\\delta m_3 = 0,\\qquad \\sum\\delta m_2 + \\frac{b}{a+b}\\sum\\delta m_3 = 0.\\tag{25}$$",
+            "When the particular conditions (19), (20), (22) already obtained are satisfied, the general condition reduces to a relation among the constant potentials $M_1,M_2,M_3$ in the several parts. Eliminating with (25) yields, since $\\sum\\delta m_3$ may be either positive or negative,\n\n$$a M_1 + b M_2 = (a+b) M_3,\\tag{29}$$\n\nwhich is the additional condition of equilibrium which is necessary in this case."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "OCR / condensation",
+              "body": "Gibbs's printed (25) writes the stoichiometric weights as $a/(a+b)$ and $b/(a+b)$ multiplying $\\sum\\delta m_3$. Wikisource OCR glues those fractions; KaTeX here restores the standard mass-fraction form. The bridge from (23) to (29) is condensed from several intermediate equations in the memoir."
+            },
+            {
+              "type": "notation",
+              "body": "For a reaction $\\nu_1 S_1+\\nu_2 S_2\\rightleftharpoons \\nu_3 S_3$, equilibrium requires $\\sum\\nu_i\\mu_i=0$. Gibbs's (29) is that statement for $S_3$ made from $a$ parts $S_1$ and $b$ parts $S_2$ per $(a+b)$ of compound (mass units)."
+            },
+            {
+              "type": "derivation",
+              "body": "Independent variations of total component amounts are reduced by stoichiometric constraints. After imposing equal $t,p,\\mu$ where free exchange is allowed, the remaining reaction coordinate forces a linear relation among the $M_i$."
+            },
+            {
+              "type": "forward",
+              "body": "Affinity $A=-\\sum\\nu_i\\mu_i$ (De Donder): equilibrium when $A=0$. Gibbs has the condition without the later affinity language."
+            },
+            {
+              "type": "check",
+              "body": "For $\\mathrm{H}_2+\\tfrac12\\mathrm{O}_2\\rightleftharpoons\\mathrm{H}_2\\mathrm{O}$, write Gibbs's balance among $\\mu_{\\mathrm{H}_2}$, $\\mu_{\\mathrm{O}_2}$, $\\mu_{\\mathrm{H}_2\\mathrm{O}}$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omitted-middle",
+      "heading": "Omitted: surfaces, fields, and applications",
+      "intro": "Large stretches of the 1876–78 memoir are cut from this selection.",
+      "blocks": [
+        {
+          "id": "omit-1",
+          "label": "Editorial note",
+          "left": [
+            "*[Omitted from this selection: the formation of new phases; stability against infinitesimal inhomogeneity; solid–fluid equilibria with anisotropic stress; diaphragms and osmosis; gravity; capillarity and curved interfaces; and the long applied chapters that follow the fundamental-equation discussion.]*",
+            "We resume at Gibbs's definition of fundamental equations and the potentials $\\psi$, $\\chi$, $\\zeta$, then at \"On Coexistent Phases of Matter,\" where the phase rule appears."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Full text: Trans. Conn. Acad. 3, 108–248 and 343–524; reprint in *Scientific Papers* Vol. I, pp. 55–353. Wikisource Chapter IIIa covers the first part of that reprint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fundamental-equations-section",
+      "heading": "Definition and Properties of Fundamental Equations",
+      "intro": "Any one of several equivalent equations — $\\varepsilon(\\eta,v,m_i)$, $\\psi(t,v,m_i)$, $\\chi(\\eta,p,m_i)$, $\\zeta(t,p,m_i)$, or a relation among $t,p,\\mu_i$ — determines all thermal, mechanical, and chemical properties of a homogeneous phase.",
+      "blocks": [
+        {
+          "id": "fe-1",
+          "label": "What experiment must give",
+          "left": [
+            "The solution of the problems of equilibrium which we have been considering has been made to depend upon the equations which express the relations between the energy, entropy, volume, and the quantities of the various components, for homogeneous combinations of the substances which are found in the given mass. The nature of such equations must be determined by experiment. As, however, it is only differences of energy and of entropy that can be measured, or indeed, that have a physical meaning, the values of these quantities are so far arbitrary, that we may choose independently for each simple substance the state in which its energy and its entropy are both zero.",
+            "We know, however, *a priori*, that if the quantity of any homogeneous mass containing $n$ independently variable components varies and not its nature or state, the quantities $\\varepsilon,\\eta,v,m_1,m_2,\\ldots,m_n$ will all vary in the same proportion; therefore it is sufficient if we learn from experiment the relation between all but any one of these quantities for a given constant value of that one. … In any case, it is only a function of $n+1$ independent variables, of which the form is to be determined by experiment."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Extensivity: $\\varepsilon(\\lambda\\eta,\\lambda v,\\lambda m)=\\lambda\\varepsilon(\\eta,v,m)$. Euler's theorem will give $\\varepsilon=t\\eta-pv+\\sum\\mu_i m_i$ — equation (93) below."
+            },
+            {
+              "type": "context",
+              "body": "Zero points of $\\varepsilon$ and $\\eta$ for each element are conventional; compounds' $\\varepsilon$ and $\\eta$ are then fixed by formation paths. Modern thermochemical tables use the same freedom (standard states)."
+            }
+          ]
+        },
+        {
+          "id": "fe-2",
+          "label": "eqs. (86)–(92) — ψ, χ, ζ",
+          "left": [
+            "Now if $\\varepsilon$ is a known function of $\\eta,v,m_1,m_2,\\ldots,m_n$, as by equation (12)\n\n$$\\mathrm{d}\\varepsilon = t\\,\\mathrm{d}\\eta - p\\,\\mathrm{d}v + \\mu_1\\,\\mathrm{d}m_1 + \\mu_2\\,\\mathrm{d}m_2 + \\cdots + \\mu_n\\,\\mathrm{d}m_n,\\tag{86}$$\n\nthen $t,p,\\mu_1,\\ldots,\\mu_n$ are functions of the same variables, which may be derived from the original function by differentiation. … A single equation from which all these relations may be deduced we will call a *fundamental equation* for the substance in question.",
+            "Let $$\\psi=\\varepsilon-t\\eta.\\tag{87}$$ Then $$\\mathrm{d}\\psi=-\\eta\\,\\mathrm{d}t - p\\,\\mathrm{d}v + \\sum\\mu_i\\,\\mathrm{d}m_i.\\tag{88}$$",
+            "Let $$\\chi=\\varepsilon+pv.\\tag{89}$$ Then $$\\mathrm{d}\\chi=t\\,\\mathrm{d}\\eta + v\\,\\mathrm{d}p + \\sum\\mu_i\\,\\mathrm{d}m_i.\\tag{90}$$",
+            "Let $$\\zeta=\\varepsilon-t\\eta+pv.\\tag{91}$$ Then $$\\mathrm{d}\\zeta=-\\eta\\,\\mathrm{d}t + v\\,\\mathrm{d}p + \\sum\\mu_i\\,\\mathrm{d}m_i.\\tag{92}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern names: $\\psi$ = Helmholtz free energy $F=U-TS$; $\\chi$ = enthalpy $H=U+PV$; $\\zeta$ = Gibbs free energy $G=U-TS+PV$. Gibbs's letters predate the standard $F,H,G$ notation."
+            },
+            {
+              "type": "why",
+              "body": "Legendre transforms swap which variables are natural. Chemistry at fixed $t$ and $p$ lives in $\\zeta(t,p,m_i)$ — hence $G$."
+            },
+            {
+              "type": "check",
+              "body": "From (92), show $$\\mu_i=(\\partial\\zeta/\\partial m_i)_{t,p,m_{j\\neq i}}.$$ Why is that the convenient laboratory definition?"
+            }
+          ]
+        },
+        {
+          "id": "fe-3",
+          "label": "eqs. (93)–(97) — Euler + Gibbs–Duhem",
+          "left": [
+            "If we integrate (86), supposing the quantity of the compound substance considered to vary from zero to any finite value, its nature and state remaining unchanged, we obtain\n\n$$\\varepsilon = t\\eta - pv + \\mu_1 m_1 + \\mu_2 m_2 + \\cdots + \\mu_n m_n,\\tag{93}$$\n\nand by (87), (89), (91)\n\n$$\\psi = -pv + \\sum\\mu_i m_i,\\qquad \\chi = t\\eta + \\sum\\mu_i m_i,\\qquad \\zeta = \\sum\\mu_i m_i.\\tag{94--96}$$",
+            "If we differentiate (93) in the most general manner, and compare the result with (86), we obtain\n\n$$-v\\,\\mathrm{d}p + \\eta\\,\\mathrm{d}t + m_1\\,\\mathrm{d}\\mu_1 + m_2\\,\\mathrm{d}\\mu_2 + \\cdots + m_n\\,\\mathrm{d}\\mu_n = 0,\\tag{97}$$\n\nor $$\\mathrm{d}p = \\frac{\\eta}{v}\\,\\mathrm{d}t + \\sum_i \\frac{m_i}{v}\\,\\mathrm{d}\\mu_i.\\tag{98}$$",
+            "Hence, there is a relation between the $n+2$ quantities $t,p,\\mu_1,\\ldots,\\mu_n$, which, if known, will enable us to find in terms of these quantities all the ratios of the $n+2$ quantities $\\eta,v,m_1,\\ldots,m_n$. … Any equation between $\\varepsilon,\\eta,v,m_i$; or $\\psi,t,v,m_i$; or $\\chi,\\eta,p,m_i$; or $\\zeta,t,p,m_i$; or $t,p,\\mu_i$ is a fundamental equation, and any such is entirely equivalent to any other.",
+            "The potentials admit the equivalent definitions\n\n$$\\mu_1 = \\left(\\frac{\\partial\\varepsilon}{\\partial m_1}\\right)_{\\eta,v,m} = \\left(\\frac{\\partial\\psi}{\\partial m_1}\\right)_{t,v,m} = \\left(\\frac{\\partial\\chi}{\\partial m_1}\\right)_{\\eta,p,m} = \\left(\\frac{\\partial\\zeta}{\\partial m_1}\\right)_{t,p,m},\\tag{104}$$\n\netc. It will be observed that the quantities in the set $t,p,\\mu_i$ are all independent of the quantity of the mass considered, and are those which must, in general, have the same value in contiguous masses in equilibrium."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Gibbs–Duhem",
+              "body": "From Euler: $\\varepsilon=t\\eta-pv+\\sum\\mu_i m_i$. Differentiate and subtract (86): $$\\eta\\,\\mathrm{d}t - v\\,\\mathrm{d}p + \\sum m_i\\,\\mathrm{d}\\mu_i=0.$$ That is (97) — the Gibbs–Duhem equation. Intensive variables are not all independent."
+            },
+            {
+              "type": "forward",
+              "body": "$\\zeta=\\sum\\mu_i m_i$ is why chemical equilibrium at fixed $T,P$ is often stated as minimization of $G$, with $\\mu_i$ as partial molar Gibbs energies."
+            },
+            {
+              "type": "check",
+              "body": "For a binary mixture at fixed $T,P$, Gibbs–Duhem says $x_1\\mathrm{d}\\mu_1+x_2\\mathrm{d}\\mu_2=0$. If $\\mu_1$ rises with composition, what must $\\mu_2$ do?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-rule",
+      "heading": "On Coexistent Phases of Matter",
+      "intro": "Definition of phase; counting independent variations among $r$ coexistent phases — the phase rule $n+2-r$.",
+      "blocks": [
+        {
+          "id": "pr-1",
+          "label": "Phase defined",
+          "left": [
+            "In considering the different homogeneous bodies which can be formed out of any set of component substances, it will be convenient to have a term which shall refer solely to the composition and thermodynamic state of any such body without regard to its quantity or form. We may call such bodies as differ in composition or state different *phases* of the matter considered, regarding all bodies which differ only in quantity and form as different examples of the same phase. Phases which can exist together, the dividing surfaces being plane, in an equilibrium which does not depend upon passive resistances to change, we shall call *coexistent*."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Phase** = a homogeneous composition + thermodynamic state (not a particular sample). **Coexistent** = able to sit in plane contact at equilibrium without metastability props."
+            },
+            {
+              "type": "forward",
+              "body": "This is the word \"phase\" as used in the phase rule, phase diagrams, and \"phase transitions.\""
+            }
+          ]
+        },
+        {
+          "id": "pr-2",
+          "label": "The phase rule",
+          "left": [
+            "If a homogeneous body has $n$ independently variable components, the phase of the body is evidently capable of $n+1$ independent variations. A system of $r$ coexistent phases, each of which has the same $n$ independently variable components is capable of $n+2-r$ variations of phase. For the temperature, the pressure, and the potentials for the actual components have the same values in the different phases, and the variations of these quantities are by (97) subject to as many conditions as there are different phases. Therefore, the number of independent variations in the values of these quantities, i.e., the number of independent variations of phase of the system, will be $n+2-r.$",
+            "Or, when the $r$ bodies considered have not the same independently variable components, if we still denote by $n$ the number of independently variable components of the $r$ bodies taken as a whole, the number of independent variations of phase of which the system is capable will still be $n+2-r$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Phase rule",
+              "body": "Gibbs: variance $$f = n + 2 - r.$$ Modern schoolbook form $$F = C - P + 2,$$ with $C\\leftrightarrow n$ (components), $P\\leftrightarrow r$ (phases). The $+2$ counts temperature and pressure as intensive variables beyond the $n$ potentials (or $n-1$ independent compositions per phase, same counting)."
+            },
+            {
+              "type": "derivation",
+              "body": "Intensive list: $t$, $p$, and $n$ potentials $\\mu_i$ — $n+2$ numbers — equalized across phases. Each phase supplies one Gibbs–Duhem constraint (97). Net freedom: $(n+2)-r$."
+            },
+            {
+              "type": "why",
+              "body": "This single counting rule organizes boiling-point curves, eutectics, triple points, and invariant reactions without solving the full fundamental equations."
+            },
+            {
+              "type": "check",
+              "body": "Compute $f$ for (i) liquid water + vapor ($n=1,r=2$); (ii) ice+water+vapor ($n=1,r=3$); (iii) salt+saturated solution+vapor+ice ($n=2$). Which are invariant?"
+            }
+          ]
+        },
+        {
+          "id": "pr-3",
+          "label": "Examples — invariant systems",
+          "left": [
+            "Hence, if $r=n+2$, no variation in the phases (remaining coexistent) is possible. It does not seem probable that $r$ can ever exceed $n+2$. An example of $n=1$ and $r=3$ is seen in the coexistent solid, liquid, and gaseous forms of any substance of invariable composition. It seems not improbable that in the case of sulphur and some other simple substances there is more than one triad of coexistent phases; but it is entirely improbable that there are four coexistent phases of any simple substance. An example of $n=2$ and $r=4$ is seen in a solution of a salt in water in contact with vapor of water and two different kinds of crystals of the salt."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Water's triple point: $f=1+2-3=0$ — unique $t,p$. Sulphur: rhombic/monoclinic/liquid/vapor give multiple triple points on the $p$–$T$ diagram. Salt hydrates and polymorphs realize $n=2$, $r=4$ invariant points."
+            },
+            {
+              "type": "forward",
+              "body": "Roozeboom's school made Gibbs's counting operational for metallurgy and salt chemistry in the 1880s–90s — decades after this paragraph."
+            },
+            {
+              "type": "check",
+              "body": "Why does Gibbs say $r\\gt n+2$ is \"not probable\"? What would a negative variance mean physically for plane interfaces?"
+            }
+          ]
+        },
+        {
+          "id": "pr-4",
+          "label": "Monovariance setup",
+          "left": [
+            "Concerning $n+1$ Coexistent Phases.",
+            "We will now seek the differential equation which expresses the relation between the variations of the temperature and the pressure in a system of $n+1$ coexistent phases ($n$ denoting, as before, the number of independently variable components in the system taken as a whole). In this case we have $n+1$ equations of the general form of (97) (one for each of the coexistent phases), in which we may distinguish the quantities $\\eta,v,m_1,m_2,$ etc., relating to the different phases by accents. But $t$ and $p$ will each have the same value throughout, and the same is true of $\\mu_1,\\mu_2,$ etc., so far as each of these occurs in the different equations.",
+            "*[Editorial note: the subsequent elimination among the $n+1$ Gibbs–Duhem equations, yielding the coexistence slope $\\mathrm{d}p/\\mathrm{d}t$ (Clausius–Clapeyron for $n=1$), is omitted here; see the memoir immediately following this paragraph.]*"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Monovariant systems ($f=1$): coexistence curves $p=p(t)$. For one component, two phases, the eliminated system becomes $$\\frac{\\mathrm{d}p}{\\mathrm{d}t}=\\frac{\\Delta\\eta}{\\Delta v}=\\frac{L}{t\\,\\Delta v}.$$"
+            },
+            {
+              "type": "why",
+              "body": "Gibbs embeds Clapeyron in the same potential-counting framework as the phase rule — coexistence slopes are what remain when variance is one."
+            },
+            {
+              "type": "check",
+              "body": "For ice–water, $\\Delta v\\lt 0$ while $L\\gt 0$. Which way does the melting curve slope in the $p$–$T$ plane?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omitted-remainder",
+      "heading": "Remainder of the memoir (omitted)",
+      "blocks": [
+        {
+          "id": "omit-2",
+          "label": "Editorial note",
+          "left": [
+            "*[The remainder of \"On the Equilibrium of Heterogeneous Substances\" — geometric representation by surfaces of dissipated energy, further stability criteria, and the applied Part II (1878) — is omitted from this selected reading.]*",
+            "Open the Wikisource or Archive reprint for capillarity, electrochemical systems, and the many worked examples that made the memoir a handbook for physical chemistry."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "What you have is the spine: $(\\delta\\varepsilon)_{\\eta}\\geqq 0$ $\\rightarrow$ $\\mathrm{d}\\varepsilon=t\\,\\mathrm{d}\\eta-p\\,\\mathrm{d}v+\\sum\\mu\\,\\mathrm{d}m$ $\\rightarrow$ equal $t,p,\\mu$ $\\rightarrow$ $f=n+2-r$."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

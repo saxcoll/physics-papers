@@ -1110,7 +1110,7 @@
       "citation": "Transactions of the Connecticut Academy of Arts and Sciences 3 (1876–1878), 108–248",
       "language": "en",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Gibbs's monumental memoir on chemical thermodynamics. Chemical potential, phase equilibria, and the conditions for heterogeneous equilibrium are set out with geometric and analytic precision. Selected: the equilibrium criteria and definition of potentials.",
       "prerequisites": [],
       "estimatedMinutes": 150,
@@ -1126,14 +1126,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "Internet Archive / Connecticut Academy",
-          "url": "https://archive.org/details/onequilibriumhe00gibbgoog",
-          "edition": "Trans. Conn. Acad. 3 (1876–1878); selected"
+          "name": "Wikisource / Scientific Papers of J. Willard Gibbs (1906)",
+          "url": "https://en.wikisource.org/wiki/Scientific_Papers_of_Josiah_Willard_Gibbs,_Volume_1/Chapter_IIIa",
+          "edition": "Longmans, Green, 1906 reprint of Trans. Conn. Acad. 3 (1876–1878); selected"
         },
         "attribution": "Original English, 1876–78. US public domain.",
-        "notes": "English original published 1876–78. Hosted selected sections from public-domain sources.",
+        "notes": "Selected English original (fundamental equation, equilibrium conditions, phase rule) hosted from the public-domain 1906 Scientific Papers Vol. I as proofread on Wikisource. Equations cleaned from flattened OCR; not the full 300-page memoir.",
         "scope": "selected"
-      }
+      },
+      "blockCount": 21
     },
     {
       "id": "hertz-1888-electric-waves",
@@ -1497,7 +1498,7 @@
       "citation": "Annalen der Physik 22 (1907), 180–190",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Einstein applies Planck's energy quanta to oscillators in a solid, predicting that specific heats fall at low temperature. The first quantum theory of solids and a bridge from black-body radiation to matter.",
       "prerequisites": [
         "planck-1901-distribution"
@@ -1516,14 +1517,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Annalen der Physik / Einstein Papers",
+          "name": "Annalen der Physik (Internet Archive / Einstein Papers German images)",
           "url": "https://einsteinpapers.press.princeton.edu/vol2-doc/380",
-          "edition": "22 (1907), 180–190"
+          "edition": "Annalen der Physik 22 (1907), 180–190; IA sim_annalen-der-physik_1907_22_1"
         },
-        "attribution": "Working translation from Einstein's 1907 German text (US PD).",
-        "notes": "Original German US PD (1907). Fresh working translation.",
+        "attribution": "Working translation from Einstein's 1907 German Annalen text (US public domain).",
+        "notes": "Original German US PD (1907). Fresh working translation from Annalen scans (MPIWG ECHO / Internet Archive OCR); German page images also at Einstein Papers Project vol. 2 doc 380. Not the copyrighted Collected Papers English translation. Scope: full paper (~10 pages).",
         "scope": "full"
-      }
+      },
+      "blockCount": 17
     },
     {
       "id": "einstein-1911-light-deflection",
@@ -2132,8 +2134,8 @@
       "citation": "Zeitschrift für Physik 26 (1924), 178–181",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "Bose derives Planck's law by counting indistinguishable light quanta in phase-space cells — Bose–Einstein statistics — without classical wave assumptions. Einstein immediately generalized it to gas molecules.",
+      "status": "complete",
+      "overview": "Bose derives Planck's law by counting indistinguishable light quanta in phase-space cells of volume h³ — without classical oscillator–aether mode counting or the correspondence principle. Maximizing the thermodynamic probability of cell occupation numbers yields the Planck factor 1/(e^{hν/kT}−1); polarization doubles the cell count to recover 8πν²/c³. Einstein's translator's note announces the same method for the ideal gas (Bose–Einstein statistics).",
       "prerequisites": [
         "planck-1901-distribution",
         "einstein-1905-photoelectric"
@@ -2154,12 +2156,13 @@
         "source": {
           "name": "Zeitschrift für Physik",
           "url": "https://doi.org/10.1007/BF01327326",
-          "edition": "26 (1924), 178–181"
+          "edition": "26 (1924), 178–181; German text read from Internet Archive scan zeitschrift-fuer-physik-a-atoms-and-nuclei_1924_26"
         },
-        "attribution": "Working translation from Bose's 1924 German text (US PD).",
-        "notes": "Original German publication US PD (1924). Fresh working translation.",
+        "attribution": "Working translation from Bose's 1924 German ZfP text (Einstein's translation of Bose's English manuscript; US PD).",
+        "notes": "Original German publication in Zeitschrift für Physik 26 (1924), 178–181 is US public domain (published before 1930). Left column is a fresh working translation for this project from the IA scan of ZfP 26 (https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1924_26), cross-checked against a teaching scan of the same pages — not copied from modern English translations (Theimer–Heller, AIP, Montambaux, etc.). Publisher DOI: https://doi.org/10.1007/BF01327326. Scope: full paper including Einstein's translator's note. Some Fraktur display equations were reconstructed where OCR was damaged.",
         "scope": "full"
-      }
+      },
+      "blockCount": 13
     },
     {
       "id": "pauli-1925-exclusion",
@@ -2376,7 +2379,7 @@
       "citation": "Zeitschrift für Physik 36 (1926), 902–912",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Fermi quantizes an ideal gas with Pauli exclusion, obtaining Fermi–Dirac statistics and the zero-point pressure of a degenerate electron gas — foundation of electron theory in metals and white dwarfs.",
       "prerequisites": [
         "pauli-1925-exclusion",
@@ -2396,14 +2399,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Zeitschrift für Physik",
-          "url": "https://doi.org/10.1007/BF01400221",
+          "name": "Zeitschrift für Physik (Internet Archive scan)",
+          "url": "https://archive.org/details/sim_zeitschrift-fuer-physik-a-atoms-and-nuclei_zeitschrift-fuer-physik_1926_36",
           "edition": "36 (1926), 902–912"
         },
         "attribution": "Working translation from Fermi's 1926 German text (US PD).",
-        "notes": "Original German US PD (1926). Fresh working translation.",
+        "notes": "Original German US public domain (1926). Left column is a fresh working English translation written for this project from the Internet Archive Z. Phys. 36 scan (cross-checked against the ETHW German PDF); not copied from Zannoni, Montambaux, Jantzen, or other modern copyrighted translations. Also catalogued as DOI https://doi.org/10.1007/BF01400221. Scope: full paper.",
         "scope": "full"
-      }
+      },
+      "blockCount": 16
     },
     {
       "id": "heisenberg-1927-uncertainty",

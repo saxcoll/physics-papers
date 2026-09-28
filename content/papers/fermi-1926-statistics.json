@@ -2,7 +2,413 @@
   "id": "fermi-1926-statistics",
   "title": "On the Quantization of the Ideal Monatomic Gas",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Fermi's 1926 Zeitschrift für Physik paper (US public domain German), written for this project from the Internet Archive scan of Z. Phys. 36 and the ETHW German PDF. It is not copied from Zannoni (arXiv cond-mat/9912229), Montambaux, Jantzen, or other modern copyrighted translations. Display math reconstructs formulae from the German scan where OCR of subscripts is damaged; any residual uncertainty is flagged on the right.",
+  "sections": [
+    {
+      "id": "programme",
+      "heading": "Programme: Nernst's theorem and gas degeneracy",
+      "intro": "Fermi states why classical ideal-gas laws must fail at low $T$, and announces that only Pauli's exclusion rule will be assumed.",
+      "blocks": [
+        {
+          "id": "abs-1",
+          "label": "p. 902 abstract",
+          "left": [
+            "If Nernst's heat theorem is to retain its validity also for the ideal gas, one must assume that the laws of ideal gases at low temperatures deviate from the classical ones. The cause of this degeneracy is to be sought in a quantization of the molecular motions. In all theories of degeneracy more or less arbitrary assumptions are always made about the statistical behaviour of the molecules, or about their quantization. In the present work only the assumption first stated by Pauli and grounded on numerous spectroscopic facts is used: that in a system there can never occur two equivalent elements whose quantum numbers agree completely. With this hypothesis the equation of state and the internal energy of the ideal gas are derived; the entropy value for high temperatures agrees with the Stern–Tetrode value."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "One hypothesis only",
+              "body": "Programme sentence: drop ad hoc counting rules for gas molecules; import Pauli's spectroscopic exclusion into translational quantum numbers. That single constraint will force a new statistics."
+            },
+            {
+              "type": "context",
+              "body": "Received 24 March 1926; preliminary Italian note: *Lincei Rend.* (6) **3**, 145 (1926). Prerequisites: Pauli's exclusion (*Z. Phys.* **31**, 765, 1925) and the Einstein–Bose gas papers of 1924–25, which Fermi will say give *opposite* deviations from $pV=NkT$."
+            },
+            {
+              "type": "forward",
+              "body": "The distribution derived below is Fermi–Dirac statistics. Dirac's independent treatment of exclusion in quantum mechanics appears the same year (*Proc. R. Soc. A* **112**, 661, 1926)."
+            }
+          ]
+        },
+        {
+          "id": "intro-1",
+          "label": "p. 902 ¶1–2",
+          "left": [
+            "In classical thermodynamics the molecular heat (at constant volume) is set equal to $$c=\\tfrac{3}{2}k.\\qquad\\mathrm{(I)}$$\n\nIf, however, one wishes to be able to apply Nernst's heat theorem also to the ideal gas, one must regard (I) merely as an approximation for high temperatures, since $c$ must vanish in the limit $T\\to 0$. One is therefore compelled to assume that the motion of the molecules of ideal gases is quantized; this quantization manifests itself at low temperatures through certain degeneracy phenomena, so that both the specific heat and the equation of state will deviate from their classical expressions.",
+            "The purpose of the present work is to present a method for the quantization of the ideal gas which, in our view, is as independent as possible of arbitrary assumptions about the statistical behaviour of the gas molecules."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Here $c$ is the heat capacity *per molecule* at constant volume. Classically $\\overline{\\tfrac{1}{2}mv^2}=\\tfrac{3}{2}kT$ implies $c_V=\\tfrac{3}{2}k$ per molecule (or $\\tfrac{3}{2}R$ per mole). Nernst's theorem (third law) requires $S\\to$ a universal constant as $T\\to 0$, hence $c\\to 0$ so the entropy integral converges."
+            },
+            {
+              "type": "check",
+              "body": "Why does a temperature-independent $c_V=\\tfrac{3}{2}k$ make $\\int_0^T (c_V/T')\\,dT'$ diverge, spoiling an absolute entropy?"
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "p. 902–903",
+          "left": [
+            "In recent times numerous attempts have been made to establish the equation of state of ideal gases.*) The equations of state of the various authors and ours differ from one another and from the classical equation of state $pV=NkT$ by terms which become appreciable only at very low temperatures and large pressures; unfortunately the deviations of real gases from the ideal ones are greatest precisely under these circumstances, so that the degeneracy phenomena—which are in themselves by no means insignificant—have so far not been observable. It is in any case not impossible that a deeper knowledge of the equations of state of gases will make it possible to separate the degeneracy from the other deviations from the equation $pV=NkT$, so that an experimental decision among the various degeneracy theories becomes possible."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Einstein vs Fermi",
+              "body": "Fermi's footnote cites Einstein (*Berl. Ber.* 1924, 261; 1925, 3 & 18) and Planck (1925). He notes kinship with Einstein in abandoning statistical independence of molecules, but \"the kind of dependence with us is quite different,\" and \"the end result for the deviations from the classical equation of state is even found to be *opposite*.\" Bose–Einstein: pressure *below* $nkT$ (attraction-like). Fermi–Dirac: pressure *above* $nkT$ (exclusion)."
+            },
+            {
+              "type": "forward",
+              "body": "Direct observation of Fermi degeneracy in dilute atomic gases waited until ultracold Fermi gases (e.g. DeMarco–Jin 1999). Electron gases in metals were already strongly degenerate; Sommerfeld applied these statistics to metals in 1927–28—Fermi himself does *not* treat conduction electrons in this paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pauli-rule",
+      "heading": "Why ordinary quantization fails; Pauli's rule for the gas",
+      "intro": "Independent Bohr–Sommerfeld quantization of each molecule washes out in a large box. Fermi imports Pauli exclusion on the full set of quantum numbers, including translation.",
+      "blocks": [
+        {
+          "id": "s1-box",
+          "label": "p. 903–904",
+          "left": [
+            "In order to be able to apply the quantum rules to the motion of the molecules of our ideal gas, one can proceed in various ways; the end result, however, always remains the same. For example we may think of the molecules as enclosed in a parallelepipedal vessel with elastically reflecting walls; thereby the motion of the molecule flying back and forth between the walls becomes conditionally periodic and can therefore be quantized; more generally one may think of the molecules as placed in such an external force field that their motion becomes conditionally periodic; the assumption that the gas is ideal permits us to neglect the mechanical actions of the molecules on one another, so that their mechanical motion takes place only under the influence of the external force.",
+            "It is clear, however, that the quantization of the molecular motions carried out under the assumption of complete independence of the molecules from one another is not sufficient to account for the expected degeneracy. One recognizes this best in the example of molecules enclosed in a vessel: when the linear dimensions of the vessel grow, the energy values of the quantum states of each individual molecule become denser and denser, so that for vessels of macroscopic dimensions every influence of the discontinuity of the energy values already practically disappears. This influence moreover depends on the volume of the vessel, even if the number of molecules contained in the vessel is so chosen that the density remains constant.",
+            "By a quantitative calculation of this state of affairs*) one can convince oneself that one obtains a degeneracy of the expected order of magnitude only when one takes the vessel so small that on average it still contains only a single molecule.",
+            "We therefore utter the conjecture that for the quantization of ideal gases an additional rule to the Sommerfeld quantum conditions is necessary."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Independence is not enough",
+              "body": "Particle-in-a-box level spacing $\\propto 1/L^2$ vanishes for laboratory $L$. Holding density fixed while enlarging $V$ still kills the effect. So degeneracy of thermodynamic size cannot come from single-particle discreteness alone—something must correlate occupations."
+            },
+            {
+              "type": "context",
+              "body": "Footnote: Fermi, *Nuovo Cim.* **1**, 145 (1924)—an earlier attempt at gas quantization that already showed the one-molecule-box scale. Sommerfeld conditions = old quantum theory phase integrals $\\oint p\\,dq=nh$."
+            },
+            {
+              "type": "check",
+              "body": "For free particles in a cube of side $L$, estimate the ground-state energy $E_1\\sim h^2/(8mL^2)$. At what $L$ is $E_1$ comparable to $kT$ for helium at $T=5\\,\\mathrm{K}$?"
+            }
+          ]
+        },
+        {
+          "id": "s1-pauli",
+          "label": "p. 904",
+          "left": [
+            "Now recently W. Pauli*), following upon a paper by E. C. Stoner**), has set up the rule that if in an atom there is present an electron whose quantum numbers (including the magnetic quantum numbers) have definite values, then in the atom no further electron can exist whose orbit is characterized by the same numbers. In other words a quantum orbit (in an external magnetic field) is already completely occupied by a single electron.",
+            "Since this Pauli rule has proved extremely fruitful in the interpretation of spectroscopic facts***), we wish to try whether it might not also be serviceable for the problem of the quantization of ideal gases.",
+            "We shall show that this is indeed the case, and that the application of the Pauli rule allows us to present a completely consistent theory of the degeneracy of ideal gases.",
+            "We shall therefore assume in what follows that at most one molecule with prescribed quantum numbers can be present in our gas; as quantum numbers there come into consideration not only the quantum numbers which determine the inner motions of the molecule, but also the numbers which determine its translational motion."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Citations: Pauli, *Z. Phys.* **31**, 765 (1925); Stoner, *Phil. Mag.* **48**, 719 (1924); Hund, *Z. Phys.* **33**, 345 (1925). Pauli's rule was about electrons in atoms; Fermi's move is to apply the same \"at most one occupant per full set of quantum numbers\" to *gas molecules*, counting translational quantum numbers."
+            },
+            {
+              "type": "forward",
+              "title": "What \"exclusion\" becomes",
+              "body": "In modern language: antisymmetric many-body states for half-integer spin; occupation numbers $n_i\\in\\{0,1\\}$. Fermi writes before spin–statistics was settled; he never mentions electron spin here, and treats molecules as structureless mass points in a nondegenerate ground state."
+            },
+            {
+              "type": "why",
+              "body": "Including translational quantum numbers under exclusion is the entire theory: that alone produces a finite zero-point energy and $c_V\\propto T$ at low $T$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oscillator-model",
+      "heading": "Isotropic harmonic trap; level weights $Q_s$",
+      "intro": "Molecules are bound by a central elastic force so that each is a 3D harmonic oscillator. Exclusion then caps the occupation of each $(s_1,s_2,s_3)$ shell.",
+      "blocks": [
+        {
+          "id": "s2-trap",
+          "label": "p. 904–905",
+          "left": [
+            "First we must place our molecules in a suitable external force field so that their motion becomes conditionally periodic. That can be done in infinitely many ways; but since the result does not depend on the choice of the force field, we wish to subject the molecules to a central elastic attraction toward a fixed point $O$ (origin of coordinates), so that each molecule will form a harmonic oscillator. This central force will keep our quantity of gas in the neighbourhood of $O$; the gas density will decrease with distance from $O$ and vanish at infinite distance. Let $\\nu$ be the proper frequency of the oscillators; then the force acting on the molecules is given by $$4\\pi^2\\nu^2 m\\,r,$$ where $m$ is the mass of the molecules and $r$ their distance from $O$. The potential energy of the attractive force is then $$u=2\\pi^2\\nu^2 m r^2.\\qquad\\mathrm{(1)}$$",
+            "Let the quantum numbers of the oscillator formed by a molecule be $s_1$, $s_2$, $s_3$. To characterize the molecule these quantum numbers are not really sufficient, for one would also have to give the quantum numbers of the inner motions. We wish, however, to restrict ourselves to monatomic molecules, and further we wish to assume that all molecules occurring in our gas are in the ground state, and that this state is simple (magnetically undecomposable). Then we need not concern ourselves with the inner motions, and we may regard our molecules simply as mass points. The Pauli rule therefore reads for our case: *In the whole quantity of gas there can be present at most one molecule with prescribed quantum numbers $s_1$, $s_2$, $s_3$.*"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern: isotropic 3D harmonic trap with angular frequency $\\omega=2\\pi\\nu$, potential $\\tfrac{1}{2}m\\omega^2 r^2=2\\pi^2\\nu^2 m r^2$. Fermi's inhomogeneous density $n(r)$ is a calculational device: local thermodynamics at each $r$, with the dilute fringe used as a thermometer."
+            },
+            {
+              "type": "why",
+              "body": "Assuming a nondegenerate ground state and ignoring internal structure means each translational triple $(s_1,s_2,s_3)$ is a single Pauli slot—no spin degeneracy factor $g=2s+1$. For electrons one would later multiply phase-space density by $2$."
+            },
+            {
+              "type": "check",
+              "body": "Verify that force magnitude $F=|\\nabla u|=4\\pi^2\\nu^2 m r$ follows from (1)."
+            }
+          ]
+        },
+        {
+          "id": "s2-qs",
+          "label": "p. 905 eq. (2)–(4)",
+          "left": [
+            "The total energy of this molecule is given by $$w=h\\nu(s_1+s_2+s_3)=h\\nu s.\\qquad\\mathrm{(2)}$$ The total energy can therefore be an arbitrary integral multiple of $h\\nu$; the value $s\\,h\\nu$ can, however, be realized in many ways. Each possibility of realization corresponds to a solution of the equation $$s=s_1+s_2+s_3,\\qquad\\mathrm{(3)}$$ where $s_1$, $s_2$, $s_3$ can take the values $0,1,2,3,\\ldots$. As is well known, equation (3) has $$Q_s=\\frac{(s+1)(s+2)}{2}\\qquad\\mathrm{(4)}$$ solutions. The energy zero can therefore be realized in only a single way, the energy $h\\nu$ in three ways, the energy $2h\\nu$ in six ways, and so on. A molecule with the energy $s\\,h\\nu$ we shall simply call an \"$s$-molecule.\"",
+            "According to our assumptions there can now occur in the whole quantity of gas at most $Q_s$ \"$s$-molecules\"; thus at most one molecule with the energy zero, at most three molecules with the energy $h\\nu$, at most six with the energy $2h\\nu$, and so on."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Fermi omits the oscillator zero-point $\\tfrac{3}{2}h\\nu$; only excitation quanta enter $w$. The weight $Q_s$ is the number of non-negative integer solutions of $s_1+s_2+s_3=s$, equal to $\\binom{s+2}{2}$."
+            },
+            {
+              "type": "derivation",
+              "body": "Stars-and-bars: number of non-negative solutions of $s_1+s_2+s_3=s$ is $\\binom{s+2}{2}=(s+1)(s+2)/2$. Check: $s=0\\Rightarrow Q=1$; $s=1\\Rightarrow Q=3$; $s=2\\Rightarrow Q=6$."
+            },
+            {
+              "type": "forward",
+              "body": "In a free-particle continuum the analogous weight is the density of states $g(\\varepsilon)\\propto\\sqrt{\\varepsilon}\\,V$; Fermi will recover that continuum form when he converts the trap calculation into a local kinetic-energy distribution."
+            }
+          ]
+        },
+        {
+          "id": "s2-t0",
+          "label": "p. 905–906 absolute zero",
+          "left": [
+            "In order to be able to survey clearly the consequences of this state of affairs, we wish to consider the extreme case that the absolute temperature of our gas is zero. Let $N$ be the number of molecules. At the absolute zero point the gas must find itself in the state of least energy. If now there were no restriction on the number of molecules of a given energy, then every molecule would find itself in the state of energy zero ($s_1=s_2=s_3=0$). According to the foregoing, however, at most one molecule with the energy zero can occur; if therefore $N=1$, the single molecule would occupy the state of energy zero at absolute zero; if $N=4$, one molecule would occupy the state of energy zero, the three remaining the three places with energy $h\\nu$; if $N=10$, one molecule would be at the place with energy zero, three others at the three places with energy $h\\nu$, and the six remaining in the six places with energy $2h\\nu$, and so on.",
+            "At absolute zero, therefore, the molecules of our gas show a kind of shell-like structure, which exhibits a certain analogy to the shell-like arrangement of the electrons in an atom with several electrons."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Filled Fermi sea",
+              "body": "At $T=0$ one fills the lowest $N$ single-particle orbitals. Cumulative capacity through shell $s$ is $\\sum_{s'=0}^{s} Q_{s'}=(s+1)(s+2)(s+3)/6$. Completely filled shells: $N=1,4,10,20,\\ldots$ (tetrahedral numbers)."
+            },
+            {
+              "type": "forward",
+              "body": "The atomic-shell analogy is Fermi's only electronic remark here. He does *not* discuss free electrons in metals; that application (Sommerfeld 1927/28) uses the same exclusion statistics in a box continuum and explains the small electronic specific heat of metals."
+            },
+            {
+              "type": "check",
+              "body": "Show $\\sum_{s'=0}^{s}(s'+1)(s'+2)/2=(s+1)(s+2)(s+3)/6$, and verify the partial sums $1$, $4$, $10$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distribution",
+      "heading": "Most probable distribution: Fermi–Dirac occupations",
+      "intro": "Binomial counting under $N_s\\le Q_s$, then maximize $\\log P$ at fixed $N$ and $E$—the origin of the Fermi–Dirac factor.",
+      "blocks": [
+        {
+          "id": "s3-count",
+          "label": "p. 906–907 eq. (5)–(10)",
+          "left": [
+            "We now wish to investigate how a certain quantity of energy $$W=E\\,h\\nu\\qquad\\mathrm{(5)}$$ ($E=$ integer) is distributed among our $N$ molecules. Let $N_s$ be the number of molecules that find themselves in a state with the energy $s\\,h\\nu$. According to our assumptions $$N_s\\le Q_s.\\qquad\\mathrm{(6)}$$ One has further the equations $$\\sum N_s=N,\\qquad\\mathrm{(7)}\\qquad\\sum s N_s=E,\\qquad\\mathrm{(8)}$$ which express that the total number and the total energy of the molecules are equal to $N$ and $E\\,h\\nu$ respectively.",
+            "We now wish to calculate the number $P$ of such arrangements of our $N$ molecules that $N_0$ are on places with energy zero, $N_1$ on places with energy $h\\nu$, $N_2$ on places with energy $2h\\nu$, and so on. Two arrangements are thereby to be regarded as the same if the places occupied by the molecules are the same; two arrangements which differ only by a permutation of the molecules on their places are therefore to be regarded as one and the same arrangement. If one were to regard two such arrangements as different, one would have to multiply $P$ by the constant $N!$; but one could easily see that this would have no influence on what follows. In the sense explained above, the number of arrangements of $N_s$ molecules on the $Q_s$ places of energy $s\\,h\\nu$ is given by $\\binom{Q_s}{N_s}$. We therefore find for $P$ the expression $$P=\\prod_s\\binom{Q_s}{N_s}.\\qquad\\mathrm{(9)}$$",
+            "One obtains the most probable values of the $N_s$ by seeking the maximum of $P$ under the restrictions (7) and (8). By applying Stirling's theorem one can write, with an approximation sufficient for our case, $$\\log P=-\\sum\\left(N_s\\log\\frac{N_s}{Q_s-N_s}+Q_s\\log\\frac{Q_s-N_s}{Q_s}\\right).\\qquad\\mathrm{(10)}$$"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Binomial, not multinomial",
+              "body": "Because each place holds at most one molecule, the weight for shell $s$ is the combination $\\binom{Q_s}{N_s}$, not the Boltzmann $Q_s^{N_s}/N_s!$ or the Bose $\\binom{Q_s+N_s-1}{N_s}$. That combinatorial choice *is* Fermi–Dirac statistics."
+            },
+            {
+              "type": "derivation",
+              "body": "Stirling: $\\log\\binom{Q}{N}\\approx -N\\log(N/(Q-N))-Q\\log((Q-N)/Q)$ for $1\\ll N\\ll Q$ in the continuum sense (Fermi uses it whenever $N_s$ and $Q_s$ are large). Adding $N!$ would only add a constant to $\\log P$, irrelevant for maximizing over $\\{N_s\\}$."
+            },
+            {
+              "type": "check",
+              "body": "Contrast with Bose: replacing $\\binom{Q_s}{N_s}$ by $\\binom{Q_s+N_s-1}{N_s}$ yields $N_s=Q_s/(\\alpha e^{\\beta s}-1)$. Where does the sign in the denominator flip in the Lagrange step?"
+            }
+          ]
+        },
+        {
+          "id": "s3-fd",
+          "label": "p. 907 eq. (11)–(12)",
+          "left": [
+            "We therefore seek the values of the $N_s$ which satisfy (7) and (8) and for which $\\log P$ becomes a maximum. One finds $$\\frac{N_s}{Q_s-N_s}=\\alpha\\,e^{-\\beta s},$$ where $\\alpha$ and $\\beta$ denote constants. The preceding equation gives us: $$N_s=Q_s\\,\\frac{\\alpha\\,e^{-\\beta s}}{1+\\alpha\\,e^{-\\beta s}}.\\qquad\\mathrm{(11)}$$",
+            "The values of $\\alpha$ and $\\beta$ can be determined by equations (7) and (8), or conversely one can regard $\\alpha$ and $\\beta$ as given; then (7) and (8) determine the total number and the total energy of our molecules. We find namely $$\\left.\\begin{aligned}N&=\\sum_{s=0}^{\\infty}Q_s\\,\\frac{\\alpha\\,e^{-\\beta s}}{1+\\alpha\\,e^{-\\beta s}},\\\\[0.4em]\\frac{W}{h\\nu}=E&=\\sum_{s=0}^{\\infty}s\\,Q_s\\,\\frac{\\alpha\\,e^{-\\beta s}}{1+\\alpha\\,e^{-\\beta s}}.\\end{aligned}\\right\\}\\qquad\\mathrm{(12)}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Fermi–Dirac factor",
+              "body": "Occupation fraction $$f_s=\\frac{N_s}{Q_s}=\\frac{1}{\\alpha^{-1}e^{\\beta s}+1}=\\frac{1}{e^{(\\varepsilon_s-\\mu)/kT}+1}$$ with $\\varepsilon_s=s\\,h\\nu$, $\\beta=h\\nu/kT$ (shown next), and $\\alpha=e^{\\mu/kT}$. This is the Fermi–Dirac distribution."
+            },
+            {
+              "type": "derivation",
+              "body": "Vary $\\log P$ with Lagrange multipliers for (7),(8): $\\delta\\log P-\\lambda\\sum\\delta N_s-\\gamma\\sum s\\,\\delta N_s=0$. Differentiating (10) w.r.t. $N_s$ gives $\\log((Q_s-N_s)/N_s)=\\lambda+\\gamma s$, hence $N_s/(Q_s-N_s)=\\alpha e^{-\\beta s}$."
+            },
+            {
+              "type": "forward",
+              "body": "Same $f(\\varepsilon)$ governs electrons in metals, white-dwarf interiors, and neutron-star crusts—always with a density of states appropriate to the single-particle spectrum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temperature-eos",
+      "heading": "Temperature from the dilute fringe; equation of state",
+      "intro": "Avoid Boltzmann's $S=k\\log P$ by reading $T$ from the Maxwellian tail at $r\\to\\infty$, then obtain $p$ and $\\overline{L}$ via the virial theorem.",
+      "blocks": [
+        {
+          "id": "s4-thermo",
+          "label": "p. 907–909",
+          "left": [
+            "The absolute temperature $T$ of the gas is a function of $N$ and $E$, or also of $\\alpha$ and $\\beta$. This function can be determined by two methods, which nevertheless lead to the same result. One could, for example, according to Boltzmann's principle set the entropy $S=k\\log P$ and then calculate the temperature from the formula $T=dW/dS$. This method has, however, like all methods based on Boltzmann's principle, the disadvantage that for its application one needs a more or less arbitrary ansatz for the state probability. We therefore prefer to proceed as follows.",
+            "Note that the density of our gas is a function of the distance, which vanishes at infinite distance. For infinitely large $r$ the degeneracy phenomena will therefore also cease, and the statistics of our gas will pass over into the classical. In particular, for $r\\to\\infty$ the mean kinetic energy of the molecules must become $\\tfrac{3}{2}kT$, and their velocity distribution must pass over into Maxwell's. We can therefore determine the temperature from the velocity distribution in the region of infinitely small density; and since the whole quantity of gas is at constant temperature, we shall at the same time know the temperature also for the regions of high density. For this determination we shall, so to speak, make use of a gas thermometer with an infinitely rarefied ideal gas."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Thermometer at infinity",
+              "body": "Fermi distrusts an arbitrary $W\\propto P$ convention. Instead: the trap's outer fringe is classical Maxwell–Boltzmann, so matching the distribution there fixes $\\beta$ (and $T$) for the whole isothermal cloud."
+            },
+            {
+              "type": "notation",
+              "body": "After converting oscillator labels to local kinetic energy $L$ and integrating over phases, he obtains the local spectrum (17) and identifies $$\\beta=\\frac{h\\nu}{kT}\\qquad\\mathrm{(18)}$$ by matching the $r\\to\\infty$ limit to Maxwell's law (17')."
+            },
+            {
+              "type": "context",
+              "body": "The intermediate formulae (13)–(16) reconstruct oscillator orbits $x=\\sqrt{H s_1}\\cos(2\\pi\\nu t-\\alpha_1)$ etc. with $H=h/(2\\pi^2\\nu m)$, then average over phases and sum over $(s_1,s_2,s_3)$ at fixed $s$. Scan OCR of those lines is noisy; the thermodynamic identification (18)–(20) is unambiguous on the printed page."
+            }
+          ]
+        },
+        {
+          "id": "s4-nl",
+          "label": "p. 909–910 eq. (19)–(25)",
+          "left": [
+            "With the help of (13) and (15) one finds that the density of molecules with kinetic energy between $L$ and $L+dL$ at the place $x,y,z$ has the expression $$n(L)\\,dL=\\frac{2\\pi(2m)^{3/2}}{h^3}\\,\\frac{A\\,e^{-L/kT}}{1+A\\,e^{-L/kT}}\\,\\sqrt{L}\\,dL.\\qquad\\mathrm{(19)}$$ Here $$A=\\alpha\\,e^{-2\\pi^2\\nu^2 m r^2/kT}.\\qquad\\mathrm{(20)}$$",
+            "The total density of molecules at distance $r$ is now $$n=\\int_0^{\\infty}n(L)\\,dL=\\frac{(2\\pi m kT)^{3/2}}{h^3}\\,F(A),\\qquad\\mathrm{(21)}$$ where $$F(A)=\\frac{2}{\\sqrt{\\pi}}\\int_0^{\\infty}\\frac{\\sqrt{x}\\,A e^{-x}}{1+A e^{-x}}\\,dx.\\qquad\\mathrm{(22)}$$ The mean kinetic energy of the molecules at distance $r$ is $$\\overline{L}=\\frac{\\int L\\,n(L)\\,dL}{\\int n(L)\\,dL}=\\frac{3}{2}kT\\,\\frac{G(A)}{F(A)},\\qquad\\mathrm{(23)}$$ with $$G(A)=\\frac{4}{3\\sqrt{\\pi}}\\int_0^{\\infty}\\frac{x^{3/2}A e^{-x}}{1+A e^{-x}}\\,dx.\\qquad\\mathrm{(24)}$$",
+            "To set up the equation of state we apply the virial theorem. According to this the pressure is given by $$p=\\tfrac{2}{3}n\\,\\overline{L}=nkT\\,\\frac{G(A)}{F(A)}.\\qquad\\mathrm{(25)}$$ The value of $A$ is again to be taken from (21) as a function of density and temperature."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "$A$ is a local fugacity: Boltzmann factor of the trap potential multiplies the global $\\alpha$. Equations (22) and (24) are Fermi–Dirac integrals; series (26) on the next page is $F(A)=A-A^2/2^{3/2}+A^3/3^{3/2}-\\cdots$."
+            },
+            {
+              "type": "derivation",
+              "body": "Virial for kinetic pressure of an ideal gas: $p=\\tfrac{2}{3}u$ with $u=n\\overline{L}$ the kinetic energy density. Combined with (23) this is $p=nkT\\,G/F$. In the classical limit $A\\ll 1$, $G/F\\to 1$ and $p\\to nkT$."
+            },
+            {
+              "type": "check",
+              "body": "Show that for $A\\ll 1$, $F(A)\\approx A$ and (21) recovers the classical Sackur density of states factor $n\\lambda^3=A$ with thermal wavelength $\\lambda=h/\\sqrt{2\\pi m kT}$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits-entropy",
+      "heading": "Weak and strong degeneracy; $c_V\\propto T$; Stern–Tetrode entropy",
+      "intro": "Eliminate $A$ to write $p$ and $\\overline{L}$ in terms of $n$ and $T$; read off zero-point pressure, linear specific heat, and the absolute entropy.",
+      "blocks": [
+        {
+          "id": "s5-weak",
+          "label": "p. 910–911 eq. (32)–(34)",
+          "left": [
+            "We must still introduce another function $P(\\Theta)$ defined by the relations $$P(\\Theta)=\\Theta\\,\\frac{G(A)}{F(A)},\\qquad F(A)=\\Theta^{-3/2}.\\qquad\\mathrm{(29)}$$ For very large or very small $\\Theta$ one can compute $P(\\Theta)$ with the approximate formulae $$P(\\Theta)=\\Theta\\left\\{1+\\frac{1}{2^{5/2}\\Theta^{3/2}}+\\cdots\\right\\}\\quad\\text{or}\\quad P(\\Theta)=\\frac{3^{2/3}\\pi^{1/3}}{5\\cdot 2^{1/3}}\\left\\{1+\\frac{5\\cdot 2^{2/3}\\pi^{4/3}}{3^{7/3}}\\Theta^2+\\cdots\\right\\}.\\qquad\\mathrm{(30)}$$",
+            "We are now in a position to eliminate the parameter $A$ from the equation of state (25) and equation (23), and we find the pressure and the mean kinetic energy of the molecules as explicit functions of density and temperature: $$p=\\frac{h^2 n^{5/3}}{2\\pi m}\\,P\\!\\left(\\frac{2\\pi m kT}{h^2 n^{2/3}}\\right),\\qquad\\mathrm{(32)}$$ $$\\overline{L}=\\frac{3}{2}\\,\\frac{h^2 n^{2/3}}{2\\pi m}\\,P\\!\\left(\\frac{2\\pi m kT}{h^2 n^{2/3}}\\right).\\qquad\\mathrm{(33)}$$",
+            "In the limiting case of weak degeneracy ($T$ large and $n$ small) the equation of state takes the form $$p=nkT\\left\\{1+\\frac{1}{16}\\frac{h^3 n}{(\\pi m kT)^{3/2}}+\\cdots\\right\\}.\\qquad\\mathrm{(34)}$$ The pressure is therefore *greater* than according to the classical equation of state ($p=nkT$). For an ideal gas with the atomic weight of helium, at $T=5^\\circ$ and a pressure of $10\\,\\mathrm{Atm.}$, the difference amounts to about $15\\,\\%$. "
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Pressure above classical",
+              "body": "Exclusion forbids overcrowding low-momentum states, so the momentum distribution is \"stiffer\" than Maxwellian—hence $p\\gt nkT$. Einstein–Bose gas: $p\\lt nkT$. That is Fermi's explicit contrast with Einstein."
+            },
+            {
+              "type": "notation",
+              "body": "Degeneracy parameter $\\Theta\\propto T/T_F$ with $T_F\\propto h^2 n^{2/3}/(m k)$. Weak degeneracy = high $T$/low $n$ expansion of the Fermi integrals."
+            },
+            {
+              "type": "check",
+              "body": "From (34), is the first correction positive? Compare the sign with the second virial coefficient of a hard-sphere gas—why is the analogy only rough?"
+            }
+          ]
+        },
+        {
+          "id": "s5-strong",
+          "label": "p. 911 eq. (35)–(36)",
+          "left": [
+            "In the limiting case of strong degeneracy, (32) and (33) take the form $$p=\\frac{1}{20}\\left(\\frac{6}{\\pi}\\right)^{2/3}\\frac{h^2 n^{5/3}}{m}+\\frac{2^{4/3}\\pi^{8/3}}{3^{5/3}}\\frac{m n^{1/3}k^2 T^2}{h^2}+\\cdots,\\qquad\\mathrm{(35)}$$ $$\\overline{L}=\\frac{3}{40}\\left(\\frac{6}{\\pi}\\right)^{2/3}\\frac{h^2 n^{2/3}}{m}+\\frac{2^{1/3}\\pi^{8/3}}{3^{2/3}}\\frac{m k^2 T^2}{h^2 n^{2/3}}+\\cdots.\\qquad\\mathrm{(36)}$$",
+            "One recognizes from this that the degeneracy has a zero-point pressure and a zero-point energy as a consequence."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Nullpunktsdruck",
+              "body": "Leading terms at $T=0$: $$\\overline{L}_0=\\frac{3}{40}\\left(\\frac{6}{\\pi}\\right)^{2/3}\\frac{h^2 n^{2/3}}{m},\\qquad p_0=\\tfrac{2}{3}n\\overline{L}_0.$$ Equivalent to filling a Fermi sphere of radius $p_F=h(3n/8\\pi)^{1/3}$ (no spin factor) and integrating $p^2/2m$."
+            },
+            {
+              "type": "forward",
+              "body": "Zero-point electron pressure supports white dwarfs (Chandrasekhar) and sets the scale of bulk modulus in metals. Fermi's $n^{5/3}$ law is the nonrelativistic degenerate equation of state."
+            },
+            {
+              "type": "check",
+              "body": "Verify $p_0=\\tfrac{2}{3}n\\overline{L}_0$ from the displayed leading coefficients of (35) and (36)."
+            }
+          ]
+        },
+        {
+          "id": "s5-cv",
+          "label": "p. 912 eq. (37)",
+          "left": [
+            "From (36) one can also calculate the specific heat for low temperatures. One finds $$c_V=\\frac{d\\overline{L}}{dT}=\\frac{2^{4/3}\\pi^{8/3}}{3^{2/3}}\\frac{m k^2 T}{h^2 n^{2/3}}+\\cdots.\\qquad\\mathrm{(37)}$$",
+            "One recognizes that the specific heat vanishes at the absolute zero point, and indeed that for low temperatures it is proportional to the absolute temperature."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Third-law rescue",
+              "body": "This closes the opening argument: $c_V\\to 0$ as $T\\to 0$, so Nernst's theorem can hold for the ideal gas. Linear $c_V\\propto T$ is the hallmark of a sharp Fermi surface (only a fraction $\\sim kT/E_F$ of particles can be excited)."
+            },
+            {
+              "type": "forward",
+              "body": "Electronic specific heat of metals $\\gamma T$ is the same physics with an extra spin factor and the band effective mass. Phonons give $T^3$; the linear term isolates the Fermi gas."
+            },
+            {
+              "type": "check",
+              "body": "Differentiate the $T^2$ term of (36) and confirm the prefactor of (37)."
+            }
+          ]
+        },
+        {
+          "id": "s5-entropy",
+          "label": "p. 912 eq. (38) Stern–Tetrode",
+          "left": [
+            "Finally we wish to show that our theory leads to the Stern–Tetrode value for the absolute entropy of the gas. By applying (33) one finds in fact $$S=n\\int_0^{T}\\frac{1}{T'}\\frac{d\\overline{L}}{dT'}\\,dT'=\\tfrac{3}{2}nk\\int_0^{\\Theta}\\frac{P'(\\Theta')}{\\Theta'}\\,d\\Theta'.$$ Equation (31) now gives us $$S=nk\\left\\{\\frac{5}{2}\\frac{G(A)}{F(A)}-\\log A\\right\\},\\qquad\\mathrm{(38)}$$ where the value of $A$ is again to be taken from (21). For high temperatures we therefore find, with the application of (26), $$A=\\frac{n h^3}{(2\\pi m kT)^{3/2}},\\qquad\\frac{G(A)}{F(A)}=1.$$ Equation (38) then gives $$S=nk\\left\\{\\log\\frac{(2\\pi m kT)^{3/2}}{n h^3}+\\frac{5}{2}\\right\\}$$ $$=nk\\left\\{\\tfrac{3}{2}\\log T-\\log n+\\log\\frac{(2\\pi m)^{3/2}k^{3/2}e^{5/2}}{h^3}\\right\\},$$ which agrees with the entropy value of Stern and Tetrode."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern Sackur–Tetrode (per volume, no spin): $$\\frac{S}{nk}=\\log\\!\\left(\\frac{1}{n}\\left(\\frac{2\\pi m kT}{h^2}\\right)^{3/2}\\right)+\\frac{5}{2}.$$ Fermi recovers it as the *high-$T$ limit* of the same FD entropy that vanishes properly as $T\\to 0$."
+            },
+            {
+              "type": "why",
+              "body": "Absolute entropy without an undetermined constant was a demand of Nernst's programme. Exclusion statistics supplies both the low-$T$ vanishing of $c_V$ and the correct chemical constant at high $T$."
+            },
+            {
+              "type": "forward",
+              "body": "Stern (1913) and Tetrode (1912) fixed the ideal-gas chemical constant classically/quantum-heuristic; Fermi shows the new statistics *contains* that limit rather than replacing it."
+            },
+            {
+              "type": "check",
+              "body": "From (38), what is $S$ as $T\\to 0$ (strong degeneracy, $A\\to\\infty$)? Does $G/F\\to\\tfrac{3}{5}\\log A$ cancel the $-\\log A$ term enough for $S\\to 0$?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -2,7 +2,418 @@
   "id": "einstein-1907-specific-heats",
   "title": "Planck's Theory of Radiation and the Theory of Specific Heat",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Einstein's 1907 Annalen der Physik paper (US public domain German), written for this project from the German text (MPIWG ECHO / Internet Archive OCR of Annalen IV. Folge 22, 180–190). It is not copied from the Collected Papers of Albert Einstein English translation. Display mathematics restore Einstein's numbered formulae in modern KaTeX; a few intermediate steps that the scan leaves as display-only are restated from the surrounding prose. Einstein's misspelling \"Doulong\" is normalized to Dulong. His March 1907 Berichtigung (Ann. Phys. 22, 800) qualifies the closing claim about charged heat carriers and diamond absorption — noted in the commentary.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Einstein announces the programme: Planck's radiation theory forces a modification of molecular-kinetic heat theory, and connects the thermal and optical behaviour of solids.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "In two earlier papers I have shown that interpreting the energy-distribution law of black-body radiation in the sense of Boltzmann's theory of the second law leads to a new conception of the phenomena of light emission and light absorption — a conception that does not yet have the character of a complete theory, but that is noteworthy in so far as it facilitates understanding of a number of regularities. In the present paper it will be shown that the theory of radiation — and specifically Planck's theory — leads to a modification of the molecular-kinetic theory of heat by which some difficulties that have hitherto stood in the way of carrying that theory through are removed. A certain connection between the thermal and the optical behaviour of solid bodies will also emerge."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "The two earlier papers",
+              "body": "Einstein means his 1905 light-quantum memoir (*Ann. Phys.* 17, 132) and the 1906 follow-up on Planck's theory and the light quantum (*Ann. Phys.* 20, 199). Both treat black-body radiation statistically; neither yet applies quanta to the heat capacity of solids."
+            },
+            {
+              "type": "why",
+              "body": "Programme: if Planck's resonators must exchange energy in lumps $\\varepsilon\\propto\\nu$, then *other* harmonic oscillators in molecular heat theory — the atoms of a solid — should be treated the same way. That will fix the failures of Dulong–Petit at low $T$ and for light elements."
+            },
+            {
+              "type": "forward",
+              "body": "This paper founds the quantum theory of solids. Debye (1912) will replace Einstein's single frequency by a spectrum of modes; modern phonons still carry the same $\\varepsilon=h\\nu$ bookkeeping."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "planck-resonator",
+      "heading": "Mean energy of a Planck resonator",
+      "intro": "From general statistical mechanics Einstein recovers the classical equipartition value $RT/N$, then replaces the continuous energy weight by discrete levels $\\varepsilon=(R/N)\\beta\\nu$ to obtain Planck's mean energy.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶2–3",
+          "left": [
+            "We first give a derivation of the mean energy of Planck's resonator that makes its relation to molecular mechanics clear.",
+            "We use for this some results of the general molecular theory of heat. Let the state of a system, in the sense of the molecular theory, be completely determined by the (very many) variables $P_1,P_2,\\ldots,P_n$. Let the course of the molecular processes be governed by the equations of motion, and suppose that for all values of the $P$ the Liouville relation\n\n$$\\sum_i\\frac{\\partial\\dot{P}_i}{\\partial P_i}=0\\tag{1}$$\n\nholds."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Einstein cites his own statistical papers (*Ann. Phys.* 11, 1903; 17 and 20, 1905). Equation (1) is the incompressibility of Hamiltonian flow in phase space — the condition that lets one prove the canonical distribution."
+            },
+            {
+              "type": "notation",
+              "body": "In modern notation: if the microscopic dynamics are Hamiltonian, phase-space volume is conserved ($\\nabla\\cdot\\dot{\\mathbf{z}}=0$), and the equilibrium measure is $e^{-E/kT}\\,d\\mathbf{z}$."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "eqs. (2)–(3)",
+          "left": [
+            "Further, let a subsystem of the system of the $P$ be determined by the variables $p_1\\ldots p_m$ (which belong among the $P$), and suppose that the energy of the whole system may, to a good approximation, be thought of as composed of two parts, of which one ($E$) depends only on the $p_1\\ldots p_m$, while the other is independent of $p_1\\ldots p_m$. Let $E$ moreover be infinitely small compared with the total energy of the system.",
+            "The probability $dW$ that the $p$ lie, at a randomly chosen instant, in an infinitely small region $(dp_1,dp_2\\ldots dp_m)$ is then given by\n\n$$dW = C\\,e^{-NE/(RT)}\\,dp_1\\ldots dp_m.\\tag{2}$$\n\nHere $C$ is a function of the absolute temperature $T$, $N$ is the number of molecules in a gram-equivalent, and $R$ is the constant of the gas equation referred to the gram-molecule.",
+            "If one sets $$dp_1\\ldots dp_m = \\omega(E)\\,dE,$$ where the integral is to be extended over all combinations of the $p$ that correspond to energy values between $E$ and $E+dE$, one obtains\n\n$$dW = C\\,e^{-NE/(RT)}\\,\\omega(E)\\,dE.\\tag{3}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Canonical distribution for a weakly coupled subsystem. Einstein's $N$ is Avogadro's number; $R/N=k$ (Boltzmann's constant). Modern form: $$\\rho(\\mathbf{q},\\mathbf{p})\\propto e^{-E(\\mathbf{q},\\mathbf{p})/(kT)}.$$\n\n$\\omega(E)\\,dE$ is the phase-space volume (density of states) of the subsystem in the shell $[E,E+dE]$."
+            },
+            {
+              "type": "why",
+              "body": "Everything that follows hangs on $\\omega(E)$. Classical mechanics for a harmonic oscillator makes $\\omega$ constant; Planck's hypothesis makes $\\omega$ vanish except near discrete energies $0,\\varepsilon,2\\varepsilon,\\ldots$"
+            },
+            {
+              "type": "check",
+              "body": "Show that if $\\omega(E)=\\mathrm{const}$ on $E\\ge 0$, then $\\langle E\\rangle=RT/N$. (Integrate $E\\,e^{-aE}$ with $a=N/(RT)$.)"
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "eqs. (4)–(6)",
+          "left": [
+            "If one takes as variables $P$ the centre-of-mass coordinates and velocity components of mass points (atoms, electrons), and assumes that the accelerations depend only on the coordinates, not on the velocities, one arrives at the molecular-kinetic theory of heat. Relation (1) is then satisfied, so that equation (2) also holds.",
+            "Think specifically of the system of the $p$ as an elementary mass particle that can execute sinusoidal oscillations along a straight line, and denote by $x$ and $\\xi$ respectively its instantaneous distance from the equilibrium position and its velocity. Then\n\n$$dW = C\\,e^{-NE/(RT)}\\,dx\\,d\\xi.\\tag{2a}$$\n\nAnd since $\\int dx\\,d\\xi = \\mathrm{const}\\cdot dE$, one must set $\\omega=\\mathrm{const}$, whence\n\n$$dW = \\mathrm{const}\\cdot e^{-NE/(RT)}\\,dE.\\tag{3a}$$\n\nThe mean energy of the mass particle is therefore\n\n$$\\overline{E} = \\frac{RT}{N}.\\tag{4}$$",
+            "Formula (4) can evidently also be applied to a rectilinearly oscillating ion. Doing so, and taking account of the relation that must hold, according to an investigation of Planck's, between its mean energy $\\overline{E}_\\nu$ and the density $\\rho_\\nu$ of black-body radiation at the corresponding frequency,\n\n$$\\overline{E}_\\nu = \\frac{c^3}{8\\pi\\nu^2}\\rho_\\nu,\\tag{5}$$\n\none obtains by eliminating $\\overline{E}_\\nu$ from (4) and (5) Rayleigh's formula\n\n$$\\rho_\\nu = \\frac{8\\pi\\nu^2}{c^3}\\frac{RT}{N},\\tag{6}$$\n\nwhich, as is well known, has only the significance of a limiting law for large values of $T/\\nu$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "For a 1D harmonic oscillator $E=ax^2+b\\xi^2$, elliptical energy contours enclose area $\\propto E$, so $\\omega(E)=\\mathrm{const}$. Canonical average: $$\\langle E\\rangle=\\frac{\\int_0^\\infty E\\,e^{-aE}\\,dE}{\\int_0^\\infty e^{-aE}\\,dE}=\\frac{1}{a}=\\frac{RT}{N}=kT.$$\nThat is equipartition for *one* quadratic oscillator (kinetic + potential)."
+            },
+            {
+              "type": "context",
+              "title": "Planck's resonator–field link",
+              "body": "Equation (5) is the classical relation between the mean energy of a Hertzian resonator and the spectral energy density — the same bridge Planck keeps in Planck (1901) (`planck-1901-distribution`) (his eq. (8): $u=(8\\pi\\nu^2/c^3)U$). Combined with (4) it *is* the Rayleigh–Jeans law — and the ultraviolet catastrophe."
+            },
+            {
+              "type": "notation",
+              "body": "Modern Rayleigh–Jeans: $$u_\\nu(\\nu,T)=\\frac{8\\pi\\nu^2}{c^3}kT.$$ Valid when $h\\nu\\lt kT$; fails at short wavelength / low $T$."
+            },
+            {
+              "type": "check",
+              "body": "Why does (6) diverge as $\\nu\\to\\infty$ at fixed $T$? What integral of $\\rho_\\nu$ then fails?"
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "eq. (7)",
+          "left": [
+            "To arrive at Planck's theory of black-body radiation one may proceed as follows. One retains equation (5), thus assuming that Maxwell's theory of electricity correctly determines the connection between radiation density and $\\overline{E}_\\nu$. On the other hand one abandons equation (4) — that is, one assumes that the application of the molecular-kinetic theory is what produces the contradiction with experience. We hold fast, however, to formulae (2) and (3) of the general molecular theory of heat. Instead of setting, in accordance with the molecular-kinetic theory, $\\omega=\\mathrm{const}$, we set $\\omega=0$ for all values of $E$ that do not lie extraordinarily close to the values $0,\\varepsilon,2\\varepsilon,3\\varepsilon,\\ldots$. Only between $0$ and $0+\\alpha$, $\\varepsilon$ and $\\varepsilon+\\alpha$, $2\\varepsilon$ and $2\\varepsilon+\\alpha$, etc. (where $\\alpha$ is infinitely small compared with $\\varepsilon$) is $\\omega$ different from zero, in such a way that\n\n$$\\int_{n\\varepsilon}^{n\\varepsilon+\\alpha}\\omega(E)\\,dE = \\mathrm{const}$$\n\n(independent of $n$). This stipulation involves, as one sees from equation (3), the assumption that the energy of the elementary structure under consideration takes only values infinitely close to $0,\\varepsilon,2\\varepsilon,\\ldots$",
+            "Using the stipulation just set out for $\\omega$, one obtains with the help of (3):\n\n$$\\overline{E} = \\frac{\\varepsilon}{e^{N\\varepsilon/(RT)}-1}.$$\n\nSetting further $\\varepsilon=(R/N)\\beta\\nu$ (in accordance with the quantum hypothesis), one obtains\n\n$$\\overline{E} = \\frac{(R/N)\\beta\\nu}{e^{\\beta\\nu/T}-1},\\tag{7}$$\n\nand with the help of (5) Planck's radiation formula. Equation (7) gives the dependence of the mean energy of Planck's resonator on the temperature."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "With equal weight on levels $E_n=n\\varepsilon$, $$\\langle E\\rangle=\\frac{\\sum_{n=0}^\\infty n\\varepsilon\\,e^{-na}}{\\sum_{n=0}^\\infty e^{-na}}=\\frac{\\varepsilon}{e^{a}-1},\\quad a=\\frac{N\\varepsilon}{RT}.$$\nPlanck's hypothesis $\\varepsilon=h\\nu$ is written here as $\\varepsilon=(R/N)\\beta\\nu$ with $\\beta=Nh/R=h/k$. Then $a=\\beta\\nu/T$ and (7) follows."
+            },
+            {
+              "type": "context",
+              "title": "Link to Planck 1901",
+              "body": "Same mean energy as in Planck (1901) (`planck-1901-distribution`): $$U=\\frac{h\\nu}{e^{h\\nu/(kT)}-1}.$$ Planck derived it from resonator entropy; Einstein re-derives it by restricting $\\omega(E)$ inside ordinary statistical mechanics. He keeps the classical field link (5) and changes only the oscillator thermodynamics — Planck's own methodological split."
+            },
+            {
+              "type": "why",
+              "body": "The quantum step is localized: classical electrodynamics for $\\rho\\leftrightarrow\\overline{E}$; discrete energy for the oscillator. That is exactly the move Einstein will now export from radiation resonators to *atoms in a solid*."
+            },
+            {
+              "type": "check",
+              "body": "Show the high-$T$ limit of (7): when $\\beta\\nu/T\\lt 1$, expand $e^{\\beta\\nu/T}\\approx 1+\\beta\\nu/T$ and recover $\\overline{E}\\to RT/N$."
+            }
+          ]
+        },
+        {
+          "id": "s1-5",
+          "label": "¶ pivot",
+          "left": [
+            "From the foregoing it is clear in what sense the molecular-kinetic theory of heat must be modified in order to be brought into agreement with the distribution law of black-body radiation. Whereas hitherto one imagined the molecular motions to be subject to exactly the same laws that govern the motions of bodies of our sense-world (we add essentially only the postulate of complete reversibility), we are now compelled, for oscillating ions of definite frequency that can mediate an exchange of energy between matter and radiation, to assume that the manifold of states they can take on is smaller than for the bodies of our experience. We had to assume that the mechanism of energy transfer is such that the energy of the elementary structure can take exclusively the values $0$, $(R/N)\\beta\\nu$, $2(R/N)\\beta\\nu$, etc.",
+            "I believe we must not rest content with this result. The question presses itself upon us: if the elementary structures that must be assumed in the theory of energy exchange between radiation and matter cannot be conceived in the sense of the present molecular-kinetic theory, must we not also modify the theory for the other periodically oscillating structures that the molecular theory of heat invokes? The answer, in my opinion, is not in doubt. If Planck's theory of radiation strikes to the heart of the matter, then we must expect to find, in other domains of the theory of heat as well, contradictions between the present molecular-kinetic theory and experience that can be removed along the path already taken. In my opinion this is in fact the case, as I shall show in what follows."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The conceptual leap",
+              "body": "This is the paper's hinge. Quantization is not a peculiarity of *radiation* resonators: any harmonic oscillator of frequency $\\nu$ that carries heat should have the same ladder $0,h\\nu,2h\\nu,\\ldots$. Solids become the first laboratory for that claim."
+            },
+            {
+              "type": "forward",
+              "body": "Historically decisive: before Debye, Nernst, and the Third Law debates, this paragraph turns Planck's $h$ into a principle for *matter*. Einstein's specific-heat formula becomes a central test of early quantum theory (Nernst–Lindemann, 1911 Solvay)."
+            },
+            {
+              "type": "context",
+              "body": "Einstein still speaks of \"ions\" exchanging with radiation — Planck's resonators. The next section drops the demand that heat carriers be charged (his March 1907 correction will emphasise that uncharged oscillators can carry heat without showing optical absorption)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "specific-heat",
+      "heading": "Application to the specific heat of solids",
+      "intro": "Classical equipartition gives Dulong–Petit; two empirical difficulties appear; Planck's mean energy yields a temperature-dependent molar heat that falls at low $T$.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶ Dulong–Petit",
+          "left": [
+            "The simplest picture one can form of the heat motion in solid bodies is that the individual atoms contained in them execute sinusoidal oscillations about equilibrium positions. Under this assumption, applying the molecular-kinetic theory (equation (4)) and taking account of the circumstance that three degrees of freedom of motion are to be ascribed to each atom, one obtains for the specific heat of the substance referred to the gram-equivalent\n\n$$c=3R,$$\n\nor — expressed in gram-calories —\n\n$$c=5{,}94\\,n,$$\n\nwhere $n$ is the number of atoms in the molecule. It is well known that this relation is fulfilled with remarkable approximation for most elements and for many compounds in the solid state of aggregation (Dulong–Petit's law; the rule of F. Neumann and Kopp)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Per atom: 3 independent 1D oscillators, each with $\\langle E\\rangle=kT$, so $3kT$ per atom. Per mole of a monatomic solid: $$C_V=3R\\approx 5{,}96\\,\\mathrm{cal/(mol\\cdot K)}$$ (Einstein's $5{,}94$ uses contemporary constants). Neumann–Kopp: molar heat of a solid compound ≈ sum of atomic contributions."
+            },
+            {
+              "type": "context",
+              "body": "Dulong and Petit (1819) found atomic heats near $6\\,\\mathrm{cal/(mol\\cdot K)}$ for many metals. By 1907 the exceptions — diamond, boron, silicon, and many light-element compounds — were notorious and unexplained by classical kinetic theory."
+            },
+            {
+              "type": "check",
+              "body": "Why three oscillators per atom, not six? (Count quadratic terms in the energy: 3 kinetic + 3 potential for isotropic harmonic binding.)"
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "¶ two difficulties",
+          "left": [
+            "If one examines the facts a little more closely, however, one encounters two difficulties that seem to set narrow bounds to the applicability of the molecular theory.",
+            "1. There are elements (carbon, boron, and silicon) that in the solid state at ordinary temperature possess a specific atomic heat considerably smaller than $5{,}94$. Moreover all solid compounds in which oxygen, hydrogen, or at least one of the elements just named occur have a smaller specific heat per gram-molecule than $n\\cdot 5{,}94$.",
+            "2. Drude has shown that the optical phenomena (dispersion) lead one to ascribe to each atom of a compound several independently movable elementary masses, in that he successfully traced the infrared proper frequencies to oscillations of the atoms (atomic ions) and the ultraviolet proper frequencies to oscillations of electrons. From this there arises for the molecular-kinetic theory of heat a second serious difficulty, in that the specific heat — since the number of movable mass points per molecule is greater than its number of atoms — would have to exceed the value $5{,}94\\,n$ considerably."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Difficulty 1: classical theory predicts a *universal* high plateau; nature shows smaller $C$ for light, tightly bound solids. Difficulty 2: if electrons and ions *both* oscillate and both obey equipartition, $C$ should be *larger* than Dulong–Petit — yet it is not."
+            },
+            {
+              "type": "context",
+              "body": "P. Drude, *Ann. Phys.* 14 (1904) 677: dispersion analysed with charged oscillators — IR ↔ heavy ions, UV ↔ electrons. Classical kinetic theory then overcounts degrees of freedom."
+            },
+            {
+              "type": "forward",
+              "body": "Quantum statistics will freeze out the high-frequency (electronic, optical) modes at room temperature while leaving low-frequency acoustic modes active — the resolution Einstein sketches next."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "eqs. (8)–(8a)",
+          "left": [
+            "In view of the foregoing the following is to be remarked. If we regard the carriers of heat in solid bodies as periodically oscillating structures whose frequency is independent of their vibrational energy, then according to Planck's theory of radiation we must not expect the specific heat always to possess the value $5{,}94\\,n$. We must rather set, from (7),\n\n$$\\overline{E}=\\frac{(R/N)\\beta\\nu}{e^{\\beta\\nu/T}-1}.$$\n\nThe energy of $N$ such elementary structures, measured in gram-calories, therefore has the value\n\n$$E_N=\\frac{5{,}94\\,(\\beta\\nu/T)}{e^{\\beta\\nu/T}-1}\\qquad\\text{(molar energy for one atomic frequency)},$$\n\nso that each such oscillating elementary structure contributes to the specific heat per gram-equivalent the value\n\n$$c_1=5{,}94\\,\\left(\\frac{\\beta\\nu}{T}\\right)^2\\frac{e^{\\beta\\nu/T}}{\\bigl(e^{\\beta\\nu/T}-1\\bigr)^2}.\\tag{8}$$\n\nSumming over all kinds of oscillating elementary structures that occur in the solid substance in question, we obtain for the specific heat per gram-equivalent the expression\n\n$$c=\\sum_i 5{,}94\\,\\left(\\frac{\\beta\\nu_i}{T}\\right)^2\\frac{e^{\\beta\\nu_i/T}}{\\bigl(e^{\\beta\\nu_i/T}-1\\bigr)^2}.\\tag{8a}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Einstein's specific-heat formula",
+              "body": "Modern form for a monatomic Einstein solid (one frequency $\\nu$, $3N_A$ oscillators):\n\n$$C_V=3R\\left(\\frac{\\Theta_E}{T}\\right)^2\\frac{e^{\\Theta_E/T}}{\\bigl(e^{\\Theta_E/T}-1\\bigr)^2},\\qquad \\Theta_E=\\frac{h\\nu}{k}=\\beta\\nu.$$\n\nEinstein's (8) is written so that at high $T$ it approaches $5{,}94$ — the Dulong–Petit contribution of one mole of atoms vibrating at a single frequency (three oscillators)."
+            },
+            {
+              "type": "derivation",
+              "body": "Differentiate (7): with $x=\\beta\\nu/T$, $$\\overline{E}=kT\\,\\frac{x}{e^x-1},\\qquad \\frac{d\\overline{E}}{dT}=k\\,\\frac{x^2 e^x}{(e^x-1)^2}.$$\nMultiply by $3N_A$ for a mole of atoms → $3R\\,x^2 e^x/(e^x-1)^2$."
+            },
+            {
+              "type": "context",
+              "body": "Same $h$ (via $\\beta$) as in Planck (1901) (`planck-1901-distribution`). The radiation constant becomes a materials constant: each solid has characteristic $\\nu_i$ (or Einstein temperature $\\Theta_E$)."
+            },
+            {
+              "type": "check",
+              "body": "Show $\\lim_{x\\to 0} x^2 e^x/(e^x-1)^2=1$, so (8) recovers $5{,}94$ per mole of atoms at one frequency at high $T$. Show the low-$T$ behaviour is $\\sim x^2 e^{-x}\\to 0$."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "¶ limits of (8)",
+          "left": [
+            "The figure above shows the value of expression (8) as a function of $x=T/(\\beta\\nu)$. When $T/(\\beta\\nu)\\gt 0{,}9$, the contribution of the structure to the molecular specific heat does not differ considerably from the value $5{,}94$ that also follows from the molecular-kinetic theory hitherto accepted; the smaller $\\nu$ is, the lower the temperatures at which this is already the case. When on the other hand $T/(\\beta\\nu)\\lt 0{,}1$, the elementary structure in question does not contribute appreciably to the specific heat. Between these extremes expression (8) grows at first more rapidly, then more slowly."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Einstein plots $c(x)$ with $x=T/\\Theta_E$. Thresholds he quotes:\n\n- $x\\gt 0{,}9$ ≈ classical plateau\n- $x\\lt 0{,}1$ ≈ frozen out\n\nAt $T=300\\,\\mathrm{K}$, $x\\lt 0{,}1$ means $\\Theta_E\\gt 3000\\,\\mathrm{K}$, i.e. wavelengths $\\lambda=c/\\nu\\lt 4{,}8\\,\\mu\\mathrm{m}$ (ultraviolet / near-IR on his conversion)."
+            },
+            {
+              "type": "why",
+              "body": "High-frequency modes are \"asleep\" at room temperature: they cannot be thermally excited because the first rung $h\\nu$ is $\\gg kT$. That kills difficulty 2 (electrons) and explains difficulty 1 (diamond, etc.)."
+            },
+            {
+              "type": "forward",
+              "body": "Debye later shows $C_V\\propto T^3$ as $T\\to 0$ from a continuum of low-$\\nu$ acoustic modes. Einstein's single-$\\nu$ model falls *exponentially* — too fast at the lowest $T$, but already qualitatively right."
+            }
+          ]
+        },
+        {
+          "id": "s2-5",
+          "label": "¶ IR vs UV carriers",
+          "left": [
+            "From what has been said it follows first that the oscillating electrons that must be assumed to explain the ultraviolet proper frequencies cannot contribute appreciably to the specific heat at ordinary temperature ($T=300$); for the inequality $T/(\\beta\\nu)\\lt 0{,}1$ passes, for $T=300$, into the inequality $\\lambda\\lt 4{,}8\\,\\mu$. If on the other hand an elementary structure satisfies $\\lambda\\gt 48\\,\\mu$, then according to the foregoing it must, at ordinary temperature, furnish nearly the contribution $5{,}94$ to the specific heat per gram-equivalent.",
+            "Since for the infrared proper frequencies one has in general $\\lambda\\gt 4{,}8\\,\\mu$, those proper oscillations must, on our view, contribute to the specific heat — and the more considerably, the larger the $\\lambda$ in question. According to Drude's investigations it is the ponderable atoms (atomic ions) themselves to which these proper frequencies are to be ascribed. It is therefore most natural to regard, as carriers of heat in solid bodies (insulators), exclusively the positive atomic ions."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Wavelength cutoffs at $T=300\\,\\mathrm{K}$ (Einstein's conversion with his $\\beta$):\n\n- $\\lambda\\lt 4{,}8\\,\\mu$ → UV/electronic oscillators frozen ($C\\approx 0$)\n- $\\lambda\\gt 48\\,\\mu$ → fully classical contribution ($\\approx 5{,}94$ per mole of atoms at one frequency)\n- $4{,}8\\,\\mu\\lt\\lambda\\lt 48\\,\\mu$ → partial contribution, $C(T)$ rising"
+            },
+            {
+              "type": "context",
+              "body": "Einstein's March 1907 *Berichtigung* retracts the exclusivity claim: Drude does *not* prove every heat carrier is charged; uncharged oscillators can contribute to $C$ without an optical absorption band. The qualitative IR↔heat link survives."
+            },
+            {
+              "type": "why",
+              "body": "Optical data become *inputs* to thermal prediction: measured Reststrahlen wavelengths should predict how much of Dulong–Petit is already \"on\" at room temperature."
+            }
+          ]
+        },
+        {
+          "id": "s2-6",
+          "label": "¶ predictions",
+          "left": [
+            "If the infrared proper frequencies $\\nu$ of a solid body are known, then according to what has been said its specific heat and the dependence of the latter on temperature would be completely determined by equation (8a). Clear departures from the relation $c=5{,}94\\,n$ would be expected at ordinary temperature if the substance in question exhibits an optical infrared proper frequency for which $\\lambda\\lt 48\\,\\mu$; at sufficiently low temperatures the specific heats of all solid bodies should decrease markedly with falling temperature. Further, Dulong–Petit's law, and the more general law $c=5{,}94\\,n$, must hold for all bodies at sufficiently high temperatures, provided that at the latter no new degrees of freedom (electron-ions) make themselves felt."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Three sharp predictions: (i) room-temperature deficits tied to short-IR eigenfrequencies; (ii) universal drop of $C$ as $T\\to 0$; (iii) Dulong–Petit restored as the *high-$T$ limit*, not a universal constant."
+            },
+            {
+              "type": "forward",
+              "body": "Nernst's heat theorem and low-$T$ calorimetry (1906–1912) confirmed the fall of $C$. The high-$T$ recovery of $3R$ remains textbook; electronic $C\\propto T$ in metals is the \"new degree of freedom\" Einstein flags."
+            },
+            {
+              "type": "check",
+              "body": "For diamond, $\\Theta_E$ is thousands of kelvin. Why is $C$ still rising at $1000\\,\\mathrm{K}$, while lead is already near $3R$ at room temperature?"
+            }
+          ]
+        },
+        {
+          "id": "s2-7",
+          "label": "¶ caveats",
+          "left": [
+            "The two difficulties named above are removed by the new conception, and I hold it probable that the latter will prove itself in principle. That it should correspond exactly to the facts is of course not to be thought. Solid bodies undergo, on heating, changes of molecular arrangement (e.g. changes of volume) connected with changes of energy content; all solid bodies that conduct electricity contain freely movable elementary masses that contribute to the specific heat; the disordered heat oscillations are perhaps of somewhat different frequency from the proper oscillations of the same elementary structures in optical processes. Finally, the assumption that the elementary structures under consideration possess a vibrational frequency independent of the energy (temperature) is without doubt inadmissible."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Honest list of idealizations: anharmonicity and thermal expansion, conduction electrons, possible mismatch between thermal and optical frequencies, and energy-dependent $\\nu$. Debye's continuum and later phonon perturbation theory address several of these."
+            },
+            {
+              "type": "why",
+              "body": "Einstein claims qualitative success, not a precision formula — then immediately tests order-of-magnitude agreement with optics and with Weber's diamond data."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "heading": "Comparison with observation",
+      "intro": "Atomic heats of light elements, Reststrahlen wavelengths, and Weber's diamond calorimetry.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "¶ element table",
+          "left": [
+            "It is nevertheless interesting to compare our consequences with experience. Since only a rough approximation is in question, we assume, in accordance with the Neumann–Kopp rule, that each element — even when it possesses an abnormally small specific heat — contributes the same amount to the molecular specific heat in all its solid compounds. The numbers given in the table below are taken from Roscoe's textbook of chemistry. We remark that all elements of abnormally small atomic heat possess small atomic weight; this is to be expected on our view, since *ceteris paribus* small atomic weights correspond to large vibrational frequencies.",
+            "Element | Specific atomic heat | $\\lambda_{\\mathrm{calc}}$ ($\\mu$)\n- | - | -\nH | $2{,}3$ | $13$\nC | $1{,}8$ | $12$\nB | $2{,}7$ | $15$\nSi | $3{,}8$ | $20$\nO | $4$ | $21$\nFl | $5$ | $33$\n(normal) | $5{,}4$–$5{,}9$ | $\\gt 48$",
+            "In the last column of the table are the values of $\\lambda$ in microns obtained from these numbers under the assumption that the latter hold for $T=300$, with the help of the relation between $x$ and $c$ shown above."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From measured atomic heat $c$ at $T=300$, read $x=T/(\\beta\\nu)$ off the theoretical $c(x)$ curve, then convert $\\nu$ to wavelength $\\lambda=c_{\\mathrm{light}}/\\nu$. Light atoms → larger $\\nu$ → smaller $x$ → smaller $c$ — hence the correlation with atomic weight."
+            },
+            {
+              "type": "context",
+              "body": "Roscoe's tables compile then-standard atomic heats. \"Fl\" = fluorine. The $\\lambda_{\\mathrm{calc}}$ column is *inferred from heat*, not from spectroscopy — to be compared with Reststrahlen next."
+            },
+            {
+              "type": "check",
+              "body": "Why should smaller atomic mass raise $\\nu$ at fixed spring constant? (Recall $\\nu\\propto\\sqrt{k/m}$ for a harmonic oscillator.)"
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "¶ Reststrahlen",
+          "left": [
+            "We further take from the tables of Landolt and Börnstein some data on infrared proper oscillations (metallic reflection, residual rays) of several transparent solid bodies; the observed $\\lambda$ are given in the table below under \"$\\lambda_{\\mathrm{obs.}}$\"; the numbers under \"$\\lambda_{\\mathrm{calc.}}$\" are taken from the table above so far as they refer to atoms of abnormally small specific heat; for the remaining atoms one should have $\\lambda\\gt 48\\,\\mu$.",
+            "Body | $\\lambda_{\\mathrm{obs.}}$ ($\\mu$) | $\\lambda_{\\mathrm{calc.}}$ ($\\mu$)\n- | - | -\nCaFl$_2$ | $24$; $31{,}6$ | $33$; $\\gt 48$\nNaCl | $51{,}2$ | $\\gt 48$\nKCl | $61{,}2$ | $\\gt 48$\nCaCO$_3$ | $6{,}7$; $11{,}4$; $29{,}4$ | $12$; $21$; $\\gt 48$\nSiO$_2$ | $8{,}5$; $9{,}0$; $20{,}7$ | $20$; $21$",
+            "In the table, NaCl and KCl contain only atoms of normal specific heat; in fact the wavelengths of their infrared proper oscillations are greater than $48\\,\\mu$. The remaining substances contain (except for Ca) only atoms with abnormally small specific heat; in fact the proper frequencies of these substances lie between $4{,}8$ and $48\\,\\mu$. In general the $\\lambda$ determined theoretically from the specific heats are considerably larger than the observed ones. These discrepancies may perhaps find their explanation in a strong dependence of the frequency of the elementary structure on its energy. Be that as it may, the agreement of the observed and calculated $\\lambda$ as regards *order* and *order of magnitude* is in any case very noteworthy."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Reststrahlen",
+              "body": "Rubens's residual-ray method isolates narrow IR bands by multiple reflections from ionic crystals — the same experimental tradition that forced Planck beyond Wien's law. Landolt–Börnstein compiled the wavelengths Einstein quotes."
+            },
+            {
+              "type": "why",
+              "body": "Qualitative scorecard: salts with full Dulong–Petit show long-$\\lambda$ Reststrahlen; compounds of C/Si/O show mid-IR bands. Quantitative $\\lambda_{\\mathrm{calc}}\\gt\\lambda_{\\mathrm{obs}}$ is expected if thermal $\\nu$ softens relative to optical $\\nu$, or if one frequency cannot represent a whole branch."
+            },
+            {
+              "type": "forward",
+              "body": "Modern view: optical phonon frequencies set Reststrahlen; heat capacity integrates the whole phonon density of states. Einstein's one-frequency proxy is crude but points at the right correlation."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "¶ diamond (λ)",
+          "left": [
+            "We now apply the theory also to diamond. Its infrared proper frequency is not known, but can be calculated on the basis of the theory set out if, for one value of $T$, the molecular specific heat $c$ is known; the $x$ belonging to $c$ can be read off directly from the curve, and from the relation\n\n$$x=\\frac{T}{\\beta\\nu}=\\frac{T\\,\\lambda}{\\beta\\,c_{\\mathrm{light}}}$$\n\none determines $\\lambda$.",
+            "I use the observational results of H. F. Weber, which I took from the tables of Landolt and Börnstein (see the table below). For $T=331{,}3$ one has $c=1{,}838$; from this there follows by the method indicated $\\lambda=11{,}0\\,\\mu$. On the basis of this value the entries in the third column of the table are calculated from the formula $x=T\\lambda/(\\beta\\,c_{\\mathrm{light}})$ ($\\beta=4{,}86\\times 10^{-11}$)."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The diamond test",
+              "body": "One parameter ($\\lambda$ or $\\Theta_E$) fixed at a single temperature; the entire $C(T)$ curve is then predicted. Weber's points tracking the theoretical curve is the paper's empirical climax — first quantitative success of quantum theory for a bulk solid."
+            },
+            {
+              "type": "notation",
+              "body": "With $\\lambda=11\\,\\mu$ and $\\beta=4{,}86\\times 10^{-11}$ (Einstein's units), $\\Theta_E=\\beta\\nu=\\beta c/\\lambda\\approx 1300\\,\\mathrm{K}$ — modern Einstein temperatures for diamond are of this order (Debye temperature is higher, $\\sim 2000\\,\\mathrm{K}$, because of the mode spectrum)."
+            }
+          ]
+        },
+        {
+          "id": "s3-4",
+          "label": "¶ diamond (Weber)",
+          "left": [
+            "$T$ | $c$ | $x$\n- | - | -\n$222{,}4$ | $0{,}762$ | $0{,}1679$\n$262{,}4$ | $1{,}146$ | $0{,}1980$\n$283{,}7$ | $1{,}354$ | $0{,}2141$\n$306{,}4$ | $1{,}582$ | $0{,}2312$\n$331{,}3$ | $1{,}838$ | $0{,}2500$\n$358{,}5$ | $2{,}118$ | $0{,}2705$\n$413{,}0$ | $2{,}661$ | $0{,}3117$\n$479{,}2$ | $3{,}280$ | $0{,}3615$\n$520{,}0$ | $3{,}631$ | $0{,}3924$\n$879{,}7$ | $5{,}290$ | $0{,}6638$\n$1079{,}7$ | $5{,}387$ | $0{,}8147$\n$1258{,}0$ | $5{,}507$ | $0{,}9493$",
+            "The points whose abscissae are these values of $x$ and whose ordinates are the values of $c$ determined from Weber's observations should lie on the $x$,$c$-curve represented above. We have entered these points — marked with rings — in the figure; they in fact lie nearly on the curve. We must therefore assume that the elementary carriers of heat in diamond are nearly monochromatic structures.",
+            "According to the theory, then, diamond is to be expected to exhibit an absorption maximum at $\\lambda=11\\,\\mu$.",
+            "Bern, November 1906.\n\n(Received 9 November 1906.)"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "H. F. Weber's calorimetry on diamond (1870s) was the classic anomaly against Dulong–Petit. Einstein's conversion $\\beta=4{,}86\\times 10^{-11}$ is tied to Planck's radiation constants. The March 1907 correction warns that absence of a measured $11\\,\\mu$ band would *not* refute the heat theory if uncharged oscillators are allowed."
+            },
+            {
+              "type": "forward",
+              "body": "Diamond remains the textbook Einstein-solid example. Later IR spectroscopy does find multiphonon structure near that spectral region; the single-oscillator model is now pedagogical, but the 1907 fit launched the programme."
+            },
+            {
+              "type": "check",
+              "body": "At $T=222\\,\\mathrm{K}$, $x\\approx 0{,}17$. Is $C$ still far below $5{,}94$? At $T=1258\\,\\mathrm{K}$, $x\\approx 0{,}95$ — how close is $c=5{,}51$ to the classical plateau?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

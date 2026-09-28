@@ -2,7 +2,339 @@
   "id": "bose-1924-statistics",
   "title": "Planck's Law and the Light Quantum Hypothesis",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Bose's 1924 Zeitschrift für Physik article (German text as published; Einstein translated Bose's English manuscript into German for ZfP). Written for this project from the public-domain German of ZfP 26, 178–181 (Internet Archive scan zeitschrift-fuer-physik-a-atoms-and-nuclei_1924_26, cross-checked against a teaching scan of the same pages). It is not copied from Theimer–Heller, AIP, Montambaux back-translations, or other modern English versions. Display mathematics restore Bose's formulae where the OCR of the Fraktur pages is damaged; Bose's symbols N^s, A^s, p_r^s, β are kept. Einstein's brief translator's note is included.",
+  "sections": [
+    {
+      "id": "abstract",
+      "heading": "Abstract",
+      "blocks": [
+        {
+          "id": "abs-1",
+          "label": "Abstract",
+          "left": [
+            "The phase space of a light quantum with respect to a given volume is divided into \"cells\" of size $h^3$. The number of possible distributions of the light quanta of a macroscopically defined radiation among these cells yields the entropy and therewith all thermodynamic properties of the radiation."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Programme in one sentence",
+              "body": "Entropy comes from *counting ways to occupy phase-space cells*, not from classical oscillator–field equilibrium. That is the whole strategy of the paper."
+            },
+            {
+              "type": "notation",
+              "body": "Cell volume $h^3$ in six-dimensional $(x,y,z,p_x,p_y,p_z)$ space. Modern language: one quantum state per cell (two polarizations will double the count)."
+            },
+            {
+              "type": "forward",
+              "body": "The same cell-occupation counting, applied to massive particles with an exclusion constraint $r\\gt 1$ forbidden, becomes Fermi–Dirac statistics ([fermi-1926-statistics](https://doi.org/10.1007/BF01400221))."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "critique",
+      "heading": "The logical gap in previous derivations",
+      "intro": "Bose opens by naming what every Planck-law derivation still borrowed from classical electrodynamics: the mode-density factor $8\\pi\\nu^2/c^3$.",
+      "blocks": [
+        {
+          "id": "crit-1",
+          "label": "¶1",
+          "left": [
+            "Planck's formula for the distribution of energy in the radiation of the black body forms the starting point for the quantum theory that has been developed in the last twenty years and has borne rich fruit in every domain of physics. Since the publication in the year 1901, many kinds of derivation of this law have been proposed. It is acknowledged that the fundamental assumptions of quantum theory are incompatible with the laws of classical electrodynamics. All previous derivations make use of the relation $$\\varrho_\\nu\\,d\\nu = \\frac{8\\pi\\nu^2}{c^3}\\,E\\,d\\nu,$$ that is, of the relation between the radiation density and the mean energy of an oscillator, and they make assumptions about the number of degrees of freedom of the aether as it enters the above equation (the first factor on the right-hand side). This factor, however, could be derived only from the classical theory. That is the unsatisfactory point in all derivations, and it need not be surprising that efforts are continually made to give a derivation free of this logical defect."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "What $8\\pi\\nu^2/c^3$ is doing",
+              "body": "In Planck's resonator theory, $\\varrho_\\nu$ (energy per unit volume per unit frequency) is tied to the mean oscillator energy $E$ by counting classical electromagnetic modes (or equivalent aether degrees of freedom). Bose's complaint: quantum theory then *still depends* on a classical mode count."
+            },
+            {
+              "type": "notation",
+              "body": "Modern notation: spectral energy density $u(\\nu,T)$ or $\\varrho_\\nu$, with $$u(\\nu,T)=\\frac{8\\pi\\nu^2}{c^3}\\langle E\\rangle_\\nu.$$ Bose will replace the classical origin of $8\\pi\\nu^2/c^3$ by a phase-space cell count for light quanta."
+            },
+            {
+              "type": "why",
+              "body": "If quantum postulates contradict classical electrodynamics, a derivation that smuggles in classical mode density is logically impure — even when it yields the right curve."
+            }
+          ]
+        },
+        {
+          "id": "crit-2",
+          "label": "¶2",
+          "left": [
+            "A remarkably elegant derivation has been given by Einstein. He recognized the logical shortcoming of all previous derivations and sought to deduce the formula independently of the classical theory. Starting from very simple assumptions about the energy exchange between molecules and the radiation field, he finds the relation $$\\varrho_\\nu = \\frac{\\alpha}{e^{h\\nu/kT}-1}.$$ In order to bring this formula into agreement with Planck's, however, he must make use of Wien's displacement law and Bohr's correspondence principle. Wien's law is founded on the classical theory, and the correspondence principle assumes that quantum theory agrees with the classical theory in certain limiting cases."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Einstein 1916/17",
+              "body": "Einstein's $A$ and $B$ coefficient argument yields the Planck *denominator* from detailed balance, but the spectral prefactor (modern $8\\pi h\\nu^3/c^3$) is not fixed by that argument alone — hence Wien and correspondence."
+            },
+            {
+              "type": "notation",
+              "body": "OCR of the Fraktur display on p. 178 is damaged; the form $\\varrho_\\nu=\\alpha/(e^{h\\nu/kT}-1)$ matches Bose's prose (a relation still needing Wien/correspondence for full Planck). In Einstein's own papers $\\alpha$ may carry residual frequency dependence to be fixed."
+            },
+            {
+              "type": "why",
+              "body": "Bose grants Einstein's advance, then argues that *any* remaining classical crutch (Wien, correspondence) still spoils a purely quantum derivation."
+            }
+          ]
+        },
+        {
+          "id": "crit-3",
+          "label": "¶3",
+          "left": [
+            "In all cases the derivations seem to me not sufficiently justified logically. By contrast, the light-quantum hypothesis in connection with statistical mechanics (as adapted by Planck to the needs of quantum theory) appears to me sufficient for deriving the law independently of the classical theory. In what follows I shall briefly sketch the method."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Thesis: light quanta + Planck-style combinatorial statistics $\\Rightarrow$ Planck's law, with *no* classical electrodynamics and *no* correspondence principle."
+            },
+            {
+              "type": "forward",
+              "body": "The \"light-quantum hypothesis\" is Einstein's 1905 particle picture of radiation energy; Bose supplies the statistics those quanta obey when treated as indistinguishable occupants of phase-space cells."
+            },
+            {
+              "type": "check",
+              "body": "List three classical ingredients Bose wants to avoid. Which one does his phase-space count replace most directly?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "heading": "Radiation as a gas of light quanta",
+      "blocks": [
+        {
+          "id": "setup-1",
+          "label": "¶4",
+          "left": [
+            "Let the radiation be enclosed in the volume $V$ and let its total energy $E$ be given. Let there be different sorts of quanta, of respective numbers $N_s$ and energy $h\\nu_s$ ($s=0$ to $s=\\infty$). The total energy $E$ is then $$E = \\sum_s N_s h\\nu_s = V\\int \\varrho\\,d\\nu.\\tag{1}$$ The solution of the problem then requires the determination of the $N_s$, which determine $\\varrho_\\nu$. If we can state the probability for every distribution characterized by arbitrary $N_s$, then the solution is fixed by the condition that this probability be a maximum subject to the constraint (1). We now seek this probability."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Frequency is coarse-grained into bins labeled $s$, with $N_s$ quanta of energy $h\\nu_s$ in bin $s$. Continuum limit: replace $\\sum_s(\\cdots)\\,d\\nu_s$ by an integral over $\\nu$."
+            },
+            {
+              "type": "why",
+              "body": "Equilibrium $=$ most probable occupation $\\{N_s\\}$ at fixed total energy. No resonators, no aether modes — only quanta and a probability weight."
+            },
+            {
+              "type": "context",
+              "body": "Planck (1901) maximized complexions for *resonator* energy elements. Bose maximizes distributions of *free* light quanta among cells."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-space",
+      "heading": "Phase-space cells for a light quantum",
+      "intro": "Momentum $h\\nu/c$ turns each frequency shell into a region of six-dimensional phase space; dividing by $h^3$ counts cells.",
+      "blocks": [
+        {
+          "id": "phase-1",
+          "label": "¶5",
+          "left": [
+            "The quantum has a momentum of magnitude $h\\nu/c$ in the direction of its propagation. The instantaneous state of the quantum is characterized by its coordinates $x,y,z$ and the associated momenta $p_x,p_y,p_z$; these six quantities may be regarded as point-coordinates in a six-dimensional space, where we have the relation $$p_x^2+p_y^2+p_z^2=\\frac{h^2\\nu^2}{c^2},$$ by virtue of which the said point is constrained to remain on a cylindrical surface determined by the frequency of the quantum. To the frequency interval $d\\nu_s$ there belongs, in this sense, the phase space $$\\int dx\\,dy\\,dz\\,dp_x\\,dp_y\\,dp_z = V\\cdot 4\\pi\\left(\\frac{h\\nu}{c}\\right)^2\\frac{h}{c}\\,d\\nu = 4\\pi\\frac{h^3\\nu^2}{c^3}V\\,d\\nu.$$ If we divide the whole phase volume into cells of size $h^3$, then to the frequency interval $d\\nu$ there belong $$4\\pi V\\frac{\\nu^2}{c^3}\\,d\\nu$$ cells. Nothing definite can be said about the manner of this division."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Shell volume in momentum space",
+              "body": "Photon momentum $p=h\\nu/c$. Spherical shell: area $4\\pi p^2$, thickness $dp=(h/c)\\,d\\nu$. Configuration volume $V$. Phase volume $= V\\cdot 4\\pi p^2\\,dp = 4\\pi V (h^3\\nu^2/c^3)\\,d\\nu$. Number of $h^3$ cells $= 4\\pi V(\\nu^2/c^3)\\,d\\nu$."
+            },
+            {
+              "type": "notation",
+              "body": "\"Cylindrical surface\" (Zylinderfläche): with $p=h\\nu/c$ fixed, the momentum vector lies on a sphere; Bose's phrasing treats the constraint surface in the six-dimensional space."
+            },
+            {
+              "type": "check",
+              "body": "Show that dividing $4\\pi V(h^3\\nu^2/c^3)\\,d\\nu$ by $h^3$ cancels $h^3$ and leaves $4\\pi V(\\nu^2/c^3)\\,d\\nu$. Why must the cell volume be $h^3$ rather than some other constant?"
+            }
+          ]
+        },
+        {
+          "id": "phase-2",
+          "label": "¶6",
+          "left": [
+            "Nevertheless the total number of cells must be regarded as the number of possible arrangements of a quantum in the given volume. In order to take account of the fact of polarization, however, it appears necessary to multiply this number still by $2$, so that for the number of cells belonging to $d\\nu$ we obtain $$8\\pi V\\frac{\\nu^2}{c^3}\\,d\\nu.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Write $$A^s = 8\\pi V\\frac{\\nu_s^2}{c^3}\\,d\\nu_s$$ for the number of cells (quantum states) in frequency bin $s$. The factor $2$ is two transverse polarizations."
+            },
+            {
+              "type": "why",
+              "body": "This is Bose's replacement for the classical $8\\pi\\nu^2/c^3$: same algebraic factor, new meaning — *counting light-quantum cells*, not aether oscillators."
+            },
+            {
+              "type": "forward",
+              "body": "Modern QED recovers $2\\times 4\\pi\\nu^2/c^3$ as the density of electromagnetic modes; Bose gets there from particle phase space plus polarization."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "heading": "Thermodynamic probability from cell occupations",
+      "intro": "States are labeled by how many cells hold $0,1,2,\\ldots$ quanta — not by which individual quantum sits where. That is the statistical novelty.",
+      "blocks": [
+        {
+          "id": "stat-1",
+          "label": "¶7",
+          "left": [
+            "It is now simple to compute the thermodynamic probability of a (macroscopically defined) state. Let $N^s$ be the number of quanta belonging to the frequency interval $d\\nu^s$. In how many ways can these be distributed among the cells belonging to $d\\nu^s$? Let $p_0^s$ be the number of vacant cells, $p_1^s$ the number of those that contain one quantum, $p_2^s$ the number of cells that contain two quanta, and so on. The number of possible distributions is then $$\\frac{A^s!}{p_0^s!\\,p_1^s!\\,p_2^s!\\cdots},$$ where $$A^s = 8\\pi V\\frac{\\nu_s^2}{c^3}\\,d\\nu_s = \\sum_r p_r^s,$$ and where $$N^s = 0\\cdot p_0^s + 1\\cdot p_1^s + 2\\cdot p_2^s + \\cdots$$ is the number of quanta belonging to $d\\nu^s$.",
+            "The probability of the state defined by all the $p_r^s$ is evidently $$W = \\prod_s \\frac{A^s!}{p_0^s!\\,p_1^s!\\,p_2^s!\\cdots}.$$"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Indistinguishability",
+              "body": "Only occupation numbers $p_r^s$ matter. Permuting which quantum is in which occupied cell does *not* create a new complexion. That is Bose–Einstein counting, opposite to a classical Maxwell–Boltzmann labeling of distinguishable particles."
+            },
+            {
+              "type": "notation",
+              "body": "For each frequency bin $s$: $A^s$ cells, $N^s$ quanta, $p_r^s=$ number of cells with occupation $r$, subject to $$\\sum_{r=0}^\\infty p_r^s = A^s,\\qquad \\sum_{r=0}^\\infty r\\,p_r^s = N^s.$$"
+            },
+            {
+              "type": "forward",
+              "body": "Fermi–Dirac statistics ([fermi-1926-statistics](https://doi.org/10.1007/BF01400221)) instead forbids $r\\gt 1$ for electrons. Bose allows unlimited $r$ — the $-1$ in Planck's denominator versus $+1$ in Fermi–Dirac."
+            },
+            {
+              "type": "check",
+              "body": "For $A=3$ cells and $N=2$ indistinguishable quanta, list the distinct $\\{p_r\\}$ patterns. How many classical (distinguishable) assignments would there be?"
+            }
+          ]
+        },
+        {
+          "id": "stat-2",
+          "label": "¶8",
+          "left": [
+            "In view of the fact that we may regard the $p_r^s$ as large numbers, we have $$\\lg W = \\sum_s A^s\\lg A^s - \\sum_s\\sum_r p_r^s\\lg p_r^s,$$ where $$A^s = \\sum_r p_r^s.$$ This expression is to be a maximum under the constraint $$E = \\sum_s N^s h\\nu_s,\\qquad N^s = \\sum_r r\\,p_r^s.$$ Carrying out the variation yields the conditions $$\\sum_s\\sum_r \\delta p_r^s\\,(1+\\lg p_r^s)=0,\\qquad \\sum_s h\\nu_s\\,\\delta N^s = 0,$$ together with $$\\sum_r \\delta p_r^s = 0,\\qquad \\delta N^s = \\sum_r r\\,\\delta p_r^s.$$ From this it follows that $$\\sum_s\\sum_r \\delta p_r^s\\Bigl(1+\\lg p_r^s + \\lambda^s + \\frac{r h\\nu_s}{\\beta}\\Bigr)=0.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Stirling: $\\lg(n!)\\approx n\\lg n-n$. The $-n$ terms cancel between $A^s!$ and the $p_r^s!$ factors, leaving $\\lg W=\\sum_s(A^s\\lg A^s-\\sum_r p_r^s\\lg p_r^s)$. Lagrange multipliers enforce fixed $A^s$ (via $\\lambda^s$) and fixed total energy (via $1/\\beta$)."
+            },
+            {
+              "type": "notation",
+              "body": "Bose writes $\\lg$ for logarithm (base immaterial at this stage). The multiplier conjugate to energy is written $1/\\beta$; thermodynamics will identify $\\beta=kT$."
+            },
+            {
+              "type": "why",
+              "body": "Varying $p_r^s$ at fixed cell totals and fixed energy is the equilibrium condition. The linear-in-$r$ term $\\propto h\\nu_s/\\beta$ is what produces the geometric occupation law next."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "planck-law",
+      "heading": "Maximum probability and Planck's formula",
+      "blocks": [
+        {
+          "id": "planck-1",
+          "label": "¶9",
+          "left": [
+            "From this it follows first that $$p_r^s = B^s\\,e^{-r h\\nu_s/\\beta}.$$ But since $$A^s = \\sum_{r=0}^{\\infty} B^s\\,e^{-r h\\nu_s/\\beta} = B^s\\bigl(1-e^{-h\\nu_s/\\beta}\\bigr)^{-1},$$ one has $$B^s = A^s\\bigl(1-e^{-h\\nu_s/\\beta}\\bigr).$$ Further, $$N^s = \\sum_{r=0}^{\\infty} r\\,p_r^s = \\frac{A^s\\,e^{-h\\nu_s/\\beta}}{1-e^{-h\\nu_s/\\beta}} = \\frac{A^s}{e^{h\\nu_s/\\beta}-1}.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Geometric series",
+              "body": "Independent $\\delta p_r^s$ force $p_r^s\\propto e^{-r h\\nu_s/\\beta}$. Sum $A^s=B^s\\sum_{r=0}^\\infty q^r$ with $q=e^{-h\\nu_s/\\beta}\\lt 1$: $$A^s=B^s/(1-q).$$ Mean occupation: $$N^s=B^s\\sum_r r q^r = B^s q/(1-q)^2 = A^s\\,q/(1-q)=A^s/(e^{h\\nu_s/\\beta}-1).$$"
+            },
+            {
+              "type": "notation",
+              "body": "Modern Bose–Einstein distribution for photons ($\\mu=0$): $$\\langle n\\rangle_\\nu = \\frac{1}{e^{h\\nu/kT}-1}.$$ Bose's $N^s/A^s$ is exactly that mean occupation per cell."
+            },
+            {
+              "type": "check",
+              "body": "Verify $\\sum_{r=0}^\\infty r q^r = q/(1-q)^2$ for $|q|\\lt 1$. What happens to $N^s/A^s$ as $\\beta\\to\\infty$ (low temperature) at fixed $\\nu$?"
+            }
+          ]
+        },
+        {
+          "id": "planck-2",
+          "label": "¶10",
+          "left": [
+            "With regard to the value of $A^s$ found above, one therefore has $$E = \\sum_s \\frac{8\\pi h\\nu_s^3}{c^3}\\,V\\,\\frac{1}{e^{h\\nu_s/\\beta}-1}\\,d\\nu_s.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Energy in bin $s$: $N^s h\\nu_s = A^s h\\nu_s/(e^{h\\nu_s/\\beta}-1)$. Insert $A^s=8\\pi V(\\nu_s^2/c^3)\\,d\\nu_s$ to get the displayed spectral sum. Continuum form: $$E=V\\int_0^\\infty \\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/\\beta}-1}\\,d\\nu.$$"
+            },
+            {
+              "type": "why",
+              "body": "The classical-looking $8\\pi\\nu^2/c^3$ has reappeared from phase-space geometry, while the Planck factor $1/(e^{h\\nu/\\beta}-1)$ comes purely from Bose counting."
+            }
+          ]
+        },
+        {
+          "id": "planck-3",
+          "label": "¶11",
+          "left": [
+            "Using the results obtained so far one finds further $$S = k\\lg W = k\\sum_s\\Bigl\\{A^s\\lg\\bigl(1-e^{-h\\nu_s/\\beta}\\bigr)^{-1} - \\frac{A^s h\\nu_s/\\beta}{e^{h\\nu_s/\\beta}-1}\\Bigr\\},$$ from which, with regard to the fact that $$\\frac{1}{T}=\\frac{\\partial S}{\\partial E},$$ it follows that $\\beta=kT$. Substituting this into the above equation for $E$, one obtains $$E = \\sum_s \\frac{8\\pi h\\nu_s^3}{c^3}\\,V\\,\\frac{1}{e^{h\\nu_s/kT}-1}\\,d\\nu_s,$$ which equation is equivalent to Planck's formula.",
+            "(Translated by A. Einstein.)"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "After inserting $p_r^s=B^s e^{-r h\\nu_s/\\beta}$ into $\\lg W$ and simplifying with $N^s=A^s/(e^{h\\nu_s/\\beta}-1)$, entropy takes the displayed form (up to an additive constant). Differentiating $S(E)$ at fixed $V$ identifies $\\beta$ with $kT$."
+            },
+            {
+              "type": "notation",
+              "body": "Spectral energy density equivalent to Planck's law: $$\\varrho_\\nu = \\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/kT}-1}.$$"
+            },
+            {
+              "type": "context",
+              "body": "The German ZfP text is Einstein's translation of Bose's English manuscript (footnote: \"Übersetzt von A. Einstein\"). Bose had been rejected by *Philosophical Magazine* and mailed the paper to Einstein."
+            },
+            {
+              "type": "check",
+              "body": "Recover the Rayleigh–Jeans limit $h\\nu\\ll kT$ from Bose's final formula. Where does the derivation still differ philosophically from Rayleigh–Jeans even in that limit?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "einstein-note",
+      "heading": "Translator's note (A. Einstein)",
+      "blocks": [
+        {
+          "id": "note-1",
+          "label": "Note",
+          "left": [
+            "Translator's note. Bose's derivation of Planck's formula constitutes, in my opinion, an important advance. The method used here also yields the quantum theory of the ideal gas, as I shall set out elsewhere."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "What Einstein did next",
+              "body": "Einstein (1924–25) applied Bose's counting to a monatomic ideal gas — Bose–Einstein statistics for massive particles, including condensation. The complementary exclusive statistics for electrons is Fermi 1926 ([fermi-1926-statistics](https://doi.org/10.1007/BF01400221))."
+            },
+            {
+              "type": "context",
+              "body": "Einstein's endorsement in ZfP made the paper visible overnight; the ideal-gas sequel is where \"Bose–Einstein condensation\" enters the literature."
+            },
+            {
+              "type": "why",
+              "body": "Closing the loop: a four-page note on light quanta rewrote both radiation thermodynamics and the statistical mechanics of gases."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
