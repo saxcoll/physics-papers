@@ -2,7 +2,481 @@
   "id": "born-jordan-1925-matrix",
   "title": "On Quantum Mechanics",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of selected sections of Born and Jordan's 1925 Zeitschrift für Physik paper (US public domain German), written for this project from the Tübingen OCR/PDF scan. It is not copied from van der Waerden's *Sources of Quantum Mechanics*, Delphenich / neo-classical-physics, or other modern copyrighted translations. **Selected coverage:** Chapter I matrix calculus; Chapter II dynamics through the sharpened quantum condition $pq-qp=h/(2\\pi i)\\,\\mathbf{1}$ and the energy/frequency theorems; Chapter III harmonic oscillator (including the zero-point energy). **Omitted from this selection:** the closing attempt to incorporate electromagnetic-field laws (Chapter IV), and the announced continuation to several degrees of freedom (and aperiodic motions)—those appear in the three-man paper Born–Heisenberg–Jordan 1926. Anharmonic-oscillator perturbation details beyond the harmonic foundation are also outside the selection. Where OCR of individual formulae is damaged, reconstructed equations are stated carefully and flagged on the relevant block. Born–Jordan boldface for matrices is kept as ordinary math symbols on the left; the right column uses modern matrix/operator language.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Born and Jordan take Heisenberg's kinematic programme and cast it as a closed matrix mechanics for one periodic degree of freedom—deriving canonical equations, the commutation relation, and conservation of energy.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "Abstract / p. 858",
+          "left": [
+            "The approaches recently given by Heisenberg are developed (first for systems of one degree of freedom) into a systematic theory of quantum mechanics. The mathematical tool is matrix calculus. After this has been briefly presented, the mechanical equations of motion are derived from a variational principle, and the proof is given that, on the basis of Heisenberg's quantum condition, the energy theorem and Bohr's frequency condition follow from the mechanical equations. Using the example of the anharmonic oscillator, the question of uniqueness of the solution and the meaning of the phases in the partial oscillations are discussed. The close is an attempt to incorporate the laws of the electromagnetic field into the new theory."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "From Umdeutung to matrix algebra",
+              "body": "Heisenberg's July 1925 paper ([heisenberg-1925-umdeutung](https://doi.org/10.1007/BF01328377)) introduced transition amplitudes and a noncommutative product rule but did not yet name matrices. Born recognized the multiplication rule as ordinary matrix multiplication; with Jordan he axiomatizes the calculus here (received 27 September 1925)."
+            },
+            {
+              "type": "why",
+              "body": "This abstract already states the paper's central claim: once the matrix kinematics and quantum condition are in place, energy conservation and the Bohr frequency condition are *theorems*, not extra postulates—something Heisenberg could not fully prove even for his simple examples."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "p. 858–859 ¶1",
+          "left": [
+            "The approaches to a new kinematics and mechanics recently communicated by Heisenberg in this journal, which meet the basic demands of quantum theory, seem to us of great consequence. They mean an attempt to do justice to the new facts—not by more or less artificial and forced adaptation of the old familiar concepts—but by creating a new, truly appropriate conceptual system. Heisenberg has expressed the physical ideas that guided him so clearly that any supplementary remark appears superfluous. But in formal, mathematical respects his considerations, as he himself emphasizes, are still only at an early stage. He has illustrated his hypotheses only by simple examples and has not yet advanced to a general theory.",
+            "Favored by the circumstance that we were able to become acquainted with his reflections already *in statu nascendi*, we have, after the conclusion of his investigations, endeavored to clarify the mathematical-formal content of his approaches, and we present here some of our results. They show that it is indeed possible, on the foundation given by Heisenberg, to erect the structure of a closed mathematical theory of quantum mechanics in remarkably close analogy to classical mechanics, yet while preserving the features characteristic of quantum phenomena."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Born was Heisenberg's advisor in Göttingen; Jordan was Born's assistant. They saw the manuscript of `heisenberg-1925-umdeutung` while it was still being written—hence the rapid follow-up within weeks of Heisenberg's publication."
+            },
+            {
+              "type": "forward",
+              "body": "Cross-refs: `dirac-1925-fundamental-equations` (Nov 1925) starts from Heisenberg and identifies quantum Poisson brackets with commutators, reaching the same $[q,p]=i\\hbar$. `schrodinger-1926-eigenvalues` arrives months later from wave mechanics; equivalence of the matrix and wave pictures follows soon after. The many-freedom continuation is `born-heisenberg-jordan-1926`."
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "p. 859 scope",
+          "left": [
+            "We restrict ourselves for the present, with Heisenberg, to systems of one degree of freedom, which we assume—classically speaking—to be periodic. The generalization of the mathematical theory to systems of arbitrarily many degrees of freedom, as well as to aperiodic motions, will occupy us in the continuation of this paper.",
+            "The mathematical foundation of Heisenberg's consideration is the multiplication law of the quantum-theoretical quantities, which he deduced by an ingenious correspondence argument. The elaboration of his formalism that we give here rests on the remark that this rule is nothing other than the law of multiplication of matrices, well known to mathematicians. The square array infinite in two directions (with discrete or continuously running indices)—the so-called matrix—is the representative of a physical quantity which in classical theory is given as a function of time. The mathematical method of the new quantum mechanics is therefore characterized by the use of a matrix analysis in place of ordinary numerical analysis."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "One DOF first",
+              "body": "Periodic one-freedom systems (librations) keep indices discrete and frequencies well-defined. Multi-freedom systems, angular coordinates that grow linearly in time, and continuous spectra are deferred—handled systematically in `born-heisenberg-jordan-1926`."
+            },
+            {
+              "type": "notation",
+              "body": "Heisenberg's array $\\mathfrak{A}(n,n-\\alpha)$ becomes a matrix $a=(a(nm))$ with row/column labels $n,m=0,1,2,\\ldots$. Matrix multiplication $\\sum_k b(nk)c(km)$ is exactly his frequency-combination product rule."
+            },
+            {
+              "type": "check",
+              "body": "Why does the quantum combination principle $\\nu(n,k)+\\nu(k,m)=\\nu(n,m)$ force the product of two transition arrays to be ordinary matrix multiplication rather than a term-by-term (Hadamard) product?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "heading": "Chapter I. Matrix calculus",
+      "intro": "§§1–2 fix the algebraic operations, the diagonal sum, and a noncommutative symbolic differentiation used later for Hamilton's equations.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "§1 eq. (1)–(3)",
+          "left": [
+            "We compute with square infinite matrices, which we shall designate here by bold letters, while lightface letters shall always mean ordinary numbers:\n\n$$a=(a(nm))=\\begin{pmatrix}a(00)&a(01)&a(02)&\\cdots\\\\ a(10)&a(11)&a(12)&\\cdots\\\\ a(20)&a(21)&a(22)&\\cdots\\\\ \\vdots&\\vdots&\\vdots&\\ddots\\end{pmatrix}.$$\n\nEquality of two matrices means equality of corresponding components: $a=b$ means $a(nm)=b(nm)$. (1)",
+            "Addition is defined by addition of corresponding components: $a=b+c$ means $a(nm)=b(nm)+c(nm)$. (2)",
+            "Multiplication is defined by the rule \"rows times columns\" known from determinant theory: $a=bc$ means $$a(nm)=\\sum_{k=0}^{\\infty} b(nk)\\,c(km).\\tag{3}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern notation: matrices $A,B,C$ with entries $A_{nm}$. Product $(BC)_{nm}=\\sum_k B_{nk}C_{km}$. Indices run over stationary-state labels (discrete spectrum); Born–Jordan also allow continuously running indices in principle."
+            },
+            {
+              "type": "context",
+              "body": "They cite Bôcher's algebra text and Courant–Hilbert *Methoden der mathematischen Physik* I (1924) for finite/infinite matrix lore—standard Göttingen toolkit, now applied to quantum amplitudes."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "§1 eq. (4)–(8)",
+          "left": [
+            "Powers are to be defined by repeated multiplication. The associative law holds for multiplication and the distributive law for the combination of addition and multiplication: $$(ab)c=a(bc),\\qquad a(b+c)=ab+ac.\\tag{4,5}$$ By contrast the commutative law for multiplication does *not* hold: the equation $ab=ba$ is not generally true. When it does hold, $a$ and $b$ are called *commutable* (vertauschbar).",
+            "The unit matrix defined by $$1=(\\delta_{nm}),\\qquad \\delta_{nm}=\\begin{cases}0&n\\neq m,\\\\ 1&n=m,\\end{cases}\\tag{6}$$ has the property $a\\,1=1\\,a=a$. (6a) The matrix $a^{-1}$ reciprocal to $a$ is defined by $a^{-1}a=aa^{-1}=1$. (7)",
+            "As the \"mean value\" of a matrix $a$ we designate that matrix whose diagonal elements agree with those of $a$, while all other elements are zero: $\\bar a=(\\delta_{nm}a(nn))$. (8) The sum of these diagonal elements shall be called the *diagonal sum* of the matrix $a$ and denoted by $D(a)$: $$D(a)=\\sum_n a(nn).\\tag{9}$$"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Noncommutativity is kinematic",
+              "body": "Heisenberg already saw that $xy$ and $yx$ need not coincide for transition arrays. Here that fact becomes the central algebraic axiom of the theory: matrix multiplication is associative and distributive but not commutative."
+            },
+            {
+              "type": "notation",
+              "body": "Diagonal sum $D(a)$ is the trace $\\mathrm{Tr}(A)$. The mean-value matrix $\\bar a$ is the diagonal part of $A$. Both reappear in the variational principle (extremize $D(L)$) and in the quantum condition."
+            },
+            {
+              "type": "check",
+              "body": "For finite matrices, $\\mathrm{Tr}(AB)=\\mathrm{Tr}(BA)$. Why does that identity force $D(pq-qp)=0$ whenever the traces exist—and why does the quantum condition then require the matrices to be *infinite*?"
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "§1 eq. (10)–(11)",
+          "left": [
+            "From (3) one easily proves: if the diagonal sum of a product $y=x_1 x_2\\cdots x_m$ is finite, then it remains unchanged under cyclic permutation of the factors: $$D(x_1 x_2\\cdots x_m)=D(x_r x_{r+1}\\cdots x_m x_1\\cdots x_{r-1}).\\tag{10}$$ It evidently suffices to convince oneself of the truth of the theorem for two factors.",
+            "If the components of the matrices $a$, $b$ are functions of a parameter $t$, then $$\\frac{d}{dt}(ab)=\\dot a\\,b+a\\,\\dot b,\\tag{11}$$ and by repeated application $$\\frac{d}{dt}(x_1\\cdots x_m)=\\dot x_1 x_2\\cdots x_m+\\cdots+x_1\\cdots x_{m-1}\\dot x_m.\\tag{11'}$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "For two factors: $D(ab)=\\sum_{n,k}a(nk)b(kn)=\\sum_{k,n}b(kn)a(nk)=D(ba)$, rearranging a double sum (when absolutely convergent). Cyclic invariance of the trace is the whole content of (10)."
+            },
+            {
+              "type": "forward",
+              "body": "Equation (11) is the Leibniz rule for matrix products—needed to compute $\\dot d$ for $d=pq-qp$ and to prove $\\dot H=0$. Same formal rule later underlies Heisenberg's equation $\\dot A=(i/\\hbar)[H,A]$ in the Heisenberg picture."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "§2 differentiation; eq. (23)",
+          "left": [
+            "A computational process used later, which we shall examine more closely here, shall be called differentiation of a matrix function. It must be noted, however, that this process possesses properties similar to differentiation in ordinary analysis only in some points. For example, the product rule of differentiation or the rule for differentiating a function of a function are no longer generally valid. Only when all matrices that occur are mutually commutable do all the rules of ordinary analysis hold for this differentiation.",
+            "For a product $y=x_{\\ell_1}\\cdots x_{\\ell_s}$, the partial derivative $\\partial y/\\partial x_k$ is the sum, over each occurrence of the factor $x_k$, of the product of all factors following that occurrence times all factors preceding it (in that order). With this definition, $$\\frac{\\partial D(y)}{\\partial x_k(mn)}=\\Bigl(\\frac{\\partial y}{\\partial x_k}\\Bigr)(nm).\\tag{16}$$ The partial derivatives of a product are invariant under cyclic permutations of the factors.",
+            "For functions $g(pq)$ built as linear aggregates of products $\\prod_j(p^{s_j}q^{r_j})$, one forms $$d_1=q\\frac{\\partial g}{\\partial q}-\\frac{\\partial g}{\\partial q}q,\\qquad d_2=p\\frac{\\partial g}{\\partial p}-\\frac{\\partial g}{\\partial p}p\\tag{22}$$ and finds $$d_1+d_2=0\\tag{23}$$ for every such analytic $g(pq)$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Noncommutative calculus",
+              "body": "Ordinary $\\partial/\\partial q$ is ambiguous when $p$ and $q$ do not commute. Born–Jordan fix a cyclic, trace-compatible derivative so that Hamilton's equations can be written $\\dot q=\\partial H/\\partial p$, $\\dot p=-\\partial H/\\partial q$ with matrix partials."
+            },
+            {
+              "type": "derivation",
+              "body": "Identity (23) is the bookkeeping that makes $\\dot{(pq-qp)}=0$ when $p,q$ obey the canonical equations: the $\\partial H/\\partial q$ and $\\partial H/\\partial p$ terms cancel in pairs. It is the matrix analogue of $\\{g,g\\}=0$ for a Poisson bracket."
+            },
+            {
+              "type": "check",
+              "body": "For $g=p^2 q$, compute $\\partial g/\\partial p$ and $\\partial g/\\partial q$ by the cyclic rule and verify $d_1+d_2=0$ by direct expansion (use $p^2 q=p(pq)$, etc.)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2-laws",
+      "heading": "Chapter II. Dynamics — fundamental laws",
+      "intro": "Coordinates and momenta become Hermitian matrices; Hamilton's equations follow from extremizing the diagonal sum of the Lagrangian; the Thomas–Kuhn sum rule becomes the quantum condition.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "§3 eq. (24)–(26)",
+          "left": [
+            "The dynamical system is to be described by the coordinate $q$ and the momentum $p$. They are to be set up as matrices $$q=\\bigl(q(nm)e^{2\\pi i\\nu(nm)t}\\bigr),\\qquad p=\\bigl(p(nm)e^{2\\pi i\\nu(nm)t}\\bigr).\\tag{24}$$ Here the $\\nu(nm)$ mean the quantum-theoretical frequencies belonging to the transitions between the states with quantum numbers $n$ and $m$.",
+            "The matrices (24) are to be Hermitian, i.e. upon transposition of the matrices each component is to pass into its conjugate value, and indeed this for all real $t$. We therefore have $$q(nm)\\,q(mn)=|q(nm)|^2\\tag{25}$$ and $$\\nu(nm)=-\\nu(mn).\\tag{26}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Today: operators (or infinite matrices) $q(t)$, $p(t)$ in the Heisenberg picture, with matrix elements $\\langle n|q|m\\rangle e^{i\\omega_{nm}t}$ where $\\omega_{nm}=2\\pi\\nu(nm)$. Hermiticity $q^\\dagger=q$ gives $q(mn)=q(nm)^*$ and real diagonal elements."
+            },
+            {
+              "type": "context",
+              "body": "If $q$ is a Cartesian coordinate, $|q(nm)|^2$ measures transition probabilities (dipole intensities)—Heisenberg's assumption, justified more carefully in their electromagnetic closing section (omitted from this selection; see Chapter IV of the original)."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "§3 eq. (27)–(31)",
+          "left": [
+            "We further require that $$\\nu(jk)+\\nu(kl)+\\nu(lj)=0.\\tag{27}$$ Together with (26) this can be expressed thus: there exist quantities $W_n$ such that $$h\\,\\nu(nm)=W_n-W_m.\\tag{28}$$ From this it follows, with (2), (3), that a function $g(pq)$ always again acquires the form $g=(g(nm)e^{2\\pi i\\nu(nm)t})$, and indeed the matrix $(g(nm))$ arises from $(q(nm))$, $(p(nm))$ by just the same process by which $g$ was obtained from $q$, $p$.",
+            "We can therefore choose, instead of the representation (24) henceforth to be abandoned, the shorter writing $$q=(q(nm)),\\qquad p=(p(nm)).\\tag{30}$$ As time derivative of the matrix $g=(g(nm))$ we obtain, recalling (24) or (29), the matrix $$\\dot g=2\\pi i\\,(\\nu(nm)\\,g(nm)).\\tag{31}$$ If, as we shall assume, $\\nu(nm)\\neq 0$ for $n\\neq m$, then $\\dot g=0$ means that $g$ is a diagonal matrix."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Ritz combination principle: frequencies are energy differences. Equation (31) is $\\dot G_{nm}=2\\pi i\\nu(nm)G_{nm}$, or in commutator form (once $H$ is diagonal) $\\dot G=(2\\pi i/h)[H,G]$—derived below as (43)."
+            },
+            {
+              "type": "why",
+              "body": "Dropping the explicit time factors from the notation is harmless because every algebraic function of $p$ and $q$ automatically carries the correct Bohr frequencies. Dynamics reduces to relations among the amplitude matrices."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "§3 eq. (32)–(35)",
+          "left": [
+            "For the case of a Hamiltonian function of the form $H=\\tfrac12 p^2+U(q)$ we shall assume with Heisenberg that the equations of motion read just as the classical ones, so that with the symbolism of §2 we can write $$\\dot q=\\frac{\\partial H}{\\partial p}=p,\\qquad \\dot p=-\\frac{\\partial H}{\\partial q}=-\\frac{\\partial U}{\\partial q}.\\tag{32}$$ An attempt shall be made, by a correspondence consideration, to determine equations of motion belonging to the general case of an arbitrary Hamiltonian function $H(pq)$ as well.",
+            "Classically the equations of motion are to be derived from the action principle $\\int_{t_0}^{t_1}\\{p\\dot q-H(pq)\\}\\,dt=\\mathrm{extremum}$. (33) Thinking of the Fourier expansion of $L$ substituted therein, and taking the time interval $t_1-t_0$ sufficiently large, only the constant term of $L$ contributes to the integral. The form which the action principle thereby acquires suggests the following transfer into quantum mechanics: the diagonal sum $D(L)$ is to be made an extremum by suitable choice of $p$ and $q$ at fixed $\\nu(nm)$: $$D(L)=D(p\\dot q-H(pq))=\\mathrm{extremum}.\\tag{34}$$",
+            "Setting the derivatives of $D(L)$ with respect to the elements of $p$ and $q$ equal to zero, one obtains the equations of motion, which by (26), (31) and (16) can be written generally in the canonical shape $$\\dot q=\\frac{\\partial H}{\\partial p},\\qquad \\dot p=-\\frac{\\partial H}{\\partial q}.\\tag{35}$$"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Trace as action",
+              "body": "Classically only the time average of $L$ survives a long integral. Quantum-mechanically the analogue of that average is the diagonal sum (trace) of the Lagrangian matrix. Extremizing $\\mathrm{Tr}(p\\dot q-H)$ at fixed frequencies yields Hamilton's equations in matrix form."
+            },
+            {
+              "type": "notation",
+              "body": "Partials $\\partial H/\\partial p$, $\\partial H/\\partial q$ are the symbolic matrix derivatives of §2. For $H=p^2/(2m)+U(q)$ one recovers $\\dot q=p/m$, $\\dot p=-U'(q)$ as matrix equations—Heisenberg's Newtonian form, now for general $H(p,q)$."
+            },
+            {
+              "type": "forward",
+              "body": "Need for general $H(p,q)$: magnetic fields and relativistic mechanics mix $p$ and $q$ so that $H$ is not kinetic-plus-potential. Dirac's $q$-number Hamiltonian mechanics and later canonical quantum theory inherit this matrix canonical pair."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "§3 eq. (36)–(37)",
+          "left": [
+            "As quantum condition Heisenberg uses a relation set up by Thomas and by Kuhn. The equation $\\oint p\\,dq=J$ of the \"classical\" quantum theory can, when one brings in the Fourier expansions of $p$ and $q$, be transformed into a sum over harmonic amplitudes. Since here the assumption $p=m\\dot q$ is not to be made, we must translate that classical sum formula directly into a difference equation.",
+            "There is to correspond $\\nu\\frac{\\partial}{\\partial J}(q_\\tau p_{-\\tau})$ with $\\tfrac{1}{h}\\bigl(q(n+\\tau,n)p(n,n+\\tau)-q(n,n-\\tau)p(n-\\tau,n)\\bigr)$; on the right, those $q(nm)$, $p(nm)$ that receive a negative index are to be set equal to zero. Thereby we obtain as the correspondence-style reformulation the quantum condition $$\\sum_k\\bigl(q(nk)p(kn)-q(kn)p(nk)\\bigr)=\\frac{h}{2\\pi i}\\qquad\\text{(one equation for each $n$)}.\\tag{37}$$ For $p=m\\dot q$ this agrees with Heisenberg's form of the quantum condition and with the Thomas–Kuhn equation. (37) must be regarded as the appropriate generalization of that equation.",
+            "Incidentally one recognizes from (37) that the diagonal sum $D(pq)$ necessarily becomes infinite. For otherwise (10) would imply $D(pq)-D(qp)=0$, whereas (37) leads to $D(pq)-D(qp)=\\infty$. The matrices under consideration are therefore never finite."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Thomas–Kuhn → diagonal of $[q,p]$",
+              "body": "Equation (37) fixes the *diagonal* elements of $pq-qp$: $$(pq-qp)(nn)=\\frac{h}{2\\pi i}= -i\\hbar.$$ Off-diagonal elements are not yet constrained by (37) alone; the equations of motion will force $pq-qp$ to be a pure multiple of the unit matrix."
+            },
+            {
+              "type": "context",
+              "body": "Thomas (Naturwissenschaften 1925) and Kuhn (Z. Phys. 1925) gave sum rules for oscillator strengths from correspondence with the classical $\\partial J$ derivative of Fourier amplitudes. Heisenberg had used the $p=m\\dot q$ special case; Born–Jordan drop that restriction."
+            },
+            {
+              "type": "check",
+              "body": "Why does finite-dimensional linear algebra forbid $[Q,P]=c\\,I$ with $c\\neq 0$? (Hint: take the trace of both sides.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2-consequences",
+      "heading": "Chapter II (continued). Energy and frequency theorems",
+      "intro": "From the canonical equations plus (37) follows the sharpened quantum condition $pq-qp=(h/(2\\pi i))\\mathbf{1}$, then $\\dot H=0$ and Bohr's frequency condition.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "§4 eq. (38)",
+          "left": [
+            "With the statements of the preceding paragraph the fundamental laws of the new mechanics are completely given. All further laws of quantum mechanics to which generality is to be ascribed must be *provable* from them. As such theorems to be proved there come into consideration in the first place the energy theorem and Bohr's frequency condition. The energy theorem asserts that if $H$ is the energy, then $\\dot H=0$, or that $H$ is a diagonal matrix. The diagonal elements $H(nn)$ of $H$ are then interpreted, following Heisenberg, as the energies of the various states of the system, and Bohr's frequency condition demands $h\\,\\nu(nm)=H(nn)-H(mm)$.",
+            "We consider the quantity $$d=pq-qp.$$ From (11) and (35), $$\\dot d=\\dot p\\,q+p\\,\\dot q-\\dot q\\,p-q\\,\\dot p=\\Bigl(-\\frac{\\partial H}{\\partial q}\\Bigr)q+p\\frac{\\partial H}{\\partial p}-\\frac{\\partial H}{\\partial p}p-q\\Bigl(-\\frac{\\partial H}{\\partial q}\\Bigr).$$ By (22), (23) one therefore has $\\dot d=0$, and $d$ is a diagonal matrix. But the diagonal elements of $d$ are fixed precisely by the quantum condition (37). Collecting, and using the unit matrix $1$ defined by (6), we obtain the equation $$pq-qp=\\frac{h}{2\\pi i}\\,1,\\tag{38}$$ which we call the *sharpened quantum condition* and on which all further conclusions rest."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Canonical commutation relation",
+              "body": "In modern form $$[p,q]=pq-qp=-i\\hbar\\,\\mathbf{1}\\quad\\Leftrightarrow\\quad [q,p]=i\\hbar\\,\\mathbf{1},$$ with $\\hbar=h/(2\\pi)$. This is the first explicit appearance of the canonical commutation relation as an operator identity in the published literature (September 1925)."
+            },
+            {
+              "type": "derivation",
+              "body": "Steps: (i) Leibniz expansion of $\\dot{(pq-qp)}$; (ii) substitute $\\dot q=\\partial H/\\partial p$, $\\dot p=-\\partial H/\\partial q$; (iii) rearrange into $d_1+d_2$ for $g=H$, which vanishes by (23); (iv) so $d$ is time-independent, hence diagonal by (31); (v) diagonals equal $h/(2\\pi i)$ by (37); (vi) a diagonal matrix with every diagonal entry equal is a scalar multiple of $1$."
+            },
+            {
+              "type": "why",
+              "body": "\"Sharpened\" means: the infinitely many scalar conditions (37) plus dynamics promote $pq-qp$ from \"known on the diagonal\" to \"equal to $(h/(2\\pi i))\\,1$ as a full matrix equation.\" That single equation replaces the old Bohr–Sommerfeld integral."
+            },
+            {
+              "type": "forward",
+              "body": "Dirac (1925) obtains the same relation by translating classical Poisson brackets $\\{q,p\\}=1$ into $(2\\pi i/h)(qp-pq)$. Schrödinger (1926) realizes $p\\mapsto -i\\hbar\\partial_q$ on wave functions—another representation of (38)."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "§4 eq. (39)–(41)",
+          "left": [
+            "From the form of this equation one can infer: if from (38) an equation (A) is derived, then (A) remains correct when one interchanges $p$ with $q$ and simultaneously replaces $h$ by $-h$. Hence of the equations $$p^n q=q p^n+n\\frac{h}{2\\pi i}p^{n-1},\\qquad q^n p=p q^n-n\\frac{h}{2\\pi i}q^{n-1}\\tag{39,39'}$$ only one need be proved from (38), which is easily carried out by induction.",
+            "We now wish to prove the energy and frequency theorems, as stated above, first for the case $H=H_1(p)+H_2(q)$. After the discussions of §1, $H_1(p)$ and $H_2(q)$ can formally be replaced by power sums. The formulae (39), (39') then show that $$Hq-qH=\\frac{h}{2\\pi i}\\frac{\\partial H}{\\partial p},\\qquad Hp-pH=-\\frac{h}{2\\pi i}\\frac{\\partial H}{\\partial q},\\tag{40}$$ and comparison with the equations of motion (35) yields $$\\dot q=\\frac{2\\pi i}{h}(Hq-qH),\\qquad \\dot p=\\frac{2\\pi i}{h}(Hp-pH).\\tag{41}$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Base $n=1$: $pq-qp=h/(2\\pi i)$ is (38). Inductive step for (39): $p^{n+1}q=p(p^n q)=p\\bigl(qp^n+n\\tfrac{h}{2\\pi i}p^{n-1}\\bigr)=\\bigl(pq\\bigr)p^n+n\\tfrac{h}{2\\pi i}p^n=(qp+\\tfrac{h}{2\\pi i})p^n+n\\tfrac{h}{2\\pi i}p^n=qp^{n+1}+(n+1)\\tfrac{h}{2\\pi i}p^n$."
+            },
+            {
+              "type": "notation",
+              "body": "Equation (41) is the Heisenberg equation of motion $$\\dot G=\\frac{2\\pi i}{h}[H,G]=\\frac{i}{\\hbar}[H,G]$$ for $G=q$ and $G=p$. The factor conventions match $h\\nu=\\Delta W$ with angular frequency $2\\pi\\nu$."
+            },
+            {
+              "type": "check",
+              "body": "From $[q,p]=i\\hbar$ deduce $[q,p^2]=2i\\hbar\\,p$ and recover $\\dot q=p/m$ when $H=p^2/(2m)+U(q)$ via $\\dot q=(i/\\hbar)[H,q]$."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "§4 eq. (42)–(44)",
+          "left": [
+            "If one denotes the matrix $Hg-gH$ briefly by $[H,g]$, then $$[H,ab]=[H,a]b+a[H,b];\\tag{42}$$ from this one may conclude generally for $g=g(pq)$ that $$\\dot g=\\frac{2\\pi i}{h}(Hg-gH).\\tag{43}$$ For the proof one need only think of $\\dot g$ computed by (11), (11') as a function of $p$, $q$ and $\\dot p$, $\\dot q$, and of $[H,g]$ computed by (42) as a function of $p$, $q$ and $[H,p]$, $[H,q]$, and then apply (41).",
+            "Setting in (43) in particular $g=H$, one obtains $$\\dot H=0.\\tag{44}$$ After the energy theorem has thus been proved and $H$ recognized as a diagonal matrix, (41) takes the form $$h\\,\\nu(nm)\\,q(nm)=(H(nn)-H(mm))q(nm)$$ (and likewise for $p$), from which the frequency condition follows."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Energy as a theorem",
+              "body": "Classically $\\dot H=0$ is an immediate reading of Hamilton's equations. Here it is deeper: one needs the commutation relation (38) and the Leibniz identity for commutators. Born–Jordan treat that nontriviality as evidence the postulates have captured real physics."
+            },
+            {
+              "type": "derivation",
+              "body": "Once $H$ is diagonal, (31) says $\\dot q(nm)=2\\pi i\\nu(nm)q(nm)$, while (41) says $\\dot q(nm)=(2\\pi i/h)(H(nn)-H(mm))q(nm)$. For every nonzero amplitude, $h\\nu(nm)=H(nn)-H(mm)$—Bohr's condition recovered from mechanics."
+            },
+            {
+              "type": "forward",
+              "body": "Same logic survives in modern QM: if $H$ is self-adjoint and the state basis diagonalizes $H$, Heisenberg-picture matrix elements oscillate at Bohr frequencies. Conservation laws = commutativity with $H$."
+            }
+          ]
+        },
+        {
+          "id": "s3-4",
+          "label": "§4 general $H$; summary",
+          "left": [
+            "Passing now to more general Hamiltonian functions $H^*=H^*(pq)$, one recognizes easily by examples such as $H^*=p^2 q$ that in general $\\dot H^*=0$ no longer holds. One sees, however, that the Hamiltonian function $H=\\tfrac12(p^2 q+qp^2)$ yields the same equations of motion as $H^*$ and that $\\dot H$ is again zero. We therefore state the energy and frequency theorems as follows: to every function $H^*=H^*(pq)$ there belongs a function $H=H(pq)$ such that $H^*$ and $H$, as Hamiltonian functions, yield the same equations of motion, and such that $H$, for these equations of motion, takes over the role of the temporally constant energy that fulfills the frequency condition.",
+            "For $H^*=p^s q^r$ the appropriate choice is the symmetrically ordered average $$H=\\frac{1}{s+1}\\sum_{\\ell=0}^{s}p^{s-\\ell}q^r p^{\\ell}\\tag{50}$$ (and cyclic analogues). While in classical mechanics the constancy of the energy can be read off immediately from the canonical equations, the energy theorem $\\dot H=0$ of quantum mechanics, as one sees, lies much less on the surface.",
+            "Finally let an inference easily drawn from the formulae of this paragraph be recorded: the equations (35), (37) can be replaced by (38) and (44) (where $H$ means the energy); the frequencies are thereby to be determined from the frequency condition."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Operator ordering",
+              "body": "Noncommuting $p$ and $q$ make \"$p^2 q$\" ambiguous as a Hamiltonian. Born–Jordan replace a monomial by the average over cyclic permutations so that the matrix partials—and hence the equations of motion—agree with the naive $H^*$, while the symmetrized $H$ is conserved. This is an early appearance of Weyl/Born–Jordan ordering questions."
+            },
+            {
+              "type": "why",
+              "body": "The replacement rule \"use (38) and $\\dot H=0$ instead of (35) and (37)\" is the practical computational form of matrix mechanics: solve the commutation relation together with a time-independent eigenvalue problem for $H$."
+            },
+            {
+              "type": "context",
+              "body": "OCR of the intermediate ordering identities (48)–(49) on pp. 873–874 is somewhat damaged in the Tübingen scan; the final symmetrized prescription (50) and the logical role of ordering are unambiguous and match the standard historical reading of this section."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3-oscillator",
+      "heading": "Chapter III. The harmonic oscillator",
+      "intro": "As the foundation for the anharmonic problem, Born and Jordan solve the harmonic oscillator from the matrix equations alone—recovering nearest-neighbor selection rules, amplitudes, and the zero-point energy $(n+\\tfrac12)h\\nu_0$.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "§5 setup; eq. (52)–(55)",
+          "left": [
+            "The anharmonic oscillator with $$H=\\tfrac12 p^2+\\tfrac12\\omega_0^2 q^2+\\tfrac13\\lambda q^3\\tag{51}$$ has already been considered in detail by Heisenberg. Nevertheless a renewed investigation shall be devoted to it here, with the aim of ascertaining the most general solution of the fundamental equations for this case. If the fundamental equations of the theory are really complete and need no further supplementation, then the absolute values $|q(nm)|$, $|p(nm)|$ of the components of $q$ and $p$ must be uniquely fixed by them.",
+            "The starting point of our considerations is the theory of the harmonic oscillator; for small $\\lambda$ one can regard the motion according to equation (51) as a perturbation of the harmonic oscillation with the energy $$H=\\tfrac12 p^2+\\tfrac12\\omega_0^2 q^2.\\tag{52}$$ Even for this simple problem a supplementation of Heisenberg's considerations is necessary. From a correspondence argument he takes over an essential statement about the *form* of the solution: since classically only one harmonic component is present, Heisenberg assumes a matrix that represents only transitions between neighboring states, hence of the form $$q=\\begin{pmatrix}0&q(01)&0&0&\\cdots\\\\ q(10)&0&q(12)&0&\\cdots\\\\ 0&q(21)&0&q(23)&\\cdots\\\\ \\vdots&\\vdots&\\vdots&\\vdots&\\ddots\\end{pmatrix}.\\tag{53}$$",
+            "Our endeavor is to build up the whole theory independently, without drawing help from classical theory on the basis of the correspondence principle. We shall therefore investigate whether the form (53) of the matrix cannot be derived from the fundamental equations themselves."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Correspondence as bootstrap only",
+              "body": "Programme shift: Heisenberg used classical Fourier structure to guess which matrix elements vanish. Born–Jordan ask whether the matrix axioms plus $[p,q]=i\\hbar$ already force the tridiagonal (nearest-neighbor) pattern—so that correspondence is a guide, not an axiom."
+            },
+            {
+              "type": "context",
+              "body": "Mass is absorbed into units in (51)–(52) as in Heisenberg ($m=1$), or equivalently $p$ is measured so that the kinetic term is $\\tfrac12 p^2$. Frequency $\\nu_0=\\omega_0/(2\\pi)$ appears below."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "§5 eq. (54)–(60)",
+          "left": [
+            "One sees at once from what was said in §3 about invariance under permutations of rows and columns that the exact form of the matrix (53) can never be deduced from the fundamental equations; for if one interchanges rows and columns in the same way, the canonical equations and the quantum condition remain invariant, so one has thereby found a new, apparently different solution. But all these solutions differ of course only in the manner of writing, i.e. in the numbering of the elements. We wish to prove that by a mere renumbering of the elements the solution can always be brought to the form (53).",
+            "The equation of motion $$\\ddot q+\\omega_0^2 q=0\\tag{54}$$ reads for the elements $$(\\nu^2(nm)-\\nu_0^2)q(nm)=0,\\tag{55}$$ where $\\omega_0=2\\pi\\nu_0$ and $h\\nu(nm)=W_n-W_m$. From the sharpened quantum condition $$pq-qp=\\frac{h}{2\\pi i}\\,1\\tag{56}$$ it follows that for every $n$ there must exist an $n'$ with $q(nn')\\neq 0$; for if there were an $n$ for which all $q(nn')=0$, the $n$th diagonal element of $pq-qp$ would vanish, contradicting the quantum condition.",
+            "Thereafter (55) yields that always an $n'$ exists for which $\\nu(nn')=\\pm\\nu_0$. Since we have assumed in our fundamental principles that $W_n\\neq W_m$ whenever $n\\neq m$, at most *two* such indices $n'$ and $n''$ can exist; when two truly exist, the associated frequencies satisfy $\\nu(nn')=-\\nu(nn'')$. (57)"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From (54)–(31): each amplitude $q(nm)$ oscillates at $\\nu(nm)$, so $\\ddot q(nm)=-(2\\pi\\nu(nm))^2 q(nm)$. Then (54) forces either $q(nm)=0$ or $\\nu(nm)=\\pm\\nu_0$. Combined with nondegeneracy of the $W_n$, each level couples to at most one level higher by $h\\nu_0$ and one lower by $h\\nu_0$."
+            },
+            {
+              "type": "notation",
+              "body": "Selection rule $\\Delta n=\\pm 1$ for the harmonic oscillator—derived here from the equation of motion plus nondegeneracy, not postulated from classical Fourier content."
+            },
+            {
+              "type": "check",
+              "body": "If some row of $q$ vanished entirely, why would $(pq-qp)(nn)=0$? (Express $(pq)(nn)$ and $(qp)(nn)$ as sums over $k$.)"
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "§5 eq. (58)–(64)",
+          "left": [
+            "From (56) one then obtains (with mass $m=1$ in the kinetic term) a diagonal identity fixing a weighted sum of $|q(nk)|^2$; after using $\\nu=\\pm\\nu_0$ on the surviving links it reduces to $$\\nu_0\\Bigl(|q(nn')|^2-|q(nn'')|^2\\Bigr)=\\frac{h}{8\\pi^2}\\tag{58}$$ (signs according as the partner lies above or below $n$). The energy (52) becomes, on the diagonal, $$H(nn)=W_n=4\\pi^2\\nu_0^2\\Bigl(|q(nn')|^2+|q(nn'')|^2\\Bigr).\\tag{59}$$ [*OCR of the intermediate lines on pp. 877–878 is damaged; (59) is reconstructed from $H=\\tfrac12 p^2+\\tfrac12\\omega_0^2 q^2$ with $p(nk)=2\\pi i\\nu(nk)q(nk)$ and $\\omega_0=2\\pi\\nu_0$, which is consistent with the spectrum (64) below.*]",
+            "Three cases are possible: (a) there is no $n''$ and $W_{n'}\\gt W_n$; (b) there is no $n''$ and $W_{n'}\\lt W_n$; (c) there is an $n''$. Case (b) reduces to (a) or (c) upon restarting the chain at $n'$. In case (a) one finds $\\nu(nn')=+\\nu_0$ and $$\\nu_0|q(nn')|^2=\\frac{h}{8\\pi^2},\\qquad W_n=H(nn)=\\tfrac12 h\\nu_0.\\tag{60}$$ Because of $W_n\\neq W_m$ for $n\\neq m$ there is at most one index $n=n_0$ for which case (a) holds—the ground state.",
+            "If such an $n_0$ exists, one can form a chain $n_0,n_1,n_2,\\ldots$ with $(n_k)'=n_{k+1}$ and $W_{k+1}\\gt W_k$. Then for $k\\gt 0$, $$|q(n_k,n_{k+1})|^2=\\frac{h}{8\\pi^2\\nu_0}(k+1),\\qquad W_{n_k}=H(n_k n_k)=h\\nu_0\\Bigl(k+\\tfrac12\\Bigr).\\tag{63,64}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Zero-point energy",
+              "body": "Spectrum $$E_n=\\Bigl(n+\\tfrac12\\Bigr)h\\nu_0=\\hbar\\omega_0\\Bigl(n+\\tfrac12\\Bigr),\\qquad n=0,1,2,\\ldots$$ with $$|\\langle n|q|n+1\\rangle|^2=\\frac{\\hbar}{2m\\omega_0}(n+1)$$ (restoring mass $m$). The $\\tfrac12 h\\nu_0$ ground energy is a celebrated prediction of matrix mechanics, absent from old quantum theory's $E=nh\\nu$."
+            },
+            {
+              "type": "derivation",
+              "body": "Recursion: the commutator diagonal at level $k$ relates $|q_{k,k+1}|^2-|q_{k,k-1}|^2$ to $h/(8\\pi^2\\nu_0)$; the ground rung fixes the constant; summing the telescoping differences yields $|q_{k,k+1}|^2\\propto(k+1)$ and $E_k=h\\nu_0(k+\\tfrac12)$."
+            },
+            {
+              "type": "context",
+              "body": "Equation (64) in the Tübingen OCR appears garbled (`v o h (k + 1)` without the half); the ground-state result (60) clearly gives $\\tfrac12 h\\nu_0$, and the inductive step that produces $(k+\\tfrac12)$ is the historically correct reading (and matches Heisenberg's anharmonic calculation in the $\\lambda\\to 0$ limit)."
+            },
+            {
+              "type": "check",
+              "body": "Using $E_n=(n+\\tfrac12)\\hbar\\omega$ and $\\Delta n=\\pm 1$ only, verify that every allowed transition frequency is exactly $\\nu_0$, independent of $n$."
+            }
+          ]
+        },
+        {
+          "id": "s4-4",
+          "label": "§5 normal form; indices",
+          "left": [
+            "One can further see that it is impossible that there be *no* $n$ for which case (a) holds: starting from an arbitrary $n_0$ one would generate a bilateral chain $\\ldots,n_{-1},n_0,n_1,\\ldots$ on which the quantities $x_k=|q(n_k,n_{k+1})|^2$ form an arithmetic progression; being positive they must possess a least member, which may again be called the ground index $n_0$, returning to the previous case. Moreover every index $n$ must occur in the chain; otherwise a second chain with the same ground energy would appear, contradicting uniqueness of the $W_n$.",
+            "Thereby the proof is completed that the indices $0,1,2,3,\\ldots$ can be rearranged into a new sequence $n_0,n_1,n_2,\\ldots$ so that formulae (63), (64) hold; in these new indices the solution has Heisenberg's form (53). This therefore appears as the \"normal form\" of the general solution. If one demands conversely that $W_n=H(nn)$ always increase with $n$, then necessarily $n_k=k$; this principle therefore fixes the normal form uniquely. But thereby only the manner of writing is fixed and the calculation made clearer; physically nothing new is given thereby.",
+            "Therein lies a deep difference from the hitherto customary half-classical determination of the stationary states. The classically computed orbits join continuously onto one another, whereby a definite order also enters from the outset into the quantum orbits subsequently singled out. The new mechanics presents itself as a true discontinuity theory, in that here there is no talk of such an order of the quantum states defined by the physical process; rather the quantum numbers are really nothing but distinguishing indices, which one can order and normalize according to any practical viewpoints (e.g. according to increasing energy $W_n$)."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Quantum numbers as labels",
+              "body": "Matrix mechanics has no continuous family of classical orbits to order states. The integer $n$ is an index of a diagonal entry of $H$, conventionally sorted by energy—not a discrete sample of a classical action variable $J=nh$."
+            },
+            {
+              "type": "forward",
+              "body": "Same moral reappears in wave mechanics: eigenfunctions are labeled by quantum numbers after solving an eigenvalue problem; the labels are not inherited from a classical torus. Perturbation theory for the anharmonic oscillator (§6 of the original; outside this selection's detail) expands on the harmonic normal form (53)."
+            },
+            {
+              "type": "check",
+              "body": "Permutation invariance of matrix equations means any simultaneous reordering of rows and columns of all matrices is allowed. Why does requiring $W_0\\lt W_1\\lt W_2\\lt\\cdots$ remove that ambiguity for the oscillator?"
+            }
+          ]
+        },
+        {
+          "id": "s4-5",
+          "label": "Selection close",
+          "left": [
+            "Thus, within the selected scope of this reading—matrix calculus, the sharpened quantum condition, and the harmonic oscillator—the programme announced in the introduction is carried through: Heisenberg's multiplication rule becomes matrix algebra; the Thomas–Kuhn condition together with Hamilton's equations yields $$pq-qp=\\frac{h}{2\\pi i}\\,1;$$ energy conservation and Bohr frequencies become theorems; and the oscillator spectrum, including the zero-point energy $\\tfrac12 h\\nu_0$, follows without borrowing the nearest-neighbor pattern from classical Fourier analysis.",
+            "[*Not translated in this selection:* §6's detailed perturbation series for the anharmonic oscillator; Chapter IV's attempt to write Maxwell's equations as matrix equations and to justify $|q(nm)|^2$ as transition probabilities; and the extension to several degrees of freedom promised for a continuation.]"
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "What came next",
+              "body": "Next in this collection: `born-heisenberg-jordan-1926` (perturbation theory, angular momentum, many freedoms). Independent formulations: `dirac-1925-fundamental-equations`, `schrodinger-1926-eigenvalues`. Prerequisite kinematics: `heisenberg-1925-umdeutung`."
+            },
+            {
+              "type": "context",
+              "body": "Chapter IV's field attempt is historically important but incomplete—full quantum electrodynamics lies years ahead. This selection stops where the mechanical core of matrix mechanics is already on firm ground."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

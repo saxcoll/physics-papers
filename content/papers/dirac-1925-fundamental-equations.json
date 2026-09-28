@@ -2,7 +2,401 @@
   "id": "dirac-1925-fundamental-equations",
   "title": "The Fundamental Equations of Quantum Mechanics",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original, Proceedings of the Royal Society A 109 (1925), 642–653 (US public domain). Prose cleaned from the JSTOR OCR at content/_raw/dirac-1925-fundamental.txt (same article as the Tübingen scan). Many display formulae in that OCR are corrupted; equations below restore Dirac’s standard expressions (frequency combination, Heisenberg product, commutator = $(ih/2\\pi)\\times$ Poisson bracket, canonical conditions, Bohr frequency relation) so the argument is readable. Bracketed notes flag restorations; no new physical claims are added.",
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "§ 1. Introduction",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "p. 642 ¶1",
+          "left": [
+            "It is well known that the experimental facts of atomic physics necessitate a departure from the classical theory of electrodynamics in the description of atomic phenomena. This departure takes the form, in Bohr’s theory, of the special assumptions of the existence of stationary states of an atom, in which it does not radiate, and of certain rules, called quantum conditions, which fix the stationary states and the frequencies of the radiation emitted during transitions between them. These assumptions are quite foreign to the classical theory, but have been very successful in the interpretation of a restricted region of atomic phenomena. The only way in which the classical theory is used is through the assumption that the classical laws hold for the description of the motion in the stationary states, although they fail completely during transitions, and the assumption, called the Correspondence Principle, that the classical theory gives the right results in the limiting case when the action per cycle of the system is large compared to Planck’s constant $h$, and in certain other special cases."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Autumn 1925: Bohr–Sommerfeld old quantum theory still framed spectra via stationary orbits plus ad hoc quantum conditions and the Correspondence Principle. Dirac opens by naming that scaffolding before replacing the *algebra* of observables."
+            },
+            {
+              "type": "why",
+              "body": "Sets the contrast for what follows: keep classical *equations of motion*, change the mathematical operations that extract numbers from them."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "p. 642 ¶2",
+          "left": [
+            "In a recent paper* Heisenberg puts forward a new theory, which suggests that it is not the equations of classical mechanics that are in any way at fault, but that the mathematical operations by which physical results are deduced from them require modification. All the information supplied by the classical theory can thus be made use of in the new theory.\n\n* Heisenberg, *Zeits. f. Phys.*, vol. 33, p. 879 (1925)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Heisenberg 1925",
+              "body": "Dirac had just read Heisenberg’s *Umdeutung* paper (`heisenberg-1925-umdeutung`). Independently of Born–Jordan in Göttingen, he rebuilds the calculus of the new amplitudes—leading here to the Poisson-bracket identification."
+            },
+            {
+              "type": "forward",
+              "body": "Programme sentence of the paper: classical dynamical form survives; non-commutative multiplication and new quantum conditions replace classical algebra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. Quantum Algebra",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "p. 642–643",
+          "left": [
+            "Consider a multiply periodic non-degenerate dynamical system of $u$ degrees of freedom, defined by equations connecting the co-ordinates and their time differential coefficients. We may solve the problem on the classical theory in the following way. Assume that each of the co-ordinates $x$ can be expanded in the form of a multiple Fourier series in the time $t$, thus, $$x = \\sum_{\\alpha_1\\ldots\\alpha_u} x_{(\\alpha_1\\ldots\\alpha_u)} \\exp i(\\alpha_1\\omega_1+\\cdots+\\alpha_u\\omega_u)t = \\sum_\\alpha x_\\alpha \\exp i(\\alpha\\omega)t,$$ say, for brevity. [Fourier expansion restored; OCR of the printed sum was damaged.]",
+            "Substitute these values in the equations of motion, and equate the coefficients on either side of each harmonic term. The equations obtained in this way (which we shall call the $A$ equations) will determine each of the amplitudes $x_\\alpha$ and frequencies $(\\alpha\\omega)$ (the frequencies being measured in radians per unit time). The solution will not be unique. There will be a $u$-fold infinity of solutions, which may be labelled by taking the amplitudes and frequencies to be functions of $u$ constants $\\kappa_1\\ldots\\kappa_u$. Each $x_\\alpha$ and $(\\alpha\\omega)$ is now a function of two sets of numbers, the $\\alpha$’s and the $\\kappa$’s, and may be written $x_{\\alpha,\\kappa}$, $(\\alpha\\omega)_\\kappa$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Classical multiply periodic motion: Fourier labels $\\alpha=(\\alpha_1,\\ldots,\\alpha_u)$ and action-like labels $\\kappa$ that pick out which orbit. Angular frequencies $(\\alpha\\omega)=\\alpha\\cdot\\boldsymbol{\\omega}$."
+            },
+            {
+              "type": "why",
+              "body": "Dirac first restates the classical Fourier method so the quantum replacement of *labels* (two quantum numbers per amplitude) is sharp."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "p. 643 ¶ quantum",
+          "left": [
+            "In the quantum solution of the problem, according to Heisenberg, we still assume that each co-ordinate can be represented by harmonic components of the form $\\exp i\\omega t$, the amplitude and frequency of each depending on two sets of numbers $n_1\\ldots n_u$ and $m_1\\ldots m_u$, in this case all integers, and being written $x(nm)$, $\\omega(nm)$. The differences $n_r-m_r$ correspond to the previous $\\alpha_r$, but neither the $n$’s nor any functions of the $n$’s and $m$’s play the part of the previous $\\kappa$’s in pointing out to which solution each particular harmonic component belongs. We cannot, for instance, take together all the components for which the $n$’s have a given set of values, and say that these by themselves form a single complete solution of the equations of motion. The quantum solutions are all interlocked, and must be considered as a single whole.",
+            "The effect of this mathematically is that, while on the classical theory each of the $A$ equations is a relation between amplitudes and frequencies having one particular set of $\\kappa$’s, the amplitudes and frequencies occurring in a quantum $A$ equation do not have one particular set of values for the $n$’s, or for any functions of the $n$’s and $m$’s, but have their $n$’s and $m$’s related in a special way, which will appear later."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Interlocked solutions",
+              "body": "A classical orbit is one Fourier series labeled by $\\kappa$. Quantum amplitudes $x(nm)$ connect *pairs* of terms; you cannot peel off one $n$ and call it a classical trajectory. That is Heisenberg’s kinematics in Dirac’s words."
+            },
+            {
+              "type": "notation",
+              "body": "Today: matrix element $x_{nm}$ between stationary labels $n$ and $m$, with Bohr frequency $\\omega_{nm}$."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "eq. (1)",
+          "left": [
+            "On the classical theory we have the obvious relation $$(\\alpha\\omega)_\\kappa + (\\beta\\omega)_\\kappa = \\bigl((\\alpha+\\beta)\\omega\\bigr)_\\kappa.$$ Following Heisenberg, we assume that the corresponding relation on the quantum theory is $$\\omega(n,\\,n-\\alpha)+\\omega(n-\\alpha,\\,n-\\alpha-\\beta)=\\omega(n,\\,n-\\alpha-\\beta)$$ or $$\\omega(nm)+\\omega(mk)=\\omega(nk).\\tag{1}$$ This means that $\\omega(nm)$ is of the form $\\Omega(n)-\\Omega(m)$, the $\\Omega$’s being frequency levels. On Bohr’s theory these would be $2\\pi/h$ times the energy levels, but we do not need to assume this. [Frequency-combination formulae restored.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Ritz combination principle: frequencies are differences of term values. Dirac postpones identifying $\\Omega$ with $E/\\hbar$; that identification reappears from the quantum conditions in §6."
+            },
+            {
+              "type": "check",
+              "body": "If $\\omega(nm)=\\Omega(n)-\\Omega(m)$, verify (1) algebraically."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "eq. (2)–(4)",
+          "left": [
+            "On the classical theory we can multiply two harmonic components related to the same set of $\\kappa$’s, as follows:— $$x_\\alpha\\exp i(\\alpha\\omega)_\\kappa t\\cdot y_\\beta\\exp i(\\beta\\omega)_\\kappa t = (xy)_{\\alpha+\\beta,\\kappa}\\exp i\\bigl((\\alpha+\\beta)\\omega\\bigr)_\\kappa t,$$ where $(xy)_{\\alpha+\\beta,\\kappa}=x_{\\alpha\\kappa}y_{\\beta\\kappa}$. In a corresponding manner on the quantum theory we can multiply an $(nm)$ and an $(mk)$ component $$x(nm)\\exp i\\omega(nm)t\\cdot y(mk)\\exp i\\omega(mk)t = xy(nk)\\exp i\\omega(nk)t$$ where $$xy(nk)=x(nm)\\,y(mk).$$",
+            "We are thus led to consider the product of the amplitudes of an $(nm)$ and an $(mk)$ component as an $(nk)$ amplitude. This, together with the rule that only amplitudes related to the same pair of sets of numbers can occur added together in an $A$ equation, replaces the classical rule that all amplitudes occurring in an $A$ equation have the same set of $\\kappa$’s.",
+            "We are now in a position to perform the ordinary algebraic operations on quantum variables. The sum of $x$ and $y$ is determined by $$\\{x+y\\}(nm)=x(nm)+y(nm)$$ and the product by $$xy(nm)=\\sum_k x(nk)\\,y(km)\\tag{2}$$ similar to the classical product $(xy)_{\\gamma}=\\sum_\\alpha x_\\alpha y_{\\gamma-\\alpha}$. An important difference now occurs between the two algebras. In general $$xy(nm)\\neq yx(nm)$$ and quantum multiplication is not commutative, although, as is easily verified, it is associative and distributive. The quantity with components $xy(nm)$ defined by (2) we shall call the *Heisenberg product* of $x$ and $y$, and shall write simply as $xy$. [Product rule (2) restored.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Matrix multiplication",
+              "body": "Equation (2) is ordinary matrix multiplication: $(XY)_{nm}=\\sum_k X_{nk}Y_{km}$. Dirac calls it the Heisenberg product; Born and Jordan (`born-jordan-1925-matrix`) axiomatize the same rule as matrix algebra."
+            },
+            {
+              "type": "why",
+              "body": "Noncommutativity is forced by the two-index product rule—same discovery as in Heisenberg §1, here stated as the algebra of quantum variables."
+            },
+            {
+              "type": "check",
+              "body": "For $2\\times 2$ matrices, compute $(XY)_{12}$ and $(YX)_{12}$ and see they need not agree."
+            }
+          ]
+        },
+        {
+          "id": "s2-5",
+          "label": "p. 645 EOM",
+          "left": [
+            "The reciprocal of a quantum quantity $x$ may be defined by either of the relations $$\\frac1x\\cdot x=1\\quad\\text{or}\\quad x\\cdot\\frac1x=1.\\tag{3}$$ These two equations are equivalent, since if we multiply both sides of the former by $x$ in front and divide by $x$ behind we get the latter. In a similar way the square root of $x$ may be defined by $$\\sqrt{x}\\cdot\\sqrt{x}=x.\\tag{4}$$ It is not obvious that there always should be solutions to (3) and (4). In particular, one may have to introduce sub-harmonics, i.e., new intermediate frequency levels, in order to express $\\sqrt{x}$. One may evade these difficulties by rationalising and multiplying up each equation before interpreting it on the quantum theory and obtaining the $A$ equations from it.",
+            "We are now able to take over each of the equations of motion of the system into the quantum theory provided we can decide the correct order of the quantities in each of the products. Any equation deducible from the equations of motion by algebraic processes not involving the interchange of the factors of a product, and by differentiation and integration with respect to $t$, may also be taken over into the quantum theory. In particular, the energy equation may be thus taken over.",
+            "The equations of motion do not suffice to solve the quantum problem. On the classical theory the equations of motion do not determine the $x_{\\alpha\\kappa}$, $(\\alpha\\omega)_\\kappa$ as functions of the $\\kappa$’s until we assume something about the $\\kappa$’s which serves to define them. We could, if we liked, complete the solution by choosing the $\\kappa$’s such that $\\partial E/\\partial\\kappa_r=\\omega_r/2\\pi$, where $E$ is the energy of the system, which would make the $\\kappa_r$ equal the action variables $J_r$. There must be corresponding equations on the quantum theory, and these constitute the quantum conditions."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Dynamics can be transcribed once factor order is fixed; what still missing is the *quantum condition* that replaces choosing $\\kappa_r=J_r$. That is the job of §4."
+            },
+            {
+              "type": "context",
+              "body": "Classically $\\partial E/\\partial J_r=\\nu_r$ (frequency in cycles) identifies action variables. Dirac’s quantum conditions will play the analogous role without assuming orbits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Quantum Differentiation",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "eq. (5)–(8)",
+          "left": [
+            "Up to the present the only differentiation that we have considered on the quantum theory is that with respect to the time $t$. We shall now determine the form of the most general quantum operation $d/dv$ that satisfies the laws $$\\frac{d}{dv}(x+y)=\\frac{dx}{dv}+\\frac{dy}{dv}\\tag{I}$$ and $$\\frac{d}{dv}(xy)=\\frac{dx}{dv}\\,y + x\\,\\frac{dy}{dv}.\\tag{II}$$ (Note that the order of $x$ and $y$ is preserved in the last equation.)",
+            "The first of these laws requires that the amplitudes of the components of $dx/dv$ shall be linear functions of those of $x$, i.e., $$\\frac{dx}{dv}(nm)=\\sum_{n'm'} a(nm;n'm')\\,x(n'm').\\tag{5}$$ The second law imposes conditions on the $a$’s. [Intermediate algebra equating coefficients of $x(n'k)y(km')$ omitted; OCR damaged. Dirac finds that only special $a$’s survive.]",
+            "Equation (5) now reduces to $$\\frac{dx}{dv}(nm)=\\sum_k\\bigl\\{x(nk)\\,a(km)-a(nk)\\,x(km)\\bigr\\}.$$ Hence $$\\frac{dx}{dv}=xa-ax.\\tag{8}$$ Thus the most general operation satisfying the laws I and II that one can perform upon a quantum variable is that of taking the difference of its Heisenberg products with some other quantum variable. It is easily seen that one cannot in general change the order of differentiations, i.e., $\\partial^2 x/\\partial u\\partial v\\neq\\partial^2 x/\\partial v\\partial u$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Derivations are commutators",
+              "body": "Any derivation on the Heisenberg algebra is an inner derivation: $$\\frac{dx}{dv}=[x,a]\\equiv xa-ax$$ (Dirac’s order). Modern operator language: $\\mathrm{ad}_a(x)=[x,a]$ in his sign convention, or $[a,x]$ in the opposite order."
+            },
+            {
+              "type": "derivation",
+              "body": "Leibniz rule (II) plus linearity force the kernel $a(nm;n'm')$ to be built from a two-index object $a(kk')$; collecting terms yields the commutator (8)."
+            },
+            {
+              "type": "why",
+              "body": "This lemma is the bridge to Poisson brackets: classical PB also obeys Leibniz and linearity, so the quantum stand-in for a PB must be a commutator."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "p. 647 time",
+          "left": [
+            "As an example in quantum differentiation we may take the case when $(a)$ is a constant, so that $a(nm)=0$ except when $n=m$. We get $$\\frac{dx}{dv}(nm)=x(nm)\\,a(mm)-a(nn)\\,x(nm).$$ In particular, if $ia(mm)=\\Omega(m)$, the frequency level previously introduced, we have $$\\frac{dx}{dv}(nm)=i\\omega(nm)\\,x(nm),$$ and our differentiation with respect to $v$ becomes ordinary differentiation with respect to $t$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With diagonal $a(nn)=\\Omega(n)/i$, one has $\\dot{x}(nm)=i\\omega(nm)x(nm)$ and $\\omega(nm)=\\Omega(n)-\\Omega(m)$, recovering the time factor on each transition amplitude."
+            },
+            {
+              "type": "forward",
+              "body": "Same structure as Heisenberg’s $e^{i\\omega(n,m)t}$ time dependence; later Dirac’s $q$-number / transformation theory treats time evolution as conjugation by the Hamiltonian."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. The Quantum Conditions",
+      "intro": "Core of the paper: in the correspondence limit the Heisenberg commutator matches $(ih/2\\pi)$ times the classical Poisson bracket; Dirac elevates that match to the fundamental quantum condition.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "p. 647–648 PB",
+          "left": [
+            "We shall now consider to what the expression $(xy-yx)$ corresponds on the classical theory. To do this we suppose that $x(n,\\,n-\\alpha)$ varies only slowly with the $n$’s, the $n$’s being large numbers and the $\\alpha$’s small ones, so that we can put $x(n,\\,n-\\alpha)=x_\\alpha$, where the $\\kappa_r=n_r h$ or $(n_r+\\alpha_r)h$, these being practically equivalent. Expanding differences of amplitudes and converting Fourier sums to derivatives with respect to the angle variables $w_r=\\omega_r t/2\\pi$, Dirac finds that the $(nm)$ component of $(xy-yx)$ corresponds classically to a combination of $\\partial/\\partial\\kappa$ and $\\partial/\\partial w$ derivatives. [Correspondence calculation (9) heavily damaged in OCR; restored conclusion below.]",
+            "Or $(xy-yx)$ itself corresponds to $$\\frac{ih}{2\\pi}\\sum_r\\left(\\frac{\\partial x}{\\partial w_r}\\frac{\\partial y}{\\partial J_r}-\\frac{\\partial y}{\\partial w_r}\\frac{\\partial x}{\\partial J_r}\\right)$$ when the $\\kappa_r$ are taken equal to the action variables $J_r$—that is, to $\\dfrac{ih}{2\\pi}$ times the Poisson (or Jacobi) bracket expression $$[x,y]=\\sum_r\\left(\\frac{\\partial x}{\\partial q_r}\\frac{\\partial y}{\\partial p_r}-\\frac{\\partial y}{\\partial q_r}\\frac{\\partial x}{\\partial p_r}\\right),$$ where the $p$’s and $q$’s are any set of canonical variables of the system."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Commutator ↔ Poisson bracket",
+              "body": "This is the paper’s central insight: the quantum object $xy-yx$ is not a novelty without classical partner—it *is* the Poisson bracket, up to $ih/2\\pi$, in the Correspondence limit."
+            },
+            {
+              "type": "notation",
+              "body": "Modern: $$[X,Y]=i\\hbar\\{X,Y\\}_{\\mathrm{PB}},\\qquad \\hbar=h/2\\pi.$$ Dirac’s $[x,y]$ on the right of (11) denotes the classical PB; the left side is the Heisenberg commutator."
+            },
+            {
+              "type": "context",
+              "body": "Born–Jordan (Nov 1925) reach $[q,p]=ih/2\\pi$ from the quantum condition on diagonal matrix elements; Dirac reaches the same structure by matching all commutators to PBs."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "eq. (10)–(11)",
+          "left": [
+            "The elementary Poisson bracket expressions for various combinations of the $p$’s and $q$’s are $$[q_r,q_s]=0,\\qquad [p_r,p_s]=0,\\qquad [q_r,p_s]=\\delta_{rs}.\\tag{10}$$ The general bracket expressions satisfy the laws I and II, which now read $$[x,z]+[y,z]=[x+y,z],\\tag{IA}$$ $$[xy,z]=[x,z]\\,y + x\\,[y,z].\\tag{IIA}$$ By means of these laws, together with $[x,y]=-[y,x]$, if $x$ and $y$ are given as algebraic functions of the $p_r$ and $q_r$, $[x,y]$ can be expressed in terms of the $[q_r,q_s]$, $[p_r,p_s]$ and $[q_r,p_s]$, and thus evaluated, without using the commutative law of multiplication (except in so far as it is used implicitly on account of the proof of IIA requiring it). The bracket expression $[x,y]$ thus has a meaning on the quantum theory when $x$ and $y$ are quantum variables, if we take the elementary bracket expressions to be still given by (10).",
+            "We make the fundamental assumption that the difference between the Heisenberg products of two quantum quantities is equal to $ih/2\\pi$ times their Poisson bracket expression. In symbols, $$xy-yx=\\frac{ih}{2\\pi}\\,[x,y].\\tag{11}$$"
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "The fundamental equation",
+              "body": "Equation (11) is Dirac’s compact statement of quantum kinematics. It survives into modern textbooks as $[q,p]=i\\hbar$, and into Dirac’s later $q$-number theory and the 1928 electron paper’s operator calculus (`dirac-1928-electron`)."
+            },
+            {
+              "type": "derivation",
+              "body": "Because both sides of (11) obey the same Leibniz/linearity laws, it is enough to postulate (11) on the generators $q_r,p_r$; the algebra extends it to polynomials (and power series) in those generators."
+            },
+            {
+              "type": "check",
+              "body": "From (10) and (11), deduce $q_r p_s-p_s q_r=\\delta_{rs}\\,ih/2\\pi$."
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "eq. (12); consistency",
+          "left": [
+            "We have seen that this is equivalent, in the limiting case of the classical theory, to taking the arbitrary quantities $\\kappa_r$ that label a solution equal to the $J_r$, and it seems reasonable to take (11) as constituting the general quantum conditions.",
+            "It is not obvious that all the information supplied by equation (11) is consistent. Owing to the fact that the quantities on either side of (11) satisfy the same laws I and II or IA and IIA, the only independent conditions given by (11) are those for which $x$ and $y$ are $p$’s or $q$’s, namely $$q_r q_s-q_s q_r=0,\\qquad p_r p_s-p_s p_r=0,\\qquad q_r p_s-p_s q_r=\\delta_{rs}\\,\\frac{ih}{2\\pi}.\\tag{12}$$",
+            "If the only grounds for believing that the equations (12) were consistent with each other and with the equations of motion were that they are known to be consistent in the limit when $h\\to 0$, the case would not be very strong, since one might be able to deduce from them the inconsistency that $h=0$, which would not be an inconsistency in the limit. There is much stronger evidence than this, however, owing to the fact that the classical operations obey the same laws as the quantum ones, so that if, by applying the quantum operations, one can get an inconsistency, by applying the classical operations in the same way one must also get an inconsistency. If a series of classical operations leads to the equation $0=0$, the corresponding series of quantum operations must also lead to the equation $0=0$, and not to $h=0$…. The correspondence between the quantum and classical theories lies not so much in the limiting agreement when $h\\to 0$ as in the fact that the mathematical operations on the two theories obey in many cases the same laws."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Canonical commutation relations (12): $$[q_r,p_s]=\\delta_{rs}\\,i\\hbar$$ in modern brackets (Dirac’s left-minus-right order with factor $ih/2\\pi$)."
+            },
+            {
+              "type": "why",
+              "title": "Same laws, not just $h\\to 0$",
+              "body": "Dirac’s consistency argument: structural identity of PB and commutator algebras prevents “quantum-only” contradictions such as $h=0$. Correspondence is algebraic, not merely asymptotic."
+            }
+          ]
+        },
+        {
+          "id": "s4-4",
+          "label": "p. 649–650 Heisenberg QC",
+          "left": [
+            "For a system of one degree of freedom, if we take $p=m\\dot{q}$, the only quantum condition is $$2\\pi m\\bigl(\\dot{q}q-q\\dot{q}\\bigr)=ih.$$ Equating the constant part of the left-hand side to $ih$, we get $$4\\pi m\\sum_k q(nk)\\,q(kn)\\,\\omega(kn)=h.$$ This is equivalent to Heisenberg’s quantum condition.* By equating the remaining components of the left-hand side to zero we get further relations not given by Heisenberg’s theory.",
+            "The quantum conditions (12) get over, in many cases, the difficulties concerning the order in which quantities occurring in products in the equations of motion are to be taken. The order does not matter except when a $p_r$ and $q_r$ are multiplied together, and this never occurs in a system describable by a potential energy function that depends only on the $q$’s, and a kinetic energy function that depends only on the $p$’s.",
+            "It may be pointed out that the classical theory quantity occurring in Kramers’ and Heisenberg’s theory of scattering by atoms† has components which are of the form (8) (with $\\kappa_r=J_r$), and which are interpreted on the quantum theory in a manner in agreement with the present theory. No classical expression involving differential coefficients can be interpreted on the quantum theory unless it can be put into this form.\n\n* Heisenberg, *loc. cit.* equation (16).\n† Kramers and Heisenberg, *Zeits. f. Phys.*, vol. 31, p. 681, equation (18), (1925)."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "With $p=m\\dot{q}$ and (12), $qp-pq=ih/2\\pi$ becomes $m(\\dot{q}q-q\\dot{q})=ih/2\\pi$, i.e. $2\\pi m(\\dot{q}q-q\\dot{q})=ih$. The diagonal ($n=m$) piece reproduces Heisenberg’s Thomas–Kuhn–style sum rule; off-diagonal pieces are new constraints."
+            },
+            {
+              "type": "forward",
+              "body": "Link back to dispersion theory: Kramers–Heisenberg scattering amplitudes already involved classical PB-like derivatives, reinterpreted quantum-mechanically—consistent with (8) and (11)."
+            },
+            {
+              "type": "check",
+              "body": "Why does a Hamiltonian $H=T(p)+V(q)$ avoid $pq$ ordering ambiguities in the equations of motion?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "heading": "§ 5. Properties of the Quantum Poisson Bracket Expressions",
+      "blocks": [
+        {
+          "id": "s5-1",
+          "label": "eq. (13)–(14)",
+          "left": [
+            "In this section we shall deduce certain results that are independent of the assumption of the quantum conditions (11) or (12).",
+            "The Poisson bracket expressions satisfy on the classical theory the identity $$[x,y,z]\\equiv[[x,y],z]+[[y,z],x]+[[z,x],y]=0.\\tag{13}$$ On the quantum theory this result is obviously true when $x$, $y$ and $z$ are $p$’s or $q$’s. Also, from IA and IIA $$[x_1+x_2,\\,y,z]=[x_1,y,z]+[x_2,y,z]$$ and $$[x_1 x_2,\\,y,z]=x_1[x_2,y,z]+[x_1,y,z]x_2.$$ Hence the result must still be true on the quantum theory when $x$, $y$ and $z$ are expressible in any way as sums and products of $p$’s and $q$’s, so that it must be generally true. Note that the identity corresponding to (13) when the Poisson bracket expressions are replaced by the differences of the Heisenberg products $(xy-yx)$ is obviously true, so that there is no inconsistency with equation (11).",
+            "If $H$ is the Hamiltonian function of the system, the equations of motion may be written classically $$\\dot{p}_r=[p_r,H],\\qquad \\dot{q}_r=[q_r,H].$$ These equations will be true on the quantum theory for systems for which the orders of the factors of products occurring in the equations of motion are unimportant. They may be taken to be true for systems for which these orders are important if one can decide upon the orders of the factors in $H$. From laws IA and IIA it follows that $$\\dot{x}=[x,H]\\tag{14}$$ on the quantum theory for any $x$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Jacobi identity (13) for Dirac’s PB; with (11) it is the Jacobi identity for commutators. Hamilton’s equations in PB form pass over unchanged as $\\dot{x}=[x,H]$."
+            },
+            {
+              "type": "forward",
+              "body": "Equation (14) is the ancestor of Heisenberg-picture evolution $\\dot{A}=(i/\\hbar)[H,A]$ (sign/convention: Dirac’s $[x,H]=xH-Hx$ equals $-(i/\\hbar)^{-1}\\dot{x}$ once (11) identifies $[x,H]_{\\mathrm{PB}}$ with the commutator over $ih/2\\pi$)."
+            },
+            {
+              "type": "check",
+              "body": "Using only IA–IIA, show that if $\\dot{p}=[p,H]$ and $\\dot{q}=[q,H]$, then $\\dot{x}=[x,H]$ for $x=pq$."
+            }
+          ]
+        },
+        {
+          "id": "s5-2",
+          "label": "p. 650–651 canonical",
+          "left": [
+            "If $A$ is an integral of the equations of motion on the quantum theory, then $[A,H]=0$. The action variables $J_r$ must, of course, satisfy this condition. If $A_1$ and $A_2$ are two such integrals, then, by a simple application of (13), it follows that $[A_1,A_2]=\\mathrm{const.}$ as on the classical theory.",
+            "The conditions on the classical theory that a set of variables $P_r$, $Q_r$ shall be canonical are $$[Q_r,Q_s]=0,\\qquad [P_r,P_s]=0,\\qquad [Q_r,P_s]=\\delta_{rs}.$$ These equations may be taken over into the quantum theory as the conditions for the quantum variables $P_r$, $Q_r$ to be canonical.",
+            "On the classical theory we can introduce the set of canonical variables $\\xi_r$, $\\eta_r$ related to the uniformising variables $J_r$, $w_r$ by $$\\xi_r=(2\\pi)^{-1/2}J_r^{1/2}\\exp(2\\pi i w_r),\\qquad \\eta_r=-i(2\\pi)^{-1/2}J_r^{1/2}\\exp(-2\\pi i w_r).$$ [Action–angle map restored; OCR damaged.] Presumably there will be a corresponding set of canonical variables on the quantum theory, each containing only one kind of component, so that $\\xi_r(nm)=0$ except when $m_r=n_r-1$ and $m_s=n_s$ ($s\\neq r$), and $\\eta_r(nm)=0$ except when $m_r=n_r+1$ and $m_s=n_s$ ($s\\neq r$). One may consider the existence of such variables as the condition for the system to be multiply periodic on the quantum theory.",
+            "The classical $\\xi$’s and $\\eta$’s satisfy $\\xi_r\\eta_r=-i J_r/2\\pi$. This relation does not necessarily hold between the quantum $\\xi$’s and $\\eta$’s. The quantum relation may, for instance, be $\\xi_r\\eta_r=-i J_r/2\\pi$, or $\\tfrac12(\\xi_r\\eta_r+\\eta_r\\xi_r)=-i J_r/2\\pi$. A detailed investigation of any particular dynamical system is necessary in order to decide what it is. … This is the case that actually occurs for the harmonic oscillator. In general $J_r$ is not necessarily even a rational function of the $\\xi_r$ and $\\eta_r$, an example of this being the rigid rotator considered by Heisenberg."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Quantum action–angle stand-ins $\\xi_r,\\eta_r$ are raising/lowering amplitudes (only $\\Delta n_r=\\pm 1$). Ordering $\\xi\\eta$ versus $(\\xi\\eta+\\eta\\xi)/2$ selects integer versus half-integer quantization of $J_r$ in §6."
+            },
+            {
+              "type": "context",
+              "body": "Heisenberg’s rotator and oscillator examples already showed that sometimes half-quantum numbers are needed; Dirac encodes that as an ordering choice in the $\\xi$–$\\eta$–$J$ relation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "heading": "§ 6. The Stationary States",
+      "blocks": [
+        {
+          "id": "s6-1",
+          "label": "p. 652 Bohr",
+          "left": [
+            "A quantity $C$, that does not vary with the time, has all its $(nm)$ components zero, except those for which $n=m$. It thus becomes convenient to suppose each set of $n$’s to be associated with a definite state of the atom, as on Bohr’s theory, so that each $C(nn)$ belongs to a certain state in precisely the same way in which every quantity occurring in the classical theory belongs to a certain configuration. The components of a varying quantum quantity are so interlocked, however, that it is impossible to associate the sum of certain of them with a given state.",
+            "A relation between quantum quantities reduces, when all the quantities are constants, to a relation between $C(nn)$’s belonging to a definite stationary state $n$. This relation will be the same as the classical theory relation, on the assumption that the classical laws hold for the description of the stationary states; in particular, the energy will be the same function of the $J$’s as on the classical theory. We have here a justification for Bohr’s assumption of the mechanical nature of the stationary states. It should be noted though, that the variable quantities associated with a stationary state on Bohr’s theory, the amplitudes and frequencies of orbital motion, have no physical meaning and are of no mathematical importance.",
+            "If we apply the fundamental equation (11) to the quantities $x$ and $H$ we get, with the help of (14), $$x(nm)\\,H(mm)-H(nn)\\,x(nm)=\\frac{ih}{2\\pi}\\,\\dot{x}(nm)=\\frac{h}{2\\pi}\\,\\omega(nm)\\,x(nm),$$ or $$H(nn)-H(mm)=\\frac{h}{2\\pi}\\,\\omega(nm).$$ This is just Bohr’s relation connecting the frequencies with the energy differences. [Bohr frequency derivation restored from (11)+(14); OCR of the middle step was damaged.]"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Constants are diagonal matrices → labels $n$ are stationary states. Orbital Fourier motion inside a Bohr orbit is demoted to meaningless; only diagonal energies and off-diagonal transition amplitudes remain."
+            },
+            {
+              "type": "derivation",
+              "body": "From (14), $\\dot{x}=[x,H]$. With (11), $xH-Hx=(ih/2\\pi)\\dot{x}$. On components, $\\dot{x}(nm)=i\\omega(nm)x(nm)$, so $H(nn)-H(mm)=(h/2\\pi)\\omega(nm)$. (Sign: $\\omega(nm)=\\Omega(n)-\\Omega(m)$ with $\\Omega=2\\pi E/h$.)"
+            },
+            {
+              "type": "forward",
+              "body": "Einstein–Bohr frequency condition recovered as a theorem from (11), not an extra postulate."
+            }
+          ]
+        },
+        {
+          "id": "s6-2",
+          "label": "p. 653 quantisation",
+          "left": [
+            "The quantum condition (11) applied to the previously introduced canonical variables $\\xi_r$, $\\eta_r$ gives $$\\xi_r\\eta_r(nn)-\\eta_r\\xi_r(nn)=\\frac{ih}{2\\pi}[\\xi_r,\\eta_r]=\\frac{ih}{2\\pi}.$$ This equation combined with (15) shows that $$\\xi_r\\eta_r(nn)=-n_r\\,\\frac{ih}{2\\pi}+\\mathrm{const.}$$ It is known physically that an atom has a normal state in which it does not radiate. This is taken account of in the theory by Heisenberg’s assumption that all the amplitudes $C(nm)$ having a negative $n_r$ or $m_r$ vanish, or rather do not exist, if we take the normal state to be the one for which every $n_r$ is zero. This makes $\\xi_r\\eta_r(nn)=0$ when $n_r=0$ on account of equation (15). Hence in general $$\\xi_r\\eta_r(nn)=-n_r\\,\\frac{ih}{2\\pi}.$$",
+            "If $\\xi_r\\eta_r=-i J_r/2\\pi$, then $J_r=n_r h$. This is just the ordinary rule for quantising the stationary states, so that in this case the frequencies of the system are the same as those given by Bohr’s theory. If $\\tfrac12(\\xi_r\\eta_r+\\eta_r\\xi_r)=-i J_r/2\\pi$, then $J_r=(n_r+\\tfrac12)h$. Hence in general in this case, half quantum numbers would have to be used to give the correct frequencies by Bohr’s theory.*",
+            "Up to the present we have considered only multiply periodic systems. There does not seem to be any reason, however, why the fundamental equations (11) and (12) should not apply as well to non-periodic systems, of which none of the constituent particles go off to infinity, such as a general atom. … Our quantum variables would still have harmonic components, each related to two $n$’s, and Heisenberg multiplication could be carried out exactly as before. There would thus be no ambiguity in the interpretation of equations (12) or of the equations of motion.",
+            "I would like to express my thanks to Mr. R. H. Fowler, F.R.S., for many valuable suggestions in the writing of this paper.\n\n* In the special case of the Planck oscillator, since the energy is a linear function of $J$, the frequency would come right in any case."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Ground-state truncation ($n_r\\ge 0$) fixes the constant so $J_r=n_r h$ or $(n_r+\\tfrac12)h$ according to the $\\xi$–$\\eta$ ordering—integer vs half-integer quantization."
+            },
+            {
+              "type": "context",
+              "body": "Fowler communicated the paper (received 7 Nov 1925). Dirac was still a Cambridge research student; the Poisson-bracket move is his first major contribution to the new mechanics."
+            },
+            {
+              "type": "forward",
+              "body": "Closing claim: (11)–(12) need not be tied to multiple periodicity—open the door to treating a general atom with a single state label $n$. That generality is part of why the commutator form became the standard language of quantum mechanics."
+            },
+            {
+              "type": "check",
+              "body": "For the harmonic oscillator with $E\\propto J$, why do integer and half-integer $J$ give the same transition frequencies?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

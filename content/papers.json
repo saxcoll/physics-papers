@@ -2241,12 +2241,12 @@
       "citation": "Zeitschrift für Physik 34 (1925), 858–888",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Born and Jordan cast Heisenberg's Umdeutung in matrix algebra, derive the canonical commutation relation pq − qp = h/(2πi), and formulate matrix mechanics systematically.",
       "prerequisites": [
         "heisenberg-1925-umdeutung"
       ],
-      "estimatedMinutes": 90,
+      "estimatedMinutes": 75,
       "difficulty": 3,
       "tags": [
         "quantum",
@@ -2259,14 +2259,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Zeitschrift für Physik",
-          "url": "https://doi.org/10.1007/BF01328531",
-          "edition": "34 (1925), 858–888; selected"
+          "name": "Zeitschrift für Physik (Tübingen scan)",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_ZPhys_34_858_1925.pdf",
+          "edition": "34 (1925), 858–888; selected (DOI https://doi.org/10.1007/BF01328531)"
         },
-        "attribution": "Working translation (selected) from Born–Jordan 1925 German text (US PD).",
-        "notes": "Original German US PD (1925). Fresh selected working translation.",
+        "attribution": "Working translation (selected) from Born–Jordan 1925 German text (US PD); Tübingen PDF / Springer DOI.",
+        "notes": "Original German US public domain (1925). Fresh selected working translation by this project covering matrix calculus, the sharpened quantum condition pq−qp=h/(2πi)×1, energy/frequency theorems, and the harmonic oscillator. Not copied from van der Waerden or other modern translations. Omitted from the selection: electromagnetic-field closing attempt (Chapter IV) and multi-degree-of-freedom continuation.",
         "scope": "selected"
-      }
+      },
+      "blockCount": 20
     },
     {
       "id": "born-heisenberg-jordan-1926",
@@ -2281,13 +2282,13 @@
       "citation": "Zeitschrift für Physik 35 (1926), 557–615",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "The three-man paper completes matrix mechanics: perturbation theory, angular momentum, and the treatment of degenerate systems in the new non-commutative formalism.",
+      "status": "complete",
+      "overview": "The three-man paper completes matrix mechanics: canonical transformations that diagonalize $H$, Rayleigh–Schrödinger perturbation theory (recovering Kramers dispersion), and angular-momentum commutators yielding $m$ and $j(j+1)$ quantization with dipole selection rules. Selected treatment; cavity statistics and full multi-DOF/Hermitian-form chapters omitted.",
       "prerequisites": [
         "born-jordan-1925-matrix",
         "heisenberg-1925-umdeutung"
       ],
-      "estimatedMinutes": 100,
+      "estimatedMinutes": 55,
       "difficulty": 3,
       "tags": [
         "quantum",
@@ -2300,14 +2301,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Zeitschrift für Physik",
-          "url": "https://doi.org/10.1007/BF01379806",
-          "edition": "35 (1926), 557–615; selected"
+          "name": "Zeitschrift für Physik (psiquadrat PDF scan)",
+          "url": "http://www.psiquadrat.de/downloads/bhj1926.pdf",
+          "edition": "35 (1926), 557–615; selected. DOI https://doi.org/10.1007/BF01379806; local OCR also from content/_raw/born-heisenberg-jordan-1926.pdf"
         },
-        "attribution": "Working translation (selected) from Born–Heisenberg–Jordan 1926 German text (US PD).",
-        "notes": "Original German US PD (1926). Fresh selected working translation.",
+        "attribution": "Working translation (selected) from Born–Heisenberg–Jordan 1926 German text (US PD), prepared from the psiquadrat/Z. Phys. scan.",
+        "notes": "Original German published 1926, US public domain. Left column is this project's fresh selected working translation from the German PDF/OCR (http://www.psiquadrat.de/downloads/bhj1926.pdf); not copied from van der Waerden or other modern copyrighted translations. Scope selected: Kap. 1 §§3–4 and Kap. 4 §1 angular-momentum core; formulae reconstructed where OCR failed.",
         "scope": "selected"
-      }
+      },
+      "blockCount": 19
     },
     {
       "id": "dirac-1925-fundamental-equations",
@@ -2320,12 +2322,12 @@
       "citation": "Proceedings of the Royal Society A 109 (1925), 642–653",
       "language": "en",
       "tier": 2,
-      "status": "stub",
-      "overview": "Dirac independently develops q-number algebra from Heisenberg's paper, identifying quantum Poisson brackets with commutators — a compact formulation of the new mechanics.",
+      "status": "complete",
+      "overview": "Dirac, reading Heisenberg’s Umdeutung, rebuilds the algebra of transition amplitudes and identifies the Heisenberg commutator with the classical Poisson bracket: $xy-yx=(ih/2\\pi)[x,y]$. That single relation yields the canonical commutation rules, recovers Bohr’s frequency condition, and frames quantum conditions for periodic and aperiodic systems—the compact foundation of q-number mechanics.",
       "prerequisites": [
         "heisenberg-1925-umdeutung"
       ],
-      "estimatedMinutes": 70,
+      "estimatedMinutes": 55,
       "difficulty": 3,
       "tags": [
         "quantum",
@@ -2338,14 +2340,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "Proceedings of the Royal Society A",
-          "url": "https://doi.org/10.1098/rspa.1925.0150",
-          "edition": "A 109 (1925), 642–653"
+          "name": "Proceedings of the Royal Society A (Tübingen scan; JSTOR OCR)",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/dirac_ProcRoySocA_109_642_1926.pdf",
+          "edition": "A 109 (1925), 642–653; DOI https://doi.org/10.1098/rspa.1925.0150"
         },
         "attribution": "Original English, 1925. US public domain.",
-        "notes": "English original 1925. Hosted from public-domain sources.",
+        "notes": "Full English original (1925), US public domain. Hosted prose cleaned from the JSTOR OCR of the Royal Society article; display equations restored from the Tübingen PDF scan of the same paper. License scope full.",
         "scope": "full"
-      }
+      },
+      "blockCount": 17
     },
     {
       "id": "fermi-1926-statistics",
@@ -2398,13 +2401,13 @@
       "citation": "Zeitschrift für Physik 43 (1927), 172–198",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "Heisenberg argues that canonically conjugate quantities cannot be simultaneously sharp, illustrating Δx Δp ∼ h with microscope thought experiments — the uncertainty principle.",
+      "status": "complete",
+      "overview": "Heisenberg gives operational definitions of position, momentum, energy, etc., and argues that canonically conjugate quantities can be fixed simultaneously only with a characteristic inaccuracy $p_1 q_1 \\sim h$ (illustrated by the γ-ray microscope and Compton recoil). This is *not* yet Kennard’s $\\sigma_x\\sigma_p\\ge\\hbar/2$. Dirac–Jordan transformation theory supplies the mathematics; macroscopic \"trajectories\" arise because observation repeatedly re-narrows probability packets. Bohr’s *Nachtrag* reframes the microscope argument via wave–particle complementarity and beam divergence.",
       "prerequisites": [
         "heisenberg-1925-umdeutung",
         "born-1926-collisions"
       ],
-      "estimatedMinutes": 80,
+      "estimatedMinutes": 85,
       "difficulty": 3,
       "tags": [
         "quantum",
@@ -2418,14 +2421,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Zeitschrift für Physik",
-          "url": "https://doi.org/10.1007/BF01397280",
-          "edition": "43 (1927), 172–198"
+          "name": "Zeitschrift für Physik (Internet Archive)",
+          "url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_43",
+          "edition": "43 (1927), 172–198; also doi:10.1007/BF01397280"
         },
         "attribution": "Working translation from Heisenberg's 1927 German text (US PD).",
-        "notes": "Original German US PD (1927). Fresh working translation.",
+        "notes": "Original German US PD (1927). Fresh working translation from the Internet Archive scan of Z. Phys. 43 and DOI 10.1007/BF01397280; not copied from Wheeler–Zurek, van der Waerden, or other modern copyrighted translations. Covers the full argument including the γ-ray microscope and Bohr's Nachtrag bei der Korrektur.",
         "scope": "full"
-      }
+      },
+      "blockCount": 18
     },
     {
       "id": "davisson-germer-1927",
@@ -2516,13 +2520,14 @@
       "citation": "Zeitschrift für Physik 51 (1928), 204–212",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "Gamow explains α decay as quantum tunneling through the Coulomb barrier, deriving the Geiger–Nuttall relation from barrier penetration — the first successful quantum theory of nuclear radioactivity.",
+      "status": "complete",
+      "overview": "Gamow explains α decay as quantum tunneling through the Coulomb barrier: a classically forbidden region between nuclear well and outer turning point still admits a tiny wave amplitude, so the decay constant is essentially an attempt frequency times e^{-2γ}. Approximating the barrier by the Coulomb integral recovers the Geiger–Nuttall correlation between lifetime and α energy — the first successful quantum theory of nuclear radioactivity.",
       "prerequisites": [
         "rutherford-1911-scattering",
-        "schrodinger-1926-eigenvalues"
+        "schrodinger-1926-eigenvalues",
+        "born-1926-collisions"
       ],
-      "estimatedMinutes": 55,
+      "estimatedMinutes": 50,
       "difficulty": 2,
       "tags": [
         "nuclear",
@@ -2541,9 +2546,10 @@
           "edition": "51 (1928), 204–212"
         },
         "attribution": "Working translation from Gamow's 1928 German text (US PD).",
-        "notes": "Original German US PD (1928). Fresh working translation.",
+        "notes": "Original German published 1928 (US public domain). Full short paper covered: Coulomb-barrier paradox, rectangular tunneling model, complex-energy decay rate, and Geiger–Nuttall slope from the Coulomb Gamow integral. Fresh working translation from the Z. Phys. German — not copied from any modern English translation. Open scans: https://www.nssp.uni-saarland.de/lehre/Vorlesung/Kernphysik_SS19/History/Papers/Gamov.pdf or https://galileo-unbound.blog/wp-content/uploads/2022/11/gamow1928.pdf.",
         "scope": "full"
-      }
+      },
+      "blockCount": 15
     },
     {
       "id": "hubble-1929-nebulae",

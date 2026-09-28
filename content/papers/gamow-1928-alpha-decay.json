@@ -2,7 +2,372 @@
   "id": "gamow-1928-alpha-decay",
   "title": "On the Quantum Theory of the Atomic Nucleus",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Gamow's *Zur Quantentheorie des Atomkernes*, Z. Phys. 51 (1928), 204–212 (US public domain German), written for this project from the German argument (local OCR of the Z. Phys. pages; open scans such as [Saarland PDF](https://www.nssp.uni-saarland.de/lehre/Vorlesung/Kernphysik_SS19/History/Papers/Gamov.pdf) or [Galileo Unbound PDF](https://galileo-unbound.blog/wp-content/uploads/2022/11/gamow1928.pdf); DOI [10.1007/BF01343196](https://doi.org/10.1007/BF01343196)). It is not copied from any modern English translation. Display mathematics use modern KaTeX equivalent to Gamow's numbered formulae; OCR-garbled prefactors in the rectangular-barrier matching and in eqs. (5)–(7) are reconstructed from the surrounding physics and labelled where uncertain. Gurney & Condon's independent 1928 tunneling note is mentioned only in the commentary.",
+  "sections": [
+    {
+      "id": "head",
+      "heading": "Zur Quantentheorie des Atomkernes",
+      "intro": "Received 2 August 1928 (Göttingen). Nine journal pages: classical Coulomb-barrier paradox → wave-mechanical penetration → Geiger–Nuttall slope from a Coulomb integral.",
+      "blocks": [
+        {
+          "id": "head-1",
+          "label": "lead",
+          "left": [
+            "An attempt is made to investigate the processes of α emission more closely on the basis of wave mechanics, and to obtain theoretically the experimentally established connection between the decay constant and the energy of the α particle."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "What the paper promises",
+              "body": "One programme sentence: α radioactivity is a *wave* problem, and the empirical lifetime–energy law (Geiger–Nuttall) should fall out of barrier penetration — not from a new nuclear force law fitted by hand."
+            },
+            {
+              "type": "context",
+              "body": "Gamow was in Born's Göttingen institute (acknowledged at the end). Independently, Gurney & Condon sketched the same tunneling idea in *Nature* 122 (1928). Rutherford's nuclear atom (`rutherford-1911-scattering`) and Schrödinger's wave equation (`schrodinger-1926-eigenvalues`) are the immediate toolkit."
+            },
+            {
+              "type": "forward",
+              "body": "This is the founding quantitative theory of α decay as quantum tunneling — still the prototype for WKB barrier penetration, fusion hindrance, and proton radioactivity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. The Coulomb barrier and the classical paradox",
+      "intro": "Non-Coulomb attraction at nuclear distances; scattering fixes where the Coulomb law still holds; uranium α's are too soft to clear that barrier classically.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1–forces",
+          "left": [
+            "It has often been conjectured that inside the atomic nucleus the non-Coulomb attractive forces play a very important role. Concerning the nature of these forces we can make many hypotheses. They may be attractions between the magnetic moments of the individual nuclear constituents, or forces arising from electric and magnetic polarization. In any case these forces fall off very rapidly with increasing distance from the nucleus, and only in the immediate neighbourhood of the nucleus do they outweigh the influence of the Coulomb force.",
+            "From experiments on the scattering of α rays we can conclude that, for heavy elements, the attractive forces are still not appreciable out to a distance of about $10^{-12}\\,\\mathrm{cm}$. We may therefore assume the course of the potential energy sketched in Fig. 1. Here $r''$ denotes the distance out to which experiment has shown that Coulomb repulsion alone exists. From $r'$ onward the deviations begin ($r'$ is unknown and perhaps much smaller than $r''$), and at $r_0$ the $U$-curve has a maximum. For $r < r_0$ the attractive forces already dominate; in that region the particle would orbit the residual nucleus like a satellite."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Nuclear attraction before Yukawa",
+              "body": "Gamow cites Frenkel (1926), Rutherford (1927), and Enskog (1927) for short-range nuclear attraction. The potential is phenomenological: Coulomb $2Ze^2/r$ outside, an unspecified well inside, with a barrier maximum near $r_0$. No meson theory yet (`yukawa-1935-meson` is seven years away)."
+            },
+            {
+              "type": "notation",
+              "body": "Fig. 1 (in the original): $U(r)$ rises as Coulomb repulsion for $r \\gtrsim r''$, peaks at $U_0$ near $r_0$, then drops into an attractive well. Classical turning points for energy $E < U_0$ are $r_1$ (inner) and $r_2$ (outer), with $E = U(r_2)$ on the Coulomb flank."
+            },
+            {
+              "type": "forward",
+              "body": "Today one writes $V(r) \\approx 2Ze^2/r$ for $r$ larger than a nuclear radius $R$, plus a deep nuclear well for $r < R$. The height $U_0$ is tens of MeV for heavy nuclei; typical α energies are only a few MeV."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶2–paradox",
+          "left": [
+            "This motion is not stable, however, since its energy is positive, and after some time the α particle will fly away (α emission). Here, though, we meet a difficulty of principle. In order to fly away, the α particle must overcome a potential barrier of height $U_0$ (Fig. 1); its energy must not be smaller than $U_0$. But the energy of the α particles is, as experiment shows, much smaller.",
+            "For example, in studying the scattering of the very fast RaC' α rays on uranium one finds that for the uranium nucleus the Coulomb law holds out to a distance of $3.2 \\times 10^{-12}\\,\\mathrm{cm}$. On the other hand the α particles emitted by uranium itself have an energy that, on the repulsion curve, corresponds to a nuclear distance of $6.3 \\times 10^{-12}\\,\\mathrm{cm}$ ($r_2$ in Fig. 1). If an α particle coming from inside the nucleus is to fly away, it would have to traverse the region between $r_1$ and $r_2$, where its kinetic energy would be negative — which is of course impossible on classical ideas."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The classical deadlock",
+              "body": "Scattering of *external* fast α's probes the barrier from outside and finds pure Coulomb down to $\\sim 3\\times 10^{-12}\\,\\mathrm{cm}$. Soft α's *emitted* by the same nucleus have classical turning points farther out. Classically they cannot have climbed over $U_0$ — yet they leave. That is the paradox tunneling will dissolve."
+            },
+            {
+              "type": "derivation",
+              "body": "On the Coulomb flank $U(r)=2Ze^2/r$ (Gaussian units; α charge $2e$). The outer turning point at energy $E$ is $$r_2 = \\frac{2Ze^2}{E}.$$ Uranium's own α's give a larger $r_2$ than the radius still Coulomb-like in hard-scattering — so $E < U$ throughout a finite shell."
+            },
+            {
+              "type": "check",
+              "body": "Why does a *larger* classical turning radius mean a *softer* α? If $r_2=2Ze^2/E$, how does $E$ compare for $r_2=6.3\\times 10^{-12}\\,\\mathrm{cm}$ vs a particle that could classically reach $3.2\\times 10^{-12}\\,\\mathrm{cm}$?"
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶3–Rutherford",
+          "left": [
+            "To overcome this difficulty Rutherford made the assumption that the α particle inside the nucleus is neutral, since it is still supposed to contain two electrons. Only at a certain nuclear distance beyond the potential maximum does it, according to Rutherford, lose its two electrons — which fall back into the nucleus — and fly on under the action of the Coulomb repulsion. But this assumption seems very unnatural and can scarcely correspond to the facts."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Rutherford's neutral-α escape hatch",
+              "body": "Rutherford, *Phil. Mag.* 4 (1927) 580, still mixed nuclear electrons into the picture. A temporarily neutral \"α\" could coast through the Coulomb barrier, then shed electrons. Gamow rejects that as ad hoc — wave mechanics will let a charged α tunnel instead."
+            },
+            {
+              "type": "why",
+              "body": "Ruling out the neutral-α patch clears the board for a purely quantum resolution: keep the charged particle and the Coulomb barrier, change the mechanics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. Barrier penetration in wave mechanics",
+      "intro": "Finite transmission through a finite barrier; rectangular model; exponential dependence on barrier width and height.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶1–principle",
+          "left": [
+            "If we consider the question from the standpoint of wave mechanics, the difficulty mentioned above disappears of itself. For in wave mechanics there is always, for a particle, a non-vanishing transition probability from one region into another region of equal energy that is separated from the first by an arbitrarily high but finite potential barrier.",
+            "As we shall see further on, the probability of such a transition is, to be sure, very small, and indeed the smaller the higher the potential barrier to be overcome. To illustrate this fact we shall examine a simple example."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Tunneling as a principle",
+              "body": "No new nuclear postulate: once Schrödinger's equation is admitted, a classically forbidden slab of finite width never fully extinguishes the wave. Escape is rare, not impossible — matching long α half-lives."
+            },
+            {
+              "type": "context",
+              "body": "Gamow footnotes Oppenheimer (*Phys. Rev.* 31, 1928) and Nordheim (*Z. Phys.* 46, 1927) on barrier problems. Born's collision programme (`born-1926-collisions`) had already treated continuum waves and asymptotic fluxes; here the same continuum tools serve a *quasi-bound* nuclear state."
+            },
+            {
+              "type": "forward",
+              "body": "Modern language: transmission probability $T\\sim e^{-2\\gamma}$ with Gamow factor $\\gamma=(1/\\hbar)\\int_{r_1}^{r_2}\\sqrt{2m(U-E)}\\,dr$ (WKB). Gamow's rectangular toy model computes the same exponential by exact matching."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "eq.(1)–(2)",
+          "left": [
+            "We have a rectangular potential barrier, and we seek the solution of Schrödinger's equation that represents the passage of the particle from right to left. For energy $E$ we write the wave function in the form $$\\Psi=\\psi(q)\\,e^{+\\,(2\\pi i/h)Et},$$ where $\\psi(q)$ satisfies the amplitude equation $$\\frac{\\partial^2\\psi}{\\partial q^2}+\\frac{8\\pi^2 m}{h^2}(E-U)\\psi=0.\\tag{1}$$",
+            "In region I we have the solution $\\psi_{\\mathrm{I}}=A\\cos(kq+\\alpha)$, where $A$ and $\\alpha$ are arbitrary constants and $$k=\\frac{2\\pi}{h}\\sqrt{2mE}.\\tag{2a}$$ In region II the solution reads $\\psi_{\\mathrm{II}}=B_1 e^{-k'q}+B_2 e^{+k'q}$, where $$k'=\\frac{2\\pi}{h}\\sqrt{2m(U_0-E)}.\\tag{2b}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Gamow's wave equation",
+              "body": "Equation (1) is the 1D time-independent Schrödinger equation with Planck's $h$ (not $\\hbar$). Oscillatory wave number $k$ where $E>U$; exponential decay constant $k'$ under the barrier where $U_0>E$. Modern form: $-(\\hbar^2/2m)\\psi''+U\\psi=E\\psi$ with $\\hbar=h/2\\pi$."
+            },
+            {
+              "type": "derivation",
+              "body": "Under the barrier ($E-U_0<0$) set $\\kappa^2=2m(U_0-E)/\\hbar^2$. Then $\\psi''=\\kappa^2\\psi$, so $\\psi\\propto e^{\\pm\\kappa q}$. Gamow's $k'$ is exactly that $\\kappa$ written with $h$: $k'=2\\pi\\sqrt{2m(U_0-E)}/h$."
+            },
+            {
+              "type": "check",
+              "body": "Show that Gamow's $k=(2\\pi/h)\\sqrt{2mE}$ equals $p/\\hbar$ with $p=\\sqrt{2mE}$. Where does the factor $2\\pi$ come from if one starts from $p=h/\\lambda$?"
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "¶ matching",
+          "left": [
+            "At the boundary $q=0$ the conditions $\\psi_{\\mathrm{I}}(0)=\\psi_{\\mathrm{II}}(0)$ and $\\partial\\psi_{\\mathrm{I}}/\\partial q|_{0}=\\partial\\psi_{\\mathrm{II}}/\\partial q|_{0}$ hold, from which one obtains $B_1$ and $B_2$ in terms of $A$, $\\alpha$, and a matching angle $\\mu$ with $\\sin\\mu$ fixed by the ratio $k/k'$. Continuity at the far face $q=l$ likewise relates the transmitted amplitude $C$ in region III, where again $\\psi_{\\mathrm{III}}=C\\cos(kq+\\beta)$, to the incident amplitude.",
+            "Evaluating $C^2/A^2$ is not of primary interest to us in full generality. We care only about the case where $lk'$ is very large, so that only the leading term need be kept. One then finds that the amplitude of the wave that has passed through is suppressed by a factor of order $e^{-lk'}$ relative to the incident side."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Thick-barrier limit",
+              "body": "Inside a slab $0<q<l$ of height $U_0$, the growing exponential $e^{+k'q}$ is negligible if one matches to a wave incident from the right and decaying into the barrier. Propagating the decaying piece across width $l$ costs $e^{-k'l}$. Energy flux $\\propto|\\mathrm{amplitude}|^2$ therefore carries $$T \\sim e^{-2k'l}$$ (up to slowly varying prefactors from the $k/k'$ impedance mismatch). This is the rectangular prototype of the WKB Gamow factor."
+            },
+            {
+              "type": "why",
+              "body": "Gamow skips algebra that only renormalizes the prefactor: the *exponential* in $lk'= (2\\pi l/h)\\sqrt{2m(U_0-E)}$ already explains why lifetimes swing over many orders of magnitude when $E$ or $l$ changes slightly."
+            },
+            {
+              "type": "check",
+              "body": "If $k'l=20$, estimate $T\\sim e^{-2k'l}$. How many orders of magnitude separate that from $k'l=10$ at the same prefactor?"
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "¶ transmitted",
+          "left": [
+            "Combining standing-wave solutions into a travelling packet (multiply by the time factor $e^{-(2\\pi i/h)Et}$), one obtains on the left a wave running from right to left, and on the right a nearly standing oscillation of very large amplitude. That means nothing other than that the wave coming from the right is partly reflected and partly transmitted. Thus we see that the amplitude of the transmitted wave is the smaller, the smaller the total energy $E$ is, and that the factor $$e^{-lk'} = \\exp\\!\\left[-\\frac{2\\pi l}{h}\\sqrt{2m(U_0-E)}\\right]$$ plays the decisive role in this dependence."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Gamow's verbal \"right→left\" travelling wave is the continuum scattering state that leaks through the slab. Reflection + transmission conserve probability current in the stationary picture; the tiny $T$ is the tunneling probability per attempt."
+            },
+            {
+              "type": "forward",
+              "body": "Replace constant $U_0$ by a slowly varying $U(q)$ and $lk'\\to\\int k'(q)\\,dq$: that is the WKB step Gamow takes for the real Coulomb barrier in §4."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Two barriers, complex energy, and the decay constant",
+      "intro": "A quasi-bound well between two barriers cannot be stationary; a small imaginary part of $E$ encodes the decay rate $\\lambda$.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "¶1–double",
+          "left": [
+            "We can now solve the problem for two symmetric potential barriers (Fig. 3). We seek two solutions: one valid for positive $q$ that, for $q \\ge q_0+l$, yields an outgoing wave, and one for negative $q$ that likewise yields an outgoing wave for $q \\le -(q_0+l)$. These two pieces cannot be joined continuously at $q=0$ while remaining real-energy eigenfunctions: there are two boundary conditions and only one free constant. The physical reason is that the $\\Psi$ constructed from those pieces would not satisfy the conservation law for the integrated probability between the barriers.",
+            "To overcome this difficulty we must assume that the oscillations are damped, and take $E$ complex: the real part $E_0$ is the ordinary energy and $\\lambda$ is the damping decrement (decay constant). Then $k$ and $k'$ are likewise complex, so the wave amplitudes depend exponentially on $q$ as well. For a travelling wave the amplitude grows in the direction of propagation — meaning only that, if the oscillation is damped at the source, the piece of wave that left earlier must have larger amplitude."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Why complex $E$?",
+              "body": "A real-$E$ standing wave trapped forever between barriers would conserve $\\int|\\psi|^2$ inside. Radioactive escape is a *leak*: probability drains into outgoing waves. Gamow encodes that leak by a complex pole — the ancestor of the Gamow (resonant) state."
+            },
+            {
+              "type": "notation",
+              "body": "Modern resonance: $E=E_0-i\\Gamma/2$ with width $\\Gamma$. If $|\\Psi|^2\\propto e^{-\\lambda t}$ then $\\lambda=\\Gamma/\\hbar$. Gamow's $\\lambda$ is this decay constant (Zerfallskonstante), not a wavelength."
+            },
+            {
+              "type": "context",
+              "body": "Fig. 3: a rectangular well of half-width $\\sim q_0$ flanked by two barriers of width $l$ — a 1D caricature of an α preformed in a nuclear well."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "eq.(5)",
+          "left": [
+            "When $\\lambda$ is very small compared with $E_0/h$ — for RaC' one has roughly $E_0/h \\sim 10^{20}\\,\\mathrm{s}^{-1}$ while $\\lambda \\sim 10^{4}\\,\\mathrm{s}^{-1}$ — the change of the wave numbers with time is negligible, and one may simply multiply the old real-$E$ solution by a damping factor $e^{-\\lambda t/2}$. The conservation statement for probability in the interior then yields $$\\lambda \\approx \\frac{4\\hbar k\\,\\sin^2\\!\\mu}{m\\,\\bigl(1+(k/k')^2\\bigr)(l+q_0)}\\,e^{-2lk'},\\tag{5}$$ where the precise algebraic prefactor is of order unity in Gamow's estimate (OCR of the printed coefficients is imperfect; the exponential is secure).",
+            "This formula gives the dependence of the decay constant on the decay energy for our simple nuclear model."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Rate = attempt frequency × tunneling",
+              "body": "Probability leaks at a rate set by the interior flux that hits each barrier times the transmission factor $e^{-2lk'}$. Dimensionally $\\lambda \\sim (v/R)\\,T$ with $v=\\hbar k/m$ an interior speed and $R\\sim l+q_0$ a size — Gamow's prefactor is that attempt frequency, weakly dependent on $E$ compared with the exponential."
+            },
+            {
+              "type": "why",
+              "body": "Equation (5) already shows Geiger–Nuttall physics in miniature: $\\lambda(E)$ is dominated by $e^{-2lk'(E)}$, with $k'\\propto\\sqrt{U_0-E}$. Tiny shifts in $E$ move $\\lambda$ by decades."
+            },
+            {
+              "type": "check",
+              "body": "Confirm $E_0/h \\gg \\lambda$ for RaC' with $E_0\\sim$ few MeV and $\\lambda\\sim 10^{4}\\,\\mathrm{s}^{-1}$. Why does that justify treating the spatial wave as \"almost\" a real-energy eigenfunction?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. The real nucleus and the Geiger–Nuttall law",
+      "intro": "Spherical Coulomb barrier; WKB-style integral; approximate linear $\\log\\lambda$ vs $E$ for a radioactive family; order-of-magnitude match to experiment.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "¶1–radial",
+          "left": [
+            "We can now pass to the case of the real nucleus. We cannot solve the corresponding wave equation, since we do not know the exact potential near the nucleus. But some results obtained for our simple model can be carried over to the real nucleus without exact knowledge of the potential course.",
+            "As usual for a central force we seek the solution in polar coordinates in the form $\\Psi=Y(\\theta,\\varphi)\\,\\chi(r)$. For $Y$ one obtains spherical harmonics, and $\\chi$ must satisfy $$\\frac{d^2\\chi}{dr^2}+\\frac{2}{r}\\frac{d\\chi}{dr}+\\frac{8\\pi^2 m}{h^2}\\left[E-U-\\frac{h^2 n(n+1)}{8\\pi^2 m\\,r^2}\\right]\\chi=0,$$ where $n$ is the order of the spherical harmonic. We may take $n=0$, for if $n>0$ it is as though the potential energy were increased, and consequently the damping for those oscillations is much smaller. The particle must first pass into the state $n=0$ and can only then fly away. It is quite possible that such transitions cause the γ rays that always accompany α emission. The probable course of $U$ is shown in Fig. 4."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Same radial equation as Schrödinger's hydrogen problem (`schrodinger-1926-eigenvalues`), but $U(r)$ is nuclear+Coulomb rather than $-e^2/r$. Gamow's $n$ is the orbital angular-momentum index (modern $\\ell$). The centrifugal term $\\hbar^2\\ell(\\ell+1)/2mr^2$ thickens the barrier for $\\ell>0$."
+            },
+            {
+              "type": "why",
+              "body": "Favoured α's are $\\ell=0$ (or low $\\ell$): higher partial waves tunnel far less. Internal $\\ell$ changes before emission can radiate γ's — a qualitative link to fine structure of α groups and accompanying γ spectra."
+            },
+            {
+              "type": "forward",
+              "body": "Angular-momentum hindrance is still used in α-decay spectroscopy: hindered branches diagnose spin–parity changes between parent and daughter."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "eq.(6)",
+          "left": [
+            "For large $r$ we take for $\\chi$ the outgoing solution $\\chi_{\\mathrm{III}}\\propto r^{-1}\\exp\\!\\bigl[i\\bigl((2\\pi/h)Et-kr\\bigr)\\bigr]$. Although one cannot obtain the exact solution, we can still say that in regions I and III $\\chi$ does not on average decrease rapidly (in the three-dimensional case, roughly like $1/r$). In region II, however, $\\chi$ decreases exponentially, and by analogy with our simple case we may expect the connection between the amplitude decrease and $E$ to be given approximately by the factor $$\\exp\\!\\left[-\\frac{4\\pi}{h}\\int_{r_1}^{r_2}\\sqrt{2m\\bigl(U(r)-E\\bigr)}\\,dr\\right].$$ Applying the conservation theorem again we may write $$\\lambda = D\\,\\exp\\!\\left[-\\frac{4\\pi}{h}\\int_{r_1}^{r_2}\\sqrt{2m(U-E)}\\,dr\\right],\\tag{6}$$ where $D$ depends on the special properties of the nuclear model. The dependence of $D$ on $E$ may be neglected beside the exponential dependence of the second factor."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "WKB Gamow factor",
+              "body": "Replace $2k'l$ by $2\\int_{r_1}^{r_2}k'(r)\\,dr$ with $k'(r)=(2\\pi/h)\\sqrt{2m(U-E)}$. The factor $4\\pi/h=2/\\hbar$ recovers the standard form $$\\lambda = D\\,e^{-2\\gamma},\\qquad \\gamma=\\frac{1}{\\hbar}\\int_{r_1}^{r_2}\\sqrt{2m(U-E)}\\,dr.$$ This is the central formula of the paper."
+            },
+            {
+              "type": "notation",
+              "body": "Turning points: $U(r_1)=U(r_2)=E$, with $r_1$ near the nuclear surface and $r_2=2Ze^2/E$ on the Coulomb tail (for $s$-wave α charge $2e$)."
+            },
+            {
+              "type": "check",
+              "body": "Why is ignoring $D(E)$ safer than ignoring the exponential? Estimate how $\\gamma$ changes if $E$ shifts by $1\\%$ near a several-MeV α line."
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "¶ Coulomb integral",
+          "left": [
+            "Instead of the integral from $r_1$ to $r_2$ we may approximately take the integral from $0$ to $r_2=2Ze^2/E$ of $\\sqrt{2m(2Ze^2/r-E)}$. The relative error committed is of order $r_1/r_2$; since that ratio is small, the error is not very large. Because $E$ does not vary greatly among the different radioactive elements, we write approximately $$\\log\\lambda = \\mathrm{Const} + b\\,E,$$ with a slope $$b \\propto \\frac{\\partial}{\\partial E}\\left[-\\frac{4\\pi}{h}\\int_0^{r_2(E)}\\sqrt{2m\\bigl(2Ze^2/r-E\\bigr)}\\,dr\\right]$$ of order $$b \\sim \\frac{2\\pi}{h}\\sqrt{2m}\\,\\frac{2Ze^2}{E^{3/2}}\\tag{7}$$ (up to a numerical factor of order one fixed by evaluating the Coulomb integral; the printed coefficients are partly garbled in the OCR source)."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "The exact Coulomb Gamow integral is standard: $$\\int_{r_1}^{r_2}\\sqrt{\\frac{2Ze^2}{r}-E}\\,dr = \\frac{2Ze^2}{\\sqrt{E}}\\arccos\\sqrt{\\frac{r_1}{r_2}}-\\sqrt{E r_1(r_2-r_1)},$$ which for $r_1\\ll r_2$ gives $\\gamma \\approx (2\\pi Ze^2)/(\\hbar v)-\\cdots$ with $v=\\sqrt{2E/m}$. Over a narrow band of $E$, $\\log\\lambda\\approx A-B/\\sqrt{E}$ looks nearly linear in $E$ — Gamow's working form $\\log\\lambda=\\mathrm{Const}+bE$."
+            },
+            {
+              "type": "why",
+              "body": "Extending the lower limit to $0$ overestimates the barrier a little but keeps $Z$ and $E$ in a clean closed form — enough for an order-of-magnitude Geiger–Nuttall slope."
+            },
+            {
+              "type": "forward",
+              "body": "Textbooks usually keep $\\log\\lambda = a - b/\\sqrt{E}$ (or vs $1/v$). Gamow's linear-in-$E$ plot is the local tangent to that curve for one family."
+            }
+          ]
+        },
+        {
+          "id": "s4-4",
+          "label": "¶ Geiger–Nuttall",
+          "left": [
+            "We now wish to compare this formula with the experimental facts. It is known that if one plots as abscissa the energy of the α particle and as ordinate the logarithm of the decay constant, all points for a given radioactive family lie on a straight line. For different families one obtains different parallel straight lines. The empirical formula reads $$\\log\\lambda = \\mathrm{Const} + b\\,E,$$ where $b$ is a constant common to all radioactive families.",
+            "The experimental value of $b$ (computed from Ra A and Ra) is $b_{\\mathrm{exper}} \\approx 1.02 \\times 10^{7}$ (in Gamow's units). If, however, we insert in our formula the energy value for Ra A, the calculation gives $b_{\\mathrm{theor}} \\approx 0.7 \\times 10^{7}$. The agreement in order of magnitude shows that the basic assumption of the theory may well be correct."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Geiger–Nuttall 1912",
+              "body": "Geiger & Nuttall, *Phil. Mag.* 22 (1911) / 23 (1912), and Swinne (*Phys. Z.* 1912), correlated range (hence energy) with decay constant long before wave mechanics. Parallel lines for different families reflect similar $Z$ within a chain and different overall constants (Gamow's $D$ and well details)."
+            },
+            {
+              "type": "why",
+              "body": "Getting $b$ within a factor $\\sim 1.5$ from a Coulomb integral with no fitted nuclear radius is Gamow's empirical victory: lifetimes are barrier physics, not an independent nuclear knob."
+            },
+            {
+              "type": "check",
+              "body": "Why should different families give *parallel* lines if $b\\propto Z/E^{3/2}$ and $Z$ changes only slowly along the heavy radioactive series?"
+            }
+          ]
+        },
+        {
+          "id": "s4-5",
+          "label": "¶ deviations–thanks",
+          "left": [
+            "According to our theory certain deviations from the linear law must exist: with increasing energy, $b$ must decrease — that is, $\\log\\lambda$ must fall off somewhat more slowly than proportionally to $E$. This agrees with the measurements of Jacobsen, who for RaC', whose α radiation is very energetic, obtains the decay constant $8.4 \\times 10^{5}$, whereas the linear law would give $5 \\times 10^{6}$.",
+            "In closing I should like to express my best thanks to my friend N. Kotschin for the friendly discussion of the mathematical questions. I should also like to thank Prof. Born most warmly for permission to work in his institute. Göttingen, Institute for Theoretical Physics, 29 July 1928."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Predicted curvature",
+              "body": "Because the true leading dependence is $\\sim 1/\\sqrt{E}$ (or $1/v$), the local slope $b=\\partial\\log\\lambda/\\partial E$ softens as $E$ rises. Hard α's like RaC' should therefore lie below a constant-$b$ line fitted to softer members: Jacobsen's observed $\\lambda=8.4\\times 10^{5}$ is smaller than the linear extrapolation $5\\times 10^{6}$, so the linear law overestimates $\\lambda$ (underestimates the lifetime) at high $E$ — as a decreasing $b$ requires."
+            },
+            {
+              "type": "context",
+              "body": "Born's institute links this nuclear application to the Göttingen quantum school that produced matrix mechanics and Born's collision interpretation (`born-1926-collisions`). Kotschin (Kotchin) is thanked for math help on the matching problem."
+            },
+            {
+              "type": "forward",
+              "body": "Later refinements restore the $1/v$ Gamow factor, nuclear radius systematics, and $\\ell$-hindrance — but the 1928 mechanism stands: α decay is quantum tunneling through the Coulomb barrier."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

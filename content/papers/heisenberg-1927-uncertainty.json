@@ -2,7 +2,492 @@
   "id": "heisenberg-1927-uncertainty",
   "title": "On the Perceptual Content of Quantum Theoretical Kinematics and Mechanics",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Heisenberg's 1927 *Zeitschrift für Physik* 43, 172–198 (US public domain German), written for this project from the Internet Archive scan of Z. Phys. 43 (OCR extracts `heisenberg-1927-from-djvu.txt` / `heisenberg-1927-uncertainty.txt`; DOI [10.1007/BF01397280](https://doi.org/10.1007/BF01397280); volume [archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_43](https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_43)). It is **not** copied from the Wheeler–Zurek *Quantum Theory and Measurement* translation, van der Waerden, or any other modern copyrighted English version. Display mathematics use modern KaTeX equivalent to Heisenberg's formulae. Where OCR of formulae is damaged, the reconstructed equation is stated carefully and flagged. **History warning:** Heisenberg's operational relation is $p_1 q_1 \\sim h$ (loose \"accuracies\"), not the modern Kennard–Robertson inequality $\\sigma_x\\sigma_p\\ge\\hbar/2$.",
+  "sections": [
+    {
+      "id": "abstract-intro",
+      "heading": "Programme and the meaning of *anschaulich*",
+      "intro": "Received 23 March 1927, Copenhagen. Heisenberg asks what \"intuitive\" (*anschaulich*) content quantum kinematics can still have once conjugate quantities cannot be simultaneously sharp.",
+      "blocks": [
+        {
+          "id": "abs-1",
+          "label": "abstract",
+          "left": [
+            "In the present paper exact definitions of the words position, velocity, energy, etc. (e.g. of the electron) are first set up that remain valid in quantum mechanics as well, and it is shown that canonically conjugate quantities can be determined simultaneously only with a characteristic inaccuracy (§ 1). This inaccuracy is the real reason for the appearance of statistical connections in quantum mechanics. Its mathematical formulation is achieved by means of the Dirac–Jordan theory (§ 2). Starting from the principles thus obtained it is shown how macroscopic processes can be understood out of quantum mechanics (§ 3). To illustrate the theory some special thought experiments are discussed (§ 4)."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Four-part programme",
+              "body": "Operational definitions → conjugate inaccuracy → Dirac–Jordan mathematics → classical limit → thought experiments. The \"inaccuracy\" ($Ungenauigkeit$) is the paper's central new idea; statistics is treated as a *consequence*, not an extra postulate bolted on."
+            },
+            {
+              "type": "forward",
+              "body": "Builds on [heisenberg-1925-umdeutung] (matrix kinematics), [dirac-1925-fundamental-equations] and Jordan's transformation theory, Born's collision statistics ([born-1926-collisions]), and Schrödinger's wave equation ([schrodinger-1926-eigenvalues])."
+            }
+          ]
+        },
+        {
+          "id": "intro-1",
+          "label": "p. 172–173",
+          "left": [
+            "We believe we understand a physical theory intuitively when we can think through the experimental consequences of that theory qualitatively in all simple cases, and when we have at the same time recognized that the application of the theory never contains inner contradictions. For example, we believe we understand Einstein's conception of closed three-dimensional space intuitively, because for us the experimental consequences of that conception are thinkable without contradiction. Those consequences do, to be sure, contradict our habitual intuitive space–time notions. But we can convince ourselves that the possibility of applying those habitual space–time notions to very large spaces can be inferred neither from our laws of thought nor from experience.",
+            "The intuitive interpretation of quantum mechanics is still full of inner contradictions, which play out in the struggle of opinions between discontinuity and continuum theory, corpuscles and waves. Already from that one would like to conclude that an interpretation of quantum mechanics with the habitual kinematic and mechanical concepts is in any case not possible. Quantum mechanics arose precisely from the attempt to break with those habitual kinematic concepts and to put in their place relations among concrete, experimentally given numbers. Since that seems to have succeeded, the mathematical scheme of quantum mechanics will on the other hand also need no revision. Just as little will a revision of space–time geometry for small spaces and times be necessary, since by choosing sufficiently heavy masses we can approximate the quantum-mechanical laws arbitrarily closely to the classical ones, even when dealing with arbitrarily small spaces and times."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "What *anschaulich* means here",
+              "body": "Not \"visual picture of orbits,\" but: (i) you can qualitatively foresee experiment, and (ii) the theory is free of internal contradiction. Einstein's curved space is Heisenberg's foil — counter-intuitive but still *anschaulich* in this sense."
+            },
+            {
+              "type": "context",
+              "body": "Early 1927 Copenhagen: matrix mechanics, Born's probability reading of $\\psi$, and Schrödinger's wave mechanics were still rival emphases. Heisenberg wants to keep the *mathematics* and revise the *meaning* of $q$ and $p$."
+            },
+            {
+              "type": "check",
+              "body": "Why does \"choose a heavy enough mass\" argue against needing a new geometry of small regions — and *for* revising kinematics?"
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "p. 173–174; Figs. 1–2",
+          "left": [
+            "But that a revision of the kinematic and mechanical concepts is necessary seems to follow immediately from the fundamental equations of quantum mechanics. If a definite mass $m$ is given, it has in our habitual intuition a simply understandable sense to speak of the position and the velocity of the centre of mass of this mass $m$. In quantum mechanics, however, a relation $$pq-qp=\\frac{h}{2\\pi i}$$ is to hold between mass, position and velocity. We therefore have good reason to become suspicious of the uncritical application of those words \"position\" and \"velocity.\"",
+            "If one admits that for processes in very small spaces and times discontinuities are somehow typical, then a failure of just the concepts \"position\" and \"velocity\" is even immediately plausible: if one thinks, for example, of the one-dimensional motion of a mass point, then in a continuum theory one can draw a trajectory $x(t)$ for the path of the particle (more precisely: of its centre of mass) (Fig. 1); the tangent gives the velocity at each moment. In a discontinuity theory, by contrast, in place of this curve there will appear, say, a series of points at finite separation (Fig. 2). In that case it is evidently meaningless to speak of the velocity at a definite place, because the velocity can only be defined by two places and because consequently, conversely, two different velocities belong to each point.",
+            "The question therefore arises whether it is not possible, by a more precise analysis of those kinematic and mechanical concepts, to clarify the contradictions that have so far existed in the intuitive interpretation of quantum mechanics and to arrive at an intuitive understanding of the quantum-mechanical relations."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Commutator",
+              "body": "Modern form $[q,p]=i\\hbar$ with $\\hbar=h/2\\pi$, equivalent to Heisenberg's $$pq-qp=\\frac{h}{2\\pi i}.$$ (OCR of the printed commutator on p. 173 is damaged; this is the standard reconstruction matching the rest of the paper.)"
+            },
+            {
+              "type": "why",
+              "body": "Figs. 1–2 are pedagogical: if motion is a dotted sequence of sharp positions, \"velocity *at* a position\" is already ill-defined classically. Quantum theory will make a related point with continuous kinematics but noncommuting $q,p$."
+            },
+            {
+              "type": "context",
+              "body": "Footnote thanks Bohr's postwar foundational essays and Einstein's wave–quantum discussions; Pauli’s *Handbuch* article and oral/written exchanges with Pauli are credited as direct stimulus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. The concepts: position, trajectory, velocity, energy",
+      "intro": "Every kinematic word must be tied to an experiment. The γ-ray microscope and related measurements yield the operational uncertainty relation $p_1 q_1 \\sim h$.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "§1 opening; γ-ray microscope",
+          "left": [
+            "In order to be able to follow the quantum-mechanical behaviour of any object, one must know the mass of this object and the interaction forces with any fields and other objects. Only then can the Hamiltonian function of the quantum-mechanical system be set up. [The following considerations are in general to refer to non-relativistic quantum mechanics, since the laws of quantum-theoretical electrodynamics are still very incompletely known.]",
+            "If one wants to become clear about what is to be understood by the word \"position of the object,\" e.g. of the electron (relative to a given reference system), then one must specify definite experiments by means of which one intends to measure the \"position of the electron\"; otherwise this word has no sense. There is no lack of such experiments that in principle even permit the \"position of the electron\" to be determined arbitrarily accurately — for example: illuminate the electron and observe it under a microscope. The highest attainable accuracy of the position determination is here essentially given by the wavelength of the light used. But one will in principle be able to build, say, a γ-ray microscope and with it carry out the position determination as accurately as one wishes. In this determination, however, a side circumstance is essential: the Compton effect. Every observation of the scattered light coming from the electron presupposes a photoelectric effect (in the eye, on the photographic plate, in the photocell), and can therefore also be interpreted so that a light quantum strikes the electron, is reflected or diffracted by it, and then, deflected again by the lenses of the microscope, triggers the photoeffect. At the moment of the position determination — that is, the moment in which the light quantum is diffracted by the electron — the electron changes its momentum discontinuously. This change is the greater, the smaller the wavelength of the light used, i.e. the more accurately the position is determined. At the moment in which the position of the electron is known, its momentum can therefore be known only up to amounts corresponding to that discontinuous change; thus the more accurately the position is determined, the less accurately the momentum is known, and conversely."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Operational definition",
+              "body": "\"Position\" is not a metaphysical property waiting to be named; it is whatever a concrete measurement procedure returns. The γ-ray microscope is the flagship thought experiment of the paper."
+            },
+            {
+              "type": "derivation",
+              "body": "Optical resolution: $\\Delta q\\sim\\lambda$. Compton momentum transfer from a quantum of momentum $h/\\lambda$ is of order $\\Delta p\\sim h/\\lambda$. Product $\\Delta q\\,\\Delta p\\sim h$. Heisenberg treats these as rough \"accuracies\" $q_1$, $p_1$, not as root-mean-square deviations of a probability density."
+            },
+            {
+              "type": "forward",
+              "body": "Bohr’s *Nachtrag* (end of this paper) will insist that beam *divergence* of the microscope — wave–particle complementarity — is what makes the *direction* of the Compton recoil uncertain, refining this paragraph."
+            },
+            {
+              "type": "check",
+              "body": "If you halve $\\lambda$ to sharpen $q$, what happens to the typical Compton kick? Why can you not \"correct\" the kick classically after the fact if you do not know the scattering angle into the aperture?"
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "eq. (1); $p_1 q_1 \\sim h$",
+          "left": [
+            "Herein we see a direct intuitive elucidation of the relation $pq-qp=h/(2\\pi i)$. Let $q_1$ be the accuracy with which the value $q$ is known ($q_1$ is roughly the mean error of $q$), hence here the wavelength of the light, $p_1$ the accuracy with which the value $p$ is determinable, hence here the discontinuous change of $p$ in the Compton effect; then according to the elementary formulae of the Compton effect $p_1$ and $q_1$ stand in the relation $$p_1 q_1 \\sim h.\\tag{1}$$",
+            "That this relation (1) stands in direct mathematical connection with the commutation relation $pq-qp=h/(2\\pi i)$ will be shown later. Here let it be pointed out that equation (1) is the precise expression for the facts that one formerly tried to describe by dividing phase space into cells of size $h$.",
+            "For the determination of the electron’s position one can also undertake other experiments, e.g. collision experiments. An accurate measurement of the position requires collisions with very fast particles, since for slow electrons the diffraction phenomena that according to Einstein are a consequence of the de Broglie waves (see e.g. the Ramsauer effect) prevent an accurate determination of the position. In an accurate position measurement the momentum of the electron therefore again changes discontinuously, and a simple estimate of the accuracies with the formulae of the de Broglie waves again gives the relation (1)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Not yet Kennard–Robertson",
+              "body": "**Critical history.** Heisenberg writes an *order-of-magnitude* operational relation $p_1 q_1 \\sim h$ with loosely defined \"accuracies\" (mean error, wavelength, Compton kick size). He does **not** write the modern inequality $$\\sigma_x\\sigma_p\\ge\\frac{\\hbar}{2}=\\frac{h}{4\\pi}.$$ That sharp form is due to **Kennard (1927)** and, for general observables, **Robertson (1929)**. Later textbook \"Heisenberg uncertainty principle\" often conflates the 1927 operational $\\sim h$ with Kennard’s $\\ge\\hbar/2$."
+            },
+            {
+              "type": "context",
+              "body": "Phase-space cells of volume $h$ were an older quantum rule of thumb (Planck, Bohr–Sommerfeld bookkeeping). Heisenberg claims (1) is what that rule was groping toward — now tied to measurement disturbance and to $[q,p]$."
+            },
+            {
+              "type": "forward",
+              "body": "Collision alternative: same trade-off via de Broglie diffraction (cf. Davisson–Germer 1927, same year). Cross-link: matter-wave kinematics from [de-broglie-1924-waves]; statistical collision reading in [born-1926-collisions]."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "electron size; \"orbit\"; 1S",
+          "left": [
+            "Through this discussion the concept \"position of the electron\" seems defined clearly enough, and only a word about the \"size\" of the electron may still be added. If two very fast particles strike the electron one after another in a very short time interval $\\Delta t$, then the positions of the electron defined by the two particles lie very close to one another at a distance $\\Delta l$. From the laws observed with $\\alpha$-rays we conclude that $\\Delta l$ can be pressed down to amounts of order $10^{-12}\\,\\mathrm{cm}$ if only $\\Delta t$ is chosen sufficiently small and the particles sufficiently fast. That is the sense in which we say the electron is a corpuscle whose radius is not greater than $10^{-12}\\,\\mathrm{cm}$.",
+            "Let us now pass over to the concept \"trajectory of the electron.\" By trajectory we understand a series of space points (in a given reference system) that the electron successively assumes as \"positions.\" Since we already know what is to be understood by \"position at a definite time,\" no new difficulties arise here. Nevertheless it is easy to see that e.g. the often-used expression \"the 1S trajectory of the electron in the hydrogen atom\" has, from our point of view, no sense. In order to measure this 1S \"trajectory,\" the atom would namely have to be illuminated with light whose wavelength is in any case considerably shorter than $10^{-8}\\,\\mathrm{cm}$. But of such light a single light quantum suffices to throw the electron completely out of its \"trajectory\" (which is why of such a trajectory always only a single space point can be defined); the word \"trajectory\" therefore has here no reasonable sense. This can already be concluded simply from the experimental possibilities, without knowledge of the newer theories.",
+            "By contrast the imagined position measurement can be carried out on many atoms in the 1S state. (Atoms in a given \"stationary\" state can in principle be isolated e.g. by the Stern–Gerlach experiment.) There must therefore exist, for a definite state e.g. 1S of the atom, a probability function for the positions of the electron, which corresponds to the average of the classical trajectory over all phases and which can be established by measurements to arbitrary accuracy. According to Born this function is given by $\\psi_{1S}(q)\\,\\psi_{1S}^*(q)$ when $\\psi_{1S}(q)$ denotes the Schrödinger wave function belonging to the state 1S. With Dirac and Jordan I should like, with a view to later generalizations, to say: the probability is given by $S(1S,q)\\,S^*(1S,q)$, where $S(1S,q)$ means that column of the transformation matrix $S(E,q)$ from $E$ to $q$ which belongs to $H=E_{1S}$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Kills the 1S orbit",
+              "body": "You cannot map a Bohr orbit inside the atom without a probe energetic enough to destroy the state. \"Orbit\" survives only as a *statistical* cloud over an ensemble of identically prepared atoms."
+            },
+            {
+              "type": "notation",
+              "body": "Born: $|\\psi(q)|^2$. Dirac–Jordan: $|S(E,q)|^2$ — the same content in transformation-theory language (probability amplitude from energy to position representation)."
+            },
+            {
+              "type": "forward",
+              "body": "Born’s statistical reading: [born-1926-collisions]. Schrödinger eigenfunctions: [schrodinger-1926-eigenvalues]. Stern–Gerlach state selection: [stern-gerlach-1922]."
+            },
+            {
+              "type": "context",
+              "body": "OCR of the numerical radius is garbled in places ($10^{-12}$ vs $10^{-13}$ cm appear in secondary literature); the physical claim is only that $\\alpha$-ray \"hitting\" experiments already force a sub-atomic corpuscular scale — not a modern electron-radius theory."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "statistics vs phase; velocity; $E_1 t_1\\sim h$",
+          "left": [
+            "In the fact that in quantum theory, for a definite state e.g. 1S, only the probability function of the electron’s position can be given, one may with Born and Jordan see a characteristically statistical trait of quantum theory as against classical theory. But one can also, if one wishes, say with Dirac that the statistics is brought in by our experiments. For evidently even in classical theory only the probability of a definite electron position would be assignable so long as we do not know the phases of the atom. The difference between classical and quantum mechanics consists rather in this: classically we can always think of determining the phase by foregoing experiments. In reality this is impossible, because every experiment for determining the phase destroys or alters the atom. In a definite stationary \"state\" of the atom the phases are in principle indeterminate, which one can regard as a direct elucidation of the familiar equations $$Jw-wJ=\\frac{h}{2\\pi i}\\quad\\text{or}\\quad J_1 w_1\\sim h$$ ($J=$ action variable, $w=$ angle variable).",
+            "The word \"velocity\" of an object can easily be defined by measurements when one is dealing with force-free motions. One can e.g. illuminate the object with red light and determine the velocity of the particle by the Doppler effect of the scattered light. The determination of the velocity becomes the more accurate, the longer-waved the light used, since then the velocity change of the particle per light quantum by Compton effect becomes the smaller. The position determination becomes correspondingly inaccurate, as corresponds to equation (1).",
+            "Finally let the experiments be pointed out that permit measuring the energy or the values of the action variables $J$; such experiments are especially important, because only with their help can we define what we mean when we speak of the discontinuous change of the energy and of the $J$. The Franck–Hertz collision experiments permit reducing the energy measurement of the atoms, because of the validity of the energy theorem in quantum theory, to the energy measurement of electrons moving in straight lines. This measurement can in principle be carried out arbitrarily accurately if only one renounces the simultaneous determination of the electron’s position, i.e. of the phase — corresponding to the relation $$E_1 t_1\\sim h.\\tag{2}$$ The Stern–Gerlach experiment permits the determination of the magnetic or of a mean electric moment of the atom, hence the measurement of quantities that depend only on the action variables $J$. The phases remain in principle indeterminate. Just as little as it is meaningful to speak of the frequency of a light wave at a definite instant can one speak of the energy of an atom at a definite moment. To this there corresponds in the Stern–Gerlach experiment the circumstance that the accuracy of the energy measurement becomes the smaller, the shorter the time span during which the atoms stand under the influence of the deflecting force. … One finds $$E_1 t_1\\sim h.\\tag{2}$$ This equation corresponds to equation (1) and shows how an accurate energy determination can be reached only through a corresponding inaccuracy in the time."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Where the statistics enters",
+              "body": "Heisenberg sides with a nuanced reading: classical ignorance of phase already looks statistical; quantum theory makes phase *in principle* unknowable in a stationary state because measuring it wrecks the state. That is illustrated by $[J,w]$."
+            },
+            {
+              "type": "notation",
+              "body": "Conjugate pairs treated uniformly: $(q,p)$, $(J,w)$, $(E,t)$ all obey $A_1 B_1\\sim h$. Again these are operational accuracies, not yet $\\sigma_E\\sigma_t\\ge\\hbar/2$."
+            },
+            {
+              "type": "derivation",
+              "body": "Stern–Gerlach sketch (details OCR-damaged): deflection angle must beat diffraction broadening $\\sim\\lambda_{\\mathrm{dB}}/d$ of the slit; maximizing force while keeping potential variation across the beam small compared with level spacings yields $E_1 t_1\\sim h$."
+            },
+            {
+              "type": "forward",
+              "body": "Franck–Hertz energy steps: [franck-hertz-1914]. Action–angle commutation continues the programme of [heisenberg-1925-umdeutung] and [dirac-1925-fundamental-equations]."
+            },
+            {
+              "type": "check",
+              "body": "Why does longer-wavelength light improve a Doppler velocity measurement but spoil position — and how is that still equation (1)?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. The Dirac–Jordan theory",
+      "intro": "Generalize (1) to all conjugate pairs; derive it from transformation amplitudes; explain why successive differently oriented experiments yield only statistical links.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "§2 ¶1; relativity analogy",
+          "left": [
+            "The results of the preceding section one would like to summarize and generalize in this assertion: All concepts that are used in classical theory for the description of a mechanical system can also be defined exactly for atomic processes analogously to the classical concepts. The experiments that serve such a definition, however, carry in themselves — purely empirically — an indeterminacy when we demand of them the simultaneous determination of two canonically conjugate quantities. The degree of this indeterminacy is given by relation (1) (extended to any canonically conjugate quantities).",
+            "It suggests itself here to compare quantum theory with the special theory of relativity. According to relativity theory the word \"simultaneous\" cannot be defined otherwise than by experiments in which the propagation speed of light enters essentially. If there existed a \"sharper\" definition of simultaneity — e.g. signals that propagate infinitely fast — then relativity theory would be impossible. But because there are no such signals, because rather the speed of light already occurs in the definition of simultaneity, room is created for the postulate of the constant speed of light; therefore this postulate does not stand in contradiction with the proper use of the words \"place, velocity, time.\" It is similar with the definition of the concepts \"electron position, velocity\" in quantum theory. All experiments that we can use for the definition of these words necessarily contain the inaccuracy indicated by equation (1), even though they permit defining the individual concepts $p$, $q$ exactly. If there existed experiments that simultaneously permitted a \"sharper\" determination of $p$ and $q$ than corresponds to equation (1), then quantum mechanics would be impossible. This inaccuracy fixed by equation (1) therefore first creates room for the validity of the relations that find their pregnant expression in the quantum-mechanical commutation relations $$pq-qp=\\frac{h}{2\\pi i};$$ it makes this equation possible without the physical sense of the quantities $p$ and $q$ having to be altered."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Room for the postulate",
+              "body": "Relativity analogy: limiting $c$ is compatible with kinematics because simultaneity is *defined* with light signals. Quantum analogy: $[q,p]=i\\hbar$ is compatible with calling $q$ and $p$ \"position\" and \"momentum\" because every joint measurement already softens them by $\\sim h$."
+            },
+            {
+              "type": "context",
+              "body": "For still-unknown domains (electrodynamics), Heisenberg presents (1) as a *heuristic demand* useful for finding new laws — an early \"uncertainty as constraint on theory construction.\""
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "eq. (3)–(6); Gaussian packet",
+          "left": [
+            "For quantum mechanics, equation (1) can be derived by a slight generalization from the Dirac–Jordan formulation. If for the definite value $\\eta$ of some parameter we determine the position $q$ of the electron to be $q'$ with an accuracy $q_1$, then we can express this fact by a probability amplitude $S(\\eta,q)$ that is appreciably different from zero only in a region of approximate size $q_1$ about $q'$. In particular one can set, for example, $$S(\\eta,q)\\propto\\exp\\!\\left(-\\frac{(q-q')^2}{2q_1^2}-\\frac{2\\pi i}{h}p'(q-q')\\right).\\tag{3}$$",
+            "Then for the probability amplitude belonging to $p$ one has $$S(\\eta,p)=\\int S(\\eta,q)\\,S(q,p)\\,dq.\\tag{4}$$ For $S(q,p)$ one can set according to Jordan $$S(q,p)=\\mathrm{const}\\cdot\\exp\\!\\left(\\frac{2\\pi i}{h}pq\\right).\\tag{5}$$ Then $S(\\eta,p)$ will be appreciably different from zero only for values of $p$ for which the corresponding Gaussian in $p$ is not essentially larger than order 1. In particular, in the case (3), $$|S(\\eta,p)|^2\\propto\\exp\\!\\left(-\\frac{(p-p')^2}{p_1^2}\\right),\\qquad p_1 q_1=\\frac{h}{2\\pi}.\\tag{6}$$ The assumption (3) for $S(\\eta,q)$ therefore corresponds to the experimental fact that the value $p'$ for $p$ and the value $q'$ for $q$ were measured [with the accuracy restriction (6)]."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Fourier of a Gaussian",
+              "body": "A Gaussian of width $q_1$ in $q$ Fourier-transforms (via $S(q,p)\\propto e^{2\\pi i pq/h}$) to a Gaussian of width $p_1=h/(2\\pi q_1)$ in $p$. Heisenberg’s constant here is $h/2\\pi=\\hbar$, still from a specific ansatz for \"accuracy,\" not a general variational proof of $\\sigma_q\\sigma_p\\ge\\hbar/2$."
+            },
+            {
+              "type": "notation",
+              "body": "OCR of (3)–(6) on pp. 180–181 is badly broken; the reconstruction above is the standard one matching Heisenberg’s stated result $p_1 q_1=h/(2\\pi)$ and Jordan’s $S(q,p)$. Flag: some modern summaries quote $h/4\\pi$ already here — that is Kennard’s later rms form, not Heisenberg’s (6)."
+            },
+            {
+              "type": "check",
+              "body": "From (6), if $q_1=1\\,\\text{Å}$, what order is $p_1$? Convert to a velocity uncertainty for an electron."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "matrices as tensors; known/unknown",
+          "left": [
+            "Purely mathematically it is characteristic of the Dirac–Jordan formulation of quantum mechanics that the relations between $p$, $q$, $E$, etc. can be written as equations between very general matrices, in such a way that any prescribed quantum-theoretical quantity appears as a diagonal matrix. The possibility of such a mode of writing becomes clear if one interprets the matrices intuitively as tensors (e.g. moments of inertia) in multi-dimensional spaces among which mathematical relations exist. One can always lay the axes of the coordinate system in which one expresses these mathematical relations into the principal axes of one of these tensors. … As the properly \"invariant,\" from all coordinate systems independent formulation of quantum mechanics one will by contrast regard Dirac’s writing of the $q$-numbers.",
+            "If we want to derive physical results from that mathematical scheme, we must assign numbers to the quantum-theoretical quantities, i.e. to the matrices. This is to be understood so that in that multi-dimensional space a definite direction is prescribed arbitrarily (namely fixed by the kind of experiment performed) and it is asked what the \"value\" of the matrix is in this prescribed direction. This question has an unambiguous sense only when the prescribed direction coincides with the direction of one of the principal axes of that matrix; in that case there is an exact answer. But even if the prescribed direction only little departs from that of one of the principal axes of the matrix, one can still speak, with a certain inaccuracy given by the relative inclination, with a certain probable error, of the \"value\" of the matrix in the prescribed direction.",
+            "One can therefore say: to every quantum-theoretical quantity or matrix there can be assigned a number that indicates its \"value,\" with a definite probable error; the probable error depends on the coordinate system; for every quantum-theoretical quantity there is in each case a coordinate system in which the probable error for this quantity vanishes. A definite experiment can therefore never give exact information about all quantum-theoretical quantities; rather it divides, in a manner characteristic of the experiment, the physical quantities into \"known\" and \"unknown\" (or: more and less accurately known quantities). The results of two experiments can be derived exactly from one another only when the two experiments divide the physical quantities into \"known\" and \"unknown\" in the same way. If two experiments effect different divisions into \"known\" and \"unknown,\" then the connection of the results of those experiments can properly be stated only statistically."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "\"Coordinate system\" = choice of representation / complete set of commuting observables. Diagonalizing $A$ makes $A$ sharp; observables that fail to commute with $A$ stay fuzzy."
+            },
+            {
+              "type": "why",
+              "body": "This is the paper’s deepest epistemological claim: an experiment is a *partition* of quantities into known and unknown. Incompatible partitions → only statistical bridges. Dirac $q$-numbers are the invariant content; Schrödinger’s theory is a particular \"principal-axis\" presentation."
+            },
+            {
+              "type": "forward",
+              "body": "Transformation theory lineage: Dirac 1926–27; Jordan 1926–27; ties back to [dirac-1925-fundamental-equations] and forward to modern change-of-basis / POVM talk."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "two fields $F_1$, $F_2$; linearity",
+          "left": [
+            "For a more precise discussion of this statistical connection let a thought experiment be undertaken. A Stern–Gerlach atomic beam is first sent through a field $F_1$ so strongly inhomogeneous in the beam direction that it produces appreciably many transitions by \"shaking action.\" Then let the atomic beam run freely for a while; at a definite distance from $F_1$ let a second field $F_2$ begin, similarly inhomogeneous as $F_1$. Between $F_1$ and $F_2$ and behind $F_2$ let it be possible to measure the number of atoms in the various stationary states by a magnetic field that may be applied. …",
+            "If between $F_1$ and $F_2$ no determination of the state is undertaken, the eigenfunction transforms according to a composed matrix $e_{nl}=\\sum_m c_{nm}d_{ml}$, and behind $F_2$ one finds state $l$ with probability $|e_{nl}|^2$. If instead the determination \"state $m$\" was made between $F_1$ and $F_2$, the probability for \"$l$\" behind $F_2$ is given by $|d_{ml}|^2$, and upon many repetitions the relative frequency behind $F_2$ is $Z_{nl}=\\sum_m |c_{nm}|^2|d_{ml}|^2$, which does *not* agree with $|e_{nl}|^2$. Jordan has therefore spoken of an \"interference of probabilities.\" I should not like to join him in that. For the two experiments that lead to $|e_{nl}|^2$ and to $Z_{nl}$ are physically really different. In one case the atom suffers no disturbance between $F_1$ and $F_2$; in the other it is disturbed by the apparatus that make a determination of the stationary state possible. … The final transformation matrix is then no longer $\\sum_m c_{nm}d_{ml}$, but each term of the sum still has an unknown phase factor.",
+            "We can therefore, according to certain statistical rules, infer from one experiment the possible results of another. The other experiment itself selects from the abundance of possibilities a quite definite one and thereby restricts the possibilities for all later experiments. Such an interpretation of the equation for the transformation matrix $S$ or of the Schrödinger wave equation is possible only because the sum of solutions is again a solution. Therein we see the deep sense of the linearity of the Schrödinger equations; for that reason they can only be understood as equations for waves in phase space, and for that reason we should like to regard every attempt to replace these equations e.g. in the relativistic case (with several electrons) by nonlinear ones as hopeless."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Against \"interference of probabilities\"",
+              "body": "The $|\\sum c d|^2$ vs $\\sum |c|^2|d|^2$ contrast is real, but Heisenberg refuses Jordan’s slogan: measuring *which* intermediate state decoheres the relative phases, so one must not compare the two protocols as if they were the same experiment."
+            },
+            {
+              "type": "forward",
+              "body": "Modern language: which-path information destroys interference. Linearity of the Schrödinger equation is elevated to a principle — a stance that later faces nonlinear proposals (and QFT still keeps linear state evolution between measurements)."
+            },
+            {
+              "type": "context",
+              "body": "Cited machinery: Dirac, Proc. Roy. Soc. A 112 (1926); Born’s collision paper. Cross-ref [born-1926-collisions] for the statistical amplitude calculus being presupposed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. The transition from micro- to macromechanics",
+      "intro": "Schrödinger’s lasting wave packet is rejected for generic atoms; classical \"trajectories\" arise because repeated observations keep re-narrowing the probability packet.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "critique of Schrödinger packets",
+          "left": [
+            "Through the analysis carried out in the preceding sections of the words \"electron position,\" \"velocity,\" \"energy,\" etc., the concepts of quantum-theoretical kinematics and mechanics seem to me sufficiently clarified that an intuitive understanding of macroscopic processes too must be possible from the standpoint of quantum mechanics. The transition from micro- to macromechanics has already been treated by Schrödinger, but I do not believe that Schrödinger’s consideration hits the essence of the problem, for the following reasons: According to Schrödinger, in high states of excitation a sum of proper oscillations is to be able to yield a not-too-large wave packet which for its part, under periodic changes of its size, executes the periodic motions of the classical \"electron.\" Against this the following is to be objected: If the wave packet had such properties as were described here, then the radiation emitted by the atom would be expandable in a Fourier series in which the frequencies of the overtones are integer multiples of a fundamental frequency. But the frequencies of the spectral lines emitted by the atom are according to quantum mechanics never integer multiples of a fundamental frequency — except for the special case of the harmonic oscillator. Schrödinger’s consideration is therefore only feasible for the harmonic oscillator treated by him; in all other cases a wave packet spreads in the course of time over the whole space in the neighbourhood of the atom. …",
+            "I believe that one can formulate the origin of the classical \"trajectory\" pregnantly thus: The \"trajectory\" first arises by our observing it."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Against lasting packets",
+              "body": "Only the harmonic oscillator has commensurate Bohr frequencies. Generic atoms radiate incommensurable lines, so a multi-level packet cannot remain a localized classical electron forever."
+            },
+            {
+              "type": "forward",
+              "body": "Targets Schrödinger’s 1926 *Naturwissenschaften* packet paper; eigenfunction background in [schrodinger-1926-eigenvalues]. Heisenberg’s slogan — the path is created by observation — becomes a Copenhagen emblem."
+            },
+            {
+              "type": "context",
+              "body": "Heisenberg credits Bohr with earlier stressing that a *direct* high-$n$ classical limit is blocked without electrodynamics; natural linewidth is *not* an acceptable escape hatch."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "observing creates the path",
+          "left": [
+            "Let e.g. an atom in the 1000th state of excitation be given. The orbital dimensions are here already relatively large, so that in the sense of § 1 it suffices to undertake the determination of the electron’s position with comparatively long-wave light. If the determination of the position is not to be all too inaccurate, the Compton recoil will have the consequence that after the impact the atom finds itself in some state between, say, the 950th and the 1050th; at the same time the momentum of the electron can be inferred from the Doppler effect with an accuracy determinable from (1). The experimental fact thus given can be characterized by a wave packet — better: probability packet — in $q$-space of a size given by the wavelength of the light used, composed essentially of eigenfunctions between the 950th and the 1050th, and by a corresponding packet in $p$-space.",
+            "After some time let a new position determination with the same accuracy be carried out. Its result can according to § 2 be stated only statistically; as probable positions all within the now already broadened wave packet come into consideration with calculable probability. This would be by no means otherwise in classical theory, for also in classical theory the result of the second position determination would be stateable only statistically because of the uncertainty of the first determination. … The second position determination selects from the abundance of possibilities a definite $q'$ and restricts the possibilities for all following determinations. After the second position determination the results of later measurements can only be calculated by again assigning to the electron a \"smaller\" wave packet of size $\\lambda$ (wavelength of the light used for observation). Every position determination therefore reduces the wave packet again to its original size $\\lambda$.",
+            "The \"values\" of the variables $p$ and $q$ are known during all trials with a certain accuracy. That the values of $p$ and $q$ within these limits of accuracy obey the classical equations of motion can be concluded directly from the quantum-mechanical laws $$\\dot q=\\frac{\\partial H}{\\partial p},\\qquad \\dot p=-\\frac{\\partial H}{\\partial q}.\\tag{9}$$ The trajectory can, however, as said, be calculated from the initial conditions only statistically, which one can regard as a consequence of the principal inaccuracy of the initial conditions."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Classical appearance is maintained by *continual re-preparation*: each look collapses (re-narrows) the packet; between looks Ehrenfest/Hamilton motion of the expectation values tracks $\\dot q=\\partial H/\\partial p$, $\\dot p=-\\partial H/\\partial q$ within the accuracy window."
+            },
+            {
+              "type": "notation",
+              "body": "Equation (9) is the quantum Hamilton equations for matrices / $q$-numbers (Born–Jordan / Dirac), not merely classical Poisson brackets."
+            },
+            {
+              "type": "check",
+              "body": "Why does a single unwatched Schrödinger packet fail as a classical electron, while a sequence of watched packets can still look like a trajectory?"
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "free particle; grating",
+          "left": [
+            "Before I discuss an example of macroscopic differences, I should like to show on a simple mechanical system — the force-free motion of a mass point — how the transition to classical theory discussed above is to be formulated mathematically. The equations of motion read (for one-dimensional motion) $$H=\\frac{1}{2m}p^2;\\qquad \\dot q=\\frac{p}{m};\\qquad \\dot p=0.\\tag{10}$$ Since time can be treated as a parameter (as a \"$c$-number\") when no time-dependent external forces occur, the solution of these equations reads $$q=\\frac{1}{m}p_0 t+q_0,\\qquad p=p_0.\\tag{11}$$ … If at time $t=0$ one has $q_0=q'$ with accuracy $q_1$ and $p_0=p'$ with accuracy $p_1$ [cf. equations (3)–(6)], the probability density for $q$ at later time spreads: the electron is at time $t$ at the place $(p'/m)t+q'$ with an accuracy $q_1\\sqrt{1+\\beta^2}$, where $\\beta\\propto t/(m q_1^2)$. An all-too-great accuracy in $q_1$ has a great inaccuracy in $p_1$ as consequence and therefore also leads to a great inaccuracy in $q$.",
+            "As an example that the difference of the classical statistical laws from the quantum-theoretical ones leads under some circumstances to coarse macroscopic differences between the results of the two theories, let the reflection of an electron stream at a grating be briefly discussed. If the grating constant is of the order of magnitude of the de Broglie wavelength of the electrons, then the reflection occurs in definite discrete spatial directions, like the reflection of light at a grating. Classical theory gives here something coarsely macroscopically different. Nevertheless we can by no means establish a contradiction with classical theory on the trajectory of a single electron. … If we want to determine the position of the electron so accurately that we can say on which place of a grating line it strikes, then the electron receives through this position determination a large velocity; the de Broglie wavelength of the electron becomes so much smaller that now the reflection can and will really occur, in this approximation, in the classically prescribed direction, without contradicting the quantum-theoretical laws."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Free evolution of a minimum packet: position variance grows $\\propto t^2/m^2$ times initial momentum variance. Heisenberg’s $\\beta\\propto t/(m q_1^2)$ is that spreading factor. (Intermediate integral formulae (12)–(17) are OCR-garbled; the end result for the width is unambiguous.)"
+            },
+            {
+              "type": "why",
+              "title": "No single-electron paradox",
+              "body": "Diffraction is a macroscopic quantum effect, yet you cannot catch one electron \"hitting the wrong classical point on the ruling\" without a position measurement that shortens $\\lambda_{\\mathrm{dB}}$ and restores approximately classical reflection."
+            },
+            {
+              "type": "forward",
+              "body": "Same-year experimental resonance: [davisson-germer-1927] electron diffraction from nickel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. Discussion of some special thought experiments",
+      "intro": "Quantum jumps are timing-measurable within $E_1 t_1\\sim h$; resonance fluorescence and Bohr’s Stern–Gerlach beam show that energy is \"really\" a matrix; closing argument on causality.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "timing of jumps; resonance",
+          "left": [
+            "According to the intuitive interpretation of quantum theory attempted here, the time points of the transitions, of the \"quantum jumps,\" must be just as concretely ascertainable by measurements as e.g. the energies in stationary states. The accuracy with which such a time point is ascertainable will according to equation (2) be given by $h/\\Delta E$, when $\\Delta E$ denotes the change of the energy in the quantum jump.",
+            "We think e.g. of the following experiment: An atom, at time $t=0$ in state 2, may pass by radiation into the normal state 1. To the atom one can then assign, roughly analogously to equation (7), a time-dependent superposition of the two stationary amplitudes with a radiative damping factor. This atom is sent for measurement of its energy through an inhomogeneous magnetic field as is usual in the Stern–Gerlach experiment, yet the inhomogeneous field is to follow the atomic beam over a long stretch of path, divided into small segments. … One will first observe in a series of intervals $\\Delta t$: \"state 2,\" then permanently \"state 1.\" In order that a distinction of the two states still be possible, $\\Delta t$ may not be pressed below $h/\\Delta E$. With this accuracy, therefore, the time point of the transition is determinable. An experiment of the kind just described we mean, quite in the sense of the old conception of quantum theory founded by Planck, Einstein and Bohr, when we speak of the discontinuous change of the energy.",
+            "In Bohr’s fundamental postulates of quantum theory the energy of an atom, like the values of the action variables $J$, has as against other determining pieces (position of the electron, etc.) the preference that its numerical value can always be stated. … This preferential position, however, it owes only to the circumstance that in closed systems it represents an integral of the equations of motion; for non-closed systems the energy will distinguish itself before no other quantum-mechanical quantity. In particular one will be able to specify experiments in which the phases $w$ of the atom are exactly measurable, in which then however the energy remains in principle indeterminate, corresponding to a relation $J_1 w_1\\sim h$. Such an experiment is presented e.g. by resonance fluorescence."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Jumps are not mystical: within the $E$–$t$ uncertainty they are as operational as stationary energies. Resonance fluorescence is the foil where *phase* is sharp and *energy* is not — so energy’s privilege is situational, not absolute."
+            },
+            {
+              "type": "context",
+              "body": "Damping factor $e^{-\\gamma t}$ in the amplitudes is admitted to be schematic (\"the real dependence is perhaps not so simple\")."
+            },
+            {
+              "type": "check",
+              "body": "If $\\Delta E$ for a transition is $2\\,\\mathrm{eV}$, what order of timing accuracy does $t_1\\sim h/\\Delta E$ allow? Is that short or long compared with optical periods?"
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "Bohr’s resonance + Stern–Gerlach experiment",
+          "left": [
+            "In a well-known thought experiment given by Bohr, the atoms of a Stern–Gerlach atomic beam are first excited to resonance fluorescence at a definite place by irradiated light. After a stretch of path they run through an inhomogeneous magnetic field; the radiation coming from the atoms can be observed during the whole path, before and behind the magnetic field. Before the atoms enter the magnetic field there exists ordinary resonance fluorescence, i.e. analogously to dispersion theory one must assume that all atoms emit spherical waves in phase with the incident light. This last conception stands at first in opposition to what a coarse application of the light-quantum theory or of the quantum-theoretical ground rules yields: for from it one would conclude that only few atoms are raised into the \"upper state\" by absorption of a light quantum, so that the whole resonance radiation would come from few intensively radiating excited centres. … After the atoms have passed the magnetic field, however, there can hardly be a doubt that the atomic beam has divided into two beams, of which the one corresponds to the atoms in the upper, the other to the atoms in the lower state. … Behind the magnetic field only the one atomic beam with the upper states emits light — and indeed incoherent light — of the few intensively radiating atoms in the upper state. As Bohr has shown, this thought experiment makes particularly clear what caution is sometimes necessary in the application of the concept \"stationary state.\"",
+            "From the conception of quantum theory developed here a discussion of Bohr’s experiment can be carried out without difficulties. In the external radiation field the phases of the atoms are determined — hence it has no sense to speak of the energy of the atom. … Behind the magnetic field the energies of the atoms are determined, hence the phases indeterminate. The radiation occurs here incoherently and only from the atoms in the upper state. The magnetic field determines the energies and therefore destroys the phase relation. Bohr’s thought experiment is a very beautiful elucidation of the fact that the energy of the atom too is \"in reality\" not a number but a matrix. The conservation theorem holds for the energy matrix — and therefore also for the value of the energy as accurately as this is measured in each case."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Energy is a matrix",
+              "body": "Same atoms: coherent driven dipole *before* the magnet (energy indeterminate), which-path energy eigenstates *after* (coherence gone). Conservation applies to the matrix, and to measured diagonal values only to the accuracy of the measurement."
+            },
+            {
+              "type": "context",
+              "body": "Heisenberg later notes in the *Nachtrag* that the resonance-fluorescence phase discussion is \"not entirely correct\" because the light–electron phase link is more subtle — credit Bohr’s forthcoming complementarity paper."
+            },
+            {
+              "type": "forward",
+              "body": "Prototype of complementarity / decoherence-by-measurement narratives that Bohr develops in 1927–28. Cross-ref experimental Stern–Gerlach: [stern-gerlach-1922]."
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "weak quantization; closing; causality",
+          "left": [
+            "Finally let the connection of equation (2), $E_1 t_1\\sim h$, with a complex of problems be studied that Ehrenfest and other investigators have discussed with the aid of Bohr’s correspondence principle under the heading of \"weak quantization\": when a quantized periodic motion is interrupted by quantum jumps or other disturbances in time intervals that cannot be regarded as very long compared with the period of the system, then not only the exact quantum-like energy values are to occur, but with a smaller qualitatively assignable a priori probability also energy values that do not deviate all too far from the quantum-like values. In quantum mechanics this behaviour is to be interpreted thus: since the energy is really changed by the outer disturbances or the quantum jumps, every energy measurement, if it is to be unambiguous, must play itself out in a time between two disturbances. Thereby an upper bound for $t_1$ in the sense of § 1 is given. We therefore measure the energy value $E_0$ of a quantized state also only with an accuracy $E_1\\sim h/t_1$. … If $t_1$ is smaller than the period of the system, it no longer has sense to speak of discrete stationary states or discrete energy values.",
+            "The quantum-theoretical kinematics and mechanics is largely different from the ordinary. But the applicability of the classical kinematic and mechanical concepts can be inferred neither from our laws of thought nor from experience; to this conclusion relation (1), $p_1 q_1\\sim h$, gives us the right. Since momentum, position, energy, etc. of an electron are exactly defined concepts, one need not take offence that the fundamental equation (1) contains only a qualitative statement. … Rather we believe that the quantitative laws can for the time being be understood out of the intuitive foundations only according to the principle of greatest possible simplicity. If e.g. the $x$-coordinate of the electron is no longer a \"number,\" as can be concluded experimentally from equation (1), then it is the simplest conceivable assumption [not in contradiction with (1)] that this $x$-coordinate be a diagonal element of a matrix whose off-diagonal elements express themselves in an inaccuracy or, under transformations, in other ways.",
+            "We have not assumed that quantum theory, in contrast to the classical, is an essentially statistical theory in the sense that from exactly given data only statistical conclusions could be drawn. Against such assumptions speak e.g. also the well-known experiments of Geiger and Bothe. Rather, in all cases in which in classical theory relations exist between quantities that are really all exactly measurable, the corresponding exact relations hold in quantum theory too (momentum and energy theorems). But in the sharp formulation of the causal law: \"If we know the present exactly, we can calculate the future,\" it is not the sequel that is false, but the presupposition. We cannot get to know the present in all determining pieces as a matter of principle. … Because all experiments are subject to the laws of quantum mechanics and thereby to equation (1), the invalidity of the causal law is definitely established by quantum mechanics."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Ehrenfest–Breit / Ehrenfest–Tolman \"weak quantization\" and the geared-rotator paradox are treated at length on pp. 193–195; the resolution is that uncoupling the measuring degrees of freedom re-quantizes subsystems, while the coupled system’s fine $T$-level spectrum can look continuous. Condensed here; OCR of the gear thought-experiment maths is messy but the moral is clear."
+            },
+            {
+              "type": "why",
+              "title": "Causality’s failed premise",
+              "body": "Not \"physics is only dice.\" Conservation laws remain sharp for jointly measurable quantities (Geiger–Bothe). What fails is the classical premise that a complete sharp present is knowable. Measurement selects and restricts future possibilities."
+            },
+            {
+              "type": "forward",
+              "body": "Matrix ontology as \"simplest assumption\" compatible with (1) closes the arc back to [heisenberg-1925-umdeutung]. The anti-hidden-variable aside prefigures later completeness debates (without yet naming them)."
+            },
+            {
+              "type": "check",
+              "body": "Heisenberg denies that quantum theory is \"essentially statistical\" in one sense and affirms statistics in another. State both senses in one sentence each."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nachtrag",
+      "heading": "Addition in proof (*Nachtrag bei der Korrektur*)",
+      "intro": "Bohr’s pre-publication critique: uncertainty is not only discontinuous kicks; complementarily of wave and particle pictures, and microscope beam divergence, refine relation (1).",
+      "blocks": [
+        {
+          "id": "nach-1",
+          "label": "pp. 197–198",
+          "left": [
+            "After conclusion of the present work, newer investigations of Bohr have led to points of view that permit a substantial deepening and refinement of the analysis of the quantum-mechanical connections attempted in this paper. In this connection Bohr has called my attention to the fact that in some discussions of this work I had overlooked essential points. Above all, the uncertainty in observation does not rest exclusively on the occurrence of discontinuities, but hangs directly together with the demand to do justice simultaneously to the different experiences that find expression in the corpuscular theory on the one hand and in the wave theory on the other.",
+            "E.g. in the use of an imagined γ-ray microscope the necessary divergence of the beam must be taken into account; this first has the consequence that in the observation of the electron’s position the direction of the Compton recoil is known only with an inaccuracy, which then leads to relation (1). Further it is not sufficiently emphasized that the simple theory of the Compton effect is in the strict sense applicable only to free electrons. The caution in the application of the uncertainty relation that follows from that is, as Prof. Bohr has clarified, essential among other things for an all-sided discussion of the transition from micro- to macromechanics. Finally the considerations on resonance fluorescence are not entirely correct, because the connection between the phase of the light and that of the electron motion is not so simple as assumed.",
+            "For the fact that I was permitted to get to know the said newer investigations of Bohr, which will soon appear in a paper on the conceptual structure of quantum theory, in their coming-into-being and to discuss them, I am obliged to Prof. Bohr for hearty thanks.",
+            "Copenhagen, Institute for Theoretical Physics of the University."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Bohr’s correction",
+              "body": "Heisenberg’s draft leaned on discontinuous Compton *kicks*. Bohr reframes: you must use *both* the wave picture (finite aperture ⇒ angular spread of the scattered quantum) and the particle picture (Compton momentum transfer). Finite aperture angle $\\varepsilon$ limits how well you know the transverse recoil, yielding $\\Delta p\\sim (h/\\lambda)\\sin\\varepsilon$ while optics gives $\\Delta q\\sim\\lambda/\\sin\\varepsilon$, hence again $\\Delta q\\,\\Delta p\\sim h$."
+            },
+            {
+              "type": "context",
+              "body": "Bohr’s forthcoming essay is the 1927/28 complementarity paper (\"The Quantum Postulate and the Recent Development of Atomic Theory,\" *Nature* / Como lecture lineage). The *Nachtrag* is historically crucial: it records Bohr’s refinement *inside* Heisenberg’s own paper."
+            },
+            {
+              "type": "forward",
+              "body": "Also flagged: free-electron Compton only; bound-electron recoil and the micro→macro discussion need more care; resonance-fluorescence phase story is oversimplified. These caveats keep (1) as a qualitative guide, not a universal plug-in formula."
+            },
+            {
+              "type": "notation",
+              "title": "Modern vs 1927 forms (recap)",
+              "body": "Paper’s own claim: $p_1 q_1\\sim h$ (and $p_1 q_1=h/2\\pi$ for a Gaussian ansatz). **Not** identical with Kennard (1927) / Robertson (1929): $\\sigma_q\\sigma_p\\ge\\hbar/2$. Use the historical labels carefully."
+            },
+            {
+              "type": "check",
+              "body": "Explain in one sentence how opening the microscope aperture wider can *improve* $\\Delta q$ yet *worsen* knowledge of the Compton recoil direction."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

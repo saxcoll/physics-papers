@@ -2,7 +2,432 @@
   "id": "born-heisenberg-jordan-1926",
   "title": "On Quantum Mechanics II",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Selected working translation of Born–Heisenberg–Jordan, *Zur Quantenmechanik II*, Z. Phys. 35 (1926), 557–615 (US public domain). Left column is an original English rendering for this project from the German, prepared from the local PDF/OCR at `content/_raw/born-heisenberg-jordan-1926.pdf` (same scan as http://www.psiquadrat.de/downloads/bhj1926.pdf; DOI https://doi.org/10.1007/BF01379806). It is not copied from van der Waerden's *Sources of Quantum Mechanics* or other modern copyrighted translations. Many formulae in the OCR are damaged; display equations below restore the standard printed forms of this paper and are flagged where reconstruction was needed. Scope is selected: Kap. 1 §§3–4 (canonical transformations and perturbation theory) and Kap. 4 §1 (angular-momentum commutators, $m$ and $j$ selection, $M^2=j(j+1)$). Omitted: Kap. 1 §5 (explicit time dependence / driven systems), Kap. 2 multi-degree-of-freedom machinery and degenerate perturbation in full, Kap. 3 (Hermitian forms / eigenvalue theory), Kap. 4 intensity and Zeeman formulae beyond the commutator/selection core, Kap. 4 §2 (Larmor), and the cavity-radiation / aether-oscillation fluctuation statistics that close the paper.",
+  "missing": "Omitted from this selection (announced and marked): Kap. 1 §5 (time-dependent external forces and general dispersion); Kap. 2 (systems with many degrees of freedom, multi-index matrices, full degenerate perturbation); Kap. 3 (connection to eigenvalues of Hermitian forms of infinitely many variables, continuous spectra); Kap. 4 intensity formulae for Zeeman patterns and detailed $j\\to j$, $j\\to j-1$ amplitude tables beyond the commutator and selection-rule results; Kap. 4 §2 (magnetic moment / Larmor); and the final statistical application to cavity (Hohlraum) eigenoscillations and energy-fluctuation squares. Brief Kap. 1 §§1–2 setup is included only so §§3–4 are readable.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "The three-man paper extends Heisenberg's one-degree kinematics and Born–Jordan matrix mechanics to many degrees of freedom, introduces canonical transformations and perturbation theory, and derives angular-momentum algebra from the matrix equations.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "p. 557 abstract",
+          "left": [
+            "The quantum mechanics developed from Heisenberg's approaches in Part I of this work is extended to systems with arbitrarily many degrees of freedom. Perturbation theory is carried out for non-degenerate systems and for a large class of degenerate systems, and its connection with the eigenvalue theory of Hermitian forms is demonstrated. The results obtained are used to derive the theorems on linear momentum and angular momentum and to derive selection rules and intensity formulae. Finally the approaches of the theory are applied to the statistics of the proper oscillations of a cavity."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Part II of matrix mechanics",
+              "body": "Received 16 November 1925; published Z. Phys. 35 (1926). \"Part I\" is Born–Jordan, Z. Phys. 34 (1925) (paper id `born-jordan-1925-matrix`), building on Heisenberg's July 1925 Umdeutung (`heisenberg-1925-umdeutung`). Independently Dirac (Proc. Roy. Soc. A 109, 1925; `dirac-1925-fundamental-equations`) reached related $q$-number results."
+            },
+            {
+              "type": "why",
+              "body": "This selection keeps the integration technology (canonical $S$, perturbation series) and the angular-momentum payoff; the Hohlraum fluctuation calculation and the full multi-DOF/Hermitian-form chapters are omitted (see reader note)."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "p. 558–560 programme",
+          "left": [
+            "The starting point is the conviction that the difficulties of quantum theory will not be mastered until a mathematical system of relations among quantities that are in principle observable is available for the mechanics of atoms and electrons—of a simplicity and unity comparable to classical mechanics. Such a system cannot be interpreted immediately in familiar space–time geometry; a characteristic feature of the new theory is that it modifies kinematics as much as dynamics. An important advantage is that the quantum postulates become an organic part of the mechanics: discrete stationary states are as natural here as discrete proper frequencies are classically.",
+            "If one keeps in mind the fundamental differences fixed by the quantum postulates, a formalism of the kind attempted in the two papers cited above and below seems—if it proves correct—as close to classical mechanics as one could hope. We recall in particular the validity of energy and momentum theorems and the form of the equations of motion. Correspondingly there can scarcely be talk of an independent correspondence principle alongside this theory; rather the theory itself may be regarded as an exact formulation of Bohr's correspondence idea."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "\"Observables only\" is Heisenberg's 1925 programme. Within a year Schrödinger's wave mechanics (`schrodinger-1926-eigenvalues`) offers a complementary picture; transformation theory (Dirac, Jordan) will unify them."
+            },
+            {
+              "type": "context",
+              "body": "The introduction also flags open problems (radiation reaction, coupling, anomalous Zeeman effect) and cites Uhlenbeck–Goudsmit spin (1925) as a new stage for Zeeman anomalies—before this paper's Kap. 4 angular-momentum algebra."
+            },
+            {
+              "type": "check",
+              "body": "Why does replacing orbital $x(t)$ by a matrix of transition amplitudes automatically make discrete spectra \"natural\" rather than imposed by an extra quantum condition?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kap1-setup",
+      "heading": "Chapter 1 §§1–2. Setup: matrices, $[p,q]$, energy",
+      "intro": "Minimal scaffolding from Kap. 1 before the selected §§3–4. One degree of freedom; multi-DOF generalization is Kap. 2 (omitted in detail).",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "§1 eq. (1)–(5)",
+          "left": [
+            "A quantum-theoretical quantity $a$—coordinate, momentum, or a function of both—is represented by the array $$a(nm)\\,e^{2\\pi i\\,\\nu(nm)\\,t},\\tag{1}$$ or, dropping the common time factor, by the numbers $a(nm)$ (2). One may therefore speak of an (infinite) *matrix* $a$. Algebraic operations on quantum quantities are those of matrix calculation.",
+            "Because multiplication is not commutative, the calculus would remain indeterminate without a prescribed value of $pq-qp$. As the fundamental quantum-mechanical relation we introduce $$pq-qp=\\frac{h}{2\\pi i}.\\tag{5}$$ This is the only basic equation of the theory in which Planck's constant $h$ appears; as $h\\to 0$ the new theory is expected to pass into the classical one."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern: $[q,p]=i\\hbar$ with $\\hbar=h/2\\pi$, equivalent to BHJ's $pq-qp=h/(2\\pi i)=-i\\hbar$. Matrices $a(nm)$ are matrix elements between stationary states labeled $n,m$; frequencies obey Ritz, $\\nu(nm)=(W_n-W_m)/h$."
+            },
+            {
+              "type": "context",
+              "body": "Eq. (5) is the Born–Jordan quantum condition from Part I, here restated as the sole $h$-bearing axiom. Heisenberg's Umdeutung had the kinematic product rule; Born–Jordan identified it with matrices and fixed $[q,p]$."
+            },
+            {
+              "type": "check",
+              "body": "Show that $h/(2\\pi i)=-i\\hbar$ when $\\hbar=h/2\\pi$."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "§2 eq. (7)–(15)",
+          "left": [
+            "Given an energy function $H(pq)$ and the canonical equations $$\\dot p=-\\partial H/\\partial q,\\qquad \\dot q=\\partial H/\\partial p,\\tag{7}$$ the combination principle $\\nu(nm)+\\nu(mk)=\\nu(nk)$ lets one write $\\nu(nm)=(W_n-W_m)/h$. Introducing the diagonal term matrix $W$, one has for any quantum quantity $$\\dot a=\\frac{2\\pi i}{h}(Wa-aW).\\tag{10}$$",
+            "Substituting the commutator differentiation rules into (7) yields the energy theorem ($H$ is a diagonal matrix, constant in time) and the frequency condition $\\nu(nm)=(H_n-H_m)/h$. Conversely: if $PQ-QP=h/(2\\pi i)$, then the canonical equations hold for $H(P,Q)$. [OCR of intermediate lines (11)–(14) is damaged; the energy and frequency theorems are the standard Part I / Kap. 1 results restored here.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Heisenberg equation: $\\dot A=(2\\pi i/h)[W,A]$ when $W$ is diagonal in the energy basis—today $\\dot A=(i/\\hbar)[H,A]$ with opposite commutator convention matching $[q,p]=i\\hbar$."
+            },
+            {
+              "type": "why",
+              "body": "Canonical equations plus $[p,q]$ ⇒ $H$ diagonal and Bohr frequencies. That is why \"solving the mechanics\" will mean finding a canonical transformation that *diagonalizes* $H$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kap1-canonical",
+      "heading": "Chapter 1 §3. Canonical transformations",
+      "intro": "A transformation is canonical when it preserves $PQ-QP=h/(2\\pi i)$; conjugation by an arbitrary matrix $S$ does so and reduces dynamics to diagonalizing $H$.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "§3 eq. (16)–(17)",
+          "left": [
+            "By a *canonical transformation* of the variables $p,q$ into new variables $P,Q$ one will understand, after the foregoing, a transformation for which $$pq-qp=PQ-QP=\\frac{h}{2\\pi i},\\tag{16}$$ for then the canonical equations hold for $P,Q$ as for $p,q$.",
+            "A general transformation satisfying this condition is $$P=SpS^{-1},\\qquad Q=SqS^{-1},\\tag{17}$$ where $S$ denotes an arbitrary quantum-theoretical quantity; we would conjecture that (17) even represents the *most general* canonical transformation. [Eq. (16)–(17) restored from the damaged OCR; conjugation form is unambiguous in the German prose and in the printed paper.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Similarity $A\\mapsto SAS^{-1}$ preserves commutators: $[SpS^{-1},SqS^{-1}]=S[p,q]S^{-1}$. Today: unitary $U$ with $S$ often taken unitary so Hermiticity is preserved ($S^{\\dagger}S=1$)."
+            },
+            {
+              "type": "why",
+              "title": "Preserve the quantum condition",
+              "body": "Classical canonical transformations preserve Poisson brackets. Here the single quantum Poisson structure is $[q,p]=i\\hbar$; conjugations are the matrix analogue of canonical maps."
+            },
+            {
+              "type": "check",
+              "body": "Verify $[SpS^{-1},SqS^{-1}]=S(pq-qp)S^{-1}$ by expanding the products."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "§3 eq. (18)",
+          "left": [
+            "The transformation (17) has the further simple property that for any function $f(P,Q)$, $$f(P,Q)=Sf(p,q)S^{-1},\\tag{18}$$ where $f(p,q)$ arises from $f(P,Q)$ by replacing $P$ by $p$ and $Q$ by $q$ while keeping the functional form. The proof for functions in our sense follows at once: the claim holds for sums and products built from $p$ and $q$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "If $P=SpS^{-1}$ and $Q=SqS^{-1}$, then $P+Q=S(p+q)S^{-1}$ and $PQ=S(pq)S^{-1}$. By induction every polynomial (and power-series) expression transforms by conjugation."
+            },
+            {
+              "type": "forward",
+              "body": "This is the matrix version of \"same functional form in new canonical variables\"—the bridge to the Hamilton–Jacobi analogy in (20)."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "§3 eq. (19)–(20)",
+          "left": [
+            "The importance of the canonical transformation rests on the following theorem: If any pair $p_0,q_0$ satisfying (15) is given, then the problem of integrating the canonical equations for an energy function $H(pq)$ reduces to this: determine a function $S$ such that with $$p=Sp_0S^{-1},\\qquad q=Sq_0S^{-1}\\tag{19}$$ the function $$H(pq)=SH(p_0q_0)S^{-1}=W\\tag{20}$$ becomes a *diagonal* matrix.",
+            "Equation (20) is the analogue of Hamilton's partial differential equation; $S$ corresponds in a certain sense to the action function."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern: find unitary $U$ diagonalizing the Hamiltonian, $U^{\\dagger}HU=\\mathrm{diag}(E_n)$. Here $p_0,q_0$ are a known canonical pair (e.g. solved oscillator); $S$ generates the dressed $p,q$."
+            },
+            {
+              "type": "why",
+              "body": "Once $W$ is diagonal, energy theorem and Bohr frequencies are automatic ([[s1-2]]). Dynamics ⇒ linear algebra: diagonalize $H$ by a canonical (commutator-preserving) map."
+            },
+            {
+              "type": "context",
+              "body": "Hamilton–Jacobi: classical $S$ generating function yields new momenta as constants. Matrix $S$ plays the analogous role without orbits."
+            },
+            {
+              "type": "check",
+              "body": "If $H(p_0,q_0)$ is already diagonal, what may one take for $S$? What freedom remains (phases on the diagonal)?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kap1-perturbation",
+      "heading": "Chapter 1 §4. Perturbation theory",
+      "intro": "Expand $S=1+\\lambda S_1+\\cdots$ to diagonalize $H=H_0+\\lambda H_1+\\cdots$ order by order—the matrix Rayleigh–Schrödinger series, recovering Kramers dispersion in the static limit.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "§4 eq. (21)–(24)",
+          "left": [
+            "Let the mechanical problem be defined by $$H=H_0(pq)+\\lambda H_1(pq)+\\lambda^2 H_2(pq)+\\cdots.\\tag{21}$$ Assume the problem defined by $H_0$ is solved: solutions $p_0,q_0$ are known that satisfy $p_0q_0-q_0p_0=h/(2\\pi i)$ and make $H_0(p_0q_0)=W_0$ a diagonal matrix.",
+            "Seek a transformation function $S$ with $$p=Sp_0S^{-1},\\qquad q=Sq_0S^{-1},\\tag{22}$$ such that $H(pq)=SH(p_0q_0)S^{-1}=W$ is diagonal. Try $$S=1+\\lambda S_1+\\lambda^2 S_2+\\cdots,\\tag{23}$$ whence $$S^{-1}=1-\\lambda S_1+\\lambda^2(S_1^2-S_2)+\\cdots.\\tag{24}$$ [Series for $S^{-1}$ reconstructed; OCR garbles higher coefficients.]"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Same logic as classical canonical perturbation theory and as modern Rayleigh–Schrödinger: start from a solved $H_0$, expand the generator that diagonalizes the perturbed $H$."
+            },
+            {
+              "type": "notation",
+              "body": "Today one often expands eigenstates $|n\\rangle=|n^{(0)}\\rangle+\\lambda|n^{(1)}\\rangle+\\cdots$ and $E_n=E_n^{(0)}+\\lambda E_n^{(1)}+\\cdots$. BHJ expand the *canonical transformation* $S$ that carries the solved matrices into the perturbed ones."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "§4 eq. (25)",
+          "left": [
+            "Inserting (21) and ordering in powers of $\\lambda$ yields the successive equations $$\\begin{aligned} H_0(p_0q_0)&=W_0,\\\\ S_1H_0-H_0S_1+H_1&=W_1,\\\\ S_2H_0-H_0S_2+H_1S_1-S_1H_0S_1+S_1H_1-H_1S_1+H_2&=W_2,\\end{aligned}\\tag{25}$$ and so on, where $H_0,H_1,\\ldots$ are always taken with arguments $p_0,q_0$. The first equation is already satisfied. The others can be solved in succession, in quite the same way as in classical theory: first form the mean value to fix the energy constant, then write down the solution. [Eq. (25) restored; OCR of the printed array is badly damaged.]"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From $SHS^{-1}=W$ with $S=1+\\lambda S_1+\\cdots$ and $H=H_0+\\lambda H_1+\\cdots$, the $\\lambda^1$ piece is $[S_1,H_0]+H_1=W_1$ (up to BHJ's left/right ordering of $S_1H_0-H_0S_1$). Diagonal part of $H_1$ fixes $W_1$; off-diagonal part fixes $S_1$."
+            },
+            {
+              "type": "check",
+              "body": "In the energy basis of $H_0$, why must $(W_1)_{nn}=(H_1)_{nn}$, while $(S_1)_{mn}$ for $m\\neq n$ involves $(H_1)_{mn}/(E_m^{(0)}-E_n^{(0)})$?"
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "§4 eq. (26)–(30)",
+          "left": [
+            "One finds $$W_1=\\overline{H_1},\\qquad S_1(mn)=\\frac{H_1(mn)\\,(1-\\delta_{mn})}{h\\,\\nu_0(mn)},\\tag{26}$$ where $\\nu_0(nm)$ are the frequencies of the unperturbed motion. This solution satisfies $$S\\tilde S^*=1\\tag{27}$$ (circumflex = transpose; star = complex conjugate)—unitarity in matrix language. To first order, (27) becomes $$S_1+\\tilde S_1^*=0.\\tag{28}$$ Explicitly, as in classical theory, $$W_1=\\overline{H_1},\\qquad S_1(mn)=\\frac{H_1(mn)\\,(1-\\delta_{mn})}{h\\,\\nu_0(mn)}.\\tag{29--30}$$ [Diagonal/off-diagonal split restored; OCR mixes $W_1$ and $S_1$ glyphs.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With $h\\nu_0(mn)=W_0(m)-W_0(n)=E_m^{(0)}-E_n^{(0)}$, $$S_1(mn)=\\frac{(H_1)_{mn}}{E_m^{(0)}-E_n^{(0)}}\\quad(m\\neq n),$$ matching standard non-degenerate perturbation theory (up to $i$-phase conventions in the generator)."
+            },
+            {
+              "type": "why",
+              "body": "Hermiticity of $H_1$ ⇒ (28): $S_1$ is anti-Hermitian to first order, so $S$ stays unitary order by order when phases are chosen appropriately."
+            }
+          ]
+        },
+        {
+          "id": "s4-4",
+          "label": "§4 eq. (31)",
+          "left": [
+            "The energy in second approximation is $$W_2=\\overline{H_2}+\\frac{1}{h}\\sum_l{}'\\frac{H_1(nl)\\,H_1(ln)}{\\nu_0(nl)},\\tag{31}$$ where the accent on the sum means that terms with vanishing denominator ($l=n$) are to be omitted. In this way one may continue and determine successively all terms of the series for $W$ and $S$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern second-order shift: $$E_n^{(2)}=\\sum_{k\\neq n}\\frac{|\\langle k|H_1|n\\rangle|^2}{E_n^{(0)}-E_k^{(0)}}$$ (plus $\\langle H_2\\rangle$ if present). BHJ's sum is the same structure written with $h\\nu_0$ in the denominator; sign/index conventions follow their $\\nu_0(nl)$ orientation."
+            },
+            {
+              "type": "forward",
+              "body": "Born had obtained (31) earlier by \"reinterpreting\" classical perturbation formulae (Z. Phys. 1924/25). Here it drops out of matrix canonical perturbation theory."
+            },
+            {
+              "type": "check",
+              "body": "For a two-level system with $H_1$ purely off-diagonal and $H_2=0$, write $W_2$ for each level and verify the levels repel."
+            }
+          ]
+        },
+        {
+          "id": "s4-5",
+          "label": "§4 eq. (32); Kramers",
+          "left": [
+            "Inserting the series for $S$ into (22) yields $$q=q_0+\\lambda q_1+\\lambda^2 q_2+\\cdots$$ with known coefficients. To first order $q_1=S_1q_0-q_0S_1$ (and likewise for $p$), or in components $$q_1(mn)=\\frac{1}{h}\\sum_k\\left(\\frac{H_1(mk)q_0(kn)}{\\nu_0(mk)}-\\frac{q_0(mk)H_1(kn)}{\\nu_0(kn)}\\right),\\tag{32}$$ and the analogous formula for $p_1$. [Component form reconstructed from the standard printed (32); OCR columns are scrambled.]",
+            "Formulae (32) are the results of Kramers's dispersion theory in the limiting case of infinitely small frequency of the external field. That one can derive so simply formulae otherwise obtained from correspondence arguments seems to us to speak strongly in favor of the theory attempted here. The terms $m=n$ in (32) correspond to Kramers's formula for ordinary dispersion light; the terms $m\\neq n$ correspond to the formulae of Kramers and Heisenberg for the \"scattered light of combination frequencies.\""
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Kramers (Nature 1924); Kramers–Heisenberg (Z. Phys. 1925). Pauli used related amplitudes for \"forbidden\" Hg transitions in external fields. Full finite-frequency dispersion needs Kap. 1 §5 (time-dependent $H$)—omitted here."
+            },
+            {
+              "type": "forward",
+              "body": "Static polarizability from second-order perturbation is the $\\omega\\to 0$ limit of the Kramers–Heisenberg dispersion formula—matrix mechanics makes that limit a corollary of [[s4-3]]–[[s4-4]]."
+            },
+            {
+              "type": "check",
+              "body": "Why does a vanishing external frequency turn a driven response problem into ordinary time-independent perturbation of $H$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kap4-angular",
+      "heading": "Chapter 4 §1. Angular momentum: commutators and selection rules",
+      "intro": "From the multi-DOF commutation rules, BHJ prove $\\mathbf{M}\\times\\mathbf{M}=(h/2\\pi i)\\mathbf{M}$, quantize $M_z$, and obtain $M^2=j(j+1)(h/2\\pi)^2$ with $\\Delta m,\\Delta j=0,\\pm 1$.",
+      "blocks": [
+        {
+          "id": "s4a-1",
+          "label": "Kap. 4 §1 method",
+          "left": [
+            "As an application of the general theory we shall now derive the familiar facts concerning the \"quantization\" of angular momentum and some related regularities. At the same time we meet characteristic examples of integrating the quantum-mechanical equations of motion. The perturbation methods discussed earlier can be applied successfully only when a number of especially simple examples—usable as unperturbed systems $H_0$—have been integrated in another way.",
+            "One procedure used repeatedly below is this: in analogy with classical theory one seeks integrals of the motion—functions $A(p,q)$ that are constant in time by virtue of the equations of motion and the commutation rules, and that therefore become diagonal matrices for non-degenerate periodic systems. For any function $f$, the difference $Af-fA$ can be computed from the commutation rules; when $A$ is diagonal one obtains equations involving only finitely many unknowns."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Integrals before perturbation",
+              "body": "Angular momentum is conserved under central forces; its algebra can be read from commutators without solving the full infinite system of amplitude equations."
+            },
+            {
+              "type": "context",
+              "body": "Kap. 2 (omitted in detail) supplies the multi-index commutation rules $[q_k,p_l]=(h/2\\pi i)\\delta_{kl}$ used below. Kap. 3's Hermitian-form language is not required for these algebraic results."
+            }
+          ]
+        },
+        {
+          "id": "s4a-2",
+          "label": "eq. (1)–(2)",
+          "left": [
+            "If in Cartesian coordinates $H=H(p)+H(q)$—a form that also includes relativistic mechanics—then the components of angular momentum $$\\begin{aligned} M_x&=\\sum_k(p_{ky}q_{kz}-q_{ky}p_{kz}),\\\\ M_y&=\\sum_k(p_{kz}q_{kx}-q_{kz}p_{kx}),\\\\ M_z&=\\sum_k(p_{kx}q_{ky}-q_{kx}p_{ky})\\end{aligned}\\tag{1}$$ become constant under the same general conditions as in classical theory. For the time derivative of $M_z$, for example, one obtains a sum of terms that vanish—because all $p$'s commute among themselves and all $q$'s among themselves—under the same conditions as classically.",
+            "The same remark applies to the total linear momentum $P_x=\\sum_k p_{kx}$, etc. (2), which is likewise constant. Thus the center-of-mass theorem holds as in classical theory. [Definition (1) restored; OCR of the three cyclic lines is fragmented. BHJ write $\\mathbf{M}$ in the $p\\times q$ index order of (1).]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern orbital angular momentum is usually $\\mathbf{L}=\\mathbf{r}\\times\\mathbf{p}$. BHJ's component order is $p\\times q$ (sign flip relative to $\\mathbf{r}\\times\\mathbf{p}$). Commutation relations below are stated for *their* $\\mathbf{M}$; translating to $\\mathbf{L}$ flips an overall sign that is absorbed into the $i$ convention when matching $[L_x,L_y]=i\\hbar L_z$."
+            },
+            {
+              "type": "why",
+              "body": "Conservation laws survive the passage to matrices whenever they follow from the same algebraic cancellations as classically—once commutators among the $q$'s and among the $p$'s are used."
+            }
+          ]
+        },
+        {
+          "id": "s4a-3",
+          "label": "eq. (3) commutators",
+          "left": [
+            "From the commutation relations of Kap. 2 one derives $$M_x M_y-M_y M_x=\\frac{h}{2\\pi i}M_z,\\tag{3}$$ and the equations obtained by cyclic permutation. From this formula one sees at once that the theorem of areas, as in classical theory, always holds for at most one axis or for all three.",
+            "[Eq. (3) is the standard printed result of this paper; intermediate OCR algebra on p. 597 is unreliable and was not used verbatim.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Vector form: $\\mathbf{M}\\times\\mathbf{M}=(h/2\\pi i)\\mathbf{M}$. With modern $\\mathbf{L}$ and $[q_i,p_j]=i\\hbar\\delta_{ij}$, $$[L_x,L_y]=i\\hbar L_z.\\quad(\\hbar=h/2\\pi)$$ Same $\\mathfrak{so}(3)$ algebra; matching BHJ's $h/(2\\pi i)$ factor to $+i\\hbar$ needs care with $\\mathbf{M}$ vs $\\mathbf{L}$ orientation ([[s4a-2]])."
+            },
+            {
+              "type": "derivation",
+              "body": "Expand $M_x M_y-M_y M_x$ using $M_i=\\sum(p_j q_k-q_j p_k)$ and $[q_a,p_b]=(h/2\\pi i)\\delta_{ab}$ (BHJ). Cross terms cancel; the remainder is $(h/2\\pi i)M_z$."
+            },
+            {
+              "type": "forward",
+              "body": "This is the first full derivation of angular-momentum commutation relations inside matrix mechanics—the algebraic origin of $m$ and $j(j+1)$ quantization below."
+            },
+            {
+              "type": "check",
+              "body": "Why can $M_x$, $M_y$, and $M_z$ not *all* be simultaneously diagonal (nontrivially) if (3) holds?"
+            }
+          ]
+        },
+        {
+          "id": "s4a-4",
+          "label": "eq. (4)–(9) $M_z$ selection",
+          "left": [
+            "Assume a discrete energy spectrum. If $\\dot M_z=0$ for a non-degenerate system—e.g. when forces are symmetric about the $z$-axis—then $M_z$ must be a diagonal matrix; its diagonal entries are the angular momenta of the atom about the $z$-axis in the individual states.",
+            "From (1) one obtains $q_z M_z-M_z q_z=0$, hence $$q_z(nm)\\bigl(M_z(n)-M_z(m)\\bigr)=0.\\tag{5}$$ Further, $$q_x M_z-M_z q_x=\\frac{h}{2\\pi i}q_y,\\qquad q_y M_z-M_z q_y=-\\frac{h}{2\\pi i}q_x,\\tag{6}$$ and therefore, for matrix elements, jumps of $M_z$ are constrained. One concludes: in every quantum jump $M_z$ changes by $0$ or by $\\pm h/(2\\pi)$. In the latter case the radiated light is circularly polarized about $z$; for $\\Delta M_z=0$ it is linearly polarized parallel to $z$.",
+            "Accordingly the diagonal values may be written $$M_{z,n}=\\frac{h}{2\\pi}(n_1+C),\\qquad n_1=\\ldots,-2,-1,0,1,2,\\ldots\\tag{9}$$ [Selection statements restored; OCR of (5)–(8) is badly broken.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern magnetic quantum number: $M_z=m\\hbar$ with $m\\in\\mathbb{Z}$ (or half-integer when spin is included). Selection rule for dipole radiation: $\\Delta m=0,\\pm 1$, with polarization $\\pi$ vs $\\sigma^\\pm$."
+            },
+            {
+              "type": "why",
+              "body": "Commutators between $\\mathbf{q}$ and $M_z$ *are* the selection rules: a matrix element $q_i(nm)$ can be nonzero only when $M_z(n)-M_z(m)$ matches the eigenvalue of $\\mathrm{ad}_{M_z}$ on that Cartesian component."
+            },
+            {
+              "type": "check",
+              "body": "From $[M_z,q_x+iq_y]=\\hbar(q_x+iq_y)$ (modern), deduce that $q_x+iq_y$ only connects $m\\to m+1$."
+            }
+          ]
+        },
+        {
+          "id": "s4a-5",
+          "label": "eq. (17); $m$ integral or half-integral",
+          "left": [
+            "For fixed \"other\" quantum numbers, summing the diagonal-trace identities built from $M_x\\pm i M_y$ shows that the admissible values of $n_1+C$ form a gapless series symmetric about zero—hence necessarily either integers or \"half-integers\" (..., $-3/2$, $-1/2$, $1/2$, $3/2$, ...). Writing $M_z=m\\,h/(2\\pi)$ in the notation usual in the literature, one has shown that for $m$ the selection rule $m\\to m,\\,m\\pm 1$ holds, and that $m$ is either integral or half-integral.",
+            "The result also shows that prohibitions of individual states—such as were necessary in the older theory of hydrogen to prevent collisions of the electron with the nucleus—have no place in the theory attempted here."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Half-integral $m$ appear here as an algebraic possibility of the $\\mathfrak{so}(3)$ representation theory—before spin is built into the kinematics. Uhlenbeck–Goudsmit (cited in the introduction) supply the physical electron spin; Dirac (1928) later derives $g=2$ relativistically."
+            },
+            {
+              "type": "why",
+              "body": "Old quantum theory excised orbits that hit the nucleus by hand. Matrix mechanics has no orbits; those ad hoc bans disappear."
+            }
+          ]
+        },
+        {
+          "id": "s4a-6",
+          "label": "eq. (24) $j(j+1)$",
+          "left": [
+            "Going beyond the $M_z$ rules, one also seeks the selection principle for the \"quantum number of the total angular momentum.\" Constructing quantum analogues of coordinates referred to the direction of $\\mathbf{M}$ and using further commutation relations, one finds that $M^2=M_x^2+M_y^2+M_z^2$ is diagonal. Setting $$M^2=\\left(a+\\tfrac{1}{2}\\right)^2\\!\\left(\\frac{h}{2\\pi}\\right)^2$$ and imposing consistency of the raising/lowering elements yields $$M^2=j(j+1)\\left(\\frac{h}{2\\pi}\\right)^2,\\tag{24}$$ and for $j$ the selection principle $j\\to j,\\,j\\pm 1$. Moreover $j$, like $m$, can only be integral or half-integral; the maximal $m$ for given $j$ is $m_{\\max}=j$.",
+            "[Eq. (24) and the $j$ selection rule are the standard printed climax of Kap. 4 §1; detailed OCR of the $X_1,Y_1,Z_1$ auxiliary operators (18)–(23) is omitted as unreliable—see missing.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern: $\\mathbf{J}^2\\,|j,m\\rangle=\\hbar^2 j(j+1)|j,m\\rangle$, $J_z|j,m\\rangle=m\\hbar|j,m\\rangle$, with $m=-j,\\ldots,j$ and $\\Delta j=0,\\pm 1$ for dipole transitions (parity permitting)."
+            },
+            {
+              "type": "forward",
+              "body": "The authors note that (24) recalls the $M^2$ values entering Landé's $g$-formula. Full Zeeman intensity tables (their (28)–(31)) and Kap. 4 §2 (Larmor) are omitted in this selection."
+            },
+            {
+              "type": "derivation",
+              "body": "From $M_\\pm=M_x\\pm i M_y$ and $[M_z,M_\\pm]=\\pm(h/2\\pi)M_\\pm$ (up to $i$-conventions), the matrix elements of $M_\\pm$ fix $\\langle M^2\\rangle=m_{\\max}(m_{\\max}+1)\\hbar^2$ when the ladder terminates—hence $j(j+1)$."
+            },
+            {
+              "type": "check",
+              "body": "Given $j=1$, list allowed $m$ and allowed dipole $\\Delta m$ connections among them."
+            }
+          ]
+        },
+        {
+          "id": "s4a-7",
+          "label": "selection summary",
+          "left": [
+            "Collecting the angular-momentum results of this section: the components of $\\mathbf{M}$ obey the commutation algebra (3); when $M_z$ is diagonal its eigenvalues are spaced by $h/2\\pi$ with $m$ integral or half-integral and selection rule $\\Delta m=0,\\pm 1$ for the Cartesian amplitudes; $M^2$ has eigenvalues $j(j+1)(h/2\\pi)^2$ with $\\Delta j=0,\\pm 1$; and a system in which all three area integrals hold is necessarily degenerate, since $M_x,M_y,M_z$ cannot all be diagonal at once."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Degeneracy when full rotational symmetry holds is representation theory: $(2j+1)$-fold multiplets. Breaking symmetry about one axis (external field) lifts degeneracy while keeping $M_z$ good—perturbation theory of [[s4-1]] onward then applies."
+            },
+            {
+              "type": "context",
+              "body": "Omitted continuation of the paper: detailed Zeeman intensity ratios; Larmor theorem discussion; and the Hohlraum calculation claiming the correct Einstein energy-fluctuation square plus Planck's law from matrix mechanics of cavity oscillators."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
