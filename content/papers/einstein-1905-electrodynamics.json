@@ -1,0 +1,689 @@
+{
+  "id": "einstein-1905-electrodynamics",
+  "title": "On the Electrodynamics of Moving Bodies",
+  "textMode": "hosted",
+  "status": "complete",
+  "readerNote": "Left column follows the 1923 Methuen translation by W. Perrett and G. B. Jeffery (US public domain), lightly normalised for section headings. Display mathematics uses modern LaTeX equivalent to Einstein's equations; a few long algebraic middle steps in §3 are summarised with the final Lorentz transformation stated in full.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Einstein opens with a puzzle about magnets and conductors, states the two postulates, and declares the ether superfluous.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "It is known that Maxwell's electrodynamics—as usually understood at the present time—when applied to moving bodies, leads to asymmetries which do not appear to be inherent in the phenomena. Take, for example, the reciprocal electrodynamic action of a magnet and a conductor. The observable phenomenon here depends only on the relative motion of the conductor and the magnet, whereas the customary view draws a sharp distinction between the two cases in which either the one or the other of these bodies is in motion. For if the magnet is in motion and the conductor at rest, there arises in the neighbourhood of the magnet an electric field with a certain definite energy, producing a current at the places where parts of the conductor are situated. But if the magnet is stationary and the conductor in motion, no electric field arises in the neighbourhood of the magnet. In the conductor, however, we find an electromotive force, to which in itself there is no corresponding energy, but which gives rise—assuming equality of relative motion in the two cases discussed—to electric currents of the same path and intensity as those produced by the electric forces in the former case."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "In the Lorentz–Maxwell ether theory, a moving magnet produces a changing **B** hence an electric field (Faraday), while a moving conductor in a static **B** feels a Lorentz force on charges. Observationally the current depends only on *relative* motion — so the two theoretical stories look asymmetric for one physical fact."
+            },
+            {
+              "type": "notation",
+              "body": "Modern Lorentz force on a charge $q$: $$\\mathbf{F} = q\\bigl(\\mathbf{E} + \\mathbf{v}\\times\\mathbf{B}\\bigr).$$ Magnet moving, conductor at rest: induced $\\mathbf{E}$ from $\\nabla\\times\\mathbf{E}=-\\partial\\mathbf{B}/\\partial t$. Conductor moving, magnet at rest: force from $\\mathbf{v}\\times\\mathbf{B}$. Same relative velocity $\\Rightarrow$ same current."
+            },
+            {
+              "type": "why",
+              "body": "Einstein's opening move is *methodological*: if two descriptions that Nature does not distinguish are treated as essentially different, the foundational concepts (absolute rest, ether) are suspect."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "Examples of this sort, together with the unsuccessful attempts to discover any motion of the earth relatively to the \"light medium,\" suggest that the phenomena of electrodynamics as well as of mechanics possess no properties corresponding to the idea of absolute rest. They suggest rather that, as has already been shown to the first order of small quantities, the same laws of electrodynamics and optics will be valid for all frames of reference for which the equations of mechanics hold good. We will raise this conjecture (the purport of which will hereafter be called the \"Principle of Relativity\") to the status of a postulate, and also introduce another postulate, which is only apparently irreconcilable with the former, namely, that light is always propagated in empty space with a definite velocity $c$ which is independent of the state of motion of the emitting body. These two postulates suffice for the attainment of a simple and consistent theory of the electrodynamics of moving bodies based on Maxwell's theory for stationary bodies. The introduction of a \"luminiferous ether\" will prove to be superfluous inasmuch as the view here to be developed will not require an \"absolutely stationary space\" provided with special properties, nor assign a velocity-vector to a point of the empty space in which electromagnetic processes take place."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "\"Unsuccessful attempts\" include Michelson–Morley (1887) and related ether-drift experiments. Lorentz and Poincaré had already gone far with local time and contracted lengths; Einstein elevates the empirical pattern to a *postulate* and drops the ether story."
+            },
+            {
+              "type": "notation",
+              "body": "**Postulate 1 (relativity):** the laws of physics take the same form in all inertial frames.\n\n**Postulate 2 (light):** in vacuum, light speed is $c$ in every inertial frame, independent of source velocity."
+            },
+            {
+              "type": "why",
+              "body": "The two postulates *look* contradictory under Galilean velocity addition ($c+v$ vs $c$). Resolving that contradiction forces a new kinematics — Part I of the paper."
+            },
+            {
+              "type": "forward",
+              "body": "\"Ether superfluous\" is later associated with special relativity. Minkowski (1908) geometrizes the same kinematics as spacetime."
+            },
+            {
+              "type": "check",
+              "body": "Under Galilean addition, a lamp on a train moving at $v$ would send light at $c+v$ on the ground. Which postulate forbids that? What must give instead?"
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "¶3",
+          "left": [
+            "The theory to be developed is based—like all electrodynamics—on the kinematics of the rigid body, since the assertions of any such theory have to do with the relationships between rigid bodies (systems of co-ordinates), clocks, and electromagnetic processes. Insufficient consideration of this circumstance lies at the root of the difficulties which the electrodynamics of moving bodies at present encounters."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Programme statement: before transforming Maxwell's equations, define what coordinates, time, and length mean when clocks and rods move. §§1–5 do that work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. Definition of Simultaneity",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1",
+          "left": [
+            "Let us take a system of co-ordinates in which the equations of Newtonian mechanics hold good. In order to render our presentation more precise and to distinguish this system of co-ordinates verbally from others which will be introduced hereafter, we call it the \"stationary system.\""
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "An inertial frame $K$ with Cartesian coordinates $(x,y,z)$ and time $t$. \"Stationary\" is a verbal convenience, not absolute rest."
+            },
+            {
+              "type": "context",
+              "body": "Methuen footnote: Newtonian mechanics holds \"to the first approximation\" — Einstein already expects inertia to change at high speed (§10)."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶2–3",
+          "left": [
+            "If a material point is at rest relatively to this system of co-ordinates, its position can be defined relatively thereto by the employment of rigid standards of measurement and the methods of Euclidean geometry, and can be expressed in Cartesian co-ordinates.",
+            "If we wish to describe the motion of a material point, we give the values of its co-ordinates as functions of the time. Now we must bear carefully in mind that a mathematical description of this kind has no physical meaning unless we are quite clear as to what we understand by \"time.\" We have to take into account that all our judgments in which time plays a part are always judgments of simultaneous events. If, for instance, I say, \"That train arrives here at 7 o'clock,\" I mean something like this: \"The pointing of the small hand of my watch to 7 and the arrival of the train are simultaneous events.\""
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Time is reduced to simultaneity of events (clock reading ↔ physical event). Distant simultaneity is not yet defined — that is the gap §1 fills."
+            },
+            {
+              "type": "forward",
+              "body": "This operational stance becomes a hallmark of Einstein's style."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶4–5",
+          "left": [
+            "It might appear possible to overcome all the difficulties attending the definition of \"time\" by substituting \"the position of the small hand of my watch\" for \"time.\" And in fact such a definition is satisfactory when we are concerned with defining a time exclusively for the place where the watch is located; but it is no longer satisfactory when we have to connect in time series of events occurring at different places, or—what comes to the same thing—to evaluate the times of events occurring at places remote from the watch.",
+            "We might, of course, content ourselves with time values determined by an observer stationed together with the watch at the origin of the co-ordinates, and co-ordinating the corresponding positions of the hands with light signals, given out by every event to be timed, and reaching him through empty space. But this co-ordination has the disadvantage that it is not independent of the standpoint of the observer with the watch or clock, as we know from experience. We arrive at a much more practical determination along the following line of thought."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "A single master clock plus light-travel delays would make \"time\" depend on where you sit. Einstein wants distributed synchronisation that treats all points of the frame symmetrically."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "¶6",
+          "left": [
+            "If at the point A of space there is a clock, an observer at A can determine the time values of events in the immediate proximity of A by finding the positions of the hands which are simultaneous with these events. If there is at the point B of space another clock in all respects resembling the one at A, it is possible for an observer at B to determine the time values of events in the immediate neighbourhood of B. But it is not possible without further assumption to compare, in respect of time, an event at A with an event at B. We have so far defined only an \\\"A time\\\" and a \\\"B time.\\\" We have not defined a common \\\"time\\\" for A and B, for the latter cannot be defined at all unless we establish by definition that the \\\"time\\\" required by light to travel from A to B equals the \\\"time\\\" it requires to travel from B to A. Let a ray of light start at the \\\"A time\\\" $t_A$ from A towards B, let it at the \\\"B time\\\" $t_B$ be reflected at B in the direction of A, and arrive again at A at the \\\"A time\\\" $t'_A$. In accordance with definition the two clocks synchronize if $$t_B - t_A = t'_A - t_B.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Einstein synchronisation: clocks at A and B are synchronous when outbound light time equals return light time. Equivalently $$t_B = \\frac{t_A + t'_A}{2}.$$"
+            },
+            {
+              "type": "why",
+              "body": "The one-way speed of light is *defined* to be isotropic by this convention (within an inertial frame). The two-way speed is what experiments constrain most directly."
+            },
+            {
+              "type": "context",
+              "body": "Poincaré and Lorentz had used related \"local time\" ideas; Einstein makes the synchronisation criterion an explicit definition tied to the light postulate."
+            },
+            {
+              "type": "check",
+              "body": "Show that $t_B - t_A = t'_A - t_B$ is equivalent to $t_B = (t_A+t'_A)/2$."
+            }
+          ]
+        },
+        {
+          "id": "s1-5",
+          "label": "¶7–8",
+          "left": [
+            "We assume that this definition of synchronism is free from contradictions, and possible for any number of points; and that the following relations are universally valid:—\n\n1. If the clock at B synchronizes with the clock at A, the clock at A synchronizes with the clock at B.\n2. If the clock at A synchronizes with the clock at B and also with the clock at C, the clocks at B and C also synchronize with each other.\n\nThus with the help of certain imaginary physical experiments we have settled what is to be understood by synchronous stationary clocks located at different places, and have evidently obtained a definition of \"simultaneous,\" or \"synchronous,\" and of \"time.\" The \"time\" of an event is that which is given simultaneously with the event by a stationary clock located at the place of the event, this clock being synchronous, and indeed synchronous for all time determinations, with a specified stationary clock."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "In an inertial frame with isotropic $c$, Einstein synchronisation is an equivalence relation on clocks at rest in that frame."
+            }
+          ]
+        },
+        {
+          "id": "s1-6",
+          "label": "¶9–10",
+          "left": [
+            "In agreement with experience we further assume the quantity $$\\frac{2\\,\\overline{AB}}{t'_A - t_A} = c$$ to be a universal constant—the velocity of light in empty space.",
+            "It is essential to have time defined by means of stationary clocks in the stationary system, and the time now defined being appropriate to the stationary system we call it \"the time of the stationary system.\""
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Two-way light speed: distance $2\\overline{AB}$ round trip, time $t'_A-t_A$, ratio $c$."
+            },
+            {
+              "type": "forward",
+              "body": "Constancy of $c$ is here empirical for the stationary frame; postulate 2 demands the same $c$ in every inertial frame."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. On the Relativity of Lengths and Times",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶1",
+          "left": [
+            "The following reflexions are based on the principle of relativity and on the principle of the constancy of the velocity of light. These two principles we define as follows:—\\n\\n1. The laws by which the states of physical systems undergo change are not affected, whether these changes of state be referred to the one or the other of two systems of co-ordinates in uniform translatory motion.\\n2. Any ray of light moves in the \\\"stationary\\\" system of co-ordinates with the determined velocity $c$, whether the ray be emitted by a stationary or by a moving body. Hence $$\\text{velocity} = \\frac{\\text{light path}}{\\text{time interval}},$$ where time interval is to be taken in the sense of the definition in § 1."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Formal statement of the two postulates. \"Uniform translatory motion\" = constant relative velocity (inertial frames)."
+            },
+            {
+              "type": "why",
+              "body": "Restating the postulates here scopes §§2–5: kinematics only, no Maxwell yet."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "¶2–4",
+          "left": [
+            "Let there be given a stationary rigid rod; and let its length be $l$ as measured by a measuring-rod which is also stationary. We now imagine the axis of the rod lying along the axis of $x$ of the stationary system of co-ordinates, and that a uniform motion of parallel translation with velocity $v$ along the axis of $x$ in the direction of increasing $x$ is then imparted to the rod. We now inquire as to the length of the moving rod, and imagine its length to be ascertained by the following two operations:—\\n\\n(a) The observer moves together with the given measuring-rod and the rod to be measured, and measures the length of the rod directly by superposing the measuring-rod, in just the same way as if all three were at rest.\\n\\n(b) By means of stationary clocks set up in the stationary system and synchronizing in accordance with § 1, the observer ascertains at what points of the stationary system the two ends of the rod to be measured are located at a definite time. The distance between these two points, measured by the measuring-rod already employed, which in this case is at rest, is also a length which may be designated \\\"the length of the rod.\\\"",
+            "In accordance with the principle of relativity the length to be discovered by the operation (a)—we will call it \\\"the length of the rod in the moving system\\\"—must be equal to the length $l$ of the stationary rod.",
+            "The length to be discovered by the operation (b) we will call \"the length of the (moving) rod in the stationary system.\" This we shall determine on the basis of our two principles, and we shall find that it differs from $l$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "(a) = **proper length** (rod at rest relative to the measuring rods).\n\n(b) = length in the lab: note both ends at the *same* lab time $t$ (uses synchronisation!)."
+            },
+            {
+              "type": "why",
+              "body": "Splitting (a) and (b) exposes the hidden assumption of pre-relativistic kinematics: that \"the\" length is absolute. Relativity of simultaneity will make (b) differ from (a)."
+            },
+            {
+              "type": "check",
+              "body": "Why does method (b) need synchronised clocks, while (a) does not?"
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "¶5",
+          "left": [
+            "Current kinematics tacitly assumes that the lengths determined by these two operations are precisely equal, or in other words, that a moving rigid body at the epoch $t$ may in geometrical respects be perfectly represented by the same body at rest in a definite position."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Galilean kinematics: absolute simultaneity ⇒ a moving body's \"shape at time $t$\" is unproblematic. Einstein is about to deny that."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "¶6–8",
+          "left": [
+            "We imagine further that at the two ends A and B of the rod, clocks are placed which synchronize with the clocks of the stationary system, that is to say that their indications correspond at any instant to the \\\"time of the stationary system\\\" at the places where they happen to be. These clocks are therefore \\\"synchronous in the stationary system.\\\"",
+            "We imagine further that with each clock there is a moving observer, and that these observers apply to both clocks the criterion established in § 1 for the synchronization of two clocks. Let a ray of light depart from A at the time $t_A$, let it be reflected at B at the time $t_B$, and reach A again at the time $t'_A$. Taking into consideration the principle of the constancy of the velocity of light we find that $$t_B - t_A = \\frac{r_{AB}}{c - v},\\qquad t'_A - t_B = \\frac{r_{AB}}{c + v},$$ where $r_{AB}$ denotes the length of the moving rod—measured in the stationary system. Observers moving with the moving rod would thus find that the two clocks were not synchronous, while observers in the stationary system would declare the clocks to be synchronous.",
+            "So we see that we cannot attach any absolute signification to the concept of simultaneity, but that two events which, viewed from a system of co-ordinates, are simultaneous, can no longer be looked upon as simultaneous events when envisaged from a system which is in motion relatively to that system."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "In the lab, the rod moves at $v$. Light chasing the far end covers $r_{AB}$ at relative closing speed $c-v$; return trip closing speed $c+v$. Hence unequal outbound/return times on the moving clocks' readings even though lab clocks call the co-moving clocks \"synchronous.\""
+            },
+            {
+              "type": "notation",
+              "body": "Moving observers' Einstein criterion fails: $$t_B - t_A \\neq t'_A - t_B$$ when $v\\neq 0$. Relativity of simultaneity."
+            },
+            {
+              "type": "forward",
+              "body": "Conceptual core of special relativity. Length contraction and time dilation follow once coordinates transform consistently (§§3–4)."
+            },
+            {
+              "type": "check",
+              "body": "From the two displayed equations, compute $(t_B-t_A)-(t'_A-t_B)$ and show it is proportional to $v r_{AB}/(c^2-v^2)$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Theory of the Transformation of Co-ordinates and Times",
+      "intro": "Derivation of the Lorentz transformation from the two postulates and linearity.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "¶1–3",
+          "left": [
+            "Let us in \"stationary\" space take two systems of co-ordinates, i.e. two systems, each of three rigid material lines, perpendicular to one another, and issuing from a point. Let the axes of $X$ of the two systems coincide, and their axes of $Y$ and $Z$ respectively be parallel. Let each system be provided with a rigid measuring-rod and a number of clocks, and let the two measuring-rods, and likewise all the clocks of the two systems, be in all respects alike.",
+            "Now to the origin of one of the two systems ($k$) let a constant velocity $v$ be imparted in the direction of the increasing $x$ of the other stationary system ($K$), and let this velocity be communicated to the axes of the co-ordinates, the relevant measuring-rod, and the clocks. To any time of the stationary system $K$ there then will correspond a definite position of the axes of the moving system, and from reasons of symmetry we are entitled to assume that the motion of $k$ may be such that the axes of the moving system are at the time $t$ (this \\\"$t$\\\" always denotes a time of the stationary system) parallel to the axes of the stationary system.",
+            "We now imagine space to be measured from the stationary system $K$ by means of the stationary measuring-rod, and also from the moving system $k$ by means of the measuring-rod moving with it; and that we thus obtain the co-ordinates $x, y, z$, and $\\xi, \\eta, \\zeta$ respectively. Further, let the time $t$ of the stationary system be determined for all points thereof at which there are clocks by means of light signals in the manner indicated in § 1; similarly let the time $\\tau$ of the moving system be determined for all points of the moving system at which there are clocks at rest relatively to that system by applying the method, given in § 1, of light signals between the points at which the latter clocks are located."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Lab frame $K:(x,y,z,t)$; moving frame $k:(\\xi,\\eta,\\zeta,\\tau)$ with relative velocity $v$ along $x$. Both use Einstein synchronisation internally."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "¶4–5",
+          "left": [
+            "To any system of values $x, y, z, t$, which completely defines the place and time of an event in the stationary system, there belongs a system of values $\\xi, \\eta, \\zeta, \\tau$, determining that event relatively to the system $k$, and our task is now to find the system of equations connecting these quantities.",
+            "In the first place it is clear that the equations must be linear on account of the properties of homogeneity which we attribute to space and time."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Homogeneity ⇒ linear (affine) transformations. Inertial motion maps to inertial motion."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "¶6–8",
+          "left": [
+            "If we place $x' = x - vt$, it is clear that a point at rest in the system $k$ must have a system of values $x', y, z$ independent of time. We first define $\\tau$ as a function of $x', y, z$, and $t$. To do this we have to express in equations that $\\tau$ is nothing else than the summary of the data of clocks at rest in system $k$, which have been synchronized according to the rule given in § 1.",
+            "From the origin of system $k$ let a ray be emitted at the time $\\tau_0$ along the $X$-axis to $x'$, and at the time $\\tau_1$ be reflected thence to the origin of the co-ordinates, arriving there at the time $\\tau_2$; we then must have $\\tfrac{1}{2}(\\tau_0+\\tau_2)=\\tau_1$. Inserting the arguments of $\\tau$ and using light speed $c$ in the stationary system yields a finite-difference identity; for infinitesimal $x'$, $$\\frac{\\partial\\tau}{\\partial x'} + \\frac{v}{c^2-v^2}\\frac{\\partial\\tau}{\\partial t} = 0.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Einstein applies the midpoint synchronisation condition in $k$, but expresses light travel times using speed $c$ in $K$. Differentiating for small $x'$ yields the PDE relating $\\partial\\tau/\\partial x'$ and $\\partial\\tau/\\partial t$."
+            },
+            {
+              "type": "notation",
+              "body": "Auxiliary $x'=x-vt$ is co-moving spatially but still uses lab time $t$ — an intermediate, not yet Lorentz $\\xi$."
+            }
+          ]
+        },
+        {
+          "id": "s3-4",
+          "label": "¶9–12",
+          "left": [
+            "An analogous consideration applied to the axes of $Y$ and $Z$ — light along those axes, as viewed from $K$, having speed $\\sqrt{c^2-v^2}$ — gives $$\\frac{\\partial\\tau}{\\partial y}=0,\\qquad \\frac{\\partial\\tau}{\\partial z}=0.$$ Since $\\tau$ is linear, $$\\tau = a\\Bigl(t - \\frac{v}{c^2-v^2}x'\\Bigr),$$ where $a$ is a function of $v$ at present unknown (and $\\tau=0$ at the origin of $k$ when $t=0$).",
+            "Demanding that light also travel at speed $c$ when measured in $k$ fixes the spatial transformation. Collecting factors into $\\phi(v)$ and $$\\beta=\\frac{1}{\\sqrt{1-v^2/c^2}},$$ Einstein obtains $$\\tau=\\phi(v)\\,\\beta\\bigl(t-vx/c^2\\bigr),\\quad \\xi=\\phi(v)\\,\\beta(x-vt),\\quad \\eta=\\phi(v)\\,y,\\quad \\zeta=\\phi(v)\\,z.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Transverse light in $K$ has $x$-velocity $v$ (moving with the origin) and speed $c$, so the $y$-component is $\\sqrt{c^2-v^2}$. Matching synchronisation along $y$ kills $\\partial\\tau/\\partial y$."
+            },
+            {
+              "type": "notation",
+              "body": "Still undetermined overall factor $\\phi(v)$; $\\beta$ is today's $\\gamma$."
+            }
+          ]
+        },
+        {
+          "id": "s3-5",
+          "label": "¶13–14",
+          "left": [
+            "At the time $t=\\tau=0$, when the origins coincide, let a spherical wave be emitted and be propagated with velocity $c$ in system $K$: $$x^2+y^2+z^2=c^2 t^2.$$ Transforming with the equations just obtained yields $$\\xi^2+\\eta^2+\\zeta^2=c^2\\tau^2.$$ The wave is therefore no less a spherical wave with velocity $c$ when viewed in the moving system. This shows that our two fundamental principles are compatible.",
+            "The remaining unknown $\\phi(v)$ is fixed by composing a boost by $+v$ with a boost by $-v$ (returning to a frame at rest relative to $K$) and by transverse length symmetry under $v\\to -v$, giving $\\phi(v)=1$. The transformation equations become $$\\tau=\\beta\\Bigl(t-\\frac{v x}{c^2}\\Bigr),\\qquad \\xi=\\beta(x-vt),\\qquad \\eta=y,\\qquad \\zeta=z,$$ where $$\\beta=\\frac{1}{\\sqrt{1-v^2/c^2}}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "The **Lorentz transformation** (standard configuration). Often written with $\\gamma\\equiv\\beta_{\\mathrm{Einstein}}$: $$t'=\\gamma\\bigl(t-vx/c^2\\bigr),\\quad x'=\\gamma(x-vt),\\quad y'=y,\\quad z'=z.$$"
+            },
+            {
+              "type": "why",
+              "body": "The spherical-wave check is Einstein's compatibility test: both postulates can hold at once because the transformation mixes $x$ and $t$."
+            },
+            {
+              "type": "forward",
+              "body": "This is the Lorentz group element needed for electrodynamics in Part II. Minkowski will read $c^2t^2-x^2-y^2-z^2$ as an invariant interval."
+            },
+            {
+              "type": "check",
+              "body": "Verify that if $x^2+y^2+z^2=c^2t^2$, then $\\xi^2+\\eta^2+\\zeta^2=c^2\\tau^2$ under the displayed transformation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. Physical Meaning: Moving Rods and Clocks",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "¶1–3",
+          "left": [
+            "We envisage a rigid sphere of radius $R$, at rest relatively to the moving system $k$, and with its centre at the origin of co-ordinates of $k$. The equation of the surface of this sphere moving relatively to the system $K$ with velocity $v$ is $$\\xi^2+\\eta^2+\\zeta^2=R^2.$$ The equation of this surface expressed in $x,y,z$ at the time $t=0$ is $$\\beta^2 x^2 + y^2 + z^2 = R^2.$$",
+            "A rigid body which, measured in a state of rest, has the form of a sphere, therefore has in a state of motion—viewed from the stationary system—the form of an ellipsoid of revolution with the axes $$R\\sqrt{1-v^2/c^2},\\quad R,\\quad R.$$",
+            "Thus, whereas the $Y$ and $Z$ dimensions of the sphere (and therefore of every rigid body of no matter what form) do not appear modified by the motion, the $X$ dimension appears shortened in the ratio $1:\\sqrt{1-v^2/c^2}$, i.e. the greater the value of $v$, the greater the shortening. For $v=c$ all moving objects—viewed from the \\\"stationary\\\" system—shrivel up into plane figures. For velocities greater than that of light our deliberations become meaningless; we shall, however, find in what follows, that the velocity of light in our theory plays the part, physically, of an infinitely great velocity."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Length contraction:** proper length $L_0$ along the boost contracts to $$L = L_0\\sqrt{1-v^2/c^2}$$ when measured in the lab at constant $t$."
+            },
+            {
+              "type": "context",
+              "body": "FitzGerald–Lorentz had proposed contraction to explain Michelson–Morley; here it is a geometric consequence of the transformation, symmetric between frames."
+            },
+            {
+              "type": "check",
+              "body": "Why is the contracted shape an *ellipsoid of revolution* rather than a sphere of smaller radius?"
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "¶4–6",
+          "left": [
+            "Further, we imagine one of the clocks which are qualified to mark the time $t$ when at rest relatively to the stationary system, and the time $\\tau$ when at rest relatively to the moving system, to be located at the origin of the co-ordinates of $k$, and so adjusted that it marks the time $\\tau$. What is the rate of this clock, when viewed from the stationary system?",
+            "Between the quantities $x$, $t$, and $\\tau$ which refer to the position of the clock, we have $x=vt$ and $$\\tau=\\frac{1}{\\beta}\\,t = t\\sqrt{1-v^2/c^2}.$$",
+            "Whence it follows that the time marked by the clock (viewed in the stationary system) is slow by $1-\\sqrt{1-v^2/c^2}$ seconds per second, or—neglecting magnitudes of fourth and higher order—by $\\tfrac{1}{2}v^2/c^2$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Time dilation:** a clock moving at speed $v$ relative to the lab shows proper time $$\\mathrm{d}\\tau = \\mathrm{d}t\\,\\sqrt{1-v^2/c^2}.$$"
+            },
+            {
+              "type": "derivation",
+              "body": "Worldline of the clock: $x=vt$, $y=z=0$. Plug into $\\tau=\\beta(t-vx/c^2)$: $\\tau=\\beta(t-v^2t/c^2)=t/\\beta=t\\sqrt{1-v^2/c^2}$."
+            },
+            {
+              "type": "forward",
+              "body": "Muon lifetimes, GPS clock corrections, and the twin effect all use this factor."
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "¶7–9",
+          "left": [
+            "From this there ensues the following peculiar consequence. If at the points A and B of $K$ there are stationary clocks which, viewed from the stationary system, are synchronous; and if the clock at A is moved with the velocity $v$ along the line AB to B, then on its arrival at B the two clocks no longer synchronize, but the clock moved from A to B lags behind the other which has remained at B by $\\tfrac{1}{2} t v^2/c^2$ (up to magnitudes of fourth and higher order), $t$ being the time occupied in the journey from A to B.",
+            "It is at once apparent that this result still holds good if the clock moves from A to B in any polygonal line, and also when the points A and B coincide.",
+            "If we assume that the result proved for a polygonal line is also valid for a continuously curved line, we arrive at this result: If one of two synchronous clocks at A is moved in a closed curve with constant velocity until it returns to A, the journey lasting $t$ seconds, then by the clock which has remained at rest the travelled clock on its arrival at A will be $\\tfrac{1}{2}tv^2/c^2$ second slow. Thence we conclude that a balance-clock at the equator must go more slowly, by a very small amount, than a precisely similar clock situated at one of the poles under otherwise identical conditions."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Closed-path time lag is the clock (twin) effect. Einstein's equatorial vs polar remark is an early illustration; real Earth clocks also involve gravitational redshift (GR), absent in 1905."
+            },
+            {
+              "type": "context",
+              "body": "Footnote: a pendulum clock is excluded because it is coupled to Earth as a physical system — only an ideal balance-clock is meant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "heading": "§ 5. The Composition of Velocities",
+      "blocks": [
+        {
+          "id": "s5-1",
+          "label": "¶1–3",
+          "left": [
+            "In the system $k$ moving along the axis of $X$ of the system $K$ with velocity $v$, let a point move in accordance with the equations $$\\xi=w_\\xi\\tau,\\qquad \\eta=w_\\eta\\tau,\\qquad \\zeta=0,$$ where $w_\\xi$ and $w_\\eta$ denote constants.",
+            "Required: the motion of the point relatively to the system $K$. Using the transformation of § 3 one obtains $$x=\\frac{w_\\xi+v}{1+vw_\\xi/c^2}t,\\qquad y=\\frac{\\sqrt{1-v^2/c^2}}{1+vw_\\xi/c^2}w_\\eta\\, t,\\qquad z=0.$$",
+            "Thus the law of the parallelogram of velocities is valid according to our theory only to a first approximation. If $w$ also has the direction of the axis of $X$, $$V=\\frac{v+w}{1+vw/c^2}.$$ It follows that from a composition of two velocities which are less than $c$, there always results a velocity less than $c$. It follows, further, that the velocity of light $c$ cannot be altered by composition with a velocity less than that of light."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Relativistic velocity addition** (collinear): $$V=\\frac{v+w}{1+vw/c^2}.$$ If $w=c$, then $V=c$."
+            },
+            {
+              "type": "why",
+              "body": "This is how the light postulate survives a moving source: $c$ \"added\" to $v$ is still $c$."
+            },
+            {
+              "type": "forward",
+              "body": "Parallel boosts form a group; rapidity $\\phi=\\tanh^{-1}(v/c)$ adds linearly."
+            },
+            {
+              "type": "check",
+              "body": "Show $|(v+w)/(1+vw/c^2)|<c$ whenever $|v|<c$ and $|w|<c$."
+            }
+          ]
+        },
+        {
+          "id": "s5-2",
+          "label": "¶4",
+          "left": [
+            "We have now deduced the requisite laws of the theory of kinematics corresponding to our two principles, and we proceed to show their application to electrodynamics."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "End of Part I. Everything needed to transform Maxwell's equations without an ether is on the table."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "heading": "§ 6. Transformation of the Maxwell–Hertz Equations for Empty Space",
+      "intro": "Part II begins: transform the free-space field equations and reinterpret electromotive force.",
+      "blocks": [
+        {
+          "id": "s6-1",
+          "label": "¶1–2",
+          "left": [
+            "Let the Maxwell-Hertz equations for empty space hold good for the stationary system $K$, so that we have $$\\frac{1}{c}\\frac{\\partial X}{\\partial t}=\\frac{\\partial N}{\\partial y}-\\frac{\\partial M}{\\partial z},\\quad \\frac{1}{c}\\frac{\\partial L}{\\partial t}=\\frac{\\partial Y}{\\partial z}-\\frac{\\partial Z}{\\partial y},$$ and cyclic permutations, where $(X,Y,Z)$ denotes the vector of the electric force, and $(L,M,N)$ that of the magnetic force.",
+            "If we apply to these equations the transformation developed in § 3, referring the processes to the moving system $k$, and then invoke the relativity principle so that Maxwell's equations hold in $k$ with fields $(X',Y',Z')$ and $(L',M',N')$, comparison of coefficients yields (with a symmetry argument fixing a multiplicative factor to 1) $$X'=X,\\quad Y'=\\beta\\bigl(Y-\\tfrac{v}{c}N\\bigr),\\quad Z'=\\beta\\bigl(Z+\\tfrac{v}{c}M\\bigr),$$ $$L'=L,\\quad M'=\\beta\\bigl(M+\\tfrac{v}{c}Z\\bigr),\\quad N'=\\beta\\bigl(N-\\tfrac{v}{c}Y\\bigr).$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In modern 3-vector form for a boost along $x$ (SI-ish, with $c$ kept explicit): $$E'_x=E_x,\\quad E'_y=\\gamma(E_y-vB_z),\\quad E'_z=\\gamma(E_z+vB_y),$$ and similarly for $\\mathbf{B}'$. Einstein's $v/c$ factors match Gaussian units."
+            },
+            {
+              "type": "forward",
+              "body": "Electric and magnetic fields are frame-dependent pieces of one Faraday tensor $F_{\\mu\nu}$."
+            }
+          ]
+        },
+        {
+          "id": "s6-2",
+          "label": "¶3–4",
+          "left": [
+            "As to the interpretation of these equations: if a unit point charge is at rest in $K$, the force on it is $(X,Y,Z)$; if at rest in $k$, the force (in $k$) is $(X',Y',Z')$. Consequently:\\n\\n1. (Old manner of expression.) If a unit charge moves in an electromagnetic field, there acts upon it, besides the electric force, an \\\"electromotive force\\\" which, neglecting higher orders in $v/c$, equals the vector product of velocity and magnetic force, divided by $c$.\\n2. (New manner of expression.) The force on the moving unit charge is simply the electric force in the instantaneous rest frame of the charge — obtained by transforming the field.",
+            "Electromotive force is merely an auxiliary concept: electric and magnetic forces do not exist independently of the state of motion of the co-ordinate system. The asymmetry of the introduction — magnet vs conductor — now disappears. Questions as to the \"seat\" of electrodynamic electromotive forces (unipolar machines) now have no point."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "This closes the opening puzzle: $\\mathbf{v}\\times\\mathbf{B}$ emf and induced $\\mathbf{E}$ are the same Faraday field seen from two frames."
+            },
+            {
+              "type": "notation",
+              "body": "Lorentz force in Gaussian units: $\\mathbf{F}=q\\bigl(\\mathbf{E}+\\mathbf{v}\\times\\mathbf{B}/c\\bigr)$ is the first-order reading of the transformed $\\mathbf{E}'$."
+            },
+            {
+              "type": "forward",
+              "body": "Nineteenth-century \"seat of the emf\" debates are dissolved rather than answered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-7",
+      "heading": "§ 7. Theory of Doppler's Principle and of Aberration",
+      "blocks": [
+        {
+          "id": "s7-1",
+          "label": "¶1–2",
+          "left": [
+            "In the system $K$, far from the origin, let a source of electromagnetic waves give, near the origin, fields proportional to $\\sin\\Phi$ with $\\Phi=\\omega\\bigl(t - (lx+my+nz)/c\\bigr)$. Transforming fields and coordinates to $k$, an observer moving at velocity $v$ relative to a distant source of frequency $\\nu$, with angle $\\phi$ between the source–observer line and the observer's velocity (relative to the source frame), finds $$\\nu'=\\nu\\frac{1-\\cos\\phi\\, v/c}{\\sqrt{1-v^2/c^2}}.$$",
+            "This is Doppler's principle for any velocities whatever. When $\\phi=0$, $$\\nu'=\\nu\\sqrt{\\frac{1-v/c}{1+v/c}}.$$ In contrast with the customary view, when $v=-c$, $\\nu'=\\infty$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Relativistic longitudinal Doppler: $$\\nu'=\\nu\\sqrt{\\frac{1-\\beta}{1+\\beta}},\\quad \\beta=v/c$$ (sign convention: receding source)."
+            },
+            {
+              "type": "forward",
+              "body": "Ives–Stilwell and modern laser spectroscopy confirm the transverse $\\gamma$-factor piece unique to relativity."
+            }
+          ]
+        },
+        {
+          "id": "s7-2",
+          "label": "¶3",
+          "left": [
+            "If $\\phi'$ is the angle between the wave-normal in the moving system and the source–observer line, $$\\cos\\phi'=\\frac{\\cos\\phi-v/c}{1-\\cos\\phi\\, v/c}.$$ This is the law of aberration in its most general form. The amplitude transforms as $$\\frac{A'^2}{A^2}=\\frac{(1-\\cos\\phi\\, v/c)^2}{1-v^2/c^2}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Aberration formula — same algebra as relativistic direction cosine transformation for a lightlike ray."
+            },
+            {
+              "type": "check",
+              "body": "Set $\\phi=90^\\circ$ and simplify $\\cos\\phi'$. Compare with the classical stellar-aberration angle $v/c$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-8",
+      "heading": "§ 8. Energy of Light Rays and Radiation Pressure",
+      "blocks": [
+        {
+          "id": "s8-1",
+          "label": "¶1–2",
+          "left": [
+            "Since $A^2/8\\pi$ equals the energy of light per unit volume, we regard $A'^2/8\\pi$ as the energy density in the moving system. Volumes of a light complex also transform: a sphere moving with the wave becomes an ellipsoid in $k$, with volume ratio $$\\frac{S'}{S}=\\frac{\\sqrt{1-v^2/c^2}}{1-\\cos\\phi\\, v/c}.$$ The light energy $E$ of the complex therefore transforms as $$\\frac{E'}{E}=\\frac{1-\\cos\\phi\\, v/c}{\\sqrt{1-v^2/c^2}}$$ — the same law as the frequency. It is remarkable that the energy and the frequency of a light complex vary with the state of motion of the observer in accordance with the same law."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Einstein flags $E/\\nu$ invariance for a light complex — a hint toward light quanta (his other 1905 paper) and later toward $E=\\hbar\\omega$. The September inertia–energy paper pushes related bookkeeping further."
+            },
+            {
+              "type": "why",
+              "body": "Matching $E$ and $\\nu$ transformations is not accidental: both come from the Lorentz action on a null four-momentum."
+            }
+          ]
+        },
+        {
+          "id": "s8-2",
+          "label": "¶3",
+          "left": [
+            "For reflection at a perfect mirror (the plane $\\xi=0$), transforming into the mirror's rest frame, reflecting, and transforming back yields the radiation pressure. To first order $$P=2\\frac{A^2}{8\\pi}\\cos^2\\phi,$$ in agreement with experiment and other theories. All problems in the optics of moving bodies reduce to optics at rest by transforming to the body's rest frame."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Methodological moral: boost to the rest frame, solve the static problem, boost back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-9",
+      "heading": "§ 9. Maxwell–Hertz Equations with Convection Currents",
+      "blocks": [
+        {
+          "id": "s9-1",
+          "label": "¶1–2",
+          "left": [
+            "Starting from Maxwell's equations with charge density and convection current $\\rho\\mathbf{u}$, transforming with §§3 and 6 shows that the same form holds in $k$ with the relativistically added velocity $\\mathbf{u}'$. Thus, on the basis of the new kinematics, the electrodynamic foundation of Lorentz's theory of moving bodies agrees with the principle of relativity.",
+            "If a charged body moves without altering its charge as judged in its rest frame, its charge is likewise constant as judged from $K$."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Charge invariance is the relativistic reading of $\\partial_\\mu J^\\mu=0$ with $J^\\mu$ a four-vector."
+            },
+            {
+              "type": "context",
+              "body": "Einstein reconciles with Lorentz's successful microscopic electrodynamics while discarding the ether metaphysics Lorentz still used."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-10",
+      "heading": "§ 10. Dynamics of the Slowly Accelerated Electron",
+      "blocks": [
+        {
+          "id": "s10-1",
+          "label": "¶1–3",
+          "left": [
+            "Let an electron at rest obey $$m\\frac{\\mathrm{d}^2x}{\\mathrm{d}t^2}=eX,\\quad m\\frac{\\mathrm{d}^2y}{\\mathrm{d}t^2}=eY,\\quad m\\frac{\\mathrm{d}^2z}{\\mathrm{d}t^2}=eZ$$ for slow motion. If at a given instant it moves at velocity $v$ along $x$, pass to its instantaneous rest frame $k$, apply those equations there, and transform accelerations and fields back to $K$. One finds $$m\\beta^3\\frac{\\mathrm{d}^2x}{\\mathrm{d}t^2}=eX,\\qquad m\\beta\\frac{\\mathrm{d}^2y}{\\mathrm{d}t^2}=e\\beta\\bigl(Y-\\tfrac{v}{c}N\\bigr),$$ and similarly for $z$.",
+            "Writing mass × acceleration = force with force measured in the instantaneous rest frame and acceleration in $K$ gives longitudinal mass $m\\beta^3$ and transverse mass $m\\beta$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Longitudinal / transverse mass (Einstein's definitions): $$m_\\parallel = \\frac{m}{(1-v^2/c^2)^{3/2}},\\qquad m_\\perp = \\frac{m}{\\sqrt{1-v^2/c^2}}.$$"
+            },
+            {
+              "type": "context",
+              "body": "Planck soon urged defining force via $\\mathrm{d}\\mathbf{p}/\\mathrm{d}t$ with $\\mathbf{p}=\\gamma m\\mathbf{v}$ so a single mass $m$ appears. Later printings note Einstein's definition is \\\"not advantageous.\\\""
+            },
+            {
+              "type": "check",
+              "body": "Expand $m_\\parallel$ and $m_\\perp$ to order $v^2/c^2$ and compare."
+            }
+          ]
+        },
+        {
+          "id": "s10-2",
+          "label": "¶4–5",
+          "left": [
+            "The kinetic energy acquired under a slow electrostatic acceleration is $$W = mc^2\\left(\\frac{1}{\\sqrt{1-v^2/c^2}}-1\\right).$$ When $v\\to c$, $W\\to\\infty$; velocities greater than light are impossible. The same expression applies to ponderable masses.",
+            "Three experimentally accessible relations follow: (1) equality of electric and magnetic deflection when $Y=Nv/c$ determines $v$; (2) a relation between accelerating potential and acquired $v$; (3) a formula for magnetic radius of curvature. In conclusion Einstein thanks Michele Besso for loyal assistance and valuable suggestions."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "$$W=\\gamma mc^2 - mc^2,\\qquad \\gamma=\\frac{1}{\\sqrt{1-v^2/c^2}}.$$ Rest energy $mc^2$ is not yet isolated as a standalone principle — that is the September 1905 inertia–energy paper."
+            },
+            {
+              "type": "forward",
+              "body": "Expanding $W\\approx \\tfrac{1}{2}mv^2 + \\tfrac{3}{8}mv^4/c^2+\\cdots$ recovers Newtonian kinetic energy at low speed."
+            },
+            {
+              "type": "context",
+              "body": "Besso was Einstein's sounding board at the patent office; the acknowledgment is historically famous."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

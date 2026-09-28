@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f1ea" id="meta-theme-color" />
+    <meta
+      name="description"
+      content="Landmark physics papers 1865–1945, read side by side with modern notation, filled-in derivations, and commentary."
+    />
+    <title>Physics Papers — annotated side-by-side reader</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("physicspapers.theme");
+          if (theme === "dark" || theme === "light") {
+            document.documentElement.setAttribute("data-theme", theme);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="./assets/vendor/katex/katex.min.css" />
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#app">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#/" data-nav>
+          <span class="brand-mark" aria-hidden="true">ħ</span>
+          <span class="brand-text">
+            <span class="brand-name">Physics Papers</span>
+            <span class="brand-sub">Primary sources, annotated</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#/" data-nav id="nav-home">Home</a>
+          <a href="#/papers" data-nav id="nav-papers">Papers</a>
+          <a href="#/about" data-nav id="nav-about">About &amp; copyright</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-button theme-toggle"
+            id="theme-toggle"
+            aria-label="Switch to dark mode"
+            title="Switch to dark mode"
+          >
+            <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+            <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+          </button>
+          <details class="export-menu" id="export-menu">
+            <summary>Export notes</summary>
+            <div class="export-menu-panel" role="menu">
+              <button type="button" data-export="md" role="menuitem">Markdown</button>
+              <button type="button" data-export="json" role="menuitem">JSON</button>
+            </div>
+          </details>
+        </div>
+      </div>
+      <div
+        class="progress-rail"
+        role="progressbar"
+        aria-label="Overall progress"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="0"
+        id="progress-rail"
+      >
+        <span class="progress-rail-fill" id="progress-rail-fill"></span>
+      </div>
+    </header>
+    <main id="app" tabindex="-1">
+      <p class="loading-line">Loading the reading list…</p>
+    </main>
+    <footer class="site-footer">
+      <p>
+        Progress, notes, and highlights stay in this browser. Only US public-domain text is hosted;
+        later papers are paraphrased and linked to their publishers.
+      </p>
+    </footer>
+    <script defer src="./assets/vendor/katex/katex.min.js"></script>
+    <script defer src="./assets/vendor/katex/auto-render.min.js"></script>
+    <script type="module" src="./assets/app.js"></script>
+  </body>
+</html>
