@@ -2,7 +2,329 @@
   "id": "boltzmann-1872-h-theorem",
   "title": "Further Studies on the Thermal Equilibrium of Gas Molecules",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Selected working translation of Boltzmann's *Weitere Studien über das Wärmegleichgewicht unter Gasmolekülen*, Sitzungsberichte (Wien) 66 (1872), 275–370 (US public domain German; reprinted WA I, 316–402). Left column is an original English working translation for this project from the German text as digitized by the Austrian Academy Goobi/ACDH viewer ([MN_2Abt_66_1872](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_66_1872/284/), page images OCR'd for this project). It is **not** copied from Stephen Brush's *Kinetic Theory* translation, the World Scientific reprint, or other modern copyrighted English versions. Display mathematics use modern KaTeX equivalent to Boltzmann's forms (he writes $E$ for what is now $H$).\n\n**Omitted by design** (scope `selected`): the long discrete-sum illustration in full; the spatially inhomogeneous transport equation and inverse-fifth-power viscosity/heat-conduction calculations; the polyatomic and vibrational sections. Those belong to a fuller treatment.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction — probability and the programme",
+      "intro": "Boltzmann opens by insisting that kinetic theory is probability calculus — yet its theorems are as rigorous as any other deductions once the premises are fixed — and states the goal: prove approach to Maxwell's distribution from arbitrary initial data.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "The mechanical theory of heat presupposes that the molecules of gases are by no means at rest, but are in the most lively motion. Even when the body does not change its state at all, each of its molecules continually changes its state of motion, and at the same time different molecules find themselves in the most various states side by side.",
+            "It is solely because even the most irregular processes, when they go on under the same circumstances, nevertheless always yield the same average values, that we perceive definite laws in the behaviour of warm bodies. For the molecules of bodies are so numerous, and their motions so rapid, that nothing but those average values is ever perceptible to us. One is tempted to compare the regularity of those average values with the admirable constancy of the average numbers furnished by statistics, which are likewise derived from processes each of which is conditioned by an incalculable concurrence of the most various external circumstances. The molecules are, as it were, so many individuals which have the most various states of motion, and only because the number of those which on average have a certain state of motion is constant do the properties of the gas remain unchanged. The determination of average values is the business of the calculus of probability. The problems of the mechanical theory of heat are therefore problems of the calculus of probability."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "After Maxwell 1860/1867",
+              "body": "Maxwell had introduced a velocity distribution $f$ and argued (1867) that the equilibrium form $Ae^{-v^2/B}$ is stationary under collisions. Boltzmann's 1868–1871 papers extended that programme; *Weitere Studien* turns to *approach* to equilibrium — non-equilibrium kinetic theory."
+            },
+            {
+              "type": "why",
+              "body": "Calling heat theory a branch of probability does *not*, for Boltzmann here, mean the results are uncertain. He contrasts \"incompletely proven assertions\" with theorems deduced rigorously from stated premises, to be confirmed when enough independent cases are observed."
+            },
+            {
+              "type": "notation",
+              "body": "Modern reading: $f(\\mathbf{v},t)\\,d^3v$ = relative number of molecules with velocity in $d^3v$ at time $t$ (spatially homogeneous gas). Boltzmann also equivocates with a time-average reading for a single molecule — harmless for the monatomic homogeneous case."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "But it would be a mistake to believe that the theory of heat is on that account infected with uncertainty because the theorems of the calculus of probability are applied there. One must not confuse an incompletely proved proposition, whose correctness is therefore problematic, with a completely established theorem of the calculus of probability; the latter, like the result of any other calculation, is a necessary consequence of certain premises, and, once those premises are correct, is confirmed by experience whenever a sufficiently large number of cases is subjected to observation — which, given the enormous number of molecules in bodies, is always the case in the theory of heat. Only here it seems doubly necessary to proceed with the greatest rigor in one's deductions.",
+            "If, therefore, one wishes not merely to guess approximate values of the quantities occurring in the theory of gases, but to undertake an exact theory of them, one must above all determine the probabilities of the various states which occur for one and the same molecule in the course of a very long time, and for the different molecules simultaneously: that is, one must calculate how the number of those molecules whose state lies between certain limits relates to the total number of molecules."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Boltzmann still treats probability as a *mechanical* relative frequency (of molecules, or of time). There is not yet a probability over whole-gas microstates — that conceptual shift is clearer in [boltzmann-1877-entropy-probability](boltzmann-1877-entropy-probability)."
+            },
+            {
+              "type": "why",
+              "body": "The methodological claim: once collision hypotheses are fixed, the evolution of $f$ and the decrease of $E$ are presented as analytic necessities — the posture that later invited Loschmidt's reversibility objection."
+            },
+            {
+              "type": "check",
+              "body": "If \"probability\" means a particle fraction at one instant, what would it take for that fraction to equal a long-time occupation fraction for one molecule? When is that identification harmless?"
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "¶3",
+          "left": [
+            "This problem has already been treated by Maxwell and by me in various memoirs, without, however, a complete solution having yet been achieved. Indeed it seems especially difficult in the case where each molecule again consists of several material points (the atoms), since one can no longer integrate the equations of motion even for a complex of three atoms. On closer consideration, however, it does not appear so improbable that those probabilities can be derived from the mere equations of motion without integrating them. For the numerous simple laws of the behaviour of gases show that the expression for those probabilities must possess certain general properties independent of the special nature of the gases, and just such general laws can not infrequently already be derived from the mere equations of motion without their integration being required.",
+            "In fact I succeeded in bringing the problem to a solution for gas molecules consisting of arbitrarily many atoms. Here, however, for the sake of clearer oversight, I will first treat the simplest case, that each molecule is a single material point. Only then do I attach the general case, in which, moreover, the carrying through of the calculation is essentially the same. The aim is to prove that, whatever the initial distribution of states among the molecules may have been, it must inevitably approach the distribution found by Maxwell."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The new claim",
+              "body": "Stationarity of the Maxwellian was already known under the Stoßzahlansatz. The novelty is a *monotonic approach* theorem for a quantity built from $f$ — the H-theorem — for arbitrary (sufficiently regular) initial $f$."
+            },
+            {
+              "type": "forward",
+              "body": "\"From the equations of motion alone\" understates the Stoßzahlansatz, which injects a time-asymmetric statistical assumption about *pre*-collisional pairs. That subtlety was not foregrounded in 1872; Burbury and Bryan sharpened it in the 1890s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "heading": "I. Monatomic gas — distribution and collisions",
+      "intro": "Hard spheres in a fixed vessel; isotropic and spatially uniform $f$; the Stoßzahlansatz supplies the collision rate.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "§1 setup",
+          "left": [
+            "I. Consideration of monatomic gas molecules. Suppose some region is filled with very many gas molecules, each of which is a simple material point. Each molecule flies for the greater part of the time in a straight line with uniform velocity. Only when two molecules happen to come very near each other do they begin to act on one another. I call this process, during which two molecules act on one another, a collision of the two molecules, without thereby thinking of a collision of elastic bodies; the forces active during the collision may rather be quite arbitrary.",
+            "Even if at the beginning of time all molecules had possessed the same velocity, they would not always retain it in the course of time. In consequence of the collisions, some molecules will rather acquire greater, others smaller velocities, until finally such a distribution of velocities among the molecules has established itself that it is no longer altered by the collisions. In this finally establishing velocity distribution, in general all possible velocities from zero up to a very large velocity will occur. We denote by $F(v)\\,dv$ the number of molecules whose velocity lies between $v$ and $v+dv$. Then the function $F$ completely determines the velocity distribution. For the case of monatomic molecules, which we now consider, Maxwell already found for $F(v)$ the value $Av^2 e^{-Bv^2}$, where $A$ and $B$ are constants.",
+            "We assume already in the initial state that every direction of velocity is equally probable, so that the distribution depends only on the magnitude of velocity; that the gas is spatially homogeneous; and that the number of collisions in a short time between molecules of two velocity classes is proportional to the product of the numbers in those classes and to the relative-velocity geometry of the encounter."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern homogeneous isotropic Boltzmann equation for hard spheres: with $f=f(|\\mathbf{v}|,t)$,\n$$\\partial_t f(\\mathbf{v}) = \\int_{\\mathbb{R}^3}\\!\\int_{S^2} B\\,\\bigl(f(\\mathbf{v}')f(\\mathbf{v}_1')-f(\\mathbf{v})f(\\mathbf{v}_1)\\bigr)\\,d\\omega\\,d^3v_1,$$\nwhere $(\\mathbf{v}',\\mathbf{v}_1')$ are post-collisional velocities for impact direction $\\omega$, and $B$ encodes relative speed and cross-section."
+            },
+            {
+              "type": "context",
+              "title": "Stoßzahlansatz",
+              "body": "The collision-number hypothesis (later named Stoßzahlansatz) assumes molecular chaos *before* collisions: pre-collisional partners are uncorrelated, so the pair density factors as $f(\\mathbf{v})f(\\mathbf{v}_1)$. Choosing pre- rather than post-collisional factorization is the time-asymmetric move."
+            },
+            {
+              "type": "check",
+              "body": "Why does spatial homogeneity plus elastic walls let one drop a free-streaming $\\mathbf{v}\\cdot\\nabla_x$ term from the transport equation?"
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "collisions",
+          "left": [
+            "Maxwell later gave a very elegant proof that once the above velocity distribution has been established among the gas molecules, it is in fact no longer altered by the collisions. He also seeks to prove that it is the only velocity distribution of the property considered. But the latter proof seems to me again to contain fallacies. It has thus not yet been proved that, whatever the state of the gas may have been at the beginning, it must always approach this limit found by Maxwell.",
+            "The determination of the number of collisions can be obtained only in a truly tedious manner, by consideration of the relative velocities of both particles. But since this consideration has, apart from its tediousness, not the slightest difficulty, nor any special interest, and because the result is so simple that one might almost say it is self-evident, I will only state this result.",
+            "That proof, however, succeeds easily by means of the conception of the problem whose exposition I will now proceed to, and which moreover has the advantage that it can be transferred directly to polyatomic molecules, hence to the case that probably alone occurs in nature."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Historically crucial rhetoric: the assumption that later bore the irreversibility is announced as \"almost self-evident,\" not as a fragile statistical hypothesis. Readers in the 1870s–80s often took the H-theorem as a necessary consequence of mechanics alone."
+            },
+            {
+              "type": "derivation",
+              "title": "Gain − loss",
+              "body": "Schematically, for a velocity bin around $\\mathbf{v}$:\n$$(\\partial_t f)\\,d^3v \\propto \\underbrace{\\text{collisions that produce a molecule in }d^3v}_{\\text{gain}} - \\underbrace{\\text{collisions that remove one from }d^3v}_{\\text{loss}}.$$\nUnder factorization, both terms are quadratic in $f$, yielding the collision operator $Q(f,f)$."
+            },
+            {
+              "type": "notation",
+              "body": "Abstract form: $$\\partial_t f = Q(f,f).$$ Conserved moments: $\\int Q\\,d^3v=0$, $\\int \\mathbf{v} Q\\,d^3v=0$, $\\int |\\mathbf{v}|^2 Q\\,d^3v=0$ (particle number, momentum, energy)."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "Boltzmann eq.",
+          "left": [
+            "I begin by defining the problem once more exactly. Suppose, then, we have some region $A$; in it are very many gas molecules. Each molecule is a simple material point that moves in the manner already described. During the greater part of the time it flies in a straight line with uniform velocity. Only when two molecules come very near do they begin to act on one another. The law of action of the forces active during a collision must of course be given to us; but I will make no restrictive assumption regarding it.",
+            "Let $f(x,t)\\,dx$ be (proportional to) the number of molecules whose kinetic energy lies between $x$ and $x+dx$ at time $t$. The change of this distribution with time is determined by a partial differential equation which expresses the effect of binary collisions — the transport equation of the memoir. Unstated working hypotheses include: that $f$ may be treated as smooth; that only binary collisions matter (dilute gas); and that the collision-number ansatz remains valid at later times, not merely initially.",
+            "If the distribution of states at any time is determined by Maxwell's formula, then $\\partial f/\\partial t=0$: it does not change further in the course of time. This and nothing else is what Maxwell proved. We now wish to conceive the problem much more generally. We assume that the distribution of kinetic energy at the beginning of time was quite arbitrary, and ask how it changes in the course of time. Its change is determined by the partial differential equation (16)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Post-collisional velocities for elastic identical spheres:\n$$\\mathbf{v}'=\\mathbf{v}-\\bigl((\\mathbf{v}-\\mathbf{v}_1)\\cdot\\omega\\bigr)\\omega,\\qquad\n\\mathbf{v}_1'=\\mathbf{v}_1+\\bigl((\\mathbf{v}-\\mathbf{v}_1)\\cdot\\omega\\bigr)\\omega,$$\nwith $\\omega\\in S^2$. Then $|\\mathbf{v}|^2+|\\mathbf{v}_1|^2=|\\mathbf{v}'|^2+|\\mathbf{v}_1'|^2$."
+            },
+            {
+              "type": "context",
+              "body": "The modern Boltzmann–Grad limit makes precise \"dilute but still colliding.\" Boltzmann's 1872 text does not discuss three-body collisions systematically."
+            },
+            {
+              "type": "forward",
+              "body": "This $Q(f,f)$ is the ancestor of every kinetic collision operator used in rarefied-gas dynamics, plasma kinetic theory (Boltzmann vs Landau/Fokker–Planck), and the mathematical theory of the Boltzmann equation (DiPerna–Lions, etc.)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h-theorem",
+      "heading": "The quantity E (H-theorem)",
+      "intro": "Boltzmann denotes by $E$ the functional later called $H$. He proves $dE/dt\\le 0$, with equality precisely for the Maxwellian.",
+      "blocks": [
+        {
+          "id": "h-1",
+          "label": "def. of E",
+          "left": [
+            "We wish first to deliver the proof of a theorem which forms the foundation of our whole present investigation — namely the theorem that the quantity\n$$E = \\int_0^\\infty f\\log\\Bigl(\\frac{f}{\\sqrt{x}}\\Bigr)\\,dx$$\n(Boltzmann's form (17); up to inessential conventions of measure this is the functional later called $H$) can never increase when the function $f(x,t)$ occurring in the definite integral satisfies the partial differential equation (16).",
+            "On the right-hand side of formula (17) one integrates with respect to $x$ from zero to infinity. Thus $x$ drops entirely out of the quantity $E$. $E$ is only a function of $f$. Since $t$ does not occur in the limits of the integral, we obtain $dE/dt$ by differentiating under the integral sign partially with respect to $t$, keeping $x$ constant."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Modern H",
+              "body": "Today one usually writes\n$$H[f] := \\int f\\log f\\,d^3v,\\qquad \\frac{dH}{dt}\\le 0.$$\nEntropy of an ideal gas in this kinetic setting is essentially $S=-kH$ (plus constants fixing the zero). Boltzmann's letter was $E$; Burbury later popularized $H$."
+            },
+            {
+              "type": "why",
+              "body": "Choosing $\\int f\\log f$ is the move that links collision kinematics to a Lyapunov functional. Any convex $\\Phi$ yields an $H$-like theorem for $\\int\\Phi(f)$ under detailed-balance collisions; $\\Phi(u)=u\\log u$ is the thermodynamically natural choice."
+            },
+            {
+              "type": "check",
+              "body": "Show that adding a constant $c$ to $\\log$ via $\\int f\\log(f/c)$ only shifts $H$ by $-(\\log c)\\int f$, which is conserved if particle number is conserved — so $dH/dt$ is unaffected."
+            }
+          ]
+        },
+        {
+          "id": "h-2",
+          "label": "dE/dt",
+          "left": [
+            "We assume that $f(x,t)$ satisfies equation (16). Substituting from that equation the value for $\\partial f/\\partial t$, one obtains an expression for $dE/dt$ as a multiple integral over collision variables. By exchanging the order of integration and renaming integration variables — which is always allowed in a definite integral — Boltzmann obtains four equivalent expressions for $dE/dt$.",
+            "Adding those four expressions yields (in modern notation)\n$$\\frac{dE}{dt} = -\\frac14\\int\\!\\int\\!\\int (\\log f + \\log f_1 - \\log f' - \\log f_1')\\,(ff_1-f'f_1')\\,\\cdots \\le 0,$$\nfor the product of the two factors $(\\log(ff_1/f'f_1'))$ and $(ff_1-f'f_1')$ is never positive when multiplied into the positive collision kernel: when $ff_1>f'f_1'$ the first factor is positive and the second negative (and conversely). Moreover $E$ cannot become negatively infinite, since for positive $u$ the quantity $u\\log u$ cannot take a greater negative value than $-1/e$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Four-fold symmetry",
+              "body": "The map $(\\mathbf{v},\\mathbf{v}_1,\\omega)\\mapsto(\\mathbf{v}',\\mathbf{v}_1',\\omega)$ is an involution preserving the measure weighted by relative speed. Averaging the integrand over the identity, partner swap, and collision inversion produces the factor $\\tfrac14$ and the combination $(\\log(ff_1/f'f_1'))(ff_1-f'f_1')\\ge 0$."
+            },
+            {
+              "type": "notation",
+              "body": "Thus $$\\frac{dH}{dt}=-D[f]\\le 0,$$ where the entropy-production functional $D[f]$ vanishes iff $ff_1=f'f_1'$ for almost all collisions."
+            },
+            {
+              "type": "check",
+              "body": "Verify $(x-y)\\log(x/y)\\ge 0$ for $x,y\\gt 0$, with equality iff $x=y$. How does that become $ff_1=f'f_1'$?"
+            }
+          ]
+        },
+        {
+          "id": "h-3",
+          "label": "Maxwellian",
+          "left": [
+            "Thus $dE/dt$ is always negative or equal to zero; the latter when $ff_1=f'f_1'$. It must therefore continually approach a minimum, for which $dE/dt=0$, hence $ff_1=f'f_1'$ for (almost) all collisions. That functional equation forces\n$$\\log f = a + b\\cdot(\\text{velocity invariants}) - c\\,(\\text{kinetic energy}),$$\ni.e. Maxwell's distribution $f\\propto e^{-Bx}$ (or $Av^2 e^{-Bv^2}$ in speed variables).",
+            "Thus $E$ approaches a minimum and thereafter remains constant, and the corresponding final value of $f$ is Maxwell's distribution."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Functional equation $f(\\mathbf{v})f(\\mathbf{v}_1)=f(\\mathbf{v}')f(\\mathbf{v}_1')$ for all elastic collisions $\\Leftrightarrow$ $\\log f$ is a collisional invariant $\\Leftrightarrow$ $\\log f$ is a linear combination of $1$, $\\mathbf{v}$, and $|\\mathbf{v}|^2$."
+            },
+            {
+              "type": "notation",
+              "body": "Equilibrium Maxwellian with density $n$, bulk velocity $\\mathbf{u}$, temperature $T$:\n$$f_{\\mathrm{eq}}(\\mathbf{v})=n\\Bigl(\\frac{m}{2\\pi kT}\\Bigr)^{3/2}\\exp\\Bigl(-\\frac{m|\\mathbf{v}-\\mathbf{u}|^2}{2kT}\\Bigr).$$"
+            },
+            {
+              "type": "forward",
+              "body": "Characterizing equilibria by vanishing entropy production is now standard across kinetic theory and irreversible thermodynamics."
+            }
+          ]
+        },
+        {
+          "id": "h-4",
+          "label": "claim",
+          "left": [
+            "It has thus been rigorously proved that, whatever may have been the initial distribution of kinetic energy, in the course of time it must necessarily approach the form found by Maxwell. This proof actually gains much in significance because of its applicability to polyatomic gas molecules. There too one can prove for a certain quantity $E$ that, because of the molecular motion, this quantity can only decrease or in the limiting case remain constant.",
+            "Thus one may prove that, because of the atomic movement in systems consisting of arbitrarily many material points, there always exists a quantity which, due to these atomic movements, cannot increase, and this quantity agrees, up to a constant factor, exactly with the value that I found earlier for the well-known integral $\\int dQ/T$."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Second-law claim",
+              "body": "Boltzmann presents the H-theorem as an analytic proof of the second law, contrasting reversible cycles (where $\\oint dQ/T=0$ is an idealization) with irreversible processes (where the integral is negative). Modern readers note the mismatch: the theorem concerns an *isolated* gas with no heat exchange, and a non-equilibrium entropy $-kH$."
+            },
+            {
+              "type": "why",
+              "body": "The rhetorical force is huge: a mechanical quantity that *must* decrease looks like Clausius's entropy increase. The price is the Stoßzahlansatz and the neglect of recurrence/reversibility issues raised later by Loschmidt (1876) and Zermelo (1896)."
+            },
+            {
+              "type": "forward",
+              "body": "After Loschmidt, Boltzmann reworked the statistical reading of irreversibility in [boltzmann-1877-entropy-probability](boltzmann-1877-entropy-probability): equilibrium as the *most probable* macrostate, $S\\propto\\log W$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "irreversibility",
+      "heading": "Irreversibility and scope",
+      "intro": "Boltzmann compares $E$ with $\\int dQ/T$, notes idealizations, and briefly admits exceptional non-mixing initial data when spatial uniformity is dropped.",
+      "blocks": [
+        {
+          "id": "irr-1",
+          "label": "2nd law",
+          "left": [
+            "This provides an analytical proof of the second law in a way completely different from those attempted so far. Up till now one has attempted to prove that $\\int dQ/T=0$ for reversible cyclic processes, which however does not prove that for an irreversible cyclic process — the only kind that occurs in nature — it is always negative; the reversible process being merely an idealization, which can be approached more or less but never perfectly.",
+            "Here, however, we immediately reach the result that $\\int dQ/T$ is in general negative and zero only in a limiting case."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Clausius's inequality $\\oint \\delta Q/T\\le 0$ for cycles is the macroscopic target. Boltzmann's $dE/dt\\le 0$ for an isolated gas is a *microscopic Lyapunov* statement — stronger in some ways (monotonic non-equilibrium entropy), weaker in others (no heat reservoirs, no general adiabatic process)."
+            },
+            {
+              "type": "why",
+              "body": "By denigrating reversible cycles as unreal idealizations, Boltzmann elevates irreversibility to the generic case — a philosophical stance that fits the H-theorem's one-way arrow."
+            },
+            {
+              "type": "check",
+              "body": "For an isolated gas, $\\delta Q=0$. How then can $\\int dQ/T$ be the right comparison object? What quantity is *actually* decreasing?"
+            }
+          ]
+        },
+        {
+          "id": "irr-2",
+          "label": "exceptions",
+          "left": [
+            "Whatever may have been the initial distribution of states, there is one and only one distribution which will be approached in the course of time. This statement has been proved for the case that the distribution of states was already initially uniform in space.",
+            "It must also be valid when this is not the case — i.e. when the molecules are initially so distributed that in the course of time they mix among themselves more and more, so that after a very long time the distribution of states becomes uniform. This will always be the case, with the exception of very special cases — e.g. when all molecules were initially situated along a straight line and were reflected by the walls onto that line."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Exceptions already in 1872?",
+              "body": "Klein argued Boltzmann saw no exceptions to the H-theorem in 1872 under his stated hypotheses; von Plato stressed this non-uniformity caveat. The quoted exceptions concern failure of *spatial mixing*, not reverse-orbit counterexamples to $dH/dt\\le 0$ under the Stoßzahlansatz."
+            },
+            {
+              "type": "why",
+              "body": "Loschmidt's 1876 velocity-reversal argument is logically sharper: if $H$ decreases along one solution, it increases along the time-reversed solution. Boltzmann's full statistical reply matures around 1877."
+            },
+            {
+              "type": "forward",
+              "body": "Modern kinetic theory replaces \"always\" by theorems with explicit hypotheses (propagation of chaos, Landau damping analogies, hypocoercivity). The 1872 claim remains the conceptual template."
+            }
+          ]
+        },
+        {
+          "id": "irr-3",
+          "label": "omitted",
+          "left": [
+            "The remainder of the memoir develops (i) a discrete-energy illustration replacing integrals by sums; (ii) the Boltzmann equation when $f$ may vary in space and velocity directions are not equivalent; (iii) exact transport coefficients for inverse-fifth-power intermolecular forces (viscosity, heat conduction, diffusion), recovering Maxwell's results; (iv) polyatomic molecules and a discussion of internal vibrations.",
+            "Those sections are omitted in this selected reading. The conceptual core for the path *thermodynamics and statistical mechanics* is the monatomic H-theorem above; the combinatorial reinterpretation of entropy follows in [boltzmann-1877-entropy-probability](boltzmann-1877-entropy-probability)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Maxwell's inverse-fifth-power gas makes the collision integral tractable and yields closed transport equations — a technical triumph of both Maxwell and Boltzmann, less central to the entropy story."
+            },
+            {
+              "type": "forward",
+              "body": "Polyatomic $H$-functionals and equipartition tensions (specific heats) resurface in the quantum era; Einstein's 1907 specific heats and later quantum statistics revise the classical counting Boltzmann assumes here."
+            },
+            {
+              "type": "why",
+              "body": "Marking the cut keeps the reader on the irreversibility argument without drowning in nineteenth-century collision geometry."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

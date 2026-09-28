@@ -1034,10 +1034,10 @@
       "citation": "Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 66 (1872), 275–370",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Boltzmann derives the Boltzmann transport equation and proves the H-theorem: a quantity H built from the velocity distribution decreases monotonically for colliding molecules, yielding the Maxwellian as the equilibrium distribution. The paper founds kinetic irreversibility and the statistical reading of the second law.",
       "prerequisites": [],
-      "estimatedMinutes": 120,
+      "estimatedMinutes": 55,
       "difficulty": 3,
       "tags": [
         "statistical-mechanics",
@@ -1051,14 +1051,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Sitzungsberichte (Austrian Academy; digitized)",
+          "name": "Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften, math.-naturw. Classe, Abt. II (ACDH/Goobi viewer)",
           "url": "https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_66_1872/284/",
-          "edition": "66 (1872), 275–370"
+          "edition": "66 (1872), 275–370; selected monatomic H-theorem core"
         },
-        "attribution": "Working translation from Boltzmann's 1872 German text (US PD).",
-        "notes": "Original German US PD (1872). Fresh working translation; modern copyrighted translations not used.",
+        "attribution": "Working translation from Boltzmann's 1872 German text (US PD), via OEAW ACDH digitization of Sitzungsberichte Bd. 66, II. Abt.",
+        "notes": "Original German US PD (1872). Selected fresh working translation of the monatomic Boltzmann-equation / H-theorem core from page images at the Austrian Academy ACDH viewer (MN_2Abt_66_1872), OCR'd for this project. Not copied from Brush or other modern copyrighted translations. Omitted: discrete-sum illustration in full, inhomogeneous transport & inverse-fifth transport coefficients, polyatomic sections.",
         "scope": "selected"
-      }
+      },
+      "blockCount": 13
     },
     {
       "id": "boltzmann-1877-entropy-probability",
@@ -1071,7 +1072,7 @@
       "citation": "Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 76 (1877), 373–435",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Boltzmann connects thermodynamic entropy to combinatorial probability: the most probable distribution of energy among molecules maximizes W, and S is proportional to log W. This is the conceptual origin of S = k log W and of statistical mechanics as counting microstates.",
       "prerequisites": [
         "boltzmann-1872-h-theorem"
@@ -1090,14 +1091,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Sitzungsberichte (Austrian Academy)",
-          "url": "https://archive.org/details/sitzungsbericht07wigoog",
-          "edition": "76 (1877), 373–435"
+          "name": "Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften, math.-naturw. Classe, Abt. II (ACDH/Goobi viewer)",
+          "url": "https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/377/",
+          "edition": "Wien. Ber. 76 (1877), 373–435; selected combinatorial core"
         },
-        "attribution": "Working translation from Boltzmann's 1877 German text (US PD).",
-        "notes": "Original German US PD (1877). Fresh working translation (selected).",
+        "attribution": "Working translation (selected) from Boltzmann's 1877 German text (US PD), via OEAW ACDH digitization of Sitzungsberichte Bd. 76, II. Abt.",
+        "notes": "Original German US PD (1877). Fresh selected working translation of the discrete combinatorial argument (occupation numbers, multiplicity W / Permutabilität, most probable distribution, S ∝ log W) from page images at the Austrian Academy ACDH viewer (MN_2Abt_76_1877), OCR'd for this project. Not copied from Brush, Sharp & Matschinsky, or other modern copyrighted translations. Omitted: continuous-velocity extensions, polyatomic details, extensive numerical illustrations.",
         "scope": "selected"
-      }
+      },
+      "blockCount": 15
     },
     {
       "id": "gibbs-1876-equilibria",

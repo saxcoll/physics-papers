@@ -2,7 +2,357 @@
   "id": "boltzmann-1877-entropy-probability",
   "title": "On the Relation between the Second Law of the Mechanical Theory of Heat and the Probability Calculus",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Selected working translation of Boltzmann's 1877 combinatorial memoir (US public domain German: Sitzungsberichte Wien 76, 373–435; reprinted Wissenschaftliche Abhandlungen II, 164–223). Left column is an original English working translation for this project from the German text as digitized by the Austrian Academy Goobi/ACDH viewer ([MN_2Abt_76_1877](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/377/), page images OCR'd for this project). It is not copied from Brush, Sharp & Matschinsky (*Entropy* 2015), or other modern copyrighted translations. Display mathematics use modern KaTeX; occupation numbers are standardized as $w_k$ and multiplicity as $W$ (his Permutabilität / $\\mathfrak{P}$). Selection announced in `missing`; continuous-limit and extended applications are omitted.",
+  "missing": "Omitted from this selection: the long continuous-velocity / phase-space development after the discrete combinatorial core; detailed polyatomic and external-force cases; most numerical and tabular illustrations; and peripheral polemical passages. Covered: programme and Loschmidt context; discrete energy elements; occupation numbers and constraints; multiplicity $W$; most probable distribution; Stirling / Lagrange step; $S\\propto\\log W$.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction — probability and the second law",
+      "intro": "Boltzmann opens by tying the second law to probability calculus, then poses the programme of counting state distributions.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "A relation of the second law to the calculus of probability first showed itself when I demonstrated that an analytical proof of that law is possible on no other foundation than one taken from the calculus of probability. (Compare my memoir \"Analytical proof of the second law of the mechanical theory of heat from the theorems on the equilibrium of living force,\" these Sitzungsberichte Bd. 63; further my \"Remarks on some problems of the mechanical theory of heat,\" Section II.)",
+            "This relation received a further confirmation through the proof that an exact demonstration of the theorems on thermal equilibrium succeeds most easily by showing that a certain quantity — which I will again denote by $E$ — can only decrease in consequence of the exchange of living force among the gas molecules, and therefore has its minimum value for the state of thermal equilibrium. (Compare my \"Further studies on the thermal equilibrium among gas molecules.\") Still more clearly does the connection between the second law and the theorems on thermal equilibrium appear through the developments in Section II of my \"Remarks on some problems of the mechanical theory of heat.\""
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "After the H-theorem",
+              "body": "The 1871 \"analytical proof\" and the 1872 $H$-theorem (the 1872 $H$-theorem paper in this collection) already mixed mechanics with probability. Loschmidt's reversibility objection (1876–77) forced a sharper reading: irreversibility is statistical, not absolute."
+            },
+            {
+              "type": "why",
+              "body": "Programme statement: entropy increase *means* passage toward more probable molecular arrangements. The rest of the memoir makes \"more probable\" into a countable combinatorial quantity."
+            },
+            {
+              "type": "forward",
+              "body": "Planck will import this entropy–probability link into radiation theory (Planck's 1901 distribution paper in this collection), writing $S_N=k\\log W$."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "There I also first mentioned the possibility of a quite peculiar method of calculating thermal equilibrium, in the following words: \"It is clear that every single uniform state distribution which arises after a definite time from a given initial state is just as improbable as any single ever so nonuniform state distribution — just as in the game of Lotto every single quintet is just as improbable as the quintet 12345. Only because there are far more uniform than nonuniform state distributions does the greater probability arise that the state distribution becomes uniform with time\"; further: \"One could even calculate the probability of the various state distributions from the ratio of their numbers, which would perhaps lead to an interesting method of calculating thermal equilibrium.\"",
+            "It is thus stated that one can calculate the state of thermal equilibrium by seeking the probability of the various possible states of the system. The initial state will in most cases be a highly improbable one; from it the system will always hasten toward more probable states until at last it reaches the most probable, i.e. that of thermal equilibrium. If we apply this to the second law, we can identify that quantity which one is accustomed to call the entropy with the probability of the corresponding state.",
+            "Think of a system of bodies isolated and not interacting with other bodies — e.g. one body of higher and one of lower temperature and a so-called intermediate body that mediates the heat transfer between them; or, to choose another example, a vessel with absolutely smooth and rigid walls, one half filled with air of lower temperature or pressure, the other half with air of higher temperature or pressure. According to the second law the change must always take place so that the total entropy of all bodies increases; on our present interpretation this means nothing other than that the probability of the total state of all these bodies continually becomes greater: the system of bodies always passes from a less probable to a more probable state."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Free expansion is the pedagogical irreversible process: few microstates look like \"all molecules on one side\"; vastly more look like a uniform fill. Equilibrium = maximum of that count."
+            },
+            {
+              "type": "forward",
+              "body": "The closing sentence is the memoir's thesis: $S\\propto\\log W$. Modern textbooks write $S=k\\log W$ with Boltzmann's constant $k$ fixed by Planck."
+            },
+            {
+              "type": "check",
+              "body": "If every accessible microstate were equally likely, why does \"all molecules in the left half\" become vanishingly rare as $N\\to\\infty$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discrete-model",
+      "heading": "Discrete distribution of energy among molecules",
+      "intro": "Boltzmann replaces continuous kinetic energy by finite energy elements so that distributions can be counted.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "discrete setup",
+          "left": [
+            "I. The number of living forces is discrete. We shall first assume that each molecule is capable of assuming only a definite finite number of velocities — for example the velocities $0$, $1/q$, $2/q$, \\ldots, $p/q$, where $p$ and $q$ are arbitrary finite numbers. In the collision of two molecules an exchange of velocities is to take place, yet so that after the collision each of the two molecules again possesses one of the velocities enumerated above. This fiction corresponds, to be sure, to no realizable mechanical problem, but to a problem that is mathematically much easier to treat, and which immediately passes over again into the problem to be solved when one lets $p$ and $q$ grow to infinity.",
+            "We will for the present, however, introduce instead of the velocity of the molecules their living force (kinetic energy). Each molecule shall be capable of assuming only a finite number of different living forces. For still greater simplification we assume that the series of living forces which each molecule can assume forms an arithmetic progression, for example: $0,\\varepsilon,2\\varepsilon,3\\varepsilon,\\ldots,p\\varepsilon$. The greatest possible living force $p\\varepsilon$ we will denote by $P$.",
+            "Let the number of molecules in our vessel be $n$ (written $\\lambda$ in modern notation below). If we know how many of these molecules possess the living force zero, how many the living force $\\varepsilon$, and so on, we say: the distribution of living force among the molecules, or the *state distribution*, is given to us."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Occupation numbers $w_k\\ge 0$: $$\\sum_{k=0}^{\\infty} w_k=\\lambda,\\qquad \\sum_{k=0}^{\\infty} k\\,w_k=L.$$ Mean energy per molecule: $\\bar{e}=(L/\\lambda)\\varepsilon$."
+            },
+            {
+              "type": "why",
+              "body": "Discreteness is a counting device: with continuous energy the number of microstates would be infinite. Boltzmann later recovers continuous Maxwellian formulae as a limit; Planck (1901) keeps finite $\\varepsilon$ and elevates it to $h\\nu$."
+            },
+            {
+              "type": "context",
+              "body": "\"Living force\" (lebendige Kraft) is the period term for kinetic energy. Molecules are treated as distinguishable for the purpose of assigning which molecule carries how many elements—the classical counting that later conflicts with quantum indistinguishability."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "constraints",
+          "left": [
+            "These living forces are to be distributed among the $n$ molecules in all possible ways, yet so that the total sum of the living force of all molecules is always the same, e.g. equal to $L\\varepsilon$. Denote by $w_0$ the number of molecules whose living force is $0$, by $w_1$ the number whose living force is $\\varepsilon$, by $w_2$ the number with $2\\varepsilon$, and so on. Then $$\\sum_k w_k = n,\\qquad \\sum_k k\\,w_k = L.$$",
+            "I remark at once that it is not now my intention to investigate the laws according to which a state distribution changes through collisions; rather, quite independently of whether and how a state distribution has arisen, I wish to examine its probability — or more precisely, I wish to seek out all combinations possible in distributing the $p+1$ living forces among the $n$ molecules, and then examine how many of these combinations correspond to each state distribution."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Macrostate $\\leftrightarrow$ the list $\\{w_k\\}$. Microstate (complexion) $\\leftrightarrow$ an assignment of a definite integer energy level to each labeled molecule consistent with those $w_k$."
+            },
+            {
+              "type": "check",
+              "body": "For $\\lambda=3$, $L=3$, list all solutions $(w_0,w_1,w_2,w_3)$ of the two constraints. Which distribution looks \"most spread out\"?"
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "complexions",
+          "left": [
+            "Each such mode of distribution, in which the first molecule has a definite living force (e.g. $2\\varepsilon$), the second again a definite one (e.g. $6\\varepsilon$), and so on to the last molecule, we will call a *complexion*, and we easily make each individual complexion vivid by writing down in order the numbers (divided for convenience by $\\varepsilon$) which give the living forces of the individual molecules.",
+            "We now ask for the number $\\mathfrak{P}$ of complexions in which $w_0$ molecules have living force zero, $w_1$ molecules living force $\\varepsilon$, $w_2$ living force $2\\varepsilon$, and so on. That number determines the probability of the state distribution concerned. Since it does not matter *which* molecules have a definite living force, but only *how many*, we can make a state distribution vivid by first writing as many ($w_0$) zeros as there are molecules of living force zero, then as many ($w_1$) ones as molecules of living force $\\varepsilon$, and so on. All these zeros, ones, etc. we will call the *elements* of the state distribution concerned.",
+            "It is now immediately clear that the number $\\mathfrak{P}$ for each state distribution is exactly equal to the number of permutations of which the elements of the state distribution are capable, wherefore we always designate the number $\\mathfrak{P}$ as the *permutability* of the state distribution concerned:\n$$W=\\mathfrak{P}=\\frac{n!}{w_0!\\,w_1!\\,w_2!\\cdots}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Multinomial coefficient: $$W=\\binom{\\lambda}{w_0,w_1,\\ldots}=\\frac{\\lambda!}{\\prod_k w_k!}.$$ Boltzmann's German term *Permutabilität* is exactly this $W$. Planck later uses \"complexion\" for the resonator analogue."
+            },
+            {
+              "type": "derivation",
+              "body": "Choose which $w_0$ of $\\lambda$ molecules have energy $0$: $\\binom{\\lambda}{w_0}$ ways; then which $w_1$ of the rest have energy $\\varepsilon$: $\\binom{\\lambda-w_0}{w_1}$; and so on. The product collapses to $\\lambda!/\\prod w_k!$."
+            },
+            {
+              "type": "why",
+              "body": "Equal a priori weight for each complexion turns $W$ into an unnormalized probability of the macrostate $\\{w_k\\}$."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "example",
+          "left": [
+            "A miniature illustration may make the counting vivid. Boltzmann works through small numerical examples (e.g. few molecules and few energy elements) showing how many complexions correspond to each occupied list $(w_0,w_1,\\ldots)$. Already for three molecules with three energy elements, the \"most mixed\" occupation — one molecule at each of $0$, $\\varepsilon$, and $2\\varepsilon$ — outnumbers the completely ordered ones.",
+            "The distribution with the largest permutability $\\mathfrak{P}$ is the one whose elements admit the greatest number of permutations. We may therefore also call the quantity which we have designated as the probability of a state distribution the *distribution probability*."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "Verify each $W$ above by listing labeled assignments $(e_1,e_2,e_3)$ with $e_i\\in\\{0,\\varepsilon,2\\varepsilon,3\\varepsilon\\}$ and $e_1+e_2+e_3=3\\varepsilon$. Which list corresponds to $(1,1,1,0)$?"
+            },
+            {
+              "type": "why",
+              "body": "Even a toy $\\lambda=3$ shows the combinatorial bias toward spread occupations. Macroscopic $\\lambda$ turns that bias into practical certainty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "most-probable",
+      "heading": "Most probable distribution",
+      "intro": "Equilibrium is the occupation list that maximizes $W$ (or $\\log W$) under the two constraints.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "maximum W",
+          "left": [
+            "Among all state distributions compatible with given $n$ and $L$, that distribution which can be realized in the greatest number of ways — i.e. for which $\\mathfrak{P}$ is greatest — will occur with the greatest probability. We take the state of heat equilibrium to be precisely this most probable distribution.",
+            "It is more convenient to maximize $\\log\\mathfrak{P}$ than $\\mathfrak{P}$ itself. For large $n$ and large $w_k$, Stirling's formula $\\log n!\\approx n\\log n-n$ (Boltzmann writes $n!$ as comparable to $\\sqrt{2\\pi n}\\,(n/e)^n$) yields $$\\log W\\approx n\\log n-\\sum_k w_k\\log w_k,$$ up to terms negligible compared with the leading order."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "$$\\log W=\\log\\lambda!-\\sum_k\\log w_k!\\approx(\\lambda\\log\\lambda-\\lambda)-\\sum_k(w_k\\log w_k-w_k).$$ The $-\\lambda+\\sum w_k$ terms cancel by $\\sum w_k=\\lambda$, leaving $\\log W\\approx\\lambda\\log\\lambda-\\sum w_k\\log w_k$."
+            },
+            {
+              "type": "notation",
+              "body": "Modern Shannon form: maximizing $W$ is equivalent to maximizing the entropy of the discrete distribution $p_k=w_k/\\lambda$, since $$\\frac{1}{\\lambda}\\log W\\approx -\\sum_k p_k\\log p_k.$$"
+            },
+            {
+              "type": "check",
+              "body": "For fixed $\\lambda$, is $\\log W$ larger when the $w_k$ are peaked on one $k$ or spread over many $k$? Why does the energy constraint $\\sum k w_k=L$ prevent total spreading?"
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "Lagrange",
+          "left": [
+            "To find the maximum of $\\log W$ subject to $\\sum w_k=n$ and $\\sum k w_k=L$, introduce undetermined multipliers and vary the $w_k$. The condition for a stationary value gives $$-\\log w_k = h + \\ell k,$$ hence $$w_k = A\\,e^{-\\ell k},$$ where $A=e^{-h}$ is fixed by the constraint on $n$.",
+            "Writing $x=e^{-\\ell}$, one has $w_k=w_0 x^k$. The ratio of successive occupations is constant: $w_{k+1}/w_k=x$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Stationarity: $\\partial/\\partial w_k\\bigl(\\log W-h\\sum w_j-\\ell\\sum j w_j\\bigr)=0$ yields $-\\log w_k-1-h-\\ell k=0$ if one keeps the finer Stirling derivative $\\partial(w\\log w)/\\partial w=\\log w+1$; the \"$+1$\" is absorbed into a redefinition of $h$. Either way $w_k\\propto e^{-\\ell k}$."
+            },
+            {
+              "type": "notation",
+              "body": "Geometric occupation law: $w_k=w_0\\,x^k$ with $x=e^{-\\ell}\\lt 1$. Normalization $\\sum w_k=\\lambda$ and energy $\\sum k w_k=L$ fix $w_0$ and $x$ (hence $\\ell$) in terms of $\\lambda$ and $L$."
+            },
+            {
+              "type": "why",
+              "body": "This is the discrete Maxwell–Boltzmann law for energy levels $k\\varepsilon$: exponential decay of occupation with energy."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "temperature link",
+          "left": [
+            "The mean number of energy elements per molecule is $$\\frac{L}{n}=\\frac{x}{1-x}$$ (for the geometric series appropriate when the upper limit on $k$ may be taken infinite). Thus $x$, and therefore $\\ell$, is determined by the mean energy alone.",
+            "Comparing with the known relation between mean kinetic energy and absolute temperature in the kinetic theory of gases, one identifies $\\ell$ with a quantity proportional to $1/T$. The most probable discrete distribution is therefore the exponential (Boltzmann) distribution at the temperature fixed by the total energy. We also see that the state distribution found by us as the most probable is precisely that which corresponds to thermal equilibrium."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With $p_k=(1-x)x^k$ and energy $e_k=k\\varepsilon$, $$\\langle e\\rangle=\\frac{x}{1-x}\\,\\varepsilon.\\quad\\text{Set }x=e^{-\\varepsilon/(kT)}\\text{ to recover }\\langle e\\rangle=\\frac{\\varepsilon}{e^{\\varepsilon/(kT)}-1},$$ the mean energy of a classical harmonic oscillator with discrete levels—or, for $\\varepsilon\\ll kT$, $\\langle e\\rangle\\approx kT$."
+            },
+            {
+              "type": "forward",
+              "body": "Planck's resonator calculation (Planck's 1901 distribution paper in this collection) uses the same geometric occupations, but for $P$ energy elements among $N$ resonators, and keeps $\\varepsilon=h\\nu$ finite."
+            },
+            {
+              "type": "check",
+              "body": "Show $\\sum_{k=0}^\\infty k x^k=x/(1-x)^2$ for $|x|\\lt 1$, and deduce $L/\\lambda=x/(1-x)$ when $w_k\\propto x^k$."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "toward continuum",
+          "left": [
+            "If instead of the living force one writes on the tickets in the urn the three velocity components $u,v,w$, with equal numbers of tickets for equal cells $du\\,dv\\,dw$, and lets the energy element become infinitesimal while refining the bins, the same maximizing procedure yields a continuous distribution of molecular velocities. That limiting distribution is Maxwell's law.",
+            "Boltzmann calls the quantity which differs from the logarithm of the permutability only by a constant additive — and which for the continuum limit becomes\n$$\\Omega = -\\int f\\log f\\,du\\,dv\\,dw$$\n— the *measure of permutability* (*Permutabilitätsmass*). Suppressing the additive constant has the further advantage that the total measure of permutability of the union of two bodies equals the sum of the measures of each body separately. The discrete combinatorial argument is therefore not a rival to Maxwell's law but its foundation."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Maxwell speed law: $f(v)\\,dv\\propto v^2 e^{-mv^2/(2kT)}\\,dv$. Energy form for a single quadratic degree of freedom is pure exponential $e^{-e/kT}$; the $e^{1/2}$ factor comes from the volume of the momentum shell in 3D."
+            },
+            {
+              "type": "context",
+              "body": "Maxwell (1860) postulated the speed law; Boltzmann's 1877 counting explains *why* that law is overwhelmingly preferred among all distributions of fixed energy."
+            },
+            {
+              "type": "forward",
+              "body": "The 1872 $H$-theorem already selected the Maxwellian as the unique stationary point of $H$. Here the same Maxwellian appears as the maximizer of $W$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entropy",
+      "heading": "Entropy proportional to the logarithm of the probability",
+      "intro": "Boltzmann identifies thermodynamic entropy with $\\log W$ evaluated at the most probable distribution.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "S ∝ log W",
+          "left": [
+            "We have now computed, for every state distribution, a number $W=\\mathfrak{P}$ that measures how many complexions realize it, and we have found the distribution that maximizes $W$. It remains to connect $W$ with the entropy of the mechanical theory of heat.",
+            "I find that the entropy of the gas is proportional to the logarithm of the permutability of the state distribution that prevails. Writing $\\Omega$ for the entropy (up to an additive constant and a conventional choice of units), $$\\Omega=\\mathrm{const.}\\times\\log W.$$ In particular, for the most probable distribution this $\\Omega$ agrees with the thermodynamic entropy of the gas in thermal equilibrium."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern form: $$S=k\\log W,$$ with $k$ Boltzmann's constant. Boltzmann here states proportionality; the universal factor $k$ is fixed later by matching $pV=NkT$ and heat capacities (Planck evaluates $k$ numerically in 1900–01)."
+            },
+            {
+              "type": "why",
+              "body": "Logarithm is forced by extensivity: for two independent systems $W_{\\mathrm{tot}}=W_1 W_2$, so $\\log W$ adds while $W$ multiplies—matching $S_1+S_2$."
+            },
+            {
+              "type": "forward",
+              "body": "This is the conceptual origin of the formula carved on Boltzmann's tombstone. Einstein (1905 Brownian / photoelectric) and Planck (1901) both lean on $S\\propto\\log W$."
+            }
+          ]
+        },
+        {
+          "id": "s3-1b",
+          "label": "additivity",
+          "left": [
+            "The choice of the logarithm is not arbitrary. If two gases are independent, the number of complexions of the combined system is the product $W_1 W_2$ of the separate numbers. The entropy of the combination must be the sum of the entropies. The unique continuous function converting products into sums is the logarithm: $\\log(W_1 W_2)=\\log W_1+\\log W_2$.",
+            "Hence any definition of entropy that is both additive for independent systems and determined by the complexion count must be proportional to $\\log W$. (Boltzmann notes the same additivity advantage for the continuum *Permutabilitätsmass* when the additive constant is dropped.)"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Cauchy's functional equation on positives: $f(xy)=f(x)+f(y)$ with mild regularity $\\Rightarrow f(x)=c\\log x$. Thermodynamics fixes the sign ($c\\gt 0$ so larger $W$ means larger $S$) and later experiments fix $c=k$."
+            },
+            {
+              "type": "check",
+              "body": "Why would defining entropy as proportional to $W$ itself (without the log) ruin extensivity for two identical gases?"
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "entropy increase",
+          "left": [
+            "The second law now receives a transparent probabilistic reading. When an isolated gas starts from a state distribution that is not the most probable one, molecular motions will, with overwhelming probability, carry it toward distributions of larger $W$. Since $\\Omega\\propto\\log W$, the entropy increases until the maximum — thermal equilibrium — is reached.",
+            "A return to a markedly less probable distribution is not dynamically impossible, but its probability is vanishingly small for macroscopic $n$. The irreversibility asserted by the second law is therefore not absolute, but practical certainty for systems of many molecules. One is entitled to say: the state distribution which among all is the most probable corresponds to thermal equilibrium — yet one is not entitled to put this forward as something self-evident without first defining very carefully what is meant by the most probable state distribution."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Direct answer to Loschmidt: velocity reversal would decrease $W$, but such initial conditions are fantastically rare among microstates consistent with a macroscopic description. Cf. the $H$-theorem discussion in the 1872 $H$-theorem paper in this collection."
+            },
+            {
+              "type": "why",
+              "body": "Statistical mechanics is born here as *counting*: thermodynamics' arrow is the gradient of $\\log W$ on the space of macrostates."
+            },
+            {
+              "type": "check",
+              "body": "If $W_{\\mathrm{eq}}/W_{\\mathrm{init}}=e^{10^{23}}$, how many times larger is $\\Omega_{\\mathrm{eq}}-\\Omega_{\\mathrm{init}}$ than $\\log 10$, up to the constant of proportionality?"
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "equilibrium entropy",
+          "left": [
+            "For the most probable (geometric) distribution one may substitute $w_k=w_0 x^k$ into $\\log W\\approx n\\log n-\\sum w_k\\log w_k$ and express the result in terms of $n$ and $L$ alone. The entropy of equilibrium then becomes a definite function of the total energy and molecule number — recovering, in the appropriate continuous limit, the entropy formulae of the kinetic theory of gases.",
+            "Thus the combinatorial definition is not a mere analogy: it yields the same equilibrium entropy that thermodynamics assigns to the gas, while also explaining *why* that entropy increases in irreversible processes."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "With $p_k=(1-x)x^k$ and $L/\\lambda=x/(1-x)$, $$\\frac{1}{\\lambda}\\log W\\approx -\\sum p_k\\log p_k=-\\log(1-x)-\\frac{x}{1-x}\\log x.$$ Substituting $x$ from the mean energy gives $S=S(U,N)$ matching the Sackur-like kinetic-theory entropy up to additive constants fixed by the continuous limit."
+            },
+            {
+              "type": "forward",
+              "body": "Quantum statistics later changes the counting ($W$ for indistinguishable particles), but keeps $S=k\\log W$. Bose (1924) and Fermi–Dirac rewrite the complexion count; the Boltzmann 1877 link remains the template."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "heading": "Closing remarks on the selection",
+      "blocks": [
+        {
+          "id": "close-1",
+          "label": "scope",
+          "left": [
+            "The remainder of the memoir extends the same ideas from the discrete energy-element model to continuous velocity distributions, discusses more complicated molecular models, and compares the combinatorial entropy with earlier results from the kinetic theory. Those developments reinforce the identification $\\Omega\\propto\\log W$ but do not change the logical core presented above.",
+            "*(Editorial close of selection.)* The blocks above cover the discrete combinatorial argument: occupation numbers, multiplicity $W$, the most probable distribution, and entropy as $\\log W$."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Full text: Sitzungsberichte Wien 76 (1877), 373–435; WA II (1909), 164–223. Digitized German: Austrian Academy ACDH viewer [MN_2Abt_76_1877](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/377/)."
+            },
+            {
+              "type": "forward",
+              "body": "Read next for the quantum reuse of this counting: Planck's 1901 distribution paper in this collection. Prerequisite kinetic irreversibility: the 1872 $H$-theorem paper in this collection."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
