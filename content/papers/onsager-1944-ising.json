@@ -2,7 +2,208 @@
   "id": "onsager-1944-ising",
   "title": "Crystal Statistics I. A Two-Dimensional Model with an Order-Disorder Transition",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Paraphrase only — Phys. Rev. 65, 117–149 (1944) may still be under US copyright. Open https://doi.org/10.1103/PhysRev.65.117 alongside this page. This reader covers a *selected* pedagogical slice: Ising setup, transfer-matrix idea, exact $T_c$ from $\\sinh(2J/kT_c)=1$ (isotropic), and the logarithmic specific-heat singularity. Onsager’s full quaternion / eigenvalue algebra, elliptic-integral free energy, boundary tension, and Kaufman spinor rewrite are omitted — announced selection, not a stub.",
+  "sections": [
+    {
+      "id": "setup",
+      "heading": "Why an exact 2D model?",
+      "intro": "Onsager (Yale; received 4 October 1943) computes the zero-field partition function of the two-dimensional Ising ferromagnet exactly. The paper’s algebraic bulk is out of scope here; we track the physical setup and the results that reshaped phase-transition theory.",
+      "blocks": [
+        {
+          "id": "set-1",
+          "label": "p. 117",
+          "left": [
+            "First-order phase changes (finite latent heat) can often be attacked by approximating the partition functions of each phase. Continuous transitions — Curie points, the helium λ-transition, order–disorder in alloys — are harder: thermodynamic functions may be *non-analytic*, so series expansions converge poorly near the singular point. Onsager’s programme is to solve a simplified crystal model exactly, however cartoonish, that still exhibits a genuine order–disorder transition."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "1944 landscape",
+              "body": "Ising (1925) solved the *1D* chain: no finite-$T$ transition. Peierls argued a 2D transition should exist. Kramers & Wannier (1941) located $T_c$ for the square lattice by a duality argument and framed the transfer-matrix eigenvalue problem Onsager solves. Exact free energies for interacting lattice models were almost nonexistent."
+            },
+            {
+              "type": "why",
+              "body": "An exact singularity teaches what approximations may miss: here a divergent specific heat with *no* latent heat — a continuous transition with an essential thermodynamic singularity."
+            },
+            {
+              "type": "forward",
+              "body": "The 2D Ising model became the paradigm of the Ising universality class; Onsager’s $\\alpha=0$ (log) specific heat is the exact exponent that renormalisation-group and conformal-field theories later organise."
+            }
+          ]
+        },
+        {
+          "id": "set-2",
+          "label": "model",
+          "left": [
+            "The model: a rectangular lattice of scalar “spins” $\\sigma=\\pm 1$ (Ising’s ferromagnet), with nearest-neighbour couplings that may differ along the two axes — energy contributions $-J\\sigma\\sigma'$ horizontally and $-J'\\sigma\\sigma'$ vertically. No magnetic field. The partition function sums $e^{-\\beta E}$ over all $2^{N}$ spin configurations of an $N$-site crystal. Onsager treats a long cylindrical strip of finite width $n$, then sends $n\\to\\infty$ (an integral replacing a discrete mode sum)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Hamiltonian (zero field) $$H = -J\\sum_{\\langle ij\\rangle_{\\hat{x}}}\\sigma_i\\sigma_j - J'\\sum_{\\langle ij\\rangle_{\\hat{y}}}\\sigma_i\\sigma_j,$$ with $\\beta=1/kT$ and $K=\\beta J$, $K'=\\beta J'$. Isotropic square lattice: $J'=J$, $K'=K$. Partition function $Z=\\sum_{\\{\\sigma\\}}e^{-\\beta H}$."
+            },
+            {
+              "type": "context",
+              "body": "Onsager notes the lattice is a better cartoon of 2D adsorption / order–disorder than of real 3D ferromagnets, but the mathematical existence of a transition is the point. Hexagonal and honeycomb cases follow by dual / star-triangle maps (deferred in the paper)."
+            },
+            {
+              "type": "check",
+              "body": "Show that flipping every spin $\\sigma\\to -\\sigma$ leaves $H$ invariant when $B=0$. Why does that symmetry force the magnetisation to vanish in any finite system, even below $T_c$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer",
+      "heading": "Transfer matrix and the free energy",
+      "intro": "Following Kramers and Wannier, Onsager reduces $Z$ to the largest eigenvalue of a transfer operator. Full diagonalisation (quaternion algebra → products of $2\\times 2$ problems) is omitted; the eigenvalue idea is not.",
+      "blocks": [
+        {
+          "id": "tm-1",
+          "label": "transfer matrix",
+          "left": [
+            "Build the lattice row by row. Let a row configuration be a string $C=(\\sigma_1,\\ldots,\\sigma_n)$ of $n$ spins. The Boltzmann weight coupling row $C$ to the next row $C'$ defines a $2^n\\times 2^n$ *transfer matrix* $V(C,C')$. For a cylinder of $m$ rows with periodic closure along the length, $$Z = \\mathrm{Tr}\\,V^{m}.$$ If the eigenvalues of $V$ are $\\lambda_1\\ge\\lambda_2\\ge\\cdots$, then for large $m$ $$Z \\sim \\lambda_1^{m},$$ so the free energy per site is determined by the *largest* eigenvalue alone."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Largest-eigenvalue thermodynamics",
+              "body": "Exact: $Z=\\sum_a \\lambda_a^{m}$. For $m\\to\\infty$ with a gap $\\lambda_1>|\\lambda_2|$, $$\\frac{1}{m}\\log Z = \\log\\lambda_1 + O\\!\\left(\\left(\\frac{\\lambda_2}{\\lambda_1}\\right)^{m}\\right).$$ Free energy density $f=-kT\\lim (Nm)^{-1}\\log Z$ with $N=n$ sites per row becomes $$f = -\\frac{kT}{n}\\log\\lambda_1(K,K';n)$$ in the long-cylinder limit. Onsager’s labour is computing $\\lambda_1$."
+            },
+            {
+              "type": "notation",
+              "body": "Schematically $V = V_{\\mathrm{vert}}V_{\\mathrm{horiz}}$: one factor for vertical bonds between rows, one for horizontal bonds within a row. Onsager emphasises abstract operator algebra over writing the huge matrix explicitly."
+            },
+            {
+              "type": "why",
+              "body": "Thermodynamics needs only $\\lambda_1(T)$. Critical singularities arise when the analytic structure of $\\lambda_1$ (or of the density of its logarithms in the $n\\to\\infty$ limit) changes with $T$."
+            }
+          ]
+        },
+        {
+          "id": "tm-2",
+          "label": "solution idea",
+          "left": [
+            "Onsager expands the transfer operators in a basis of an algebra that decomposes into direct products of quaternion algebras. Representations reduce to sums of products of two-dimensional problems; secular roots become products of roots of quadratic equations. Sending the strip width $n\\to\\infty$ replaces mode sums by integrals, evaluated with elliptic substitutions. The Kramers–Wannier duality appears as an automorphism of that algebra."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "This paragraph is a map of the *omitted* machinery. Kaufman (1949) later rewrote the solution with anti-commuting spinor (free-fermion) operators — the route most modern textbooks follow. Either path yields the same $T_c$ and the same free-energy integral."
+            },
+            {
+              "type": "forward",
+              "body": "Modern one-liner: the 2D Ising model is a free fermion after a Jordan–Wigner transform; the transfer matrix is diagonal in momentum modes with energies $\\cosh\\varepsilon(q)=\\cdots$. Onsager’s quaternion language is the 1944 ancestor of that diagonalisation."
+            },
+            {
+              "type": "why",
+              "body": "Reader scope stops before the algebra: what matters pedagogically is that an exact $\\lambda_1$ exists and that duality pins $T_c$ *before* the full integral is written."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "critical",
+      "heading": "Exact critical temperature",
+      "intro": "For the infinite rectangular lattice the transition sits where $\\sinh(2K)\\sinh(2K')=1$. Isotropically that is $\\sinh(2J/kT_c)=1$.",
+      "blocks": [
+        {
+          "id": "tc-1",
+          "label": "duality",
+          "left": [
+            "Kramers and Wannier had shown that the square-lattice Ising model maps to a dual model at a different coupling. High temperature (disordered, small $K$) maps to low temperature (ordered, large dual $K^{*}$), and vice versa. A unique critical point, if it exists, must lie at the *self-dual* coupling where the two descriptions coincide. Onsager’s exact solution confirms that self-dual point is the true transition."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Dual coupling",
+              "body": "Define the dual $K^{*}$ by $$\\sinh(2K^{*})\\,\\sinh(2K)=1$$ (equivalently $e^{-2K^{*}}=\\tanh K$). For a rectangular lattice with couplings $K$, $K'$ the self-dual critical condition is $$\\sinh(2K_c)\\,\\sinh(2K'_c)=1.$$ Onsager cites this as the temperature $T_c$ of the order–disorder transition."
+            },
+            {
+              "type": "why",
+              "body": "Duality locates $T_c$ with almost no spectral work: the hard part is proving a singularity *exists* there and computing its type. Onsager does both."
+            },
+            {
+              "type": "context",
+              "body": "Kramers–Wannier (Phys. Rev. 60, 252, 1941) conjectured the location; Onsager proves the thermodynamics are singular exactly there."
+            }
+          ]
+        },
+        {
+          "id": "tc-2",
+          "label": "eq. Tc",
+          "left": [
+            "For equal couplings $J'=J$ the critical condition collapses to $$\\sinh\\!\\left(\\frac{2J}{kT_c}\\right)=1.$$ Solving, $$\\frac{kT_c}{J} = \\frac{2}{\\mathrm{arsinh}\\,1} = \\frac{2}{\\ln(1+\\sqrt{2})}\\approx 2.269.$$ Below $T_c$ the infinite lattice develops spontaneous order; above $T_c$ correlations decay and the magnetisation vanishes."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Isotropic $T_c$",
+              "body": "Set $K=K'$ in $\\sinh(2K)\\sinh(2K')=1$: $$\\sinh^{2}(2K_c)=1 \\implies \\sinh(2K_c)=1$$ (positive root). Then $2K_c=\\mathrm{arsinh}\\,1=\\ln(1+\\sqrt{2})$, because $$\\sinh x=\\frac{e^{x}-e^{-x}}{2}=1 \\implies e^{x}=1+\\sqrt{2}$$ after solving the quadratic in $e^{x}$. Hence $$K_c=\\frac{J}{kT_c}=\\tfrac{1}{2}\\ln(1+\\sqrt{2}), \\qquad \\frac{kT_c}{J}=\\frac{2}{\\ln(1+\\sqrt{2})}.$$"
+            },
+            {
+              "type": "check",
+              "body": "Numerically verify $\\sinh(2/\\ln(1+\\sqrt{2}))=1$. Compare $kT_c/J\\approx 2.269$ with the mean-field Curie temperature $kT_c^{\\mathrm{(MF)}}/J=4$ for coordination number $z=4$. Why is mean field too high?"
+            },
+            {
+              "type": "forward",
+              "body": "Spontaneous magnetisation $M\\propto (T_c-T)^{1/8}$ was announced by Onsager later (and proved with Kaufman); *not* in this 1944 free-energy paper. Critical exponents $\\beta=1/8$, $\\eta=1/4$, $\\nu=1$, $\\alpha=0$ (log) define 2D Ising universality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "specific-heat",
+      "heading": "Logarithmic specific heat",
+      "blocks": [
+        {
+          "id": "sh-1",
+          "label": "C ~ log",
+          "left": [
+            "The internal energy $U(T)$ of the infinite crystal is continuous through $T_c$ — no latent heat. The specific heat, however, diverges as $$C \\sim -\\log\\lvert T-T_c\\rvert$$ on both sides of the transition. For strips of finite width $n$, the specific-heat peak stays finite but its maximum grows linearly with $\\log n$, approaching the infinite-volume divergence as the base widens."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With free energy per site $f(T)$, $$U = f - T\\frac{\\partial f}{\\partial T}, \\qquad C = -T\\frac{\\partial^{2} f}{\\partial T^{2}}.$$ Onsager’s elliptic-integral formula for $f$ has a modulus $k(T)$ that passes through $k=1$ at $T_c$; the second $T$-derivative produces a logarithm. Exponent language: $\\alpha=0$ with a log correction, not a power $|t|^{-\\alpha}$."
+            },
+            {
+              "type": "why",
+              "body": "Continuity of $U$ with divergent $C$ is the exact avatar of a *continuous* (second-order) transition. Kramers & Wannier had conjectured the log; Onsager confirms it."
+            },
+            {
+              "type": "context",
+              "body": "Finite-$n$ cylinders are warm-up spectra in the paper; the $\\log n$ growth of $C_{\\max}$ is an early finite-size scaling result."
+            }
+          ]
+        },
+        {
+          "id": "sh-2",
+          "label": "scope",
+          "left": [
+            "Also computed, but not annotated here: the free energy of a (01) domain wall between oppositely ordered regions, and from it the mean ordered length of a finite-width strip, $(\\mathrm{e}^{2K}\\tanh 2K')^{n}$. The full closed-form free-energy integral, the complete eigenvalue spectrum, and the algebraic reduction occupy most of the 33 pages."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Kaufman (Phys. Rev. 76, 1232, 1949); Kaufman–Onsager spin correlations; Yang’s proof of $M=(1-k^{2})^{1/8}$; modern CFT / SLE treatments of 2D Ising. Lattice QCD and numerics still use Onsager’s $T_c$ and exponents as benchmarks."
+            },
+            {
+              "type": "context",
+              "title": "What this reader omits",
+              "body": "Explicit quaternion generators, transforming matrices, elliptic-integral free energy, boundary tension algebra, anisotropic integral formulas, and Kaufman spinors. Uncertain without the APS PDF open: minor constant factors in finite-$n$ formulae. Prefer the Physical Review original for any equation-level citation."
+            },
+            {
+              "type": "check",
+              "body": "If $C\\sim -\\log|t|$ with $t=(T-T_c)/T_c$, does the entropy $S=\\int C\\,dT/T$ stay finite through $T_c$? Why is that compatible with a continuous transition?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -2,7 +2,225 @@
   "id": "cockcroft-walton-1932",
   "title": "Disintegration of Lithium by Swift Protons",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Paraphrase only — the 1932 Royal Society text may still be under US copyright. Open the original at https://doi.org/10.1098/rspa.1932.0133 alongside this page (Proc. R. Soc. A 137, 229–242; full journal title: *Experiments with high velocity positive ions. II*). Left-column wording is ours. A short Nature letter under the display title (https://doi.org/10.1038/129649a0) announced the lithium result earlier the same year.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "1. Introduction",
+      "intro": "Cockcroft and Walton place proton bombardment opposite the usual α-induced transmutations: now the projectile is light and positive, and the ejected fragments are α-particles.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "§ 1",
+          "left": [
+            "In a previous paper they described an apparatus producing steady beams of positive ions with energies up to about $700\\,\\mathrm{keV}$. Here they report that protons above roughly $150\\,\\mathrm{keV}$ can disintegrate a considerable number of elements. Earlier artificial disintegration used α-particle beams; those reactions typically ejected a proton (sometimes with γ-rays). Under proton bombardment, they find α-particles emitted from many targets — “in a sense the reverse process to the α-particle transformation.”"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Cavendish, 1932",
+              "body": "Built under Rutherford at Cambridge. Gamow’s tunnelling theory (and Gurney–Condon) had shown barriers are penetrable at energies far below classical heights — motivating kilovolt, not megavolt, accelerators. Paper I (Proc. R. Soc. A 136, 619) is the voltage-multiplier / discharge-tube method later called the Cockcroft–Walton accelerator."
+            },
+            {
+              "type": "why",
+              "body": "Framing the work as the *inverse* of α capture/emission tells the reader what to look for: helium nuclei out when hydrogen nuclei go in."
+            },
+            {
+              "type": "forward",
+              "body": "Together with Chadwick’s neutron (1932) and the Lawrence cyclotron programme, this paper opens controlled accelerator-based nuclear physics — “splitting the atom” in the popular press."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "heading": "2. The experimental method",
+      "blocks": [
+        {
+          "id": "method-1",
+          "label": "§ 2",
+          "left": [
+            "Hydrogen canal-ray ions are accelerated by up to $600\\,\\mathrm{kV}$ and enter a lead-shielded chamber. A metal target sits at $45^\\circ$ to the beam; opposite its centre, a side tube carries either a zinc-sulphide scintillation screen or a mica window. First lithium runs used a ~5 cm Li target with the ZnS surface inside the vacuum, ~5 cm from the target centre, plus a mica sheet of ~1.4 cm air-equivalent stopping power between target and screen — enough to stop scattered protons (max proton range at $600\\,\\mathrm{keV}$ ~1 cm air) while passing faster α-particles."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "ZnS scintillation counting is Rutherford’s classic α detector. “Stopping power in cm of air” converts absorber thickness to an equivalent air range — the practical energy/range language of 1930s nuclear physics."
+            },
+            {
+              "type": "why",
+              "body": "The mica barrier is the key cut against a false positive: beam protons themselves must not reach the screen."
+            }
+          ]
+        },
+        {
+          "id": "method-2",
+          "label": "beam & voltage",
+          "left": [
+            "Target current (up to ~5 µA) is read on a galvanometer; a ~700 G magnetic field suppresses secondary-electron emission that would inflate the apparent ion current. Rough magnetic analysis suggests about half the current is protons and half $\\mathrm{H}_2^+$ molecular ions. Accelerating voltage is monitored via the transformer/rectifier chain and checked with a large sphere gap, then corrected (~15% effects from geometry) against magnetic deflection of the proton beam itself."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Voltage metrology matters: claimed kilovolt figures are tied to magnetic $B\\rho$ of the beam, not only to the sphere gap."
+            },
+            {
+              "type": "check",
+              "body": "Why does secondary-electron emission from the target bias a current measurement of “how many protons hit,” and how does a magnetic field help?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lithium",
+      "heading": "3. The disintegration of lithium",
+      "intro": "The headline result: bright α-like scintillations from Li under ~125 kV protons, range ~8.4 cm, confirmed by cloud chamber and ionisation-chamber Bragg behaviour.",
+      "blocks": [
+        {
+          "id": "li-1",
+          "label": "discovery",
+          "left": [
+            "With ~1 µA on the target, raising the potential to $125\\,\\mathrm{kV}$ produced bright scintillations (~5 per minute per µA), vanishing when the proton beam was cut off or blocked. Appearance matched α scintillations. Replacing the internal screen by a 2 cm-stopping mica window plus external ZnS and calibrated mica absorbers showed a well-defined particle range of about 8 cm, scarcely changing between 250 and 500 kV. Tracks in a Shimizu expansion chamber agreed. They conclude they are seeing α-particles from lithium, with the mass-7 isotope breaking into two α-particles."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern reaction (ground-state channel): $$^{7}\\mathrm{Li}+p \\rightarrow {}^{4}\\mathrm{He}+{}^{4}\\mathrm{He}+Q,\\qquad Q\\approx 17.3\\,\\mathrm{MeV}.$$"
+            },
+            {
+              "type": "why",
+              "body": "Range nearly independent of bombarding voltage already hints that most of the α kinetic energy comes from the *mass defect*, not from the proton’s few hundred keV."
+            },
+            {
+              "type": "context",
+              "body": "The Nature letter of 30 April 1932 (same authors) is the first public announcement; this Proc. paper (received 15 June) is the detailed account."
+            }
+          ]
+        },
+        {
+          "id": "li-2",
+          "label": "range 8.4 cm",
+          "left": [
+            "An ionisation chamber, amplifier, and oscillograph (Wynn-Williams–Ward style) gave rate vs absorber curves. Comparing with ThC α-particles, they fix the range at $8.4\\,\\mathrm{cm}$ air. Oscillograph “kick” sizes follow a Bragg-like rise as absorbers eat into the range; maximum kicks match polonium α-particles in the same chamber. That equality, plus kick uniformity, rules out protons — a proton’s maximum ionisation is less than 40% of an α’s. Yield vs voltage rises roughly exponentially at low $V$ and more linearly above ~300 kV. For a thick Li target they estimate ~1 disintegration per $10^9$ protons at 250 kV and ~10 per $10^9$ at 500 kV (assuming isotropic emission and no effect from molecular ions)."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Range → energy",
+              "body": "An $8.4\\,\\mathrm{cm}$ air range for $^{4}\\mathrm{He}$ corresponds (1930s range–energy tables) to roughly $8.6\\,\\mathrm{MeV}$ per α. Two α’s share ~$17.2\\,\\mathrm{MeV}$ in the CM frame if emitted back-to-back from a nearly-at-rest $^8\\mathrm{Be}^*$ compound system."
+            },
+            {
+              "type": "notation",
+              "body": "Thick-target yield integrates the tunnelling probability over all proton energies from $E_\\mathrm{max}$ down to zero as the beam slows in the Li — hence the call for thin-target “excitation functions.”"
+            },
+            {
+              "type": "check",
+              "body": "If the proton brings only $0.5\\,\\mathrm{MeV}$ but each α carries ~$8.6\\,\\mathrm{MeV}$, where does the extra kinetic energy come from?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interpretation",
+      "heading": "4. Interpretation — mass defect and $E=mc^{2}$",
+      "intro": "The energy-balance check against Costa’s $^{7}\\mathrm{Li}$ mass, plus a two-screen coincidence test that the α-particles come in pairs.",
+      "blocks": [
+        {
+          "id": "interp-1",
+          "label": "mass balance",
+          "left": [
+            "The working hypothesis: $^7\\mathrm{Li}$ captures a proton; the mass-8 system breaks into two α-particles. Momentum conservation then gives each α the same energy. From the observed range, about $17.2\\,\\mathrm{MeV}$ is liberated. Using Costa’s $^7\\mathrm{Li}$ mass $7.0104\\pm 0.003$ (atomic mass units of the day), proton mass $1.0072$, and two $^4\\mathrm{He}$ at $8.0022$ total, $$\\Delta m = 7.0104 + 1.0072 - 8.0022 = 0.0154 \\pm 0.003,$$ equivalent to $(14.3\\pm 2.7)\\times 10^6$ electron-volts. Within the mass uncertainty, the observed α energies are consistent with the hypothesis — a direct $E=mc^2$ check on a controlled nuclear reaction."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Modern $Q$-value check",
+              "body": "With today’s masses, $$Q = \\bigl[m({}^{7}\\mathrm{Li})+m(p)-2m(\\alpha)\\bigr]c^{2}\\approx 17.35\\,\\mathrm{MeV}.$$\n\nConversion used historically: $1\\,\\mathrm{amu}\\,c^{2}\\approx 931\\,\\mathrm{MeV}$ (they used the then-standard factor yielding $0.0154\\rightarrow 14.3\\,\\mathrm{MeV}$). Bainbridge’s later $^7\\mathrm{Li}$ mass (~7.0130) raised $\\Delta m$ to ~0.018, matching $17.2\\,\\mathrm{MeV}$ closely — as Cockcroft later recounted."
+            },
+            {
+              "type": "why",
+              "body": "This is why the paper is celebrated beyond “first accelerator transmutation”: it tests Einstein’s mass–energy relation with laboratory control of both sides of the ledger."
+            },
+            {
+              "type": "context",
+              "body": "The Nobel presentation speech (1951) singles out this energy analysis as a satisfactory confirmation of $E=mc^{2}$ within experimental error; sharper mass spectrometry afterward made the agreement quantitative."
+            },
+            {
+              "type": "check",
+              "body": "Compute $0.0154\\times 931\\,\\mathrm{MeV}$. Compare to $17.2\\,\\mathrm{MeV}$. How large is Costa’s $\\pm 0.003\\,\\mathrm{amu}$ error bar in MeV, and does it cover the gap?"
+            }
+          ]
+        },
+        {
+          "id": "interp-2",
+          "label": "coincidences",
+          "left": [
+            "If two α-particles fly apart nearly back-to-back, two ZnS screens on opposite sides of a tiny Li deposit on thin mica should show time coincidences. With tape-recorded key taps (and a buzzer so observers could not hear each other), they find the coincidence rate far above random: data match ~25% of B-screen events having a partner in A — the fraction expected from geometry and screen efficiency. Strong evidence the α-particles are emitted in pairs."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Pair emission closes the kinematics: one α alone could not conserve both energy and momentum for $^7\\mathrm{Li}+p\\rightarrow\\alpha+X$ with $X$ light unless $X$ were another α (or something of similar mass)."
+            },
+            {
+              "type": "forward",
+              "body": "Dee and Walton soon photographed the two α tracks in a cloud chamber — visual confirmation of the coincidence argument."
+            },
+            {
+              "type": "check",
+              "body": "In the CM frame, what is the angle between the two α momenta for $^7\\mathrm{Li}(p,\\alpha)\\alpha$? Why “practically opposite” in the lab when the proton energy is only hundreds of keV?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gamow-others",
+      "heading": "5–6. Gamow theory and other elements",
+      "blocks": [
+        {
+          "id": "gamow-1",
+          "label": "§ 5",
+          "left": [
+            "Gamow’s barrier-penetration probability $W$ for a charge-$Ze$ projectile largely stimulated the experiment. Evaluating his formula for protons on lithium at 600, 300, and 100 kV gives $W\\sim 0.19$, $2.8\\times 10^{-2}$, and $1.8\\times 10^{-4}$. Combining with thick-target slowing, they estimate orders of magnitude for protons per disintegration (~$10^6$–$10^7$). Observed yields are smaller than this naive estimate; a fair comparison awaits thin-target data."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Gamow factor (schematic): transmission $\\sim\\exp\\bigl(-2\\pi Z_1 Z_2 e^2/(\\hbar v)\\bigr)$ times slower factors. Exponential sensitivity to velocity explains the steep low-voltage rise in fig. 4."
+            },
+            {
+              "type": "why",
+              "body": "Even a factor-of-ten mismatch does not kill the programme: the point was that kilovolt protons *can* tunnel, contrary to classical barrier heights of several MeV."
+            }
+          ]
+        },
+        {
+          "id": "others-1",
+          "label": "§ 6",
+          "left": [
+            "Surveying Be, B, C, O, F, Na, Al, K, Ca, Fe, Co, Ni, Cu, Ag, Pb, and U, they see some bright scintillations from all, with yields varying strongly. Boron and fluorine join lithium as the strongest emitters; boron α’s have ~3.5 cm range. For fluorine they compare observed α energy with Aston mass differences and find fair accord (~4 MeV scale). Heavier targets likely need resonance penetration. They note Li, B, F are all “$4n+3$” nuclei — capture of a proton may complete an α inside — and for lithium treat capture, α formation, and split into two α’s as one process, excess energy going to α kinetic energy (possibly with γ-rays sometimes). Astrophysical abundance remarks are deferred. Thanks to Rutherford close the paper."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Some early “effects” on many metals were later blamed partly on boron impurities (high cross section). The Li, B, F pattern nonetheless pointed toward α-cluster structure ideas of the time."
+            },
+            {
+              "type": "forward",
+              "body": "Oliphant–Rutherford and others soon mapped $(d,p)$, $(d,\\alpha)$ and related reactions; accelerator nuclear chemistry becomes routine through the 1930s."
+            },
+            {
+              "type": "check",
+              "body": "Why are classical Coulomb barriers for Li+$p$ several MeV high, yet 125 keV protons still produce events? Name the quantum effect."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -2,7 +2,243 @@
   "id": "dirac-1931-monopole",
   "title": "Quantised Singularities in the Electromagnetic Field",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Paraphrase only — the 1931 Royal Society text may still be under US copyright. Open the original at https://doi.org/10.1098/rspa.1931.0130 alongside this page. Left-column wording is ours except briefly quoted, attributed phrases. Dirac’s footnote: his symbol $h$ denotes Planck’s constant divided by $2\\pi$ (modern $\\hbar$).",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "§ 1. Introduction",
+      "intro": "Dirac opens with a methodological credo, revisits the negative-energy “hole” problem (now reinterpreted as the anti-electron), then states the paper’s real aim: a theoretical reason for a smallest electric charge.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "p. 60",
+          "left": [
+            "Physics, Dirac writes, needs ever more advanced mathematics — but not merely more complicated mathematics on fixed axioms. Modern theory has shifted the foundations themselves toward greater abstraction: non-Euclidean geometry and non-commutative algebra, once “pastimes for logical thinkers,” are now essential. He expects that trend to continue: progress will mean generalising the axioms, not only developing one fixed scheme."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "1931 mood",
+              "body": "Written between the Dirac equation (1928) and the positron’s discovery (Anderson 1932–33). Relativistic quantum mechanics and the nucleus are still open; Dirac treats pure-mathematical generalisation as a research strategy, citing Eddington’s “Principle of Identification.”"
+            },
+            {
+              "type": "why",
+              "body": "The philosophical preamble excuses what follows: he will stretch the existing quantum formalism (non-integrable phase / gauge) until a new entity — the magnetic pole — appears, then ask Nature whether it uses it."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "holes",
+          "left": [
+            "He recalls his 1930 treatment of negative-energy electron states: Pauli exclusion fills them almost completely; a vacant state (“hole”) looks like a positive-energy, positively charged particle. Identifying that hole with the *proton* has failed — the hole must have electron mass, and electron–hole annihilation would be far too rapid for ordinary matter to be stable. Following Oppenheimer, he now fills *all* negative-energy electron states; a hole would be a new particle of electron mass and opposite charge — an *anti-electron*. Such particles should annihilate quickly with electrons, but could be made and observed in vacuum; hard $\\gamma$-ray pairs might create electron + anti-electron, though with then-available intensities the rate is negligible. Protons would have their own filled negative-energy sea and anti-protons. Theory cannot yet explain why electrons and protons differ."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Anti-electron → positron",
+              "body": "Anderson’s 1932–33 cloud-chamber tracks confirmed a light positive of electron mass. Pair production by energetic photons (Blackett–Occhialini and others) soon matched Dirac’s creation picture. The proton–hole identification is abandoned permanently."
+            },
+            {
+              "type": "context",
+              "body": "Dirac cites Weyl, Tamm, and Oppenheimer on mass and annihilation rates that killed the proton identification. The “Dirac sea” language here is pre-QFT; modern QFT avoids an infinite filled sea but keeps the positron."
+            },
+            {
+              "type": "check",
+              "body": "Why does same-mass + opposite charge follow from a hole in the electron’s negative-energy spectrum, while identifying the hole with a proton does not?"
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "aim",
+          "left": [
+            "The paper’s object is a new idea “in many respects comparable” with the negative-energy story, but aimed at *why there is a smallest electric charge*. Experimentally that charge $e$ satisfies (Dirac’s $h\\equiv\\hbar$) roughly $$\\frac{hc}{e^2}=137.$$ The theory will look as if it might fix $e$, but instead yields a relation between the smallest electric charge and the smallest magnetic pole — a electricity–magnetism symmetry foreign to then-current views. Inserting the experimental $137$ makes quantitative differences so large that one can understand why magnetic poles have not been seen."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Fine-structure constant: modern $\\alpha=e^2/(4\\pi\\varepsilon_0\\hbar c)\\approx 1/137$ (SI), or $\\alpha=e^2/(\\hbar c)\\approx 1/137$ in Gaussian units. Dirac’s displayed ratio uses his $h=\\hbar$."
+            },
+            {
+              "type": "why",
+              "body": "He advertises the punchline early: not a pure calculation of $e$, but the Dirac quantisation condition linking $e$ to a magnetic-pole strength $\\mu$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nonintegrable-phase",
+      "heading": "§ 2. Non-integrable phases for wave functions",
+      "intro": "Before monopoles: Dirac rewrites the electromagnetic interaction as path-dependent phase of the wave function — gauge theory in 1931 language.",
+      "blocks": [
+        {
+          "id": "phase-1",
+          "label": "§ 2",
+          "left": [
+            "Write $\\psi=Ae^{i\\gamma}$ with real amplitude $A$ and phase $\\gamma$. Only *differences* of phase matter; an overall constant phase is arbitrary. Dirac generalises: even the phase *difference* between distant points need not be unique — it may depend on the path joining them. The net phase change around a closed curve need not vanish (non-integrable phase)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern: $\\psi\\mapsto e^{i\\chi}\\psi$ is a $U(1)$ gauge transformation. If $\\chi$ is not globally single-valued, or $A_\\mu$ has a Dirac-string singularity, parallel transport of phase around a loop can pick up a nonzero holonomy — Aharonov–Bohm / magnetic flux."
+            },
+            {
+              "type": "why",
+              "body": "Non-integrable phase is the doorway: once phase holonomy is allowed, electromagnetic flux (and later monopole singularities) enter as physical content of that holonomy."
+            }
+          ]
+        },
+        {
+          "id": "phase-2",
+          "label": "consistency",
+          "left": [
+            "Ambiguity is harmless for the probability density $|\\psi|^2$. For matrix elements involving products $\\phi_m\\psi_n$, the change of phase of $\\psi$ around any closed curve must be the *same for all wave functions* of the system — otherwise overlap integrals would not have a definite modulus. That common holonomy is then a property of the dynamical system (the field), not of a particular state. Writing $\\psi=\\psi_1 e^{i\\beta}$ with non-integrable $\\beta$ whose derivatives $\\kappa_\\mu=\\partial_\\mu\\beta$ need not satisfy integrability, Stokes’ theorem gives the loop phase from $\\mathrm{curl}\\,\\kappa$. Matching to the usual minimal-coupling wave equation identifies $\\kappa$ with the electromagnetic potentials: $$\\mathbf{A}=\\frac{hc}{e}\\,\\boldsymbol{\\kappa},\\qquad A_0=-\\frac{h}{e}\\,\\kappa_0,$$ and $\\mathrm{curl}\\,\\kappa$ with $\\mathbf{E},\\mathbf{H}$. The physical effect of the field is entirely in making the phase non-integrable. Dirac notes this is Weyl’s modern gauge invariance (and related work of Iwanenko–Fock)."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "If $\\psi$ is free (no potentials) but $\\psi=\\psi_1 e^{i\\beta}$, derivatives bring $\\boldsymbol{\\kappa}$ into the equation for $\\psi_1$. The replacements $\\mathbf{p}\\to\\mathbf{p}+h\\boldsymbol{\\kappa}$ and $W\\to W-h\\kappa_0$ are ordinary minimal coupling once (6) identifies $\\boldsymbol{\\kappa}$ with $\\mathbf{A}$. In modern SI notation, $q\\mathbf{A}$ terms play the same role for charge $q=-e$."
+            },
+            {
+              "type": "context",
+              "body": "Weyl (1929) had reformulated gauge invariance as phase invariance of $\\psi$. Dirac’s treatment stresses compatibility with superposition and the full operator formalism — preparing the $2\\pi$ ambiguity of the next section."
+            },
+            {
+              "type": "check",
+              "body": "If $\\boldsymbol{\\kappa}'=\\boldsymbol{\\kappa}+\\nabla\\chi$ for a smooth single-valued $\\chi$, show that $\\mathrm{curl}\\,\\boldsymbol{\\kappa}$ (hence $\\mathbf{B}$) is unchanged. What changes about $\\psi$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nodal-singularities",
+      "heading": "§ 3. Nodal singularities",
+      "intro": "The $2\\pi$ ambiguity of phase, plus zeros of $\\psi$ along “nodal lines,” forces magnetic flux to be quantised when a nodal line ends — i.e. magnetic monopoles.",
+      "blocks": [
+        {
+          "id": "nodal-1",
+          "label": "2π",
+          "left": [
+            "A phase is defined only modulo $2\\pi$. So the change of phase around a closed curve may differ between wave functions by integer multiples of $2\\pi$; it is no longer a single number to equate directly with electromagnetic flux. For a *small* loop, continuity still forces the phase change to be small — unless $\\psi=0$, where phase is undefined. Zeros of a complex $\\psi$ occur along lines in 3-space (nodal lines). Around a small loop pierced by a nodal line the phase change is near $2\\pi n$ for an integer characteristic $n$ of that line."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In 4D the nodal set is a 2-surface; Dirac remarks the topology of “encircling” is analogous. Modern language: a section of a $U(1)$ bundle can vanish along a Dirac string; the monopole sits at the string’s endpoint."
+            },
+            {
+              "type": "why",
+              "body": "The integer $n$ is the new degree of freedom that will become monopole charge when a nodal line terminates."
+            }
+          ]
+        },
+        {
+          "id": "nodal-2",
+          "label": "eq. (8)–(9)",
+          "left": [
+            "The part of the phase change *beyond* $2\\pi n$ matches the magnetic flux through the loop. For a large curve, sum over a mesh: $$\\Delta\\gamma = 2\\pi\\sum n + \\frac{e}{hc}\\int(\\mathbf{H}\\cdot d\\mathbf{S}).$$ Applied to a *closed* surface this total must vanish, so $\\sum n$ over nodal piercings equals $-e/(2\\pi hc)$ times the enclosed magnetic flux — and must be the same for all wave functions. A nodal line without an endpoint crosses a closed surface twice and cancels; nonzero $\\sum n$ means endpoints inside. Those endpoints are field singularities: magnetic poles. Surrounding one endpoint, $$4\\pi\\mu = \\frac{2\\pi n\\, hc}{e}\\quad\\Rightarrow\\quad \\mu=\\frac{n\\, hc}{2e}.$$ The elementary pole strength $\\mu_0$ therefore obeys $$\\frac{hc}{e\\mu_0}=2.$$ Equivalently (with magnetic charge $g\\equiv\\mu$), $$eg=\\frac{n\\, hc}{2}$$ in Dirac’s units where $h=\\hbar$. Any charge moving in the field of a one-quantum pole must itself be an integer multiple of $e$ for wave functions to exist — charge quantisation."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Dirac quantisation",
+              "body": "Gaussian/cgs form with modern $\\hbar$: $$eg=\\frac{n\\hbar c}{2}\\qquad(n\\in\\mathbb{Z}).$$\n\nIf one writes Planck’s $h=2\\pi\\hbar$, the same relation is $eg=nhc/4\\pi$. (Some later authors use the Schwinger condition $eg=n\\hbar c$, twice as strong.) SI form: $eg=2\\pi n\\hbar$ with $g$ defined so $\\nabla\\cdot\\mathbf{B}=\\mu_0 g\\,\\delta^{(3)}(\\mathbf{r})$ (conventions vary by $4\\pi$)."
+            },
+            {
+              "type": "notation",
+              "body": "Dirac’s displayed $\\mu=\\tfrac12 nhc/e$ uses his $h=\\hbar$, so $\\mu=n\\hbar c/(2e)$. The overview slogan $eg=nhc/2$ matches Dirac when $h$ means his $h$ ($=\\hbar$), or matches common textbook Gaussian writing that uses $h$ for Planck’s constant only after adjusting factors — flag the convention when comparing sources."
+            },
+            {
+              "type": "why",
+              "body": "Electric charge quantisation is no longer a postulate: given one monopole of strength $\\mu_0$, allowed electric charges are discrete. Conversely, allowed monopole strengths are discrete given $e$."
+            },
+            {
+              "type": "check",
+              "body": "From $eg=n\\hbar c/2$ and $\\alpha=e^2/(\\hbar c)\\approx 1/137$, show $g/e\\approx n/(2\\alpha)\\approx 68.5\\,n$. Why does Dirac say a one-quantum pole pair attracts $\\sim(137/2)^2$ times more strongly than $e$–$p$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one-quantum-pole",
+      "heading": "§ 4. Electron in the field of a one-quantum pole",
+      "intro": "An explicit Schrödinger problem: electron in the Coulomb-like magnetic field of a fixed monopole, with a Dirac-string singularity in the potentials.",
+      "blocks": [
+        {
+          "id": "pole-1",
+          "label": "§ 4",
+          "left": [
+            "Consider an electron in the magnetic field of a fixed one-quantum pole, no electric field. Every wave function must have a nodal line radiating from the origin. One cannot choose potentials (the $\\kappa$’s) smooth everywhere around the pole: there is always a singular ray — the Dirac string — which may be chosen arbitrarily (e.g. the negative $z$-axis). Dirac gives an explicit solution $$\\kappa_\\phi=\\frac{1}{2r}\\tan\\frac{\\theta}{2}$$ (other components zero) with $\\mathbf{H}$ radial of strength $\\mu_0/r^2$. Separating variables in the nonrelativistic wave equation, the radial operator has no intrinsic length scale — hence no stable bound states of electron-to-pole, as in classical theory. The angular equation generalises spherical harmonics; the lowest eigenvalue $\\lambda=1/2$ has two independent solutions $S_a=\\cos(\\theta/2)$ and $S_b=\\sin(\\theta/2)\\,e^{i\\phi}$, with nodal lines along opposite axes. Tamm later solved the general angular problem."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern Dirac monopole / Wu–Yang: cover the sphere with two patches; transition function $e^{i\\phi}$ on the equator carries winding number $n$. The string is a coordinate artefact; $\\mathbf{B}=(\\mu/r^2)\\hat{\\mathbf{r}}$ is smooth for $r>0$."
+            },
+            {
+              "type": "derivation",
+              "body": "For $\\mu_0=\\hbar c/(2e)$ one has $|\\mathbf{B}|=\\hbar c/(2e r^2)$. The vector potential of a Dirac string along $-\\hat{\\mathbf{z}}$ is often written $$\\mathbf{A}=\\frac{g}{r}\\frac{1-\\cos\\theta}{\\sin\\theta}\\hat{\\boldsymbol{\\phi}}$$ (Gaussian), matching Dirac’s $\\kappa_\\phi\\propto\\tan(\\theta/2)$ up to the $hc/e$ factor in (6)."
+            },
+            {
+              "type": "context",
+              "body": "I. Tamm’s follow-up (Z. Phys. 1931) works out the spectrum in detail. There is still no $1/r$ electric binding to the monopole in this pure-magnetic setup."
+            },
+            {
+              "type": "check",
+              "body": "Why does absence of a constant with dimensions of length in the radial operator forbid a discrete Bohr-like bound spectrum for pure magnetic Coulomb $\\mathbf{B}\\propto 1/r^2$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "§ 5. Conclusion",
+      "blocks": [
+        {
+          "id": "conc-1",
+          "label": "§ 5",
+          "left": [
+            "Classical Hamiltonian mechanics needs electromagnetic *potentials*, which (in the usual global sense) exist only when there are no isolated magnetic poles — so standard textbook quantum mechanics seemed to forbid monopoles. Dirac’s point: the abstract quantum formalism does *not* forbid them. Developing representations without arbitrary restrictions leads naturally to wave equations for an electron in a single-pole field. No change in the algebra of states and observables is required — only a wider choice of how those symbols are represented by wave functions. “Under these circumstances one would be surprised if Nature had made no use of it.”"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "He reframes monopoles as a representation-theory opening, not an extra postulate bolted onto Maxwell theory."
+            },
+            {
+              "type": "forward",
+              "body": "Monopoles remain unobserved as free particles. They reappear as solitons in non-Abelian gauge theories (’t Hooft–Polyakov) and as a consistency requirement in many grand-unified and string constructions; searches continue."
+            }
+          ]
+        },
+        {
+          "id": "conc-2",
+          "label": "reciprocity",
+          "left": [
+            "The theory’s payoff is equation (9) linking pole quantum to $e$. Dirac finds it “rather disappointing” that one gets electricity–magnetism *reciprocity* rather than a pure determination of $e$ such as (1); the theory has no free parameter to tweak. Reciprocity is perfect: one could equally treat a pole moving in the field of a fixed charge with dual potentials. Why are poles unseen? Inserting $hc/e^2\\approx 137$ gives $\\mu_0=(137/2)e$, so the attraction between opposite one-quantum poles is $(137/2)^2\\approx 4692$ times the electron–proton electrostatic force — perhaps enough that opposite poles have never been separated."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With $eg=\\hbar c/2$ and $\\alpha=e^2/(\\hbar c)$, $g/e=1/(2\\alpha)\\approx 68.5$. Force ratio for two monopole charges vs two electric charges at the same separation scales as $(g/e)^2\\approx(68.5)^2\\approx 4690$, matching Dirac’s arithmetic."
+            },
+            {
+              "type": "context",
+              "body": "The “never separated” remark is speculative. Modern cosmology often invokes inflation and GUT-scale monopole production; observational bounds are tight, but the 1931 force argument is not the current mainline explanation."
+            },
+            {
+              "type": "check",
+              "body": "State Dirac’s quantisation condition in one line using $e$, $g$, $\\hbar$, and $c$. What does it imply for $e$ if a monopole of known $g$ existed?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

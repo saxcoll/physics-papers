@@ -2,7 +2,201 @@
   "id": "hahn-strassmann-1939",
   "title": "On the Detection and Behavior of the Alkaline Earth Metals Formed in Irradiating Uranium with Neutrons",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "partial",
+  "readerNote": "Left column is our own-words paraphrase of Hahn & Strassmann, Naturwissenschaften 27 (1939), 11–15 — not the Springer text. Open the original alongside: https://doi.org/10.1007/BF01488241. This is the chemical paper that forced barium (not radium) among uranium + neutron products; Meitner & Frisch supplied the fission interpretation days later. Caveat: the paragraph structure was followed via a secondary translation rather than checked line by line against the Springer original. Treat paragraph-level details as provisional until checked against the original.",
+  "sections": [
+    {
+      "id": "setup",
+      "heading": "Opening: “radium” from uranium + neutrons",
+      "intro": "Hahn and Strassmann place the new activities in the December 1938 scheme that still assumed α emission from uranium down to radium — then state why the chemistry must be rechecked.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "p. 11 ¶1–2",
+          "left": [
+            "In a preliminary note they had reported that neutron-irradiated uranium yields new radioisotopes beyond the “transuranium” elements (93–96) described earlier with Meitner. Those new bodies were ascribed to decay of $^{239}\\mathrm{U}$ by successive emission of two α particles, dropping $Z$ from 92 to 88 — radium. Three apparent radium isotopes, with roughly measured half-lives, were said to decay through actinium to thorium. A striking detail: the same “radium” activities appeared with slow neutrons as with fast ones — hard to reconcile with energetic α emission."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Berlin, Christmas 1938",
+              "body": "Submitted 22 December 1938; printed early January 1939. Meitner had fled Germany mid-1938; Hahn kept her informed by letter. The prior note is Naturwiss. 26, 756 (1938). “Transuraniums” from Fermi’s programme were still the default reading of uranium + neutrons."
+            },
+            {
+              "type": "why",
+              "body": "Slow-neutron production of supposed α-decay daughters is already an energy red flag — motivation for the ruthless chemical tests that follow."
+            },
+            {
+              "type": "notation",
+              "body": "Old inference: $^{238}\\mathrm{U}(n,\\gamma)^{239}\\mathrm{U}$ then two α’s $\\Rightarrow Z=88$. True $^{239}\\mathrm{U}$ β-decays toward Np/Pu; the “Ra” chains here are fission-product barium and daughters."
+            }
+          ]
+        },
+        {
+          "id": "open-2",
+          "label": "p. 11 ¶3",
+          "left": [
+            "The assignment to radium rested on chemistry: the activities followed barium carriers through the reactions characteristic of barium, while every element from the transuraniums down through U, Pa, Th, Ac — and everything below Ra (Bi, Pb, Po, “ekacaesium”) — separates cleanly from barium. That left radium as the only plausible identity *if barium itself were ruled out as too absurd*."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The paper’s drama is already stated: Ba chemistry was treated as a *carrier* for Ra, not as evidence for Ba. The rest of the article demolishes that escape."
+            },
+            {
+              "type": "context",
+              "body": "Group II homology: Ra and Ba are chemical cousins; ordinary precipitations do not separate them. Distinguishing Ra from Ba needs fractional crystallisation or indicators — the decisive techniques below."
+            },
+            {
+              "type": "check",
+              "body": "Why is “precipitates with BaSO$_4$/BaCl$_2$” insufficient to prove an activity is radium rather than barium?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "separations",
+      "heading": "Carrier chemistry and half-lives",
+      "intro": "Control precipitations show the barium fraction is not contaminated by U/Pa/Th/Ac or transuraniums; decay curves then resolve several alkaline-earth parents.",
+      "blocks": [
+        {
+          "id": "sep-1",
+          "label": "p. 11–12",
+          "left": [
+            "They prefer precipitating barium as chloride from strong HCl rather than as sulfate, because sulfate also drags some uranium and the supposed Ac/Th daughters. Control experiments: (1) sulfide-separated “transuraniums” do not accompany BaCl$_2$; (2) BaCl$_2$ from unirradiated uranium in equilibrium with UX$_1$/UX$_2$ (Th/Pa) is essentially inactive; (3) BaCl$_2$ from an actinium (MsTh$_2$) solution is likewise inactive. Conversely, sulfide, lanthanum, and zirconium precipitations from the active barium solutions pick up little activity not accounted for by barium-chain daughters. So the activity that rides with barium is not U, Pa, Th, Ac, or the transuranium group — yet a simple BaCl$_2$ precipitation still cannot separate Ba from Ra."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Negative controls matter as much as positive ones: they close the loophole that the “Ba activity” is merely incomplete separation of known heavy elements."
+            },
+            {
+              "type": "context",
+              "body": "UX$_1$/$^{234}\\mathrm{Th}$ and UX$_2$/$^{234}\\mathrm{Pa}$ are the natural β chain from $^{238}\\mathrm{U}$ — standard tracers to prove Th/Pa stay out of the BaCl$_2$ precipitate."
+            }
+          ]
+        },
+        {
+          "id": "sep-2",
+          "label": "Ra II–IV",
+          "left": [
+            "Decay curves of BaCl$_2$ from irradiated uranium resolve three alkaline-earth parents — labelled Ra II, Ra III, Ra IV (a still shorter Ra I is inferred). Half-lives: Ra II $14\\pm 2\\,\\mathrm{min}$, Ra III $86\\pm 6\\,\\mathrm{min}$, Ra IV about $250$–$300\\,\\mathrm{h}$ ($\\sim 12$–$13$ days), each breeding “actinium” daughters (e.g. Ac II $\\sim 2.5\\,\\mathrm{h}$ from Ra II). Genetic links are checked by dissolving and reprecipitating BaCl$_2$ after short-lived parents die, removing daughters, and watching residual parent activity. A corrected decay scheme of four parallel chains is given; the old “transuranium” group is said to bear no known relation to these series."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern assignments (editorial, not in the 1939 labels): Ra II $\\sim ^{141}\\mathrm{Ba}$, Ra III $\\sim ^{139}\\mathrm{Ba}$, Ra IV $\\sim ^{140}\\mathrm{Ba}$, with La daughters — fission products, not radium."
+            },
+            {
+              "type": "why",
+              "body": "Multiple distinct Ba-like parents already strain an “isomeric Ra from double α” story; fission naturally yields many neutron-rich Ba isotopes."
+            },
+            {
+              "type": "forward",
+              "body": "Meitner–Frisch will reinterpret both sides of each split as mid-table fragments; Bohr–Wheeler will organise yields and thresholds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fractionation",
+      "heading": "Fractional crystallisation: Ba, not Ra",
+      "intro": "The decisive indicator experiments: genuine radium concentrates in Ba salt fractions; the uranium activities do not.",
+      "blocks": [
+        {
+          "id": "frac-1",
+          "label": "p. 14 ¶ fractionation",
+          "left": [
+            "To decide whether the parents are radium or barium, they apply classical fractional crystallisation / precipitation — the method that concentrates radium in barium salt solutions. BaBr$_2$ and slowly formed BaCrO$_4$ enrich Ra strongly; BaCl$_2$ less so; BaCO$_3$ slightly depletes it. With purified radioactive barium samples free of later daughters, enrichment is *absent*: activity stays uniform across barium fractions within error. The same procedures with authentic radium isotopes ThX and MsTh$_1$ behave exactly as expected — radium concentrates."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "This is the logical kill shot: when the method is proved live on real Ra tracers, failure of the uranium products to concentrate means they *are* barium, not radium carried by barium."
+            },
+            {
+              "type": "context",
+              "body": "ThX ($^{224}\\mathrm{Ra}$) and MsTh$_1$ ($^{228}\\mathrm{Ra}$) are natural-chain radium isotopes — ideal indicators. Marie Curie’s fractionation lore is the laboratory tradition behind the test."
+            },
+            {
+              "type": "check",
+              "body": "In a fractionation that enriches Ra relative to Ba, what should happen to specific activity (activity per gram Ba) if the activity is Ra? If it is Ba?"
+            }
+          ]
+        },
+        {
+          "id": "frac-2",
+          "label": "p. 14–15 indicator",
+          "left": [
+            "A mixed indicator run seals it: long-lived “Ra IV” plus pure MsTh$_1$, carried in BaBr$_2$ fractional crystallisation. MsTh$_1$ concentrates; “Ra IV” does not — its activity tracks barium content. Chemists, they write, must conclude the new products are not radium but barium; no other element fits. A parallel test on “Ac II” versus MsTh$_2$ in lanthanum oxalate fractionation (Curie’s method) shows MsTh$_2$ enriching at the ends while “Ac II” does not — so the daughters are not actinium but (presumably) lanthanum, in line with Curie–Savitch’s 3.5 h activity remarks."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Parent and daughter both fail the heavy-homologue enrichment tests: Ra$\\to$Ba and Ac$\\to$La. The entire “alkaline earth → rare earth → …” chain drops by $\\sim 30$–$40$ $Z$ units relative to the radium reading."
+            },
+            {
+              "type": "context",
+              "body": "Irène Curie and Pavel Savitch (1938) had a 3.5 h activity from uranium + neutrons that behaved like lanthanum — an important antecedent Hahn–Strassmann acknowledge while planning sharper checks."
+            },
+            {
+              "type": "notation",
+              "body": "Charge bookkeeping if Ba ($Z=56$) is primary: the complementary fragment has $Z\\approx 36$ (Kr region). Mass numbers near $A\\approx 140$ + $A\\approx 95$ sum near 235–239."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Chemists’ conclusion, physicists’ hesitation",
+      "blocks": [
+        {
+          "id": "conc-1",
+          "label": "p. 15 Ba+Tc",
+          "left": [
+            "They note that the “transuranium” group is chemically related to, but not identical with, Re–Os–Ir–Pt. Nobody had yet tested identity with the still lower homologues Tc–Ru–Rh–Pd — formerly unthinkable. They remark that barium + “masurium” (technetium) mass numbers $138+101$ sum to 239."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "A one-line mass sum is as close as the paper comes to *naming* a split of uranium into mid-table pieces — without yet adopting that physics picture."
+            },
+            {
+              "type": "forward",
+              "body": "Meitner–Frisch (Nature, Feb 1939) supply the liquid-drop fission mechanism and $\\sim 200\\,\\mathrm{MeV}$ energy; Frisch’s ion-chamber pulses confirm large fragments."
+            },
+            {
+              "type": "context",
+              "body": "“Masurium” is the contested name for element 43; Segrè’s technetium identification (1937) was still settling into nomenclature."
+            }
+          ]
+        },
+        {
+          "id": "conc-2",
+          "label": "p. 15 famous close",
+          "left": [
+            "As chemists they ought to rewrite the decay scheme with Ba, La, Ce in place of Ra, Ac, Th. As “nuclear chemists” close to physics, they cannot yet take that step — it contradicts all previous experience in nuclear physics; perhaps a chain of coincidences has misled them. They plan further indicator work, including joint fractionation of thorium’s neutron-produced “radium” with these uranium alkaline earths, and thank Lieber and Bohne for help with precipitations and counting."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "The hesitant sentence",
+              "body": "The oft-quoted close — chemists would say Ba/La/Ce; nuclear chemists cannot yet — records intellectual honesty under anomaly, not discovery denial. Hahn’s letters to Meitner and the Christmas conversation with Frisch turned the chemical Ba into the physical fission picture within days."
+            },
+            {
+              "type": "why",
+              "body": "Experimentally the paper *has* taken the step: indicator chemistry identifies barium. The withheld move is theoretical renaming of the decay scheme — left for Meitner–Frisch."
+            },
+            {
+              "type": "check",
+              "body": "State in one sentence what chemical fact this paper establishes, and what physical mechanism it does *not* yet propose."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

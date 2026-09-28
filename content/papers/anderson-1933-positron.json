@@ -2,7 +2,185 @@
   "id": "anderson-1933-positron",
   "title": "The Positive Electron",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Paraphrase only — the 1933 Physical Review text may still be under US copyright. Open the original at https://doi.org/10.1103/PhysRev.43.491 alongside this page. Left-column wording is ours except briefly quoted, attributed phrases.",
+  "sections": [
+    {
+      "id": "abstract-and-discovery",
+      "heading": "Abstract and the August 2, 1932 photograph",
+      "intro": "Anderson reports light positive particles in a magnetised vertical cloud chamber — later named positrons — and walks through why the famous lead-plate track cannot be a proton or an ordinary electron gaining energy.",
+      "blocks": [
+        {
+          "id": "abs-1",
+          "label": "abstract",
+          "left": [
+            "From about 1300 photographs of cosmic-ray tracks in a vertical Wilson chamber, fifteen showed positive particles that could not have proton mass. Energy loss and ionisation imply a charge less than twice — and probably equal to — the proton’s (i.e. unit elementary charge). If the charge is $+e$, the curvatures and ionisations require a mass less than twenty electron masses. Anderson names these particles *positrons*. Because they appear in groups with other tracks, he takes them to be secondary particles ejected from atomic nuclei."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Caltech cosmic rays",
+              "body": "Anderson worked with Millikan on cosmic-ray cloud chambers. A brief *Science* note (76, 238, 1932) had already announced “easily deflectable positives”; this Phys. Rev. paper is the full analysis. Dirac’s anti-electron (1931) was not Anderson’s starting point — the identification with Dirac’s hole came afterward."
+            },
+            {
+              "type": "notation",
+              "body": "In a magnetic field $B$, a charge $q$ with momentum $p$ has curvature radius $\\rho$ with $$p = |q|B\\rho$$ (Gaussian/cgs often written $p=e\\,H\\rho$ with $H\\rho$ in gauss·cm). “Positive” vs “negative” is read from the sense of bend once the *direction of flight* is known."
+            },
+            {
+              "type": "why",
+              "body": "The abstract’s mass bound ($\\lt 20\\,m_e$) is deliberately loose; the point is already decisive: not a proton."
+            }
+          ]
+        },
+        {
+          "id": "disc-1",
+          "label": "Fig. 1",
+          "left": [
+            "On 2 August 1932, in a vertical chamber with $B\\approx 15{,}000$ gauss (designed with Millikan in 1930), Anderson obtained the tracks of Fig. 1 — interpretable, he argues, only as a positive particle of roughly electron mass. A proton of the observed curvature would have only ~300 keV energy and ~5 mm air range, yet the visible track exceeds 5 cm without much change in curvature. Chance alignment of two independent electron tracks at the same instant is dismissed (such sharp tracks appear ~1/500 exposures). An electron entering the lead at ~20 MeV and emerging at ~60 MeV is energetically untenable. A photon knocking two particles from a lead nucleus, one up and one down, still requires a light positive among them. Further photographs in the following weeks reinforced the positive-electron reading; the *Science* note followed with due reserve."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Curvature and the lead plate",
+              "body": "A 6 mm lead plate crosses the chamber. Ionisation loss makes $\\rho$ *smaller* after the plate, revealing direction: the particle in Fig. 1 comes from below, loses energy in the lead, and curves more tightly above. For $H\\rho\\approx 2.1\\times 10^5$ gauss·cm above → ~63 MeV positron; below the plate $H\\rho\\approx 7.5\\times 10^4$ → ~23 MeV (Anderson’s caption numbers). Energy lost in the lead ~38 MeV for unit charge — nearly mass-independent if $m$ is not many times $m_e$."
+            },
+            {
+              "type": "notation",
+              "body": "Relativistic electron/positron: $$E\\approx pc = eB\\rho\\,c$$\n\n(with $eB\\rho$ the momentum). In practical units, $$p\\,(\\mathrm{MeV}/c)\\approx 0.3\\,B\\,(\\mathrm{T})\\,\\rho\\,(\\mathrm{m})$$ in SI; Anderson’s era used gauss·cm ($H\\rho$)."
+            },
+            {
+              "type": "why",
+              "body": "Without the plate, upward negative and downward positive are degenerate under magnetic bending. Energy loss breaks the degeneracy — the experimental hinge of the discovery."
+            },
+            {
+              "type": "check",
+              "body": "Why does a ~300 keV proton of the same $B\\rho$ as a ~60 MeV positron have a vastly shorter range? (Compare $v$ and $dE/dx$.)"
+            }
+          ]
+        },
+        {
+          "id": "curvature-1",
+          "label": "Bρ",
+          "left": [
+            "Throughout, Anderson reports energies via the product $H\\rho$ (magnetic field times curvature radius). For a particle of charge $e$, that product fixes the momentum; converting to kinetic energy then requires assuming a mass. The proton hypothesis fails because the mass implied by ionisation/range disagrees with the mass needed to turn the same $H\\rho$ into a long, lightly ionising track. The positron reading — unit positive charge, electron-scale mass — makes curvature, energy loss in lead, and track density consistent."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Relativistic electron/positron: $$E\\approx pc = eB\\rho\\,c$$\n\n(with $eB\\rho$ the momentum). In practical SI units, $$p\\,(\\mathrm{MeV}/c)\\approx 0.3\\,B\\,(\\mathrm{T})\\,\\rho\\,(\\mathrm{m});$$\nAnderson’s era quoted gauss·cm ($H\\rho$). Sign of curvature encodes $q$ once velocity direction is known from the lead-plate energy loss."
+            },
+            {
+              "type": "derivation",
+              "body": "Lorentz force $|q|vB=\\gamma m v^2/\\rho$ ⇒ $p=\\gamma mv=|q|B\\rho$. Doubling $B$ halves $\\rho$ at fixed $p$. After the plate, $p$ drops, so $\\rho$ drops — the visual cue Anderson exploited."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charge-and-mass",
+      "heading": "Magnitude of charge and mass",
+      "blocks": [
+        {
+          "id": "charge-1",
+          "label": "positron / negatron",
+          "left": [
+            "Present data only bound the charge: an upper limit less than twice the electron charge. Anderson concludes the positive electron’s charge is very probably equal to that of the free negative electron — which, by symmetry, he would call a *negatron*. The proper mass is bounded above by about twenty electron masses; closer limits will need $H\\rho$ before and after known absorbers for lower-energy tracks, plus close electron encounters with large energy transfer."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "“Positron” (editor-suggested contraction of positive electron) stuck; “negatron” for $e^-$ did not. Modern $q=+e$, $m=m_e$ within exquisite precision."
+            },
+            {
+              "type": "why",
+              "body": "He is careful not to overclaim exact $m=m_e$ from 1933 ionisation data alone — the proton exclusion is already the discovery."
+            }
+          ]
+        },
+        {
+          "id": "charge-2",
+          "label": "statistics",
+          "left": [
+            "Among 1300 cosmic-ray photographs, fifteen show positives penetrating the lead that cannot be ascribed to proton mass — establishing unit-charge positives much lighter than the proton. Many other positive tracks are ambiguous (short segments or very high energy). Hundreds of positive tracks remain consistent with protons knocked from nuclei by primary cosmic rays. Chamber depth along $\\mathbf{B}$ ~1 cm and diameter ~14 cm ensure tracks are nearly normal to the field; scattering in the lead (~8° in the example) is plausible for the energy."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Cosmic-ray secondaries are a mixed beam: electrons, positrons, protons, later muons. Anderson’s cut is specifically the subset where range + curvature exclude $m_p$."
+            },
+            {
+              "type": "check",
+              "body": "If $B$ is out of the page and a track curves clockwise when the particle flies upward, is the charge positive or negative? (Use $\\mathbf{F}=q\\,\\mathbf{v}\\times\\mathbf{B}$.)"
+            }
+          ]
+        },
+        {
+          "id": "fig-examples",
+          "label": "Figs. 2–4",
+          "left": [
+            "Fig. 2: a ~20 MeV positron ($H\\rho\\approx 7.1\\times 10^4$ gauss·cm) and a ~30 MeV negatron ($H\\rho\\approx 10.2\\times 10^4$) projected from lead — range again forbids a proton reading. Fig. 3: a spray of six particles from the chamber wall, including an ~18 MeV negatron and ~20 MeV positron entering together (uniform ion diffusion broadening). Fig. 4: a ~200 MeV positron ($H\\rho\\approx 6.6\\times 10^5$) traverses 11 mm lead and emerges at ~125 MeV ($H\\rho\\approx 4.2\\times 10^5$). Read as a proton, those curvatures would imply only ~20 MeV and ~8 MeV — too little range to pierce 11 mm lead."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Proton hypothesis fails twice",
+              "body": "Same $B\\rho$ means same *momentum* for $|q|=e$, independent of mass. Kinetic energy $E_k=\\sqrt{(pc)^2+(mc^2)^2}-mc^2$ is then much smaller for $m=m_p$ than for $m=m_e$. Range grows rapidly with $E_k$ for a given species — so a “proton” assigned the electron’s $B\\rho$ is under-energetic and stops too soon."
+            },
+            {
+              "type": "forward",
+              "body": "Blackett and Occhialini (1933), using a counter-triggered chamber, confirmed light positives and photographed showers — often $e^+e^-$ pairs — while this paper was in press."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "origin",
+      "heading": "Nuclear origin — speculative mechanisms",
+      "intro": "Anderson argues positrons are secondaries from nuclei and sketches two 1933-era mechanisms; he also notes the stimulus to look for negative protons.",
+      "blocks": [
+        {
+          "id": "origin-1",
+          "label": "secondaries",
+          "left": [
+            "Positrons occur in groups with other tracks, so Anderson concludes they are secondary particles ejected from atomic nuclei. Retaining a nucleus of protons and neutrons (with the neutron as a close proton–electron combination), he suggests a primary encounter might “expand” a proton to negatron size, releasing ~$10^9\\,\\mathrm{eV}$ as a secondary photon; or a primary might eject a negatron or positron from a nuclear neutron, leaving a positive or negative proton behind. The latter posits negative protons, for which there was then no evidence — but the new charge symmetry, he writes, should stimulate a search. If instead the neutron is elementary, those pictures fail and the proton may be a neutron–positron composite."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Pre-QED nuclear lore",
+              "body": "These mechanisms are historically interesting but not the modern account. Pair production $\\gamma\\rightarrow e^+e^-$ in the Coulomb field of a nucleus (and shower multiplication) became the standard secondary source once Dirac theory and QED developed. Anderson’s “ejected from nuclei” is directionally right about secondaries, wrong about the detailed microphysics."
+            },
+            {
+              "type": "forward",
+              "body": "Antiprotons were discovered in 1955 (Chamberlain–Segrè–Wiegand–Ypsilantis). Neutrons are elementary at nuclear scales (composite of quarks), not $p+e^-$ bound states."
+            },
+            {
+              "type": "why",
+              "body": "Include this section to show what Anderson *thought* in 1933 — not to endorse the proton-expansion model."
+            }
+          ]
+        },
+        {
+          "id": "origin-2",
+          "label": "close",
+          "left": [
+            "While the paper was in preparation, press reports announced that Blackett and Occhialini had also found evidence for light positives, confirming Anderson’s earlier note. He thanks Millikan for suggesting the research and Seth Neddermeyer for assistance."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Aftermath",
+              "body": "Anderson shared the 1936 Nobel Prize with Hess. Neddermeyer and Anderson later co-discovered the muon (1936–37) in the same cosmic-ray programme — another “particle of electron-ish mass” that was *not* the positron."
+            },
+            {
+              "type": "check",
+              "body": "List three independent reasons Anderson gives that Fig. 1 is not a proton. Which one uses the lead plate most directly?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

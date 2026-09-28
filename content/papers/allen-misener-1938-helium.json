@@ -2,7 +2,190 @@
   "id": "allen-misener-1938-helium",
   "title": "Flow of Liquid Helium II",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "partial",
+  "readerNote": "Paraphrase only — the 1938 Nature letter may still be under US copyright. Open the original at https://doi.org/10.1038/141075a0 alongside this page. Companion letter on the previous page: Kapitsa, Nature 141, 74 (https://doi.org/10.1038/141074a0). Left-column wording is ours. Caveat: the full letter was not accessible (paywall); this paraphrase and any flow-velocity figures lean on historical reviews rather than a line-by-line reading of the original. Treat details as provisional until checked against the original.",
+  "sections": [
+    {
+      "id": "opening",
+      "heading": "Why revisit viscosity?",
+      "intro": "Allen and Misener (Royal Society Mond Laboratory, Cambridge; received 22 December 1937) write as the companion letter to Kapitsa’s on p. 74 of the same Nature issue. Their capillary data make the breakdown of classical viscous flow quantitative.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "¶1",
+          "left": [
+            "A survey of helium II’s unusual properties — above all its enormous effective heat conductivity — led Allen and Misener to re-examine the viscosity with care. One of them had already set an upper limit of about $10^{-5}$ cgs units from the damping of an oscillating cylinder. They agree with Kapitsa’s letter above: given the high Reynolds numbers involved, those earlier damping measurements almost certainly recorded *non-laminar* flow, not a trustworthy laminar viscosity."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Mond Laboratory, December 1937",
+              "body": "Jack Allen (Toronto PhD on superconductivity) and graduate student Don Misener were working in Kapitsa’s former Cambridge lab with Kapitsa’s helium liquefier. Cockcroft showed them Kapitsa’s submitted note and asked Nature to print the two letters side by side. Notebook evidence places Allen–Misener results by 24 November 1937 — independent of Moscow, even though their published text comments on Kapitsa’s letter."
+            },
+            {
+              "type": "context",
+              "body": "The $10^{-5}$ cgs bound traces to the 1935 Toronto oscillating-cylinder work (Wilhelm–Misener–Clark; announced by Burton, *Nature* 135, 265). Allen, Peierls & Uddin (*Nature* 140, 62, 1937) had already pushed heat-conduction anomalies in fine tubes."
+            },
+            {
+              "type": "why",
+              "body": "Opening move: discard the oscillating-cylinder number as a *viscosity*, then replace it with channel flow — the geometry where frictionless transport becomes unmistakable."
+            }
+          ]
+        },
+        {
+          "id": "open-2",
+          "label": "λ-point",
+          "left": [
+            "The stage is helium II: liquid $^4\\mathrm{He}$ below the λ-transition near $2.17\\,\\mathrm{K}$, where Keesom’s school had mapped a sharp specific-heat anomaly and a qualitative change in transport. Above $T_\\lambda$ (helium I) ordinary viscous formulas still make sense; below it, Allen and Misener will show that they do not."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Today $T_\\lambda \\approx 2.17\\,\\mathrm{K}$ at saturated vapour pressure. Specific heat $C(T)$ peaks in a λ shape; the transition is continuous (no latent heat) but non-analytic — a paradigm for critical phenomena."
+            },
+            {
+              "type": "forward",
+              "body": "Kapitsa’s companion letter names the frictionless state a *superfluid*. Within weeks Allen & Jones report the fountain (thermomechanical) effect; London, Tisza, and Landau supply theory."
+            },
+            {
+              "type": "check",
+              "body": "Why does stopping of boiling below $T_\\lambda$ signal huge effective thermal conductivity? (Hint: temperature gradients that drive bubble nucleation are wiped out.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capillaries",
+      "heading": "Capillary flow measurements",
+      "intro": "Instead of a single slit, Allen and Misener drive helium II through fine tubes of different bore and tabulate velocity versus pressure head at two temperatures.",
+      "blocks": [
+        {
+          "id": "cap-1",
+          "label": "apparatus",
+          "left": [
+            "They measure flow through two capillaries whose cross-sections differ by more than three orders of magnitude — roughly $6\\times 10^{-4}\\,\\mathrm{mm}^{2}$ and $0.8\\,\\mathrm{mm}^{2}$ (radii spanning ~$10^{-5}$ to ~$10^{-2}\\,\\mathrm{cm}$ in the broader campaign). Pressure heads are again read as liquid-level differences. Data are taken near $1.07\\,\\mathrm{K}$ (deep in helium II) and near $2.17\\,\\mathrm{K}$ (at the edge of the λ-region), for a ladder of about ten pressure differences. Observed mean speeds range from a few tenths of a $\\mathrm{cm\\,s^{-1}}$ up to ~$14\\,\\mathrm{cm\\,s^{-1}}$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Poiseuille (laminar pipe) law: volume flux $$Q = \\frac{\\pi R^{4}\\Delta P}{8\\eta L},$$ so mean speed $\\bar{u}=Q/(\\pi R^{2})\\propto R^{2}\\Delta P/\\eta$. Halving the head should halve $\\bar{u}$; narrowing the bore should crush the flow as $R^{2}$."
+            },
+            {
+              "type": "why",
+              "body": "Two bores and many heads are the control: if classical viscosity ruled, the tables would rescale cleanly with $R^{2}\\Delta P$. Failure of that collapse is the result."
+            },
+            {
+              "type": "context",
+              "body": "Exact tabulated numbers live in the Nature letter (and Allen–Misener’s follow-up *Nature* 142, 643, 1938). Here we paraphrase the pattern, not reproduce the publisher’s table."
+            }
+          ]
+        },
+        {
+          "id": "cap-2",
+          "label": "pressure independence",
+          "left": [
+            "The central experimental surprise: in the narrowest tubes the flow velocity is almost independent of the driving pressure head. It is also nearly independent of capillary cross-section. That behaviour contradicts Poiseuille’s law for laminar viscous flow, and it does not match ordinary turbulent pipe formulas either."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The real breakthrough",
+              "body": "Balibar’s historical judgment: Kapitsa established vanishing *effective* viscosity and coined *superfluid*; Allen–Misener showed that helium II’s *hydrodynamics* itself is new — velocity saturates instead of tracking $\\Delta P$. That pressure independence anticipates critical-velocity phenomenology."
+            },
+            {
+              "type": "notation",
+              "body": "Modern language: above a small critical velocity $v_c(R,T)$, dissipation (vortex nucleation, mutual friction) limits the supercurrent; below $v_c$, $\\Delta P\\approx 0$ for pure superflow. Allen–Misener’s “almost flat” $v(\\Delta P)$ is the 1938 shadow of that picture."
+            },
+            {
+              "type": "derivation",
+              "body": "If $\\bar{u}$ is independent of $\\Delta P$, any inversion of Poiseuille’s formula for $\\eta$ yields nonsense: $$\\eta_{\\mathrm{app}}\\propto \\frac{R^{2}\\Delta P}{\\bar{u}}$$ would seem to *vanish* as $\\Delta P\\to 0$ at fixed $\\bar{u}$, or to depend arbitrarily on which head you pick."
+            }
+          ]
+        },
+        {
+          "id": "cap-3",
+          "label": "no viscosity",
+          "left": [
+            "They conclude that the observed motion — velocity nearly independent of pressure — cannot be treated as laminar or even as ordinary turbulence. Consequently no standard formula, applied to their data, can return a viscosity that would have much meaning."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "This is stronger than “viscosity is very small.” It says the *concept* being measured has broken: helium II in a fine capillary is not a Newtonian fluid with a smaller $\\eta$."
+            },
+            {
+              "type": "forward",
+              "body": "Two-fluid theory restores meaning: channel flow of the *superfluid* component has $\\eta_s=0$; the oscillating disk still feels normal-fluid viscosity $\\eta_n$. Same liquid, different probes — Kapitsa’s and Allen–Misener’s geometries select superflow; Toronto’s cylinder mixed $\\eta_n\\rho_n$."
+            },
+            {
+              "type": "check",
+              "body": "Suppose someone insists on quoting $\\eta_{\\mathrm{app}}$ from Poiseuille at one particular head. How would that fake viscosity change if you repeated the run at half the head but measured the same $\\bar{u}$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interpretation",
+      "heading": "Slip, heat transport, and aftermath",
+      "blocks": [
+        {
+          "id": "int-1",
+          "label": "slip?",
+          "left": [
+            "As a possible classical image, they suggest that helium II might *slip* along the tube wall — a frictionless boundary condition that would again make bulk viscosity extractions from the flow rate unreliable. Whatever the microscopic story, the flow method as usually interpreted is the wrong tool for a single Newtonian $\\eta$."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Nature’s issue summary floated the slip idea and stressed that undamped turbulence alone cannot explain helium II’s heat conductivity. Slip was a 1938 placeholder; Landau’s excitations and Onsager–Feynman vortices later supplied the real dissipation mechanisms."
+            },
+            {
+              "type": "notation",
+              "body": "Perfect slip at a wall is mathematically equivalent, for pipe flow, to removing viscous shear stress at $r=R$. Superfluid velocity $\\mathbf{v}_s$ obeys potential flow irrotational aside from quantized vortices — a sharper statement than classical slip."
+            },
+            {
+              "type": "why",
+              "body": "Even their speculative language refuses to rescue a finite viscosity from the tables. The data win."
+            }
+          ]
+        },
+        {
+          "id": "int-2",
+          "label": "heat link",
+          "left": [
+            "They also judge that ordinary turbulent stirring cannot account for any large fraction of the observed heat transport. The viscosity / flow anomaly and the heat-conductivity anomaly are linked symptoms of the same new liquid state — not a classical Reynolds-number accident."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Tisza’s two-fluid model explains heat flush as counterflow: normal fluid carries entropy one way, superfluid returns mass the other. Landau’s 1941 equations and second sound make that precise. Kapitsa’s later “heat conduction” experiments (1941) map the same physics."
+            },
+            {
+              "type": "context",
+              "body": "Read with Kapitsa’s p. 74 letter: same *Nature* issue, complementary geometries (slit vs capillaries), shared conclusion of frictionless flow below $T_\\lambda$. Priority arguments are historical; physics credit is joint."
+            }
+          ]
+        },
+        {
+          "id": "int-3",
+          "label": "legacy",
+          "left": [
+            "The letter is brief, but its tables forced theorists to abandon “slightly less viscous helium.” Together with Kapitsa’s naming of *superfluidity*, it opened the programme that produced the fountain effect, two-fluid hydrodynamics, Bose–Einstein condensation as London’s organising idea, and Landau’s quasiparticle spectrum."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Allen & Jones fountain effect (*Nature* 141, 243, 1938); London on BEC; Tisza; Landau (1941); Andronikashvili $\\rho_n$; modern dilute-gas BECs. Allen never shared Kapitsa’s Nobel — a historiography sore spot Balibar and others emphasise."
+            },
+            {
+              "type": "context",
+              "body": "Omitted / uncertain here: full numerical tables from the letter; later 1938 capillary follow-up (*Nature* 142, 643). Paraphrase draws on Balibar’s quotations and Donnelly’s Physics Today review where the Nature PDF is paywalled."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

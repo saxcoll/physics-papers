@@ -2,7 +2,234 @@
   "id": "yukawa-1935-meson",
   "title": "On the Interaction of Elementary Particles I",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is our own-words paraphrase of Yukawa, Proc. Phys.-Math. Soc. Japan 17 (1935), 48–57 — not the journal text. Open the original (often freely available) alongside: https://www.jstage.jst.go.jp/article/ppmsj1919/17/0/17_0_48/_article",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "§1. Introduction",
+      "intro": "Yukawa starts from Heisenberg’s neutron–proton exchange force and Fermi’s β theory, then argues that nuclear binding needs a new short-range field — and a new massive quantum.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "§1 ¶1–2",
+          "left": [
+            "Little is known, Yukawa writes, about how elementary particles interact. Heisenberg had stressed a *Platzwechsel* (exchange) force between neutron and proton as central to nuclear structure. Fermi’s β-decay theory, built on the neutrino hypothesis, lets neutron and proton interact by emitting and absorbing an electron–neutrino pair — but the interaction energy computed that way is far too small to explain nuclear binding (as Tamm and Iwanenko also noted)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "1932–34 backdrop",
+              "body": "Heisenberg’s neutron–proton nucleus (1932–33) and Fermi’s four-fermion β theory (1934) are cited explicitly. Tamm and Iwanenko (*Nature* 133, 981, 1934) showed that second-order electron–neutrino exchange cannot bind the deuteron at nuclear strengths."
+            },
+            {
+              "type": "why",
+              "body": "The opening diagnoses a *scale* problem: the coupling that fits β lifetimes is orders of magnitude too weak for MeV nuclear binding. Something else must mediate the strong force."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "§1 ¶3–5",
+          "left": [
+            "Yukawa’s repair: a heavy particle’s jump from neutron to proton need not always emit light particles. Sometimes the liberated energy is taken up by *another* heavy particle, which flips proton$\\to$neutron. If that channel dominates, the neutron–proton force can be large while β-emission probabilities stay essentially as in Fermi’s theory. Such an interaction is to be described by a field of force — as charged particles interact through the electromagnetic field — but heavy particles couple to this field much more strongly than light particles do. In quantum theory the field must be accompanied by a new sort of quantum, the analogue of the photon. This paper sketches the field, the quantum, and their bearing on nuclear structure; a fuller account is promised later."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The conceptual leap: introduce a *new boson* whose virtual exchange supplies a strong, short-range $n$–$p$ force, while real emission of that boson is rare in ordinary nuclei — separating nuclear binding from β decay."
+            },
+            {
+              "type": "forward",
+              "body": "The new quantum is today’s charged pion (in spirit). Historically the muon was first misidentified as Yukawa’s particle — flagged again in [[quanta-2]]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-field",
+      "heading": "§2. Field describing the interaction",
+      "intro": "A scalar U-field replaces the Coulomb potential with a short-range Yukawa potential; its range parameter fixes a new particle mass.",
+      "blocks": [
+        {
+          "id": "field-1",
+          "label": "eq. (1)–(3)",
+          "left": [
+            "In analogy with the electromagnetic scalar potential, Yukawa introduces a field $U(x,y,z,t)$ between neutron and proton. The massless wave equation has static central solution $1/r$ — Coulomb-like — but the nuclear force must fall off faster. He therefore takes a static potential of the form $$U(r) \\propto \\frac{g}{r}e^{-\\lambda r},$$ where $g$ has the dimensions of charge and $\\lambda$ has dimensions of inverse length. That function is a static, centrally symmetric solution of $$\\Bigl(\\nabla^2 - \\lambda^2 - \\frac{1}{c^2}\\frac{\\partial^2}{\\partial t^2}\\Bigr)U = 0$$ in free space; he adopts this as the vacuum equation for $U$. In the presence of heavy particles the field couples to them and induces $n\\leftrightarrow p$ transitions."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Yukawa potential",
+              "body": "The static Green function of $(\\nabla^2-\\lambda^2)U=-\\mathrm{source}$ in three dimensions is $$U(r)=\\frac{e^{-\\lambda r}}{4\\pi r}$$ (up to coupling conventions). Modern nuclear/particle physics still calls $V(r)\\propto -g^2 e^{-\\mu r}/r$ a Yukawa potential, with $\\mu=mc/\\hbar$ for a boson of mass $m$."
+            },
+            {
+              "type": "notation",
+              "body": "Range of the force $\\sim 1/\\lambda$. Identifying $\\lambda = mc/\\hbar$ ( Compompton wave number of the quantum) gives the famous range–mass relation $$R \\sim \\frac{\\hbar}{mc}.$$"
+            },
+            {
+              "type": "check",
+              "body": "If nuclear forces extend only $\\sim 2\\,\\mathrm{fm}$, estimate $mc^2$ from $\\hbar c \\approx 197\\,\\mathrm{MeV}\\cdot\\mathrm{fm}$. Is the result tens to hundreds of MeV?"
+            }
+          ]
+        },
+        {
+          "id": "field-2",
+          "label": "eq. (4)–(11)",
+          "left": [
+            "Using Heisenberg’s $\\tau$-matrices to label neutron ($\\tau_3=+1$) and proton ($\\tau_3=-1$), Yukawa writes a non-relativistic wave equation for heavy particles coupled to $U$ and its conjugate $\\bar{U}$ (the latter driving proton$\\to$neutron). For two slowly moving heavy particles the exchange interaction recovered from the static $U$ field is essentially Heisenberg’s *Platzwechsel* Hamiltonian with $$J(r)\\propto -\\frac{g^2}{r}e^{-\\lambda r}.$$ The overall minus sign (relative to Heisenberg’s original choice) is chosen so the deuteron ground state has spin $1$, as experiment requires. Comparing with the deuteron mass defect and low-energy $n$–$p$ scattering, he estimates $\\lambda$ between $10^{12}$ and $10^{13}\\,\\mathrm{cm}^{-1}$ and $g$ a few times the elementary charge $e$."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Heisenberg’s exchange integral $J(r)$ was phenomenological. Yukawa *derives* its shape from a field equation and ties $\\lambda$ to a particle mass. Credit for the deuteron-spin sign fix is explicit in the text; Tomonaga’s earlier Heisenberg-force calculations are acknowledged for the numerics."
+            },
+            {
+              "type": "notation",
+              "body": "$\\lambda \\sim 5\\times 10^{12}\\,\\mathrm{cm}^{-1}$ (his preferred round number in §3) corresponds to a range $1/\\lambda \\sim 2\\times 10^{-13}\\,\\mathrm{cm}$ — nuclear scale in 1930s units ($\\sim 2\\,\\mathrm{fm}$)."
+            },
+            {
+              "type": "why",
+              "body": "Fitting $\\lambda$ from nuclear data *before* announcing a mass prediction is the paper’s empirical hinge: the range is taken from nuclei; the mass follows from the field equation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quanta",
+      "heading": "§3. Nature of the quanta accompanying the field",
+      "blocks": [
+        {
+          "id": "quanta-1",
+          "label": "§3 mass",
+          "left": [
+            "The $U$-field must be quantized. Because neutron and proton are fermions, the quanta of $U$ obey Bose statistics, quantized much as the electromagnetic field is. Charge conservation requires each quantum to carry charge $+e$ or $-e$: $U$ raises the number of negatively charged quanta (and lowers positively charged ones); $\\bar{U}$ does the reverse. Rewriting the free equation shows that the quantum has a rest mass $m_U = (\\hbar/c)\\lambda$. Taking $\\lambda = 5\\times 10^{12}\\,\\mathrm{cm}^{-1}$ yields $$m_U \\approx 200\\,m_e.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Range–mass relation",
+              "body": "Klein–Gordon form $(\\square + \\mu^2)U=0$ with $\\mu=\\lambda=m_U c/\\hbar$ implies free quanta of energy $E=\\sqrt{p^2c^2+m_U^2c^4}$. Static exchange amplitude $\\sim e^{-\\mu r}/r$ with range $\\hbar/(m_U c)$. Numerically $$m_U c^2 \\approx \\hbar c\\cdot\\lambda \\approx (197\\,\\mathrm{MeV}\\cdot\\mathrm{fm})\\times(5\\times 10^{12}\\,\\mathrm{cm}^{-1})$$ with $5\\times 10^{12}\\,\\mathrm{cm}^{-1}=0.5\\,\\mathrm{fm}^{-1}$ gives $\\sim 100\\,\\mathrm{MeV}$ — about $200\\,m_ec^2$ ($m_ec^2\\approx 0.511\\,\\mathrm{MeV}$)."
+            },
+            {
+              "type": "forward",
+              "body": "Charged pions have mass $\\approx 140\\,\\mathrm{MeV}\\approx 273\\,m_e$ — the same ballpark. Yukawa’s “$\\sim 200$ electron masses” is the celebrated prediction."
+            },
+            {
+              "type": "check",
+              "body": "Show that $\\hbar/(m_ec)$ (electron Compton length) is $\\sim 400$ times a $2\\,\\mathrm{fm}$ nuclear range — hence $m_U/m_e\\sim 200$ if $R\\sim\\hbar/(m_U c)$."
+            }
+          ]
+        },
+        {
+          "id": "quanta-1b",
+          "label": "§3 threshold",
+          "left": [
+            "For a transition between neutron and proton states with energies $W_N$ and $W_P$, the sourced field equation yields a Yukawa-like solution with an effective range parameter that depends on $|W_N-W_P|$. When $|W_N-W_P| < m_U c^2$, the spatial factor is exponentially damped (virtual exchange). When $|W_N-W_P| > m_U c^2$, the solution becomes an undamped spherical wave: a real $U$-quantum can be radiated. Ordinary nuclear level spacings lie below that threshold, so free mesons are not emitted in radioactivity even if the quanta exist."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Schematically the radial factor involves $\\mu_\\mathrm{eff}=\\sqrt{\\lambda^2-(W_N-W_P)^2/(\\hbar c)^2}$ (signs/conventions as in the paper’s $\\mu$). Below threshold $\\mu_\\mathrm{eff}$ is real $\\Rightarrow e^{-\\mu_\\mathrm{eff} r}/r$; above threshold it is imaginary $\\Rightarrow$ outgoing waves. Production experiments need kinetic energies $\\gtrsim m_U c^2$ in the CMS — cosmic-ray and later accelerator territory."
+            },
+            {
+              "type": "why",
+              "body": "This paragraph is the paper’s answer to “where is the $200\\,m_e$ particle?” — not absent, just kinematically sealed inside nuclei until high-energy collisions."
+            }
+          ]
+        },
+        {
+          "id": "quanta-2",
+          "label": "§3 emission",
+          "left": [
+            "A charged particle of mass $\\sim 200\\,m_e$ had never been seen, which might seem fatal. Yukawa argues that ordinary nuclear transitions cannot emit such a quantum into free space: emission into an undamped outgoing wave requires $|W_N-W_P| > m_U c^2$, an energy release unavailable in typical nuclear rearrangements. Virtual exchange (energy denominator, short-range $J(r)$) still operates inside nuclei. He also sketches how the effective range can grow when $|W_N-W_P|$ approaches $m_U c^2$, tentatively connecting to Bonner’s neutron-scattering trends — while admitting other explanations."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Distinguishing *virtual* exchange (binding) from *real* emission (production threshold $\\sim m_U c^2$) rescues the hypothesis from the non-observation of a $200\\,m_e$ particle in radioactivity."
+            },
+            {
+              "type": "context",
+              "title": "Muon misidentification (historical flag)",
+              "body": "In 1936–37 Anderson & Neddermeyer, Street & Stevenson, and others found a cosmic-ray particle of roughly intermediate mass — initially welcomed as Yukawa’s quantum (“mesotron”). It was *not*: the muon barely interacts with nuclei (it is a heavy lepton). The true Yukawa bosons — pions — were identified in 1947 (Powell et al.) in nuclear emulsions. Always separate “1930s mesotron” from “pion.”"
+            },
+            {
+              "type": "forward",
+              "body": "Yukawa himself suggests looking in cosmic rays (§5). That advice was right about *where* to look, even though the first intermediate-mass particle found was the wrong one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beta-and-summary",
+      "heading": "§§4–5. β disintegration and summary",
+      "blocks": [
+        {
+          "id": "beta-1",
+          "label": "§4",
+          "left": [
+            "A $U$-quantum emitted when a heavy particle jumps $n\\to p$ can be absorbed by a light particle, lifting it from a negative-energy neutrino state to a positive-energy electron state — i.e. emitting an electron and an antineutrino. In this picture β decay proceeds through a virtual massive quantum, yet the calculated rate matches Fermi’s direct four-fermion coupling once a much smaller light-particle charge $g'$ is introduced. Matching Fermi’s $g$ with $\\lambda=5\\times 10^{12}\\,\\mathrm{cm}^{-1}$ and $g\\sim 2\\times 10^{-9}$ gives $g'\\sim 4\\times 10^{-17}$ — about $10^{-8}\\,g$. Neutrinos thus couple far more weakly than nucleons to the $U$-field, and are correspondingly harder to observe."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Effective contact strength after integrating out a heavy boson of mass $m_U$ scales as $g_\\mathrm{heavy}g_\\mathrm{light}/m_U^2$ — the same pattern as Fermi’s $G_F \\sim g_W^2/m_W^2$ in electroweak theory. Yukawa’s $g'\\ll g$ encodes “weak vs strong” at the source."
+            },
+            {
+              "type": "why",
+              "body": "One field, two couplings: strong nuclear force and weak β decay become different vertices on the same mediator — a unifying ambition that later splits into distinct QCD and electroweak bosons, but the effective-field logic remains."
+            },
+            {
+              "type": "check",
+              "body": "Why does replacing Fermi’s contact vertex by exchange of a boson with $m_U c^2\\gg$ nuclear energy release leave low-energy β rates almost unchanged in shape?"
+            }
+          ]
+        },
+        {
+          "id": "sum-0",
+          "label": "§5 cosmic rays",
+          "left": [
+            "Before the formal summary, Yukawa notes that if negatively charged $U$-quanta were absorbed in matter more often than positive ones, they could charge the Earth negatively — a speculative link to ideas about the origin of hard cosmic-ray positives — and that massive quanta might play a role in cosmic-ray showers. These closing suggestions are offered as possibilities, not as worked calculations."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Citations include Huxley and Johnson on cosmic rays and the Earth’s potential (1934). The durable experimental advice is simply: look in cosmic rays for intermediate-mass charged particles."
+            },
+            {
+              "type": "forward",
+              "title": "Muon vs pion",
+              "body": "Cosmic-ray “mesotrons” (1936–37) matched the mass scale but not the nuclear cross section. Convince yourself: a particle that ionizes like a heavy electron yet traverses metres of absorber without strong nuclear stars cannot be Yukawa’s nuclear-force quantum. Pions ($\\tau\\sim 10^{-8}\\,\\mathrm{s}$ charged) were found in 1947."
+            },
+            {
+              "type": "check",
+              "body": "Estimate the threshold kinetic energy in a nucleon–nucleon collision to produce a real $m_U\\approx 100\\,\\mathrm{MeV}/c^2$ boson (ignore binding). Why are ordinary α-decay energies insufficient?"
+            }
+          ]
+        },
+        {
+          "id": "sum-1",
+          "label": "§5",
+          "left": [
+            "Summary: interactions of elementary particles are to be described by a hypothetical charged Bose quantum of proper mass $m_U\\sim 200\\,m_e$. Its coupling to heavy particles must greatly exceed its coupling to light particles, so that neutron–proton forces are large while β decay remains rare. If such quanta are absorbed in matter they deposit charge and energy; speculative remarks connect excess negative quanta to the Earth’s negative potential and cosmic-ray showers. Yukawa thanks Nishina and Kikuchi; the paper is dated Osaka Imperial University, received 30 November 1934 (read 17 November)."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Aftermath",
+              "body": "The meson hypothesis redirected nuclear force theory and cosmic-ray searches. After the muon/pion clarification, charged and neutral pions became the lightest QCD quark–antiquark bound states mediating long-range nuclear forces in chiral EFT — still “Yukawa” in the potential’s exponential tail."
+            },
+            {
+              "type": "context",
+              "body": "The cosmic-ray and Earth-potential remarks are frankly labelled speculative in the text; the lasting content is the massive-quantum / range–mass argument."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

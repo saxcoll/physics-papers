@@ -2,7 +2,254 @@
   "id": "fermi-1934-beta-decay",
   "title": "Attempt at a Theory of β Rays",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is our own-words paraphrase of Fermi’s *Versuch einer Theorie der β-Strahlen*, Z. Phys. 88 (1934), 161–177 — not the Springer text. Open the original alongside: https://doi.org/10.1007/BF01351864. An Italian version appeared earlier in *Ricerca Scientifica* (and *Nuovo Cimento*); Nature had rejected a short English note. Short quoted historical phrases are flagged where used.",
+  "sections": [
+    {
+      "id": "hypotheses",
+      "heading": "§1. Fundamental hypotheses",
+      "intro": "Fermi opens with the continuous β spectrum and Pauli’s neutrino, then lays three assumptions that turn nuclear β emission into a creation process analogous to photon emission.",
+      "blocks": [
+        {
+          "id": "hyp-1",
+          "label": "¶ continuum",
+          "left": [
+            "Two obstacles block a theory of nuclear electrons and β rays. First, primary β particles leave nuclei with a *continuous* velocity distribution. Unless energy conservation is abandoned, some of the released energy must escape present detection. Following Pauli, Fermi assumes a new neutral particle — the “neutrino” — with charge zero and mass of order the electron mass or less. In every β process an electron (the observed β ray) and a neutrino are emitted together; the neutrino carries away the missing energy. Second, existing relativistic theories of light particles do not explain how electrons could sit in nuclear-sized orbits. Better, with Heisenberg, to build nuclei from heavy particles only — protons and neutrons — and treat β emission by analogy with the emission of a light quantum from an excited atom."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Publication path",
+              "body": "Pauli’s 1930 letter proposed the neutrino to save energy (and spin) conservation. Fermi’s quantitative field theory first appeared in Italian (*Ricerca Scientifica* / *Nuovo Cimento* 11, 1–19, 1934); Nature rejected a brief English note. The full German version in *Zeitschrift für Physik* 88 (1934) is the standard citation. Chadwick’s neutron (1932) and Heisenberg–Majorana proton–neutron nuclei are the immediate background."
+            },
+            {
+              "type": "why",
+              "body": "The continuous spectrum forces a *three*-body final state (or worse). Once the neutrino is admitted, β decay becomes a problem of *creating* light particles, not of kicking pre-existing nuclear electrons out of orbits."
+            },
+            {
+              "type": "forward",
+              "body": "Modern notation writes $n \\to p + e^- + \\bar{\\nu}_e$ (charge conservation requires an antineutrino in today’s lepton-number bookkeeping; Fermi’s 1934 neutrino is the light neutral partner of the electron)."
+            }
+          ]
+        },
+        {
+          "id": "hyp-2",
+          "label": "¶ a–c",
+          "left": [
+            "By analogy with radiation theory — where the number of light quanta is not fixed — Fermi proposes three working assumptions. (a) The number of electrons and neutrinos need not be conserved: they can be created or destroyed. (This is *not* the same bookkeeping as electron–positron pair creation via Dirac holes.) (b) Neutron and proton are two internal states of one heavy particle, labelled by a two-valued coordinate $\\rho$ ($+1$ neutron, $-1$ proton). (c) The Hamiltonian must couple every neutron$\\to$proton transition to creation of an electron and a neutrino, and the inverse proton$\\to$neutron transition to their disappearance — thereby conserving electric charge."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Heavy-particle isospin-like label: $\\rho=+1$ (neutron), $\\rho=-1$ (proton). Operators $Q$ and $Q^*$ flip $\\rho$ (proton$\\leftrightarrow$neutron). Light fields are second-quantized: electron amplitude $\\psi$, neutrino amplitude $\\varphi$."
+            },
+            {
+              "type": "why",
+              "body": "Assumption (c) is the conceptual core: β decay is a contact four-fermion process, not an electromagnetic radiation of a preformed electron."
+            },
+            {
+              "type": "check",
+              "body": "Why does coupling $n\\to p$ to *creation* of $e^-$ (charge $-e$) conserve charge, while coupling it to *absorption* of an electron would not?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operators-hamiltonian",
+      "heading": "§§2–3. Operators and the interaction Hamiltonian",
+      "intro": "Using second quantization for the light particles, Fermi writes the simplest Lorentz-sensible interaction that implements hypothesis (c).",
+      "blocks": [
+        {
+          "id": "op-1",
+          "label": "§2",
+          "left": [
+            "The formalism follows Dirac–Jordan–Klein second quantization. Electron and neutrino field amplitudes $\\psi$, $\\varphi$ (and conjugates) become operators that create or destroy particles in individual modes occupied $0$ or $1$ times (Pauli principle). For the heavy particle, configuration-space wave functions are kept; two matrices $Q$ and $Q^*$ act on the two-valued $\\rho$, sending proton$\\leftrightarrow$neutron. Creation of an electron in mode $s$ and a neutrino in mode $\\sigma$ is tied to $Q^*$ (neutron$\\to$proton); the conjugates implement the inverse."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Second quantization of fermions was still young (Jordan–Klein, Jordan–Wigner). Fermi’s β paper is one of the first applications of quantum field methods to nuclear processes."
+            },
+            {
+              "type": "notation",
+              "body": "Schematically $a_s^\\dagger$ creates an electron in state $s$; $b_\\sigma^\\dagger$ creates a neutrino in $\\sigma$. A term $\\propto Q^* a_s^\\dagger b_\\sigma^\\dagger$ raises the light-particle occupation while flipping neutron$\\to$proton."
+            }
+          ]
+        },
+        {
+          "id": "ham-1",
+          "label": "eq. (10)–(13)",
+          "left": [
+            "The full energy is heavy-particle energy + light-particle energy + interaction. Coulomb attraction of a single proton on electrons is neglected for the decay dynamics. The interaction must contain pieces $\\propto Q^* a^\\dagger b^\\dagger$ and $\\propto Q\\,ab$. Neglecting spin and relativity, the simplest local choice is $$H = g\\bigl[Q\\,\\psi(x)\\varphi(x) + Q^*\\psi^*(x)\\varphi^*(x)\\bigr],$$ with $g$ a constant of dimensions $\\mathrm{L}^5\\mathrm{M}\\,\\mathrm{T}^{-2}$, fields evaluated at the heavy particle’s position. Relativistically, for light particles as Dirac spinors, Fermi replaces the scalar product by the bilinear four-vector combinations that transform like an electromagnetic potential, and keeps the term analogous to $eV$ when heavy-particle speeds are $\\ll c$: $$H = g\\bigl[Q(\\tilde{\\psi}^*\\delta\\varphi) + Q^*(\\tilde{\\psi}\\delta\\varphi^*)\\bigr].$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Modern four-fermion form",
+              "body": "Textbook rewriting of Fermi’s contact interaction (vector × vector, before $V\\!-\\!A$): $$\\mathcal{H}_\\mathrm{int} \\sim \\frac{G_F}{\\sqrt{2}}(\\bar{\\psi}_p\\gamma^\\mu\\psi_n)(\\bar{\\psi}_e\\gamma_\\mu\\psi_\\nu) + \\mathrm{h.c.}$$ Fermi’s $g$ is the ancestor of $G_F\\approx 1.166\\times 10^{-5}\\,\\mathrm{GeV}^{-2}$. Parity-violating axial pieces and intermediate $W^\\pm$ bosons come later; at low energy the four-fermion operator remains the effective description."
+            },
+            {
+              "type": "why",
+              "body": "Locality at a point (no new light mediator) is the boldest modelling choice. It yields calculable rates and spectra with a single coupling — and later fails only when momentum transfers approach $m_W$."
+            },
+            {
+              "type": "forward",
+              "body": "Yukawa (1935) will argue that *nuclear* binding needs a much stronger short-range field than this $g$; β decay will be demoted to a weak side-channel of a heavier quantum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decay-rate",
+      "heading": "§§4–6. Perturbation theory and the decay rate",
+      "intro": "Treating the interaction as a perturbation — exactly as in radiation theory — Fermi extracts transition probabilities and the nuclear matrix element that distinguishes allowed from forbidden decays.",
+      "blocks": [
+        {
+          "id": "rate-1",
+          "label": "§§4–5",
+          "left": [
+            "Unperturbed states label whether the heavy particle is neutron or proton, its nuclear orbital, and which electron and neutrino modes are occupied. The interaction has matrix elements only for transitions that create (or destroy) one electron and one neutrino while flipping $n\\leftrightarrow p$. Standard time-dependent perturbation theory then gives a transition probability oscillating as $\\sin^2(\\Delta E\\,t/\\hbar)/(\\Delta E)^2$, peaked when energy is conserved: the energy release $W$ of the nuclear $n\\to p$ jump equals electron energy plus neutrino energy."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Fermi’s golden rule (modern)",
+              "body": "In continuum language the rate is $$\\Gamma = \\frac{2\\pi}{\\hbar}\\bigl|\\langle f|H_\\mathrm{int}|i\\rangle\\bigr|^2\\rho(E_f),$$ with density of states $\\rho$ for the electron–neutrino continuum. Fermi’s discrete-mode calculation with a large quantization volume $\\Omega$, followed by $\\Omega\\to\\infty$, is exactly this. The nuclear piece factors as a matrix element $Q^*_{mn}=\\int v_m^* u_n\\,\\mathrm{d}\\tau$ times lepton spinors evaluated in the nucleus."
+            },
+            {
+              "type": "why",
+              "body": "Casting β decay as a first-order radiative process makes lifetimes and spectra *computable* from one coupling and phase space — the paper’s quantitative payoff."
+            }
+          ]
+        },
+        {
+          "id": "rate-2",
+          "label": "§6",
+          "left": [
+            "Because MeV-scale de Broglie wavelengths greatly exceed nuclear size, lepton wave functions may be treated as nearly constant inside the nucleus for allowed decays. The rate for emitting an electron into state $s$ then separates into $|Q^*_{mn}|^2$ times lepton kinematics. Neutrino states of momentum $p_\\sigma$ are counted with the usual phase-space density; energy conservation fixes $p_\\sigma$ once the electron energy is chosen. Consequences: (a) the β spectrum has a sharp upper limit set by $W$ minus the neutrino rest energy; (b) decay requires $W\\ge(m+\\mu)c^2$; (c) if symmetry makes $Q^*_{mn}=0$, the transition is “forbidden” at this order — though not absolutely impossible."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Allowed nuclear matrix element $\\mathcal{M}=\\int v^*u\\,\\mathrm{d}^3x$ is $\\mathcal{O}(1)$ when initial and final nuclear states overlap well. Selection rule (individual-particle picture): orbital angular momenta of neutron and proton states match; more invariantly, nuclear spin $I$ is unchanged at leading order."
+            },
+            {
+              "type": "check",
+              "body": "If the neutrino were massless, what is the maximum electron kinetic energy in terms of the nuclear mass difference $\\Delta M\\,c^2$ (ignoring nuclear recoil)?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spectrum-neutrino",
+      "heading": "§§7–8. Neutrino mass and the continuous spectrum",
+      "blocks": [
+        {
+          "id": "spec-1",
+          "label": "§7",
+          "left": [
+            "Near the endpoint of the electron spectrum, the shape depends strongly on the neutrino rest mass $\\mu$. Comparing theoretical endpoint curves for $\\mu=0$, small $\\mu$, and large $\\mu$ with experiment, Fermi finds the best match for vanishing (or at least electron-mass-scale-or-smaller) neutrino mass. Thereafter he sets $\\mu=0$, so the neutrino energy equals $cp_\\sigma$, and the differential rate for a given electron energy carries a factor $(W-H_s)^2$ from neutrino phase space."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Phase-space endpoint",
+              "body": "With $E_e+E_\\nu=E_0$ (endpoint) and $E_\\nu=\\sqrt{p_\\nu^2c^2+\\mu^2c^4}$, the neutrino momentum factor $p_\\nu^2/v_\\nu$ behaves near $E_e\\to E_0$ as $$p_\\nu^2/v_\\nu \\propto (E_0-E_e)\\sqrt{(E_0-E_e)^2+2\\mu c^2(E_0-E_e)}.$$ For $\\mu=0$ this collapses to $\\propto(E_0-E_e)^2$ — a smooth touchdown at the endpoint. Finite $\\mu$ rounds or truncates the tip. Modern Kurie (Fermi–Kurie) plots linearize the massless case; a neutrino-mass search is still an endpoint measurement."
+            },
+            {
+              "type": "context",
+              "body": "Perrin (1933) had argued qualitatively for a very light neutrino. Precision $m_\\nu$ limits today are far below the electron mass; Fermi’s conclusion was directionally right from spectrum shape alone."
+            }
+          ]
+        },
+        {
+          "id": "spec-2",
+          "label": "§8",
+          "left": [
+            "Summing over continuum electron states in a Coulomb field yields a differential spectrum $P(\\eta)\\,\\mathrm{d}\\eta$ in dimensionless electron momentum $\\eta=p/(mc)$. Relativistic Coulomb wave functions (cut off at nuclear radius $R$) supply a Fermi function that enhances low-energy emission for high $Z$. Integrating up to the endpoint $\\eta_0$ gives $1/\\tau \\propto g^2|\\mathcal{M}|^2 F(\\eta_0)$, with a tabulated phase-space integral $F(\\eta_0)$ that grows steeply with endpoint momentum (like $\\eta_0^6/24$ at small $\\eta_0$)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern allowed spectrum (schematic): $$\\frac{\\mathrm{d}\\Gamma}{\\mathrm{d}E_e}\\propto p_e E_e (E_0-E_e)^2 F(Z,E_e)|\\mathcal{M}|^2,$$ where $F(Z,E_e)$ is the Fermi Coulomb function. The comparative half-life $ft$ packages lifetime and phase space so that nuclear matrix elements can be compared across nuclei."
+            },
+            {
+              "type": "why",
+              "body": "This is the paper’s signature prediction: spectrum *shape* from lepton phase space, and lifetime scaling with a universal $F(\\eta_0)$ for allowed decays."
+            },
+            {
+              "type": "check",
+              "body": "Why should high-$Z$ Coulomb attraction raise the decay rate at low electron energy relative to a plane-wave estimate?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forbidden-sargent",
+      "heading": "§§9–10. Forbidden transitions and Sargent’s curves",
+      "blocks": [
+        {
+          "id": "forb-1",
+          "label": "§9",
+          "left": [
+            "When $\\mathcal{M}=\\int v^*u\\,\\mathrm{d}\\tau$ vanishes by symmetry, the transition is forbidden at leading order. Corrections of relative size $\\sim(R/\\lambda)^2$ arise from lepton-wave variation across the nucleus, and corrections $\\sim(v/c)^2$ from relativistic heavy-particle couplings omitted in the leading $eV$-like term. Both estimates give forbidden intensities roughly $1/100$ of allowed ones at comparable energy, with a spectrum depleted at low electron energy relative to allowed curves."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Allowed Fermi transitions: $\\Delta I=0$, no parity change (vector coupling). Gamow–Teller (axial) transitions, $\\Delta I=0,\\pm1$ (not $0\\to0$), enter after 1936; full $V\\!-\\!A$ after 1957. “Forbiddenness” is still classified by $\\Delta I$ and parity change."
+            },
+            {
+              "type": "why",
+              "body": "Without a forbidden category, the enormous spread of β lifetimes would refute a single $g$. Selection rules absorb that spread into nuclear structure."
+            }
+          ]
+        },
+        {
+          "id": "sargent-1",
+          "label": "§10 Sargent",
+          "left": [
+            "For allowed decays $|\\mathcal{M}|\\sim 1$, the product $\\tau F(\\eta_0)$ should be roughly universal. Fermi tabulates $\\tau F$ for measured β emitters and finds two clear clusters — one with $\\tau F$ of order a few hours, another two orders of magnitude larger — matching the two groups Sargent had already noted empirically on a plot of lifetime versus endpoint energy (“Sargent curves”). From the allowed cluster he estimates $g\\sim 4\\times 10^{-50}\\,\\mathrm{cm}^3\\cdot\\mathrm{erg}$ (order of magnitude only)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Sargent 1933",
+              "body": "B. W. Sargent (Proc. R. Soc. A 139, 659, 1933) plotted log lifetime against log endpoint energy for natural β emitters and saw distinct bands. Fermi’s $\\tau F(\\eta_0)$ is the dynamical explanation: same $g$, different phase space and allowed vs forbidden matrix elements."
+            },
+            {
+              "type": "derivation",
+              "body": "Because $F(\\eta_0)$ rises so steeply with endpoint, a modest increase in available energy shortens the lifetime dramatically — the empirical slope of Sargent’s curves. Comparative half-lives $ft$ remain standard nuclear data."
+            },
+            {
+              "type": "check",
+              "body": "If two allowed emitters have the same nuclear $|\\mathcal{M}|$ but different endpoints, which has the shorter half-life — and why, in terms of $F(\\eta_0)$?"
+            }
+          ]
+        },
+        {
+          "id": "sargent-2",
+          "label": "§10 spectrum",
+          "left": [
+            "Allowed momentum spectra computed from the theory resemble Sargent’s experimental compilations; the largest mismatch is at low energy, where data are least secure and where forbidden decays (e.g. RaE, with huge $\\tau F$) are expected to lie below the allowed curves. Fermi closes by noting that agreement is as good as the data warrant, and that if discrepancies harden one could retune the bilinear form in the interaction without abandoning the creation-of-light-particles framework."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "What it became",
+              "body": "Fermi’s contact interaction is the low-energy limit of $W$-boson exchange in the electroweak theory. Spectrum shapes, $ft$ values, and neutrino-mass endpoint searches are direct descendants. Nature’s rejection of the English note is a famous irony: the German/Italian papers founded weak-interaction physics."
+            },
+            {
+              "type": "context",
+              "body": "RaE ($^{210}\\mathrm{Bi}$) was the classic “difficult” spectrum; later work confirmed its first-forbidden character. The coupling $g$ Fermi quotes is dimensionally of order $G_F$, up to $\\hbar,c$ conversions and spinor normalizations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

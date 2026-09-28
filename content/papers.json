@@ -2617,12 +2617,12 @@
       "citation": "Proceedings of the Royal Society A 133 (1931), 60–72",
       "language": "en",
       "tier": 3,
-      "status": "stub",
-      "overview": "Dirac shows that a magnetic monopole would quantize electric charge via eg = nhc/2 and discusses wave-function singularities — the theoretical birth of the magnetic monopole.",
+      "status": "complete",
+      "overview": "Dirac generalises the phase of the electron wave function until electromagnetic potentials appear as non-integrable phase, then shows that nodal-line endpoints are magnetic monopoles. Charge and pole strength are linked by the quantisation condition eg = n ℏc/2 (Gaussian; Dirac’s h means ℏ), explaining a smallest electric charge once a pole exists — the theoretical birth of the magnetic monopole.",
       "prerequisites": [
         "dirac-1928-electron"
       ],
-      "estimatedMinutes": 50,
+      "estimatedMinutes": 55,
       "difficulty": 3,
       "tags": [
         "quantum",
@@ -2640,9 +2640,10 @@
           "edition": "A 133 (1931), 60–72"
         },
         "attribution": "Paraphrase only. Original may still be in US copyright; read the Royal Society paper alongside.",
-        "notes": "Published 1931 (after US PD cutoff). Left column is our paraphrase; open the original alongside.",
+        "notes": "Published 1931 (after US PD cutoff). Left column is our close paraphrase of Dirac’s argument (introduction through conclusion), not the publisher’s text. Short attributed quotes only where historically load-bearing. Open https://doi.org/10.1098/rspa.1931.0130 alongside.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 10
     },
     {
       "id": "cockcroft-walton-1932",
@@ -2656,8 +2657,8 @@
       "citation": "Proceedings of the Royal Society A 137 (1932), 229–242",
       "language": "en",
       "tier": 3,
-      "status": "stub",
-      "overview": "Cockcroft and Walton accelerate protons into lithium and observe α particles — the first artificial nuclear disintegration by accelerated particles, confirming mass–energy conversion.",
+      "status": "complete",
+      "overview": "Cockcroft and Walton accelerate protons into lithium and observe paired α-particles of ~8.4 cm range — the first artificial nuclear disintegration by an accelerator beam. The Li-7 + p → 2α energy release (~17 MeV) matches the mass defect via E=mc² within contemporary mass errors, and Gamow tunnelling explains why only ~100 keV protons suffice.",
       "prerequisites": [
         "rutherford-1911-scattering"
       ],
@@ -2678,10 +2679,11 @@
           "url": "https://doi.org/10.1098/rspa.1932.0133",
           "edition": "A 137 (1932), 229–242"
         },
-        "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1932. Paraphrase only; open the Royal Society paper alongside.",
+        "attribution": "Paraphrase only. Original may still be in US copyright; read the Royal Society paper alongside.",
+        "notes": "Published 1932 (after US PD cutoff). Left column is our close paraphrase of Cockcroft & Walton, Proc. R. Soc. A 137 (1932), 229–242 (Experiments with high velocity positive ions. II), not the publisher’s text. Open https://doi.org/10.1098/rspa.1932.0133 alongside. Display title matches their Nature announcement letter.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 9
     },
     {
       "id": "anderson-1933-positron",
@@ -2694,8 +2696,8 @@
       "citation": "Physical Review 43 (1933), 491–494",
       "language": "en",
       "tier": 3,
-      "status": "stub",
-      "overview": "Anderson identifies positively charged tracks of electron mass in a cloud chamber — the positron — confirming Dirac's antimatter prediction.",
+      "status": "complete",
+      "overview": "Anderson identifies positively charged tracks of electron-scale mass in a 15 kG vertical cloud chamber — the positron. A lead plate reveals direction via increased magnetic curvature after energy loss, excluding protons by range and establishing the first antiparticle.",
       "prerequisites": [
         "dirac-1928-electron"
       ],
@@ -2716,10 +2718,11 @@
           "url": "https://doi.org/10.1103/PhysRev.43.491",
           "edition": "43 (1933), 491–494"
         },
-        "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1933. Paraphrase only; open the Physical Review paper alongside.",
+        "attribution": "Paraphrase only. Original may still be in US copyright; read the Physical Review paper alongside.",
+        "notes": "Published 1933 (after US PD cutoff). Left column is our close paraphrase of Anderson, Phys. Rev. 43 (1933), 491–494, not the publisher’s text. Open https://doi.org/10.1103/PhysRev.43.491 alongside.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 8
     },
     {
       "id": "fermi-1934-beta-decay",
@@ -2732,8 +2735,8 @@
       "citation": "Zeitschrift für Physik 88 (1934), 161–177",
       "language": "de",
       "tier": 3,
-      "status": "stub",
-      "overview": "Fermi's field theory of β decay: a neutron transforms into a proton with creation of an electron and neutrino, with a four-fermion interaction that founds weak-interaction theory.",
+      "status": "complete",
+      "overview": "Fermi’s 1934 field theory of β decay: a neutron transforms into a proton with creation of an electron and neutrino via a four-fermion contact interaction. The theory predicts the continuous spectrum shape from lepton phase space, classifies allowed vs forbidden transitions, and explains Sargent’s lifetime–endpoint curves — founding weak-interaction physics. (Nature rejected a short English note; the full theory appeared in Italian then German.)",
       "prerequisites": [
         "chadwick-1932-neutron"
       ],
@@ -2750,14 +2753,15 @@
         "originalStatus": "in-copyright",
         "hostedText": "paraphrase",
         "source": {
-          "name": "Zeitschrift für Physik",
+          "name": "Zeitschrift für Physik (Springer)",
           "url": "https://doi.org/10.1007/BF01351864",
           "edition": "88 (1934), 161–177"
         },
-        "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1934. Paraphrase only; open the German original alongside.",
+        "attribution": "Paraphrase only. Original may still be in US copyright. Open the German Z. Phys. text (or the Italian Nuovo Cimento version) alongside.",
+        "notes": "Published 1934 (Italian Ricerca Scientifica / Nuovo Cimento, then German Z. Phys. 88). US copyright may still apply. This project hosts only an original-words paraphrase of the argument — no verbatim German or Italian text. Reader is directed to the publisher DOI.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 11
     },
     {
       "id": "yukawa-1935-meson",
@@ -2770,8 +2774,8 @@
       "citation": "Proceedings of the Physico-Mathematical Society of Japan 17 (1935), 48–57",
       "language": "en",
       "tier": 3,
-      "status": "stub",
-      "overview": "Yukawa proposes a massive boson mediating the short-range nuclear force, with range ~ħ/(mc) fixing a mass near 100 MeV — the meson hypothesis linking nuclear forces to a new particle.",
+      "status": "complete",
+      "overview": "Yukawa proposes a massive charged Bose quantum mediating the short-range nuclear force. The static potential e^{-λr}/r has range ~ħ/(mc); fitting nuclear sizes gives m~200 electron masses. β decay becomes a weak side-channel of the same field. (The muon was later misidentified as this particle; the pion is the true Yukawa boson.)",
       "prerequisites": [
         "fermi-1934-beta-decay",
         "chadwick-1932-neutron"
@@ -2793,10 +2797,11 @@
           "url": "https://www.jstage.jst.go.jp/article/ppmsj1919/17/0/17_0_48/_article",
           "edition": "17 (1935), 48–57"
         },
-        "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1935. Paraphrase only; open the J-STAGE original alongside.",
+        "attribution": "Paraphrase only. Original may still be in US copyright. Open the J-STAGE English original alongside.",
+        "notes": "Published 1935 in English. US copyright may still apply. This project hosts only an original-words paraphrase — no verbatim journal text. Reader is directed to the J-STAGE article page (PDF often freely downloadable).",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 10
     },
     {
       "id": "kapitsa-1938-helium",
@@ -2809,12 +2814,12 @@
       "citation": "Nature 141 (1938), 74",
       "language": "en",
       "tier": 3,
-      "status": "stub",
-      "overview": "Kapitsa reports that liquid helium II flows through a narrow channel with vanishing viscosity — experimental discovery of superfluidity.",
+      "status": "partial",
+      "overview": "Kapitsa shows that liquid helium II flows through a sub-micrometre optically flat gap with vanishing effective viscosity — at least ~1500 times smaller than helium I — and names the state a “superfluid,” by analogy with superconductivity. Motivated by Keesom’s anomalous heat conductivity, the letter (Nature 141, 74; same issue as Allen–Misener) is the Moscow half of the experimental discovery of superfluidity.",
       "prerequisites": [
         "kamerlingh-onnes-1911-superconductivity"
       ],
-      "estimatedMinutes": 25,
+      "estimatedMinutes": 30,
       "difficulty": 1,
       "tags": [
         "superfluidity",
@@ -2832,9 +2837,10 @@
           "edition": "141 (1938), 74"
         },
         "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1938. Paraphrase only; open Nature alongside.",
+        "notes": "Published 1938. Own-words paraphrase of the short Nature letter from accessible historical quotations and reviews (Balibar, Donnelly); open Nature alongside. Companion: Allen & Misener, Nature 141, 75.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 7
     },
     {
       "id": "allen-misener-1938-helium",
@@ -2848,12 +2854,12 @@
       "citation": "Nature 141 (1938), 75",
       "language": "en",
       "tier": 3,
-      "status": "stub",
-      "overview": "Allen and Misener independently demonstrate frictionless flow of liquid helium II through fine capillaries, confirming superfluidity alongside Kapitsa's letter.",
+      "status": "partial",
+      "overview": "Allen and Misener independently demonstrate that helium II flows through fine capillaries with velocity almost independent of pressure head and tube bore — classical laminar and turbulent formulas yield no meaningful viscosity. Published beside Kapitsa’s letter in Nature 141 (1938), this Cambridge capillary study is the quantitative companion discovery of superfluid hydrodynamics.",
       "prerequisites": [
         "kamerlingh-onnes-1911-superconductivity"
       ],
-      "estimatedMinutes": 25,
+      "estimatedMinutes": 30,
       "difficulty": 1,
       "tags": [
         "superfluidity",
@@ -2871,9 +2877,10 @@
           "edition": "141 (1938), 75"
         },
         "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1938. Paraphrase only; open Nature alongside.",
+        "notes": "Published 1938. Own-words paraphrase of the short Nature letter from accessible historical quotations and reviews (Balibar, Donnelly); open Nature alongside. Companion: Kapitsa, Nature 141, 74.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 8
     },
     {
       "id": "hahn-strassmann-1939",
@@ -2887,12 +2894,12 @@
       "citation": "Die Naturwissenschaften 27 (1939), 11–15",
       "language": "de",
       "tier": 3,
-      "status": "stub",
-      "overview": "Hahn and Strassmann chemically identify barium among the products of neutron-irradiated uranium — the experimental discovery of nuclear fission that Meitner and Frisch then interpreted.",
+      "status": "partial",
+      "overview": "Hahn and Strassmann show by fractional crystallisation and indicator experiments that the “radium” activities from neutron-irradiated uranium are chemically barium (daughters lanthanum) — the experimental discovery that forced nuclear fission, interpreted days later by Meitner and Frisch.",
       "prerequisites": [
         "chadwick-1932-neutron"
       ],
-      "estimatedMinutes": 40,
+      "estimatedMinutes": 45,
       "difficulty": 2,
       "tags": [
         "nuclear",
@@ -2905,14 +2912,15 @@
         "originalStatus": "in-copyright",
         "hostedText": "paraphrase",
         "source": {
-          "name": "Die Naturwissenschaften",
+          "name": "Die Naturwissenschaften (Springer)",
           "url": "https://doi.org/10.1007/BF01488241",
           "edition": "27 (1939), 11–15"
         },
-        "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1939. Paraphrase only; open the German original alongside.",
+        "attribution": "Paraphrase only. Original may still be in US copyright. Open the German Naturwissenschaften text alongside.",
+        "notes": "Published January 1939 (submitted 22 Dec 1938). US copyright may still apply. This project hosts only an original-words paraphrase of the argument — no verbatim German text. Reader is directed to the publisher DOI.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 8
     },
     {
       "id": "bethe-1939-stellar-energy",
@@ -3045,12 +3053,12 @@
       "citation": "Physical Review 65 (1944), 117–149",
       "language": "en",
       "tier": 3,
-      "status": "stub",
-      "overview": "Onsager's exact solution of the two-dimensional Ising model yields a logarithmic specific-heat singularity and proves that a true phase transition exists in 2D — a landmark of statistical mechanics.",
+      "status": "complete",
+      "overview": "Selected pedagogical paraphrase of Onsager’s exact 2D Ising solution: transfer-matrix reduction of the partition function, critical temperature from sinh(2J/kT_c)=1 (isotropic; sinh(2K)sinh(2K')=1 anisotropic), and logarithmic specific-heat singularity C~−log|T−T_c| with continuous energy. Full quaternion/spinor algebra and elliptic free-energy integral omitted — open Phys. Rev. 65, 117–149 alongside.",
       "prerequisites": [
         "boltzmann-1877-entropy-probability"
       ],
-      "estimatedMinutes": 90,
+      "estimatedMinutes": 60,
       "difficulty": 3,
       "tags": [
         "statistical-mechanics",
@@ -3068,9 +3076,10 @@
           "edition": "65 (1944), 117–149"
         },
         "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1944. Paraphrase only; open the Physical Review paper alongside.",
+        "notes": "Published 1944. Selected paraphrase of transfer-matrix setup, critical temperature, and logarithmic specific heat; full algebraic solution omitted. Open the Physical Review paper alongside.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 8
     }
   ]
 }

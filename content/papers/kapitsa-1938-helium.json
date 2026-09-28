@@ -2,7 +2,179 @@
   "id": "kapitsa-1938-helium",
   "title": "Viscosity of Liquid Helium below the λ-Point",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "partial",
+  "readerNote": "Paraphrase only — the 1938 Nature letter may still be under US copyright. Open the original at https://doi.org/10.1038/141074a0 alongside this page. Left-column wording is ours; historically essential short phrases (e.g. “superfluid”) are flagged. Companion letter in the same issue: Allen & Misener, Nature 141, 75 (https://doi.org/10.1038/141075a0). Caveat: only the opening of the original letter could be read (paywall); later paragraphs of this paraphrase lean on historical reviews (e.g. Balibar; Donnelly) rather than a line-by-line reading of the letter. Treat details as provisional until checked against the original.",
+  "sections": [
+    {
+      "id": "motivation",
+      "heading": "Why measure viscosity?",
+      "intro": "Kapitsa (Institute for Physical Problems, Moscow; received 3 December 1937) opens from Keesom’s anomalous heat transport in helium II and asks whether convection in an almost inviscid liquid could explain it.",
+      "blocks": [
+        {
+          "id": "mot-1",
+          "label": "¶1",
+          "left": [
+            "Below the λ-point, liquid helium II conducts heat abnormally well — a fact first reported by Keesom. Kapitsa suggests that convection currents might account for that apparent conductivity. Convection of that strength would require helium II to have an abnormally *low* viscosity: only then could large circulating flows persist under tiny temperature (and density) gradients."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Helium I / II and the λ-point",
+              "body": "Kamerlingh Onnes liquefied $^4\\mathrm{He}$ in 1908 (~4.2 K boiling point). Around 2.2 K the liquid shows a density maximum and a sharp specific-heat peak shaped like the Greek letter $\\lambda$ — hence the *λ-point*, today $T_\\lambda \\approx 2.17\\,\\mathrm{K}$ at saturated vapour pressure. Keesom and Wolfke (1927) named the phases *helium I* (above $T_\\lambda$) and *helium II* (below). Keesom & A. Keesom found helium II’s effective thermal conductivity enormous; Allen, Peierls & Uddin (1937) saw related anomalies in Cambridge."
+            },
+            {
+              "type": "why",
+              "body": "The letter’s strategy is experimental: if viscosity collapses below $T_\\lambda$, convection becomes a live explanation of the heat-transport mystery — and the liquid itself looks qualitatively new."
+            },
+            {
+              "type": "forward",
+              "body": "Two-fluid hydrodynamics (Tisza ~1938–40; Landau 1941) later reinterprets the “infinite conductivity”: counterflow of a viscous *normal* fluid and an inviscid *superfluid* carries heat with almost no net mass current. Kapitsa’s convection intuition was pointing at the right physics from the wrong classical vocabulary."
+            }
+          ]
+        },
+        {
+          "id": "mot-2",
+          "label": "¶2",
+          "left": [
+            "Existing viscosity data on liquid helium came from Toronto. Those measurements showed a drop below the λ-point — roughly a factor of three relative to liquid helium at ordinary pressure, and about a factor of eight relative to the value just *above* the λ-point. Kapitsa notes a crucial caveat: those experiments did not check that the motion was laminar rather than turbulent. If the flow was turbulent, the reported viscosities would be upper bounds on the true laminar viscosity, not faithful measurements of it."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Toronto oscillating cylinder",
+              "body": "Wilhelm, Misener & Clark (Proc. R. Soc. A, 1935; reported by Burton in *Nature* 135, 265) damped an oscillating cylinder in liquid helium. Below $T_\\lambda$ the damping fell sharply. In modern two-fluid language that apparatus senses mainly $\\eta\\rho_n$ (normal-fluid viscosity × normal density): $\\rho_n$ plummets below $T_\\lambda$, so damping collapses even when $\\eta$ itself stays finite."
+            },
+            {
+              "type": "why",
+              "body": "Kapitsa’s critique clears the stage for a *channel-flow* measurement: force the liquid through a gap so narrow that laminar Poiseuille estimates become meaningful — or fail spectacularly."
+            },
+            {
+              "type": "check",
+              "body": "Reynolds number $\\mathrm{Re}=UL/\\nu$ with $\\nu=\\eta/\\rho$. If an experiment reports a small $\\eta$ but never verifies $\\mathrm{Re}\\ll 10^3$, why might turbulence inflate the apparent viscosity?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experiment",
+      "heading": "Flow through a narrow gap",
+      "intro": "Kapitsa replaces bulk oscillating-disk methods with flow through an optically flat slit — the geometry that made frictionless flow unmistakable.",
+      "blocks": [
+        {
+          "id": "exp-1",
+          "label": "apparatus",
+          "left": [
+            "The apparatus is a short glass tube ending in two optically polished glass disks pressed together so that the liquid can leave only through a narrow annular gap (order of half a micrometre). The tube is filled with liquid helium and immersed in a helium bath. Raising the tube creates a hydrostatic head; the rate at which the inner level falls measures how readily helium flows through the slit. Pressure difference is read from the liquid-column height — tiny absolute pressures, because liquid helium’s density is only $\\sim 0.15\\,\\mathrm{g\\,cm^{-3}}$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Gap width $L\\sim 0.5\\,\\mu\\mathrm{m}=5\\times 10^{-5}\\,\\mathrm{cm}$. Hydrostatic head $\\Delta P=\\rho g h$. For laminar slit flow, volume flux scales as $\\Delta P\\,L^3/\\eta$ (Poiseuille-type). An upper bound on $\\eta$ follows from measured $h(t)$ if one *assumes* laminar flow."
+            },
+            {
+              "type": "context",
+              "body": "Keesom had already seen helium II sneak through “superleaks” (narrow slits) around 1930; Kapitsa’s contribution is a quantitative viscosity bound and the naming of the state. The Mond Laboratory in Cambridge — Kapitsa’s former lab — was running parallel capillary experiments (Allen–Misener)."
+            },
+            {
+              "type": "why",
+              "body": "Narrowing the channel drives the classical expectation: viscous drag should *increase*. Observing the opposite — free flow only below $T_\\lambda$ — is decisive."
+            }
+          ]
+        },
+        {
+          "id": "exp-2",
+          "label": "observation",
+          "left": [
+            "Above the λ-point the outflow is barely detectable over several minutes. Below the λ-point the same liquid runs out easily: the level in the tube settles in only a few seconds. Comparing the two regimes, Kapitsa concludes that the viscosity of helium II is *at least* about 1500 times smaller than that of helium I at ordinary pressure."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The qualitative contrast — minutes vs seconds for the same geometry — is the discovery’s visual core. Nature’s “Points from Foregoing Letters” summarised the factor $\\gtrsim 1500$ for readers of the issue."
+            },
+            {
+              "type": "why",
+              "body": "A factor of a thousand-plus is not a refinement of Toronto’s factor-of-eight drop: it is evidence that helium II is not a slightly thinner classical liquid."
+            },
+            {
+              "type": "forward",
+              "body": "In the two-fluid picture the *superfluid* component threads the gap with $\\eta_s=0$; the normal fluid is largely clamped by viscosity in such a narrow channel. Oscillating-disk and channel-flow experiments therefore probe different combinations of $\\eta$, $\\rho_n$, and $\\rho_s$ — a distinction not available in 1938."
+            }
+          ]
+        },
+        {
+          "id": "exp-3",
+          "label": "upper limit",
+          "left": [
+            "Kapitsa also reports that, for helium II, the pressure drop across the gap scales roughly with the square of the flow velocity — the signature one expects from turbulence rather than from laminar Poiseuille drag ($\\Delta P\\propto$ velocity). Even so, if one *forces* a laminar formula on the data, the inferred viscosity is of order $10^{-9}$ cgs (poise). That figure is only an upper limit. With such a tiny $\\eta$, the Reynolds number in the gap already exceeds $\\sim 50{,}000$, so turbulence is unsurprising — and the true laminar viscosity could be still smaller, conceivably consistent with zero."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Order-of-magnitude Reynolds number",
+              "body": "Take $\\eta\\sim 10^{-9}\\,\\mathrm{P}$, $\\rho\\sim 0.15\\,\\mathrm{g\\,cm^{-3}}$, gap $L\\sim 5\\times 10^{-5}\\,\\mathrm{cm}$, and a flow speed $U\\sim$ a few $\\mathrm{cm\\,s^{-1}}$ (comparable to Allen–Misener’s capillary speeds). Then $$\\mathrm{Re}=\\frac{UL\\rho}{\\eta}\\sim \\frac{(7)(5\\times 10^{-5})(0.15)}{10^{-9}}\\sim 5\\times 10^{4},$$ matching Kapitsa’s estimate. Classical turbulence criteria are already violated if $\\eta$ is that small — so the laminar inversion cannot be trusted as a true viscosity."
+            },
+            {
+              "type": "context",
+              "body": "Later work did not confirm a clean $\\Delta P\\propto U^2$ law; Balibar notes Kapitsa may have been fitting a threshold-like $U(\\Delta P)$ with a square. The historically load-bearing claim is the *upper bound* and the qualitative free flow, not the precise turbulent scaling."
+            },
+            {
+              "type": "check",
+              "body": "Convert $10^{-9}\\,\\mathrm{P}$ to SI: $1\\,\\mathrm{P}=0.1\\,\\mathrm{Pa\\,s}$, so $\\eta\\sim 10^{-10}\\,\\mathrm{Pa\\,s}$. Compare with water at room temperature ($\\sim 10^{-3}\\,\\mathrm{Pa\\,s}$) and with gaseous hydrogen at low $T$ (often cited as among the least viscous ordinary fluids)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naming",
+      "heading": "Naming the state",
+      "blocks": [
+        {
+          "id": "name-1",
+          "label": "superfluid",
+          "left": [
+            "By analogy with superconductors — metals that carry current without measurable resistance — Kapitsa proposes that helium below the λ-point enters a special state that might be called a *superfluid*: a liquid whose effective resistance to flow through a narrow channel has essentially vanished."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Why the name stuck",
+              "body": "This sentence coined *superfluid* / *superfluidity* as the fluid counterpart of *superconductivity*. The analogy was programmatic, not yet microscopic: BCS (1957) and the condensate picture of $^4\\mathrm{He}$ came later. Kapitsa’s Nobel citation (1978) highlighted low-temperature inventions and discoveries; Allen & Misener’s independent letter is the companion experimental pillar."
+            },
+            {
+              "type": "forward",
+              "body": "Within months Allen & Jones discovered the fountain (thermomechanical) effect. London linked helium II to Bose–Einstein condensation; Tisza built a two-fluid model; Landau (1941) gave the phonon–roton spectrum and a different two-fluid foundation. Persistent supercurrents in packed-powder loops later made the superconductivity analogy macroscopic and vivid."
+            },
+            {
+              "type": "context",
+              "body": "Read next to Allen & Misener’s letter in the same *Nature* issue (8 January 1938): same discovery, capillary geometry, quantitative tables showing pressure-independent flow. Together they mark the experimental discovery of superfluidity."
+            }
+          ]
+        },
+        {
+          "id": "name-2",
+          "label": "aftermath",
+          "left": [
+            "The letter is short and qualitative by later standards: few tabulated velocities, no full hydrodynamic theory. Its lasting claim is experimental and conceptual — helium II can flow through a sub-micrometre channel as if viscosity were vanishing, and that state deserves a name parallel to superconductivity. Quantitative two-fluid hydrodynamics, critical velocities, and quantized vortices were the work of the following decade."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Landau’s 1941 theory; Andronikashvili’s stacked-disk measurement of $\\rho_n(T)$; Onsager–Feynman quantized circulation $h/m_4$; modern ultracold Bose gases as clean BEC superfluids. The λ-transition remains a paradigm for continuous phase transitions and critical phenomena."
+            },
+            {
+              "type": "context",
+              "body": "Uncertain / omitted here: Kapitsa’s full apparatus drawings and any unpublished notebook numbers; whether he knew Keesom’s earlier superleak anecdotes in detail. Priority debates (Moscow vs Cambridge) are historical, not physical — both letters stand."
+            },
+            {
+              "type": "check",
+              "body": "Why does a *vanishing* viscosity in a narrow channel *not* automatically imply a vanishing viscosity in an oscillating-disk experiment? Answer in two-fluid language ($\\rho_n$ vs $\\rho_s$)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
