@@ -2,7 +2,384 @@
   "id": "schwarzschild-1916-solution",
   "title": "On the Gravitational Field of a Mass Point according to Einstein's Theory",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Karl Schwarzschild's Sitzungsberichte note (presented 13 January 1916; printed 1916, pp. 189–196), written for this project from the ADS OCR of the German pages (US public domain). It is not copied from Antoci's arXiv translation, the CPAE English, or other modern copyrighted renderings. Wikisource DE is page-images only for this item. OCR of formulae is noisy: display mathematics are reconstructed from the known argument and labelled where reconstruction was required. Equation numbering follows Schwarzschild.",
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "§ 1. Statement of the problem",
+      "intro": "Schwarzschild restates Einstein's November 1915 point-mass problem: geodesic motion in a static, spherically symmetric vacuum field with the unimodular condition $|g|=-1$.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "§1 ¶1–2",
+          "left": [
+            "In his paper on the perihelion motion of Mercury (see the Sitzungsberichte of 18 November 1915) Mr. Einstein has posed the following problem:",
+            "A point is to move according to the demand $\\delta\\int ds=0$, where $$ds=\\sqrt{\\sum_{\\mu,\\nu=1}^{4} g_{\\mu\\nu}\\,dx_\\mu\\,dx_\\nu}$$ and the $g_{\\mu\\nu}$ are functions of the variables $x$, the coordinates being held fixed at the ends of the path of integration. In short, the point moves on a geodesic of the manifold characterised by the line element $ds$.",
+            "Carrying out the variation yields the equations of motion $$\\frac{d^2 x_\\sigma}{ds^2}=\\sum_{\\mu,\\nu}\\Gamma^\\sigma_{\\mu\\nu}\\frac{dx_\\mu}{ds}\\frac{dx_\\nu}{ds},$$ where the $\\Gamma^\\sigma_{\\mu\\nu}$ are built from the $g_{\\mu\\nu}$ and their first derivatives in the usual way, and $g^{\\alpha\\beta}$ denotes the reciprocal (normalised cofactor) matrix of $|g_{\\mu\\nu}|$."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Einstein's Mercury paper",
+              "body": "The reference is Einstein's 18 Nov 1915 perihelion calculation (`einstein-1915-perihelion`): approximate integration of nearly-final field equations for a static central mass. Schwarzschild will solve the *same* geometric problem exactly. The finished November field equations appear a week later in `einstein-1915-field-equations`; the textbook exposition is `einstein-1916-general-relativity`."
+            },
+            {
+              "type": "notation",
+              "body": "Signature and indexing follow Einstein 1915: Greek indices run $1\\ldots4$, with $x_4$ the time. The $\\Gamma^\\sigma_{\\mu\\nu}$ are (up to sign convention) Christoffel symbols of the second kind. Vacuum test particles follow timelike geodesics of $g_{\\mu\\nu}$."
+            },
+            {
+              "type": "why",
+              "body": "Opens by fixing the *kinematic* side of the problem (geodesics) before stating the *field* equations that determine $g_{\\mu\\nu}$."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "§1 ¶3–4",
+          "left": [
+            "According to Einstein's theory this is the motion of a massless point in the gravitational field of a mass situated at $x_1=x_2=x_3=0$, provided the \"components of the gravitational field\" $\\Gamma$ satisfy, everywhere except at that origin, the \"field equations\" $$\\sum_\\alpha\\frac{\\partial\\Gamma^\\alpha_{\\mu\\nu}}{\\partial x_\\alpha}+\\sum_{\\alpha\\beta}\\Gamma^\\alpha_{\\mu\\beta}\\Gamma^\\beta_{\\nu\\alpha}=0\\tag{4}$$ and provided the \"determinant equation\" $$|g_{\\mu\\nu}|=-1\\tag{5}$$ is fulfilled.",
+            "The field equations together with the determinant equation have the fundamental property that they retain their form under substitution of arbitrary other variables for $x_1,x_2,x_3,x_4$, so long as the functional determinant of the substitution equals $1$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Unimodular vacuum equations",
+              "body": "Einstein's late-1915 vacuum equations in the gauge $|g|=-1$ read schematically $$\\sum_\\alpha\\partial_\\alpha\\Gamma^\\alpha_{\\mu\\nu}+\\sum_{\\alpha\\beta}\\Gamma^\\alpha_{\\mu\\beta}\\Gamma^\\beta_{\\nu\\alpha}=0,$$ equivalent (under $|g|=-1$) to the Ricci-flat condition $R_{\\mu\\nu}=0$. The modern Einstein equation $G_{\\mu\\nu}=\\kappa T_{\\mu\\nu}$ without a fixed-$|g|$ restriction is the later Hilbert/Einstein 1916 form — see `einstein-1915-field-equations` and `einstein-1916-general-relativity`."
+            },
+            {
+              "type": "why",
+              "body": "The unimodular condition is not a physical restriction on spacetime; it is a *coordinate gauge*. That is why Schwarzschild may change variables freely only when the Jacobian equals $1$ — otherwise he must transform the equations."
+            },
+            {
+              "type": "context",
+              "body": "Eq. (4) is vacuum: the point mass is idealised as a singularity at the origin, not as distributed $T_{\\mu\\nu}$. The test particle whose geodesic is studied is \"massless\" in the sense that it does not back-react on the field."
+            },
+            {
+              "type": "check",
+              "body": "Why does $|g|=-1$ make $\\sqrt{-g}=1$, and why does that simplify the contracted Christoffel identity used in Einstein's 1915 derivations?"
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "§1 ¶5",
+          "left": [
+            "If $x_1,x_2,x_3$ are to mean rectangular coordinates and $x_4$ the time, if the mass at the origin is temporally unchanging, and if the motion at infinity is to be uniform and rectilinear, then according to Mr. Einstein's enumeration (loc. cit., p. 833) the following further demands are to be fulfilled:",
+            "1. All components are independent of the time $x_4$.\n2. The equations $g_{4\\rho}=g_{\\rho4}=0$ hold exactly for $\\rho=1,2,3$.\n3. The solution is spatially symmetric about the origin, in the sense that an orthogonal transformation (rotation) of $x_1,x_2,x_3$ returns the same solution.\n4. The $g_{\\mu\\nu}$ vanish at infinity except for the four non-vanishing limiting values $g_{44}=1$, $g_{11}=g_{22}=g_{33}=-1$.",
+            "The problem is to find a line element with such coefficients that the field equations, the determinant equation, and these four demands are satisfied."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Static, asymptotically Minkowski, spherically symmetric vacuum metric in Cartesian-like spatial coordinates: no $g_{0i}$ cross terms (\"time-orthogonal\"), no $t$-dependence, $O(3)$ invariance, and $$g_{\\mu\\nu}\\to\\mathrm{diag}(-1,-1,-1,+1)$$ as $r\\to\\infty$ (Schwarzschild's mostly-minus spatial signature with $g_{44}\\to+1$)."
+            },
+            {
+              "type": "why",
+              "body": "These are the uniqueness hypotheses: spherical symmetry + staticity + asymptotic flatness. Birkhoff's theorem later strengthens the moral — vacuum spherical symmetry alone forces a static Schwarzschild exterior — but Schwarzschild proves uniqueness *within* Einstein's stated ansatz by direct integration."
+            },
+            {
+              "type": "forward",
+              "body": "Condition 4 fixes $\\alpha$ only up to the central mass; the numerical link $\\alpha=2GM/c^2$ comes from matching Newtonian $g_{44}\\approx 1-2GM/(c^2 r)$ at large $r$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. Exact solution versus approximation",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "§2",
+          "left": [
+            "Mr. Einstein has shown that this problem leads, in first approximation, to Newton's law, and that the second approximation correctly reproduces the well-known anomaly in the motion of Mercury's perihelion. The calculation that follows supplies the *strict* solution of the problem. It is always pleasant to have exact solutions of simple form at one's disposal. More important is that the calculation simultaneously yields the unique determination of the solution — about which Mr. Einstein's treatment still left doubts, and which, from the way it appears below, would probably be hard to prove by such an approximation procedure. The following lines thus make Mr. Einstein's result shine forth in increased purity."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "What \"increased purity\" means",
+              "body": "Einstein's perihelion paper (`einstein-1915-perihelion`) expanded $g_{\\mu\\nu}$ in powers of the mass. Schwarzschild integrates the nonlinear vacuum equations in closed form and shows a one-parameter family fixed by asymptotics and regularity — so the perihelion result is not an artefact of truncation."
+            },
+            {
+              "type": "why",
+              "body": "Two claims to watch: (i) exactness of the metric; (ii) uniqueness under the stated symmetry and boundary conditions. §5 returns to why approximation can *fake* a second free constant."
+            },
+            {
+              "type": "forward",
+              "body": "Historically this is the first exact nontrivial vacuum solution of GR (Droste's related solution appeared independently around the same time). It becomes the exterior field of the Sun for classical tests and, much later, the starting point for black-hole physics — an interpretation Schwarzschild himself does *not* give."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. The line element and determinant-1 polar coordinates",
+      "intro": "Spherical symmetry fixes the metric up to three radial functions. Ordinary polar coordinates break $|g|=-1$; Schwarzschild invents volume-preserving angular coordinates so Einstein's equations keep their form.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "§3 ¶1–2",
+          "left": [
+            "Calling the time $t$ and the rectangular coordinates $x,y,z$, the most general line element that fulfils demands 1–3 is evidently $$ds^2 = F\\,dt^2 - G\\,(dx^2+dy^2+dz^2) - H\\,(x\\,dx+y\\,dy+z\\,dz)^2,$$ where $F$, $G$, $H$ are functions of $r=\\sqrt{x^2+y^2+z^2}$. Demand 4 requires: for $r=\\infty$, $F=G=1$, $H=0$.",
+            "Passing to polar coordinates by $x=r\\sin\\vartheta\\cos\\varphi$, $y=r\\sin\\vartheta\\sin\\varphi$, $z=r\\cos\\vartheta$, the same line element becomes $$ds^2 = F\\,dt^2 - (G+H r^2)\\,dr^2 - G r^2\\,(d\\vartheta^2+\\sin^2\\vartheta\\,d\\varphi^2).$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Three unknown radial profiles. In isotropic language one often writes $$ds^2 = A(r)\\,dt^2 - B(r)\\,dr^2 - C(r)\\,r^2 d\\Omega^2;$$ Schwarzschild's $G$ and $H$ recombine into $B=G+Hr^2$ and $C=G$."
+            },
+            {
+              "type": "derivation",
+              "body": "The cross term $(x\\,dx+y\\,dy+z\\,dz)^2 = r^2 dr^2$ in polar coordinates, so the radial coefficient is $G+Hr^2$ while the angular part remains $G r^2 d\\Omega^2$."
+            },
+            {
+              "type": "why",
+              "body": "Spherical symmetry has already reduced the ten $g_{\\mu\\nu}$ to three functions of one variable — the ODE problem of §4."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "§3 ¶3–4",
+          "left": [
+            "However, the volume element in polar coordinates is $r^2\\sin\\vartheta\\,dr\\,d\\vartheta\\,d\\varphi$; the functional determinant relative to the old coordinates is $r^2\\sin\\vartheta$, which differs from $1$. The field equations would therefore *not* retain their unaltered form if one computed in these polar coordinates, and an awkward transformation would be required. A simple device avoids the difficulty. Set $$x_1=\\frac{r^3}{3},\\qquad x_2=-\\cos\\vartheta,\\qquad x_3=\\varphi.\\tag{7}$$ Then $r^2\\,dr\\,\\sin\\vartheta\\,d\\vartheta\\,d\\varphi = dx_1\\,dx_2\\,dx_3$. The new variables are thus polar coordinates of determinant $1$. They have the obvious advantages of polar coordinates for treating the problem, and at the same time — adjoining $t=x_4$ — the field equations and the determinant equation retain their unaltered form.",
+            "[*Reconstruction.* OCR garbles the factors in (7); the standard reading $x_1=r^3/3$, $x_2=-\\cos\\vartheta$, $x_3=\\varphi$ is the unique choice giving Jacobian $1$ with the Euclidean volume form $r^2\\sin\\vartheta\\,dr\\,d\\vartheta\\,d\\varphi$.]"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Why the Jacobian is 1",
+              "body": "$$dx_1=r^2\\,dr,\\qquad dx_2=\\sin\\vartheta\\,d\\vartheta,\\qquad dx_3=d\\varphi,$$ hence $dx_1 dx_2 dx_3 = r^2\\sin\\vartheta\\,dr\\,d\\vartheta\\,d\\varphi$. Under Einstein's unimodular calculus this is a legal coordinate change: $|g|$ stays $-1$ if it was."
+            },
+            {
+              "type": "why",
+              "body": "The whole paper is organised around *keeping* eqs. (4)–(5) in their Cartesian-written form. Ordinary $(r,\\vartheta,\\varphi)$ would force rewriting the field equations with density weights — Schwarzschild refuses that bookkeeping."
+            },
+            {
+              "type": "context",
+              "body": "Modern treatments usually drop $|g|=-1$ and work covariantly with $\\sqrt{-g}$; then standard Schwarzschild coordinates are fine. The 1915–16 technical path explains this otherwise surprising coordinate choice."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "§3 ¶5",
+          "left": [
+            "In the new polar coordinates the line element reads $$ds^2 = f_4\\,dx_4^2 - f_1\\,dx_1^2 - f_2\\,\\frac{dx_2^2}{1-x_2^2} - f_3\\,dx_3^2(1-x_2^2),\\tag{9}$$ where we write $f_1$, $f_2=f_3$, $f_4$ for three functions of $x_1$ that must satisfy:",
+            "1. As $x_1\\to\\infty$: $f_1=(3x_1)^{-4/3}$, $f_2=f_3=(3x_1)^{2/3}$, $f_4=1$.\n2. The determinant equation: $f_1 f_2 f_3 f_4=1$.\n3. The field equations.\n4. Continuity of the $f$'s except at $x_1=0$.",
+            "[*Reconstruction.* Asymptotics follow from $r=(3x_1)^{1/3}$ and flat $ds^2=dt^2-dr^2-r^2 d\\Omega^2$ rewritten in $(x_1,x_2,x_3)$; OCR mangled the powers $-4/3$ and $2/3$.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Because $x_2=-\\cos\\vartheta$, one has $1-x_2^2=\\sin^2\\vartheta$ and $dx_2^2/(1-x_2^2)=d\\vartheta^2$, while $dx_3^2(1-x_2^2)=\\sin^2\\vartheta\\,d\\varphi^2$. Spherical symmetry forces $f_2=f_3$."
+            },
+            {
+              "type": "check",
+              "body": "From $r=(3x_1)^{1/3}$, show that flat space gives $g_{11}=r^{-4}=(3x_1)^{-4/3}$ and angular coefficients $r^2=(3x_1)^{2/3}$, matching condition 1."
+            },
+            {
+              "type": "why",
+              "body": "Condition 4 (continuity except at the origin) will later *tie* the two integration constants and deliver uniqueness."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. Field equations and the exact solution",
+      "intro": "Christoffel symbols are read off the geodesic equations; the vacuum system plus $|g|=-1$ integrates in closed form.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "§4 ¶1–2",
+          "left": [
+            "To set up the field equations one must first form the components of the gravitational field belonging to the line element (9). The simplest route is to obtain the differential equations of the geodesic by direct variation and to read the components off from those. Comparing with (2) yields the non-vanishing $\\Gamma$ (Christoffel) components; by rotational symmetry it suffices to write the field equations on the equator ($x_2=0$), so that $1-x_2^2$ may be replaced by $1$ before differentiating.",
+            "[*Reconstruction.* The lengthy list of $\\Gamma^\\sigma_{\\mu\\nu}$ in the Sitzungsberichte is too corrupted in the ADS OCR to reprint letter-for-letter; the standard evaluation for metric (9) gives the usual logarithmic derivatives $\\frac{1}{2f_i}\\partial_{x_1}f_i$ and angular connection terms $\\propto x_2/(1-x_2^2)$. What matters for the argument is the reduced ODE system that follows.]"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "For a diagonal metric $ds^2=\\sum_i \\varepsilon_i f_i(x_1)\\,(dx_i)^2$ (with the angular measure factors of (9)), the geodesic Lagrangian is quadratic; Euler–Lagrange immediately produces $$\\Gamma^1_{11}=\\tfrac12(\\ln f_1)',\\quad \\Gamma^1_{44}=-\\tfrac{f_4'}{2f_1},\\quad \\Gamma^4_{14}=\\tfrac12(\\ln f_4)',$$ and analogous formulae for the angular blocks — matching Schwarzschild's catalogue up to OCR noise."
+            },
+            {
+              "type": "why",
+              "body": "Working on the equator is legitimate because spherical symmetry makes every great circle equivalent; it kills cluttering factors of $1-x_2^2$ without losing equations."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "§4 eqs. (a)–(d)",
+          "left": [
+            "The field equations then reduce to three ordinary differential relations among $f_1,f_2,f_4$ (with $f_3=f_2$), together with the determinant condition $$f_1 f_2^2 f_4=1.\\tag{d}$$ Leaving (b) aside at first, one determines the three functions from (a), (c), and (d). Equation (c) rearranges to a form that integrates immediately to $$\\frac{1}{f_2}\\frac{\\partial f_2}{\\partial x_1}=\\alpha f_1,\\tag{c''}$$ with $\\alpha$ an integration constant. Adding (a) and (c') and using (d) yields $$\\frac{\\partial}{\\partial x_1}\\log\\Bigl(f_1 f_4\\Bigr)=0$$ after one further quadrature, and thence the closed solution [*reconstructed*] $$f_4=1-\\frac{\\alpha}{R},\\qquad f_2=f_3=R^2,\\qquad f_1=\\frac{R^{-4}}{1-\\alpha/R},$$ in terms of the auxiliary quantity $$R=(3x_1+\\rho)^{1/3}$$ with a second constant $\\rho$.",
+            "Equation (b) is then satisfied identically by these expressions, as one verifies by substitution."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Integration sketch",
+              "body": "From $|g|=-1$: $f_1 f_2^2 f_4=1$. The vacuum combination that eliminates second derivatives produces $(\\ln(f_2^3))'\\propto$ const after using (c''). Setting $R^3=3x_1+\\rho$ linearises the system: $f_2=R^2$ makes the areal radius $R$, and $f_4=1-\\alpha/R$ is the redshift factor. Then $f_1=R^{-4}/(1-\\alpha/R)$ restores the determinant condition because $dx_1=R^2 dR$ converts $f_1 dx_1^2$ into $dR^2/(1-\\alpha/R)$."
+            },
+            {
+              "type": "notation",
+              "body": "Two constants appear before regularity: mass-like $\\alpha$, and shift $\\rho$ in $R^3=r^3+\\rho$. Continuity will force $\\rho=\\alpha^3$."
+            },
+            {
+              "type": "check",
+              "body": "Verify $f_1 f_2^2 f_4=1$ for the expressions above."
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "§4 ¶ continuity + (14)",
+          "left": [
+            "All demands are thus satisfied except the continuity condition. Now $f_4$ (and $f_1$) become discontinuous when $R=\\alpha$. For this discontinuity to coincide with the origin one must have $$\\rho=\\alpha^3.\\tag{13}$$ Continuity therefore links the two integration constants $\\rho$ and $\\alpha$ in this way.",
+            "The complete solution of our task is then $$f_4=1-\\frac{\\alpha}{R},\\qquad f_1=\\frac{1}{R^4\\bigl(1-\\alpha/R\\bigr)},\\qquad f_2=f_3=R^2,$$ with the auxiliary quantity $$R=(3x_1+\\alpha^3)^{1/3}=(r^3+\\alpha^3)^{1/3}.$$",
+            "Inserting these $f$'s into (9) and returning to ordinary polar coordinates, one obtains the line element that constitutes the strict solution of Einstein's problem: $$ds^2=\\Bigl(1-\\frac{\\alpha}{R}\\Bigr)dt^2-\\Bigl(1-\\frac{\\alpha}{R}\\Bigr)^{-1}dR^2-R^2\\bigl(d\\vartheta^2+\\sin^2\\vartheta\\,d\\varphi^2\\bigr),\\qquad R=(r^3+\\alpha^3)^{1/3}.\\tag{14}$$ It contains the single constant $\\alpha$, which depends on the magnitude of the mass at the origin.",
+            "[*Reconstruction.* Eq. (14) matches the standard reading of Schwarzschild's final metric; the ADS OCR collapses the radial coefficient onto a single damaged line.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "His $r$ versus modern $r$",
+              "body": "In (14), $R$ is the *areal* (circumferential) radius: the sphere $R=\\mathrm{const}$ has area $4\\pi R^2$. Schwarzschild's $r$ is a different radial label tied to his determinant-1 chart, related by $$R^3=r^3+\\alpha^3.$$ Modern textbooks almost always use $R$ as *their* radial coordinate — still called $r$ — and write $$ds^2=-\\Bigl(1-\\frac{2GM}{c^2 r}\\Bigr)c^2 dt^2+\\Bigl(1-\\frac{2GM}{c^2 r}\\Bigr)^{-1}dr^2+r^2 d\\Omega^2,$$ with $\\alpha=2GM/c^2$ (restoring $c,G$). His Cartesian-like $r$ is *not* that modern $r$."
+            },
+            {
+              "type": "forward",
+              "title": "Horizon vs mass point",
+              "body": "In modern coordinates the Killing horizon lies at $r=\\alpha=2GM/c^2$. Schwarzschild places the discontinuity of $f_4$ at his origin $r=0$ (where $R=\\alpha$) and treats it as the location of the *mass point* — a singular source — not as a one-way membrane or black-hole horizon. The black-hole reading is decades later (Hilbert, Droste coordinates, Eddington–Finkelstein, Kruskal)."
+            },
+            {
+              "type": "context",
+              "body": "Matching $g_{tt}\\sim 1-\\alpha/R$ to Newton at large $R$ identifies $\\alpha$ with the Schwarzschild radius of the central mass. For the Sun, $\\alpha_\\odot\\approx 3\\,\\mathrm{km}$."
+            },
+            {
+              "type": "check",
+              "body": "At large $r$, expand $R=r(1+\\alpha^3/r^3)^{1/3}=r+O(r^{-2})$. Why is $R$ indistinguishable from $r$ for planetary orbits to extraordinary accuracy?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "heading": "§ 5. Uniqueness",
+      "blocks": [
+        {
+          "id": "s5-1",
+          "label": "§5",
+          "left": [
+            "The uniqueness of the solution has emerged of itself from the foregoing calculation. That it would be hard to recognise uniqueness from an approximation procedure of Mr. Einstein's kind may be seen as follows. Before the continuity condition was invoked one had [*reconstructed*] $$f_4=1-\\alpha(r^3+\\rho)^{-1/3},\\qquad f_1=(r^3+\\rho)^{-4/3}\\Big/\\bigl(1-\\alpha(r^3+\\rho)^{-1/3}\\bigr),$$ and corresponding $f_2,f_3$. If $\\alpha$ and $\\rho$ are small, series expansion through second-order terms yields an expression that, together with the correspondingly expanded $f_2,f_3,f_4$, satisfies all demands of the problem to that accuracy. Within this approximation the continuity requirement adds nothing new, since discontinuities appear automatically only at the origin. The two constants $\\alpha$ and $\\rho$ thus seem to remain arbitrary, which would leave the problem physically indeterminate.",
+            "The strict solution teaches that in reality, upon continuing the approximations, the discontinuity occurs not at the origin but at the place $r=(\\alpha^3-\\rho)^{1/3}$, and that one must set precisely $\\rho=\\alpha^3$ in order that the discontinuity move to the origin. In an approximation by powers of $\\alpha$ and $\\rho$ one would already have to survey the law of the coefficients very thoroughly in order to recognise the necessity of this binding between $\\alpha$ and $\\rho$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Why exactness buys uniqueness",
+              "body": "At finite order in mass, shifting the branch point of $1-\\alpha/R$ off the origin is invisible: both constants look free. Nonperturbatively, regularity (or \"put the singularity where the mass is\") fixes $\\rho=\\alpha^3$ and leaves only the physical mass parameter $\\alpha$."
+            },
+            {
+              "type": "context",
+              "body": "This paragraph is Schwarzschild's explicit critique of Einstein's power-series method in `einstein-1915-perihelion`: the perihelion advance is trustworthy, but uniqueness of the background metric is not visible order-by-order."
+            },
+            {
+              "type": "forward",
+              "body": "Modern uniqueness theorems (Israel, Birkhoff, …) replace continuity-at-the-origin bookkeeping with geometric hypotheses — spherical symmetry, asymptotic flatness, vacuum — and again find a one-parameter Schwarzschild family."
+            },
+            {
+              "type": "check",
+              "body": "If $\\rho\\neq\\alpha^3$, where does $g_{tt}$ vanish in the $r$-coordinate? Why would that spoil the interpretation \"mass point at the origin\"?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "heading": "§ 6. Geodesics, Mercury, and Kepler's third law",
+      "intro": "First integrals of the equatorial geodesic problem recover Einstein's perihelion equation exactly (with $R$ in place of his approximate $r$) and yield a corrected circular-orbit frequency.",
+      "blocks": [
+        {
+          "id": "s6-1",
+          "label": "§6 ¶1–2",
+          "left": [
+            "It remains to derive the motion of a point in the gravitational field — the geodesic belonging to the line element (14). From the three circumstances that the line element is homogeneous in the differentials and that its coefficients are independent of $t$ and of $\\varphi$, three intermediate integrals follow at once from the variation. Restricting attention to motion in the equatorial plane ($\\vartheta=90^\\circ$, $d\\vartheta=0$), these integrals are [*reconstructed from the standard first-integral analysis of (14)*]: the unit normalisation of the line element along the world-line (with Schwarzschild's mostly-plus time signature, $ds^2>0$ for slow motion), $$R^2\\frac{d\\varphi}{ds}=c=\\mathrm{const},\\tag{16}$$ $$\\Bigl(1-\\frac{\\alpha}{R}\\Bigr)\\frac{dt}{ds}=1\\quad\\text{(fixation of the time unit)}.\\tag{17}$$",
+            "From these follows $$\\Bigl(\\frac{dx}{d\\varphi}\\Bigr)^2=\\frac{1}{h}-x^2+\\alpha x^3,\\qquad x=\\frac{1}{R},\\tag{18}$$ upon introducing $h$ related to $c$ as in Einstein's notation. With the designations $1/h=B$ and $\\alpha/h=2A$, this is identical with Mr. Einstein's equation (11) loc. cit., and yields the observed anomaly of Mercury's perihelion.",
+            "[*Reconstruction.* Intermediate integrals (15)–(17) are standard Killing / normalisation integrals for (14); OCR of (15) is unusable. The orbit equation (18) is the exact GR $u$-equation with $u=1/R$.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Killing fields $\\partial_t$ and $\\partial_\\varphi$ give conserved energy-like and angular-momentum-like quantities (17) and (16). The orbit equation in $x=1/R$ is $$\\left(\\frac{dx}{d\\varphi}\\right)^2 = \\frac{1}{h}-x^2+\\alpha x^3$$ (up to the conventional placement of constants). The $\\alpha x^3$ term is the GR correction absent from Newton/Sommerfeld."
+            },
+            {
+              "type": "derivation",
+              "body": "Perihelion advance per revolution: integrate $\\Delta\\varphi=2\\int_{x_\\mathrm{min}}^{x_\\mathrm{max}} dx/\\sqrt{\\cdots}$ between turning points. Expanding for small $\\alpha x$ reproduces Einstein's $$\\Delta\\varpi=\\frac{6\\pi GM}{c^2 a(1-e^2)}$$ — for Mercury $\\approx 43''$ per century — but here the *exact* geodesic equation is identical in form to Einstein's approximate eq. (11), with $R$ replacing his radial variable."
+            },
+            {
+              "type": "context",
+              "body": "Cross-ref `einstein-1915-perihelion`: Schwarzschild shows Einstein's orbit equation was already the exact one once the areal radius $R$ is used. The famous $43''$ is therefore not an approximation artefact of the metric."
+            },
+            {
+              "type": "why",
+              "body": "\"Recovers Mercury exactly\" means: the null/perihelion differential equation coincides with Einstein's, not merely through $O(\\alpha^2)$."
+            }
+          ]
+        },
+        {
+          "id": "s6-2",
+          "label": "§6 ¶3",
+          "left": [
+            "Indeed, Mr. Einstein's approximation for the orbit passes over into the strict solution if one merely introduces, in place of $r$, the quantity $$R=(r^3+\\alpha^3)^{1/3}=r\\Bigl(1+\\frac{\\alpha^3}{r^3}\\Bigr)^{1/3}.$$ Since $\\alpha/r$ is nearly equal to twice the square of the planetary velocity (unit: speed of light), the parenthesis itself differs from $1$, even for Mercury, only by quantities of order $10^{-12}$. Practically, therefore, $R$ is identical with $r$, and Mr. Einstein's approximation is adequate for the most remote needs of practice."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Order of magnitude: orbital $v/c\\sim 10^{-4}$ for Mercury, so $(v/c)^2\\sim 10^{-8}$ and $(\\alpha/r)^3\\sim (v/c)^6$ is far smaller — Schwarzschild's $10^{-12}$ for the fractional $R-r$ gap."
+            },
+            {
+              "type": "why",
+              "body": "Closes the circle with §2: the exact metric justifies the perihelion calculation while explaining why a first-and-second-order expansion was already numerically sufficient."
+            },
+            {
+              "type": "forward",
+              "body": "For compact objects ($R\\sim\\alpha$) the distinction between coordinate charts is no longer academic — neutron stars and black holes live where $R\\not\\approx r$ in his original labelling."
+            }
+          ]
+        },
+        {
+          "id": "s6-3",
+          "label": "§6 ¶4",
+          "left": [
+            "Finally the strict form of Kepler's third law for circular orbits is to be derived. For the angular velocity $n=d\\varphi/dt$ one finds from (16) and (17), with $x=1/R$, $$n=c\\,x^2\\bigl(1-\\alpha x\\bigr).$$ For circular orbits both $dx/d\\varphi$ and $d^2x/d\\varphi^2$ must vanish. That gives, from (18), two algebraic relations between $h$, $c$, and $x$; eliminating $h$ yields $\\alpha=2c^2 x(1-\\alpha x)^2$, and thence $$n^2=\\frac{\\alpha}{2R^3}=\\frac{\\alpha}{2(r^3+\\alpha^3)}.$$",
+            "Down to the surface of the Sun the departure of this formula from Kepler's third law is entirely imperceptible. For an ideal mass point, however, it follows that the angular velocity does not grow without bound upon shrinking the orbital radius, as under Newton's law, but approaches a definite limit $$n\\to\\frac{1}{\\alpha\\sqrt{2}}.$$ (For a point of solar mass the limiting frequency is about $10^4$ per second.) If similar laws prevail for the molecular forces, this circumstance might be of interest there."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Circular-orbit Kepler law in GR (geometric units $G=c=1$): $$\\Omega^2=\\frac{M}{R^3}\\quad\\Leftrightarrow\\quad n^2=\\frac{\\alpha}{2R^3}$$ since $\\alpha=2M$. As $R\\downarrow\\alpha$, $n$ approaches $1/(\\alpha\\sqrt{2})$ rather than $\\infty$. In modern language the ISCO and photon sphere sit near a few times $\\alpha$; Schwarzschild's limiting $n$ is the coordinate angular speed on the unstable circular photon-adjacent family as $R\\to\\alpha^+$ — he does not discuss capture or horizons."
+            },
+            {
+              "type": "context",
+              "body": "The closing speculation about \"molecular forces\" is period colour: in 1916 the nucleus and quantum forces were wide open. He is *not* proposing black holes; he is noticing a kinematic bound for orbits around a mathematical point mass."
+            },
+            {
+              "type": "forward",
+              "body": "The same exterior metric (14) is the relativistic field outside any spherical star in `einstein-1916-general-relativity`'s classical tests (perihelion, light deflection, redshift). Interior matching came with Schwarzschild's follow-up on a constant-density sphere (also 1916)."
+            },
+            {
+              "type": "check",
+              "body": "From $n^2=\\alpha/(2R^3)$ and $R=(r^3+\\alpha^3)^{1/3}$, recover $n\\to 1/(\\alpha\\sqrt{2})$ as $r\\to 0$. What Newtonian formula is being modified?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

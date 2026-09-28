@@ -1452,12 +1452,12 @@
       "citation": "Rendiconti del Circolo Matematico di Palermo 21 (1906), 129–176",
       "language": "fr",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Poincaré analyzes Lorentz's electron theory, introduces the Lorentz group, and discusses relativistic dynamics and stresses needed for electron stability. A mathematical precursor and parallel to Einstein's 1905 kinematics.",
       "prerequisites": [
         "lorentz-1904-electromagnetic"
       ],
-      "estimatedMinutes": 120,
+      "estimatedMinutes": 75,
       "difficulty": 3,
       "tags": [
         "special-relativity",
@@ -1471,14 +1471,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Rendiconti Palermo / Internet Archive",
-          "url": "https://archive.org/details/rendicontidelci21cirogoog",
-          "edition": "21 (1906), 129–176; selected"
+          "name": "Wikisource (fr) / Rendiconti del Circolo Matematico di Palermo",
+          "url": "https://fr.wikisource.org/wiki/Sur_la_dynamique_de_l%27%C3%A9lectron_(juillet)",
+          "edition": "Rendiconti 21 (1906), 129–176; selected (Introduction, §4, invariants framing, §6)"
         },
-        "attribution": "Working translation (selected) from Poincaré's 1906 French text (US PD).",
-        "notes": "Original French US PD (1906). Fresh selected working translation.",
+        "attribution": "Working translation (selected) from Poincaré's 1906 French text (US PD). French source: Wikisource / Palermo Rendiconti.",
+        "notes": "Original French US public domain (1906). Left column is a fresh selected working translation written for this project from the French Wikisource text of Sur la dynamique de l'électron (juillet); not copied from any modern copyrighted translation. Scope selected: Introduction, §4 Lorentz group, key Lorentz-invariant / 4-vector passages, and §6 Poincaré stresses; detailed §§1–3, 5, 7–8 and §9 gravitation formulae omitted.",
         "scope": "selected"
-      }
+      },
+      "blockCount": 27
     },
     {
       "id": "einstein-1907-specific-heats",
@@ -1530,7 +1531,7 @@
       "citation": "Annalen der Physik 35 (1911), 898–908",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Using the equivalence principle, Einstein predicts gravitational redshift and a deflection of starlight by the Sun (half the later GR value). A key step from special relativity toward general relativity.",
       "prerequisites": [
         "einstein-1905-electrodynamics"
@@ -1542,21 +1543,22 @@
         "gravitation",
         "light-deflection"
       ],
-      "textMode": "working-translation",
+      "textMode": "hosted",
       "file": "papers/einstein-1911-light-deflection.json",
       "license": {
         "originalStatus": "public-domain",
-        "hostedText": "working-translation",
-        "translator": "Working translation (this project)",
+        "hostedText": "public-domain-translation",
+        "translator": "W. Perrett and G. B. Jeffery (1923)",
         "source": {
-          "name": "Annalen der Physik / Einstein Papers",
-          "url": "https://einsteinpapers.press.princeton.edu/vol3-doc/379",
-          "edition": "35 (1911), 898–908"
+          "name": "The Principle of Relativity (Methuen, 1923)",
+          "url": "https://archive.org/details/principleofrelat00lore_0",
+          "edition": "Perrett & Jeffery English translation of Einstein, Annalen der Physik 35 (1911), 898–908; full paper"
         },
-        "attribution": "Working translation from Einstein's 1911 German text (US PD).",
-        "notes": "Original German US PD (1911). Fresh working translation.",
+        "attribution": "English text: W. Perrett & G. B. Jeffery, The Principle of Relativity (Methuen, 1923). US public domain.",
+        "notes": "Full text of the 1923 Methuen Perrett–Jeffery translation of Einstein's 1911 Annalen paper on gravitation and the propagation of light, from the Internet Archive scan of The Principle of Relativity (principleofrelat00lore_0). US public domain (published before 1930). Not a modern copyrighted translation.",
         "scope": "full"
-      }
+      },
+      "blockCount": 19
     },
     {
       "id": "einstein-1915-perihelion",
@@ -1569,7 +1571,7 @@
       "citation": "Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften (1915), 831–839",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Einstein computes Mercury's anomalous perihelion advance from nearly-final field equations and obtains ~43″ per century — the first empirical success of general relativity.",
       "prerequisites": [
         "einstein-1911-light-deflection"
@@ -1593,9 +1595,10 @@
           "edition": "1915, 831–839"
         },
         "attribution": "Working translation from Einstein's November 1915 German text (US PD).",
-        "notes": "Original German US PD (1915). Fresh working translation.",
+        "notes": "Original German US PD (1915). Fresh working translation from the ADS PDF OCR (1915SPAW.......831E), not from CPAE English volumes. Full paper (scope full). Equations reconstructed where OCR is unreadable; flagged in the paper readerNote and annotations.",
         "scope": "full"
-      }
+      },
+      "blockCount": 14
     },
     {
       "id": "einstein-1915-field-equations",
@@ -1608,12 +1611,13 @@
       "citation": "Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften (1915), 844–847",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "Einstein presents the generally covariant gravitational field equations Gμν = κ Tμν in their final November 1915 form, completing the dynamical core of general relativity.",
+      "status": "complete",
+      "overview": "Einstein's 25 November 1915 Academy note: generally covariant gravitational field equations without the vanishing-trace hypothesis of the prior two November communications. Matter enters as the trace-reversed tensor, yielding (in modern form) R_{μν} − ½g_{μν}R = κT_{μν}. Vacuum equations—and thus the Mercury perihelion calculation—are unchanged.",
       "prerequisites": [
-        "einstein-1915-perihelion"
+        "einstein-1915-perihelion",
+        "minkowski-1908-space-time"
       ],
-      "estimatedMinutes": 45,
+      "estimatedMinutes": 40,
       "difficulty": 3,
       "tags": [
         "general-relativity",
@@ -1626,14 +1630,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Preussische Akademie Sitzungsberichte / Einstein Papers",
-          "url": "https://einsteinpapers.press.princeton.edu/vol6-doc/245",
-          "edition": "1915, 844–847"
+          "name": "ADS scan of Sitzungsberichte 1915, pp. 844–847",
+          "url": "https://articles.adsabs.harvard.edu/pdf/1915SPAW.......844E",
+          "edition": "Königlich Preussische Akademie der Wissenschaften, Sitzung 25 Nov 1915; issued 2 Dec 1915"
         },
-        "attribution": "Working translation from Einstein's November 25, 1915 German text (US PD).",
-        "notes": "Original German US PD (1915). Fresh working translation.",
+        "attribution": "Working translation from Einstein's German Sitzungsberichte text (US public domain, 1915).",
+        "notes": "Original German published 1915 is US public domain. Left column is this project's own English working translation from the ADS scan/OCR (and readable German prose), not the CPAE English translation or other modern copyrighted translations. Equation glyphs in the OCR are noisy; √−g = 1 and the numbered field equations are reconstructed carefully.",
         "scope": "full"
-      }
+      },
+      "blockCount": 12
     },
     {
       "id": "schwarzschild-1916-solution",
@@ -1646,12 +1651,13 @@
       "citation": "Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften (1916), 189–196",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "Schwarzschild gives the first exact vacuum solution of Einstein's field equations for a point mass — the Schwarzschild metric — proving uniqueness under spherical symmetry and recovering the perihelion result exactly.",
+      "status": "complete",
+      "overview": "Schwarzschild derives the first exact vacuum solution of Einstein's November 1915 field equations (with $|g|=-1$) for a static point mass: the Schwarzschild metric. Under spherical symmetry and asymptotic flatness the solution is unique; Einstein's Mercury perihelion equation is recovered exactly (with areal radius $R=(r^3+\\alpha^3)^{1/3}$). The locus $R=\\alpha$ is treated as the mass-point singularity, not as a black-hole horizon.",
       "prerequisites": [
-        "einstein-1915-field-equations"
+        "einstein-1915-field-equations",
+        "einstein-1915-perihelion"
       ],
-      "estimatedMinutes": 70,
+      "estimatedMinutes": 80,
       "difficulty": 3,
       "tags": [
         "general-relativity",
@@ -1667,12 +1673,13 @@
         "source": {
           "name": "Preussische Akademie Sitzungsberichte / ADS",
           "url": "https://articles.adsabs.harvard.edu/pdf/1916SPAW.......189S",
-          "edition": "1916, 189–196"
+          "edition": "Sitzungsberichte (1916), 189–196; presented 13 Jan 1916"
         },
-        "attribution": "Working translation from Schwarzschild's 1916 German text (US PD).",
-        "notes": "Original German US PD (1916). Fresh working translation.",
+        "attribution": "Working translation from Schwarzschild's 1916 German text (US PD). ADS OCR; equations reconstructed where OCR failed.",
+        "notes": "Original German US public domain (1916). Fresh project working translation from the ADS PDF/OCR — not Antoci (arXiv), CPAE, or other modern copyrighted English. Formulae reconstructed from the known argument where OCR is damaged; reconstructions are labelled in the left column. Scope: full short paper.",
         "scope": "full"
-      }
+      },
+      "blockCount": 14
     },
     {
       "id": "einstein-1917-radiation",
@@ -1916,8 +1923,8 @@
       "citation": "Verhandlungen der Deutschen Physikalischen Gesellschaft 16 (1914), 457–467",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "Franck and Hertz show that electrons lose energy in mercury vapor only in discrete quanta near 4.9 eV, matching a spectral line — direct evidence for Bohr's quantized atomic levels.",
+      "status": "complete",
+      "overview": "Franck and Hertz accelerate electrons through mercury vapor and find that inelastic energy loss sets in only at a sharp threshold of 4.9 eV, repeating at multiples of that interval as current maxima and minima. They identify 4.9 V with the ionization potential of Hg and note that $h\\nu$ for Wood's 2536 Å resonance line equals 4.84 eV; a proof note already reports optical excitation of that line. The modern reading—discrete excitation of the first Hg level, not ionization—came later (Bohr and subsequent work). True Hg ionization is near 10.4 eV.",
       "prerequisites": [
         "bohr-1913-atoms"
       ],
@@ -1935,14 +1942,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Verhandlungen der DPG",
-          "url": "https://doi.org/10.1002/andp.19143550603",
+          "name": "Verhandlungen der Deutschen Physikalischen Gesellschaft (Internet Archive)",
+          "url": "https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-16",
           "edition": "16 (1914), 457–467"
         },
-        "attribution": "Working translation from Franck–Hertz 1914 German text (US PD).",
-        "notes": "Original German US PD (1914). Fresh working translation.",
+        "attribution": "Working translation from Franck–Hertz 1914 German Verhandlungen text (US PD).",
+        "notes": "Original German US PD (1914). Fresh working translation of the full Verhandlungen paper; Franck–Hertz interpret 4.9 V as ionization (modern reading: excitation).",
         "scope": "full"
-      }
+      },
+      "blockCount": 18
     },
     {
       "id": "sommerfeld-1916-fine-structure",
@@ -2192,13 +2200,13 @@
       "citation": "Naturwissenschaften 13 (1925), 953–954",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "Uhlenbeck and Goudsmit propose that the electron has an intrinsic angular momentum (spin) of ħ/2, explaining anomalous Zeeman effects and duplicating spectral terms without Pauli's ad hoc fourth quantum number alone.",
+      "status": "complete",
+      "overview": "Uhlenbeck and Goudsmit replace Landé–Heisenberg's \"unmechanical constraint\" on the atomic core by an intrinsic electron rotation (spin): Landé $R=1$ per electron (modern $s=\\tfrac{1}{2}$, projections $\\pm\\hbar/2$), demand $g_s=2$ for that Eigenrotation, and ask that orientations of $R$ relative to the orbit explain relativistic doublets. Short Naturwissenschaften note; Dirac later derives $g=2$ relativistically.",
       "prerequisites": [
         "pauli-1925-exclusion",
         "stern-gerlach-1922"
       ],
-      "estimatedMinutes": 35,
+      "estimatedMinutes": 30,
       "difficulty": 2,
       "tags": [
         "spin",
@@ -2212,12 +2220,12 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Naturwissenschaften",
+          "name": "Die Naturwissenschaften",
           "url": "https://doi.org/10.1007/BF01558878",
-          "edition": "13 (1925), 953–954"
+          "edition": "13 (1925), 953–954; scan also at ncatlab.org/nlab/files/GoudsmitUhlenbeck-ElektronSpin.pdf"
         },
-        "attribution": "Working translation from Uhlenbeck–Goudsmit 1925 German note (US PD).",
-        "notes": "Original German US PD (1925). Fresh working translation.",
+        "attribution": "Working translation from Uhlenbeck–Goudsmit 1925 German Naturwissenschaften note (US PD).",
+        "notes": "Original German published 1925, US public domain. Left column is this project's fresh working translation of the German short note (not the 1926 Nature English letter, and not copied from a modern copyrighted translation). Full note including Ehrenfest's addendum and the Abraham g=2 footnote.",
         "scope": "full"
       }
     },

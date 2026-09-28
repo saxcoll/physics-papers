@@ -1,8 +1,455 @@
 {
   "id": "einstein-1911-light-deflection",
   "title": "On the Influence of Gravitation on the Propagation of Light",
-  "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "textMode": "hosted",
+  "status": "complete",
+  "readerNote": "Left column is the 1923 Methuen translation by W. Perrett and G. B. Jeffery (US public domain), from the Internet Archive scan of *The Principle of Relativity* (principleofrelat00lore_0), lightly cleaned of OCR noise. Soft hyphenation and running heads removed; Greek letters and numbered equations restored to match the printed Methuen forms (checked against the 1911 *Annalen* German). OCR reconstructions of note: γ (often read as 7), Φ (garbled as blanks/〈I〉/〈E〉), S₁/S₂ and E₁/E₂ subscripts, § 2 heading (misread as § 3 in one local OCR), \"gravitation\" (GEAVITATION/cavitation), wave-front label $\\varepsilon$, and the solar deflection $4\\times10^{-6}=0''.83$. This is the 1911 prediction (~$0''.83$ at the solar limb)—half the later GR value (~$1''.75$), because spatial curvature is still missing.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Einstein returns to his 1907 *Jahrbuch* treatment of gravity and light, now aiming at an eclipse test of solar deflection.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "In a memoir published four years ago* I tried to answer the question whether the propagation of light is influenced by gravitation. I return to this theme, because my previous presentation of the subject does not satisfy me, and for a stronger reason, because I now see that one of the most important consequences of my former treatment is capable of being tested experimentally. For it follows from the theory here to be brought forward, that rays of light, passing close to the sun, are deflected by its gravitational field, so that the angular distance between the sun and a fixed star appearing near to it is apparently increased by nearly a second of arc.",
+            "*A. Einstein, *Jahrbuch für Radioakt. und Elektronik*, 4, 1907."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Prague, 1911",
+              "body": "Written while Einstein held the chair at the German University in Prague. The \"memoir four years ago\" is the relativity review in the 1907 *Jahrbuch*, where he first sketched gravitational redshift and (briefly) light bending from the equivalence idea."
+            },
+            {
+              "type": "why",
+              "body": "The sales pitch is experimental: solar-limb deflection of order one arcsecond should be visible at a total eclipse. That prediction—not the redshift—drove the paper's fame."
+            },
+            {
+              "type": "forward",
+              "body": "The numerical value here will be $\\sim 0''.83$ (§4)—half the full general-relativistic deflection later obtained in `einstein-1915-perihelion` / `einstein-1916-general-relativity` (~$1''.7$)."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "In the course of these reflexions further results are yielded which relate to gravitation. But as the exposition of the entire group of considerations would be rather difficult to follow, only a few quite elementary reflexions will be given in the following pages, from which the reader will readily be able to inform himself as to the suppositions of the theory and its line of thought. The relations here deduced, even if the theoretical foundation is sound, are valid only to a first approximation."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Programme note: this is a deliberately elementary, first-order sketch of the equivalence principle's optical consequences—not a finished field theory of gravity."
+            },
+            {
+              "type": "context",
+              "body": "Methuen keeps British spellings (*reflexions*, later *deflexion*). The caution \"first approximation\" foreshadows that curvature of space and nonlinear field equations are still absent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. A Hypothesis as to the Physical Nature of the Gravitational Field",
+      "intro": "Einstein equates a homogeneous gravitational field with a uniformly accelerated frame—the equivalence principle in its 1911 form.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1–2",
+          "left": [
+            "In a homogeneous gravitational field (acceleration of gravity $\\gamma$) let there be a stationary system of co-ordinates $K$, orientated so that the lines of force of the gravitational field run in the negative direction of the axis of $z$. In a space free of gravitational fields let there be a second system of co-ordinates $K'$, moving with uniform acceleration ($\\gamma$) in the positive direction of its axis of $z$. To avoid unnecessary complications, let us for the present disregard the theory of relativity, and regard both systems from the customary point of view of kinematics, and the movements occurring in them from that of ordinary mechanics.",
+            "Relatively to $K$, as well as relatively to $K'$, material points which are not subjected to the action of other material points, move in keeping with the equations\n\n$$\\frac{d^2x}{dt^2}=0,\\qquad \\frac{d^2y}{dt^2}=0,\\qquad \\frac{d^2z}{dt^2}=-\\gamma.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Frame $K$: at rest in a uniform gravitational field of strength $\\gamma$ (acceleration downward, $-z$). Frame $K'$: field-free, accelerating upward at $\\gamma$. Free-fall trajectories look the same in both:\n\n$$\\ddot x=\\ddot y=0,\\qquad \\ddot z=-\\gamma.$$"
+            },
+            {
+              "type": "why",
+              "body": "He starts in Galilean kinematics on purpose: the equal-acceleration fact is prior to special relativity, and the equivalence move should make that fact \"a matter of course.\""
+            },
+            {
+              "type": "check",
+              "body": "In $K'$, a free particle with initial $\\dot z'=0$ at $t=0$ has $z'(t)=-\\tfrac12\\gamma t^2$ relative to the accelerating origin. Does that match free fall in $K$?"
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶3–4",
+          "left": [
+            "For the accelerated system $K'$ this follows directly from Galileo's principle, but for the system $K$, at rest in a homogeneous gravitational field, from the experience that all bodies in such a field are equally and uniformly accelerated. This experience, of the equal falling of all bodies in the gravitational field, is one of the most universal which the observation of nature has yielded; but in spite of that the law has not found any place in the foundations of our edifice of the physical universe.",
+            "But we arrive at a very satisfactory interpretation of this law of experience, if we assume that the systems $K$ and $K'$ are physically exactly equivalent, that is, if we assume that we may just as well regard the system $K$ as being in a space free from gravitational fields, if we then regard $K$ as uniformly accelerated. This assumption of exact physical equivalence makes it impossible for us to speak of the absolute acceleration of the system of reference, just as the usual theory of relativity forbids us to talk of the absolute velocity of a system;* and it makes the equal falling of all bodies in a gravitational field seem a matter of course.",
+            "*Of course we cannot replace any arbitrary gravitational field by a state of motion of the system without a gravitational field, any more than, by a transformation of relativity, we can transform all points of a medium in any kind of motion to rest."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Equivalence principle (1911)",
+              "body": "Locally, a uniform gravitational field is indistinguishable from uniform acceleration of the reference frame. Modern weak form: inertial mass equals passive gravitational mass; all free test bodies follow the same worldlines (universality of free fall)."
+            },
+            {
+              "type": "why",
+              "body": "The footnote is crucial: only *homogeneous* fields are equivalent to acceleration. Real Newtonian fields are inhomogeneous; tidal effects cannot be transformed away—this is what later becomes spacetime curvature."
+            },
+            {
+              "type": "context",
+              "body": "Newton already knew the equality of inertial and gravitational mass as an empirical fact (Eötvös-type tests later sharpened it). Einstein elevates it to a *heuristic principle* about reference frames."
+            },
+            {
+              "type": "forward",
+              "body": "Full geometric reading—gravity as curvature, free fall as geodesics—arrives in `einstein-1915-field-equations` and `einstein-1916-general-relativity`; the vacuum exterior solution is `schwarzschild-1916-solution`."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶5–6",
+          "left": [
+            "As long as we restrict ourselves to purely mechanical processes in the realm where Newton's mechanics holds sway, we are certain of the equivalence of the systems $K$ and $K'$. But this view of ours will not have any deeper significance unless the systems $K$ and $K'$ are equivalent with respect to all physical processes, that is, unless the laws of nature with respect to $K$ are in entire agreement with those with respect to $K'$. By assuming this to be so, we arrive at a principle which, if it is really true, has great heuristic importance. For by theoretical consideration of processes which take place relatively to a system of reference with uniform acceleration, we obtain information as to the career of processes in a homogeneous gravitational field. We shall now show, first of all, from the standpoint of the ordinary theory of relativity, what degree of probability is inherent in our hypothesis."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Mechanics alone is not enough: optics and electromagnetism must also respect the equivalence. That extension is what yields redshift and light bending in §§3–4."
+            },
+            {
+              "type": "context",
+              "body": "\"Ordinary theory of relativity\" = special relativity (1905). Einstein will import the Doppler/energy transformation of radiation from the accelerated-frame story, then copy the result into the gravitational-field story."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. On the Gravitation of Energy",
+      "intro": "Equivalence forces gravitational mass to track inertial mass, including the mass equivalent of energy $E/c^2$.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶1–2",
+          "left": [
+            "One result yielded by the theory of relativity is that the inertia mass of a body increases with the energy it contains; if the increase of energy amounts to $E$, the increase in inertia mass is equal to $E/c^2$, when $c$ denotes the velocity of light. Now is there an increase of gravitating mass corresponding to this increase of inertia mass? If not, then a body would fall in the same gravitational field with varying acceleration according to the energy it contained. That highly satisfactory result of the theory of relativity by which the law of the conservation of mass is merged in the law of conservation of energy could not be maintained, because it would compel us to abandon the law of the conservation of mass in its old form for inertia mass, and maintain it for gravitating mass.",
+            "But this must be regarded as very improbable. On the other hand, the usual theory of relativity does not provide us with any argument from which to infer that the weight of a body depends on the energy contained in it. But we shall show that our hypothesis of the equivalence of the systems $K$ and $K'$ gives us gravitation of energy as a necessary consequence."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "From special relativity (1905 inertia–energy): $$\\Delta m_{\\mathrm{inertial}}=\\frac{E}{c^2}.$$\nQuestion: is $$\\Delta m_{\\mathrm{grav}}=\\frac{E}{c^2}$$ as well? If not, $g$ would depend on a body's internal energy."
+            },
+            {
+              "type": "why",
+              "body": "Special relativity alone does not settle gravitational weight of energy. Equivalence does: whatever inertia does in $K'$, weight must do in $K$."
+            },
+            {
+              "type": "forward",
+              "body": "Inertia of energy is the September 1905 note; here the same $E/c^2$ is made to *weigh*."
+            },
+            {
+              "type": "check",
+              "body": "If a hot brick had larger inertial mass than gravitational mass, how would its free-fall acceleration compare with a cold brick's?"
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "¶3–4",
+          "left": [
+            "Let the two material systems $S_1$ and $S_2$, provided with instruments of measurement, be situated on the $z$-axis of $K$ at the distance $h$ from each other,* so that the gravitation potential in $S_2$ is greater than that in $S_1$ by $\\gamma h$. Let a definite quantity of energy $E$ be emitted from $S_2$ towards $S_1$. Let the quantities of energy in $S_1$ and $S_2$ be measured by contrivances which—brought to one place in the system $K$ and there compared—shall be perfectly alike. As to the process of this conveyance of energy by radiation we can make no *a priori* assertion, because we do not know the influence of the gravitational field on the radiation and the measuring instruments in $S_1$ and $S_2$.",
+            "*The dimensions of $S_1$ and $S_2$ are regarded as infinitely small in comparison with $h$.",
+            "But by our postulate of the equivalence of $K$ and $K'$ we are able, in place of the system $K$ in a homogeneous gravitational field, to set the gravitation-free system $K'$, which moves with uniform acceleration in the direction of positive $z$, and with the $z$-axis of which the material systems $S_1$ and $S_2$ are rigidly connected."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Geometry: $S_2$ higher than $S_1$ by height $h$; Newtonian potential difference $\\Phi=\\gamma h$ (Einstein's sign convention: $\\Phi$ at $S_2$ with $\\Phi(S_1)=0$). Systems $S_1,S_2$ are treated as pointlike compared with $h$."
+            },
+            {
+              "type": "why",
+              "body": "He refuses to guess how gravity affects radiation *a priori*. Instead he replaces the gravitational field by the accelerated frame $K'$, where special relativity already knows how energy transforms."
+            }
+          ]
+        },
+        {
+          "id": "s2-2b",
+          "label": "¶5 · eq. (1)–(1a)",
+          "left": [
+            "We judge of the process of the transference of energy by radiation from $S_2$ to $S_1$ from a system $K_0$, which is to be free from acceleration. At the moment when the radiation energy $E_2$ is emitted from $S_2$ toward $S_1$, let the velocity of $K'$ relatively to $K_0$ be zero. The radiation will arrive at $S_1$ when the time $h/c$ has elapsed (to a first approximation). But at this moment the velocity of $S_1$ relatively to $K_0$ is $\\gamma h/c=v$. Therefore by the ordinary theory of relativity the radiation arriving at $S_1$ does not possess the energy $E_2$, but a greater energy $E_1$, which is related to $E_2$ to a first approximation by the equation*\n\n$$E_1=E_2\\left(1+\\frac{v}{c}\\right)=E_2\\left(1+\\frac{\\gamma h}{c^2}\\right).\\tag{1}$$",
+            "*See above, pp. 69–71.",
+            "By our assumption exactly the same relation holds if the same process takes place in the system $K$, which is not accelerated, but is provided with a gravitational field. In this case we may replace $\\gamma h$ by the potential $\\Phi$ of the gravitation vector in $S_2$, if the arbitrary constant of $\\Phi$ in $S_1$ is equated to zero. We then have the equation\n\n$$E_1=E_2+E_2\\frac{\\Phi}{c^2}.\\tag{1a}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Radiation emitted downward gains energy when measured at $S_1$:\n\n$$E_1=E_2\\left(1+\\frac{\\Phi}{c^2}\\right).$$\n\nEquation (1) is the special-relativistic Doppler factor with $v=\\gamma h/c$; (1a) rewrites $\\gamma h\\to\\Phi$."
+            },
+            {
+              "type": "derivation",
+              "body": "In $K_0$, emission occurs at $v=0$; arrival after $\\Delta t\\approx h/c$ finds the receiver moving at $v=\\gamma\\Delta t=\\gamma h/c$. First-order longitudinal Doppler/energy shift of the pulse: factor $(1+v/c)$."
+            },
+            {
+              "type": "why",
+              "body": "Equivalence copies the special-relativistic Doppler bookkeeping into a static gravitational field—without yet writing curved spacetime."
+            },
+            {
+              "type": "context",
+              "body": "Methuen's \"see above, pp. 69–71\" points to the energy-of-radiation transformation in the 1905 electrodynamics paper in the same anthology."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "¶6",
+          "left": [
+            "This equation expresses the law of energy for the process under observation. The energy $E_1$ arriving at $S_1$ is greater than the energy $E_2$, measured by the same means, which was emitted in $S_2$, the excess being the potential energy of the mass $E_2/c^2$ in the gravitational field. It thus proves that for the fulfilment of the principle of energy we have to ascribe to the energy $E$, before its emission in $S_2$, a potential energy due to gravity, which corresponds to the gravitational mass $E/c^2$. Our assumption of the equivalence of $K$ and $K'$ thus removes the difficulty mentioned at the beginning of this paragraph which is left unsolved by the ordinary theory of relativity."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Energy $E$ \"weighs\": gravitational potential energy $\\sim (E/c^2)\\Phi$. Modern continuum language: the stress–energy of radiation (and of matter) is a source for gravity."
+            },
+            {
+              "type": "why",
+              "body": "Conservation forces the conclusion: the missing energy bookkeeping is gravitational potential energy of the radiation's mass equivalent."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "¶7 · cycle",
+          "left": [
+            "The meaning of this result is shown particularly clearly if we consider the following cycle of operations:—",
+            "1. The energy $E$, as measured in $S_2$, is emitted in the form of radiation in $S_2$ towards $S_1$, where, by the result just obtained, the energy $E(1+\\gamma h/c^2)$, as measured in $S_1$, is absorbed.\n\n2. A body $W$ of mass $M$ is lowered from $S_2$ to $S_1$, work $M\\gamma h$ being done in the process.\n\n3. The energy $E$ is transferred from $S_1$ to the body $W$ while $W$ is in $S_1$. Let the gravitational mass $M$ be thereby changed so that it acquires the value $M'$.\n\n4. Let $W$ be again raised to $S_2$, work $M'\\gamma h$ being done in the process.\n\n5. Let $E$ be transferred from $W$ back to $S_2$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "A closed energy cycle: send radiation down, lower a mass, load the energy into it, raise it, unload. Any mismatch between gravitational and inertial mass would violate energy conservation."
+            },
+            {
+              "type": "derivation",
+              "body": "Steps 1 and 5 move energy $E$; steps 2 and 4 do mechanical work with masses $M$ and $M'$. The leftover at $S_1$ is the Doppler excess $E\\gamma h/c^2$."
+            }
+          ]
+        },
+        {
+          "id": "s2-4b",
+          "label": "¶7 · eq. (1b)",
+          "left": [
+            "The effect of this cycle is simply that $S_1$ has undergone the increase of energy $E\\gamma h/c^2$, and that the quantity of energy $M'\\gamma h-M\\gamma h$ has been conveyed to the system in the form of mechanical work. By the principle of energy, we must therefore have\n\n$$\\frac{E\\gamma h}{c^2}=M'\\gamma h-M\\gamma h,$$\n\nor\n\n$$M'-M=\\frac{E}{c^2}.\\tag{1b}$$",
+            "The increase in gravitational mass is thus equal to $E/c^2$, and therefore equal to the increase in inertia mass as given by the theory of relativity."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Energy conservation forces $$\\frac{E\\gamma h}{c^2}=(M'-M)\\gamma h\\implies M'-M=\\frac{E}{c^2}.$$ Gravitational mass tracks inertial mass."
+            },
+            {
+              "type": "check",
+              "body": "Cancel $\\gamma h$ in the work-balance equation. Why is it legitimate to treat $\\gamma$ and $h$ as the same on the way down and up to first order?"
+            },
+            {
+              "type": "notation",
+              "body": "Result (1b): $$\\Delta M_{\\mathrm{grav}}=\\frac{E}{c^2}=\\Delta M_{\\mathrm{inertial}}.$$"
+            }
+          ]
+        },
+        {
+          "id": "s2-5",
+          "label": "¶8",
+          "left": [
+            "The result emerges still more directly from the equivalence of the systems $K$ and $K'$, according to which the gravitational mass in respect of $K$ is exactly equal to the inertia mass in respect of $K'$; energy must therefore possess a gravitational mass which is equal to its inertia mass. If a mass $M_0$ be suspended on a spring balance in the system $K'$, the balance will indicate the apparent weight $M_0\\gamma$ on account of the inertia of $M_0$. If the quantity of energy $E$ be transferred to $M_0$, the spring balance, by the law of the inertia of energy, will indicate $(M_0+E/c^2)\\gamma$. By reason of our fundamental assumption exactly the same thing must occur when the experiment is repeated in the system $K$, that is, in the gravitational field."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Short form of the same conclusion: weight reading in $K$ ↔ inertial reading in $K'$. Adding energy increases both by $E\\gamma/c^2$."
+            },
+            {
+              "type": "forward",
+              "body": "In GR, $T_{\\mu\\nu}$ (including field energy) sources curvature; passive gravitational response is geodesic motion. The 1911 argument is the scalar, Newtonian-limit ancestor of that idea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Time and the Velocity of Light in the Gravitational Field",
+      "intro": "The same Doppler bookkeeping applied to frequency yields gravitational redshift and a position-dependent speed of light $c=c_0(1+\\Phi/c^2)$.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "¶1–2 · eq. (2)–(2a)",
+          "left": [
+            "If the radiation emitted in the uniformly accelerated system $K'$ in $S_2$ toward $S_1$ had the frequency $\\nu_2$ relatively to the clock in $S_2$, then, relatively to $S_1$, at its arrival in $S_1$ it no longer has the frequency $\\nu_2$ relatively to an identical clock in $S_1$, but a greater frequency $\\nu_1$, such that to a first approximation\n\n$$\\nu_1=\\nu_2\\left(1+\\frac{\\gamma h}{c^2}\\right).\\tag{2}$$",
+            "For if we again introduce the unaccelerated system of reference $K_0$, relatively to which, at the time of the emission of light, $K'$ has no velocity, then $S_1$, at the time of arrival of the radiation at $S_1$, has, relatively to $K_0$, the velocity $\\gamma h/c$, from which, by Doppler's principle, the relation as given results immediately.",
+            "In agreement with our assumption of the equivalence of the systems $K'$ and $K$, this equation also holds for the stationary system of co-ordinates $K$, provided with a uniform gravitational field, if in it the transference by radiation takes place as described. It follows, then, that a ray of light emitted in $S_2$ with a definite gravitational potential, and possessing at its emission the frequency $\\nu_2$—compared with a clock in $S_2$—will, at its arrival in $S_1$, possess a different frequency $\\nu_1$—measured by an identical clock in $S_1$. For $\\gamma h$ we substitute the gravitational potential $\\Phi$ of $S_2$—that of $S_1$ being taken as zero—and assume that the relation which we have deduced for the homogeneous gravitational field also holds for other forms of field. Then\n\n$$\\nu_1=\\nu_2\\left(1+\\frac{\\Phi}{c^2}\\right).\\tag{2a}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Gravitational frequency shift (modern form):\n\n$$\\frac{\\Delta\\nu}{\\nu}=\\frac{\\Delta\\Phi}{c^2}$$ to first order.\n\nLight climbing out of a potential well is redshifted; falling in is blueshifted. Einstein's $\\Phi(S_2)-\\Phi(S_1)=\\gamma h>0$ for the downward path gives $\\nu_1>\\nu_2$."
+            },
+            {
+              "type": "derivation",
+              "body": "Same $K_0$ Doppler argument as for energy: receiver approaches the wave crests at speed $v=\\gamma h/c$, so $\\nu_1/\\nu_2\\approx 1+v/c$."
+            },
+            {
+              "type": "why",
+              "body": "He extends the homogeneous-field formula to \"other forms of field\" by replacing $\\gamma h\\to\\Phi$—a bold first-order extrapolation that GR later justifies in the weak-field static limit."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "¶3 · solar redshift",
+          "left": [
+            "This result (which by our deduction is valid to a first approximation) permits, in the first place, of the following application. Let $\\nu_0$ be the vibration-number of an elementary light-generator, measured by a delicate clock at the same place. Let us imagine them both at a place on the surface of the Sun (where our $S_2$ is located). Of the light there emitted, a portion reaches the Earth ($S_1$), where we measure the frequency of the arriving light with a clock $U$ in all respects resembling the one just mentioned. Then by (2a),\n\n$$\\nu=\\nu_0\\left(1+\\frac{\\Phi}{c^2}\\right),$$\n\nwhere $\\Phi$ is the (negative) difference of gravitational potential between the surface of the Sun and the Earth. Thus according to our view the spectral lines of sunlight, as compared with the corresponding spectral lines of terrestrial sources of light, must be somewhat displaced toward the red, in fact by the relative amount\n\n$$\\frac{\\nu_0-\\nu}{\\nu_0}=-\\frac{\\Phi}{c^2}=2\\times 10^{-6}.$$",
+            "If the conditions under which the solar bands arise were exactly known, this shifting would be susceptible of measurement. But as other influences (pressure, temperature) affect the position of the centres of the spectral lines, it is difficult to discover whether the inferred influence of the gravitational potential really exists.*",
+            "*L. F. Jewell (*Journ. de Phys.*, 6, 1897, p. 84) and particularly Ch. Fabry and H. Boisson (*Comptes rendus*, 148, 1909, pp. 688–690) have actually found such displacements of fine spectral lines toward the red end of the spectrum, of the order of magnitude here calculated, but have ascribed them to an effect of pressure in the absorbing layer."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Solar surface potential $\\Phi_{\\odot}\\approx -GM_{\\odot}/R_{\\odot}$ gives $$\\frac{\\Delta\\nu}{\\nu}\\approx -\\frac{\\Phi_{\\odot}}{c^2}\\sim 2\\times 10^{-6}$$ (Einstein's figure). Modern measurements confirm gravitational redshift; Pound–Rebka (1959) did it in the lab with the Mössbauer effect."
+            },
+            {
+              "type": "context",
+              "body": "Einstein already flags the observational snag: pressure shifts can mimic the effect. Clean solar-redshift confirmation came much later; the 1919 eclipse fame attached to deflection, not redshift."
+            },
+            {
+              "type": "check",
+              "body": "Estimate $-\\Phi_{\\odot}/c^2=GM_{\\odot}/(R_{\\odot}c^2)$ with $GM_{\\odot}/c^2\\approx 1.5\\,\\mathrm{km}$ and $R_{\\odot}\\approx 7\\times 10^5\\,\\mathrm{km}$. Do you recover $\\sim 2\\times 10^{-6}$?"
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "¶4–5",
+          "left": [
+            "On a superficial consideration equation (2), or (2a), respectively, seems to assert an absurdity. If there is constant transmission of light from $S_2$ to $S_1$, how can any other number of periods per second arrive in $S_1$ than is emitted in $S_2$? But the answer is simple. We cannot regard $\\nu_2$ or respectively $\\nu_1$ simply as frequencies (as the number of periods per second) since we have not yet determined the time in system $K$. What $\\nu_2$ denotes is the number of periods with reference to the time-unit of the clock $U$ in $S_2$, while $\\nu_1$ denotes the number of periods per second with reference to the identical clock in $S_1$. Nothing compels us to assume that the clocks $U$ in different gravitation potentials must be regarded as going at the same rate. On the contrary, we must certainly define the time in $K$ in such a way that the number of wave crests and troughs between $S_2$ and $S_1$ is independent of the absolute value of time; for the process under observation is by nature a stationary one. If we did not satisfy this condition, we should arrive at a definition of time by the application of which time would merge explicitly into the laws of nature, and this would certainly be unnatural and unpractical. Therefore the two clocks in $S_1$ and $S_2$ do not both give the \"time\" correctly. If we measure time in $S_1$ with the clock $U$, then we must measure time in $S_2$ with a clock which goes $1+\\Phi/c^2$ times more slowly than the clock $U$ when compared with $U$ at one and the same place. For when measured by such a clock the frequency of the ray of light which is considered above is at its emission in $S_2$\n\n$$\\nu_2\\left(1+\\frac{\\Phi}{c^2}\\right),$$\n\nand is therefore, by (2a), equal to the frequency $\\nu_1$ of the same ray of light on its arrival in $S_1$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Identical clocks tick at rates depending on $\\Phi$. If coordinate time is defined so a stationary wave train has constant crest count, a clock at potential $\\Phi$ must run slow by $\\approx 1+\\Phi/c^2$ relative to a clock at $\\Phi=0$ (for Einstein's sign convention here)."
+            },
+            {
+              "type": "why",
+              "body": "Resolves the paradox: frequencies differ when referred to *local* identical clocks; with a consistent global time, crest number is conserved for a stationary beam."
+            },
+            {
+              "type": "forward",
+              "body": "In Schwarzschild coordinates (`schwarzschild-1916-solution`), $d\\tau=\\sqrt{1-2GM/(rc^2)}\\,dt$ plays this role: clocks deeper in the well accumulate less proper time."
+            }
+          ]
+        },
+        {
+          "id": "s3-4",
+          "label": "¶6 · eq. (3)",
+          "left": [
+            "This has a consequence which is of fundamental importance for our theory. For if we measure the velocity of light at different places in the accelerated, gravitation-free system $K'$, employing clocks $U$ of identical constitution, we obtain the same magnitude at all these places. The same holds good, by our fundamental assumption, for the system $K$ as well. But from what has just been said we must use clocks of unlike constitution, for measuring time at places with differing gravitation potential. For measuring time at a place which, relatively to the origin of the co-ordinates, has the gravitation potential $\\Phi$, we must employ a clock which—when removed to the origin of co-ordinates—goes $(1+\\Phi/c^2)$ times more slowly than the clock used for measuring time at the origin of co-ordinates. If we call the velocity of light at the origin of co-ordinates $c_0$, then the velocity of light $c$ at a place with the gravitation potential $\\Phi$ will be given by the relation\n\n$$c=c_0\\left(1+\\frac{\\Phi}{c^2}\\right).\\tag{3}$$",
+            "The principle of the constancy of the velocity of light holds good according to this theory in a different form from that which usually underlies the ordinary theory of relativity."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Coordinate light speed varies with potential:\n\n$$c(\\Phi)=c_0\\left(1+\\frac{\\Phi}{c^2}\\right)$$\n\nto first order. Locally measured $c$ with local clocks and rods remains the invariant of special relativity; the variation is in the *coordinate* description."
+            },
+            {
+              "type": "why",
+              "body": "This is the lever for §4: a spatially varying $c$ refracts rays (Huygens). Einstein is clear that SR's global constancy of $c$ does not survive once gravity is included this way."
+            },
+            {
+              "type": "context",
+              "body": "Historically this \"variable $c$\" formulation is a halfway house. Full GR replaces it with a metric $g_{\\mu\\nu}$; null geodesics replace refractive-index stories."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. Bending of Light-Rays in the Gravitational Field",
+      "intro": "Huygens construction with $c=c(\\Phi)$ yields a deflection; for the Sun Einstein obtains $0''.83$—half the later GR value.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "¶1 · Huygens",
+          "left": [
+            "From the proposition which has just been proved, that the velocity of light in the gravitational field is a function of the place, we may easily infer, by means of Huyghens's principle, that light-rays propagated across a gravitational field undergo deflexion. For let $\\varepsilon$ be a wave front of a plane light-wave at the time $t$, and let $P_1$ and $P_2$ be two points in that plane at unit distance from each other. $P_1$ and $P_2$ lie in the plane of the paper, which is chosen so that the differential coefficient of $\\Phi$, taken in the direction of the normal to the plane, vanishes, and therefore also that of $c$. We obtain the corresponding wave front at time $t+dt$, or, rather, its line of section with the plane of the paper, by describing circles round the points $P_1$ and $P_2$ with radii $c_1\\,dt$ and $c_2\\,dt$ respectively, where $c_1$ and $c_2$ denote the velocity of light at the points $P_1$ and $P_2$ respectively, and by drawing the tangent to these circles. The angle through which the light-ray is deflected in the path $c\\,dt$ is therefore\n\n$$(c_1-c_2)\\,dt=-\\frac{\\partial c}{\\partial n'}\\,dt,$$\n\nif we calculate the angle positively when the ray is bent toward the side of increasing $n'$. The angle of deflexion per unit of path of the light-ray is thus\n\n$$-\\frac{1}{c}\\frac{\\partial c}{\\partial n'},\\qquad\\text{or by (3)}\\qquad -\\frac{1}{c^2}\\frac{\\partial\\Phi}{\\partial n'}.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Standard Huygens: unequal radii $c_1dt$ and $c_2dt$ tilt the new front. With unit separation of $P_1,P_2$, the turn angle per time $dt$ is $(c_1-c_2)\\,dt\\approx -(\\partial c/\\partial n')\\,dt$. Divide by path $c\\,dt$ to get curvature of the ray."
+            },
+            {
+              "type": "notation",
+              "body": "Using $c=c_0(1+\\Phi/c^2)$ (and $c\\approx c_0$ in the prefactor to first order),\n\n$$\\frac{1}{c}\\frac{\\partial c}{\\partial n'}\\approx\\frac{1}{c^2}\\frac{\\partial\\Phi}{\\partial n'}.$$"
+            },
+            {
+              "type": "why",
+              "body": "Light \"slows\" (in coordinate speed) where $\\Phi$ is more negative—toward a mass—so rays bend toward the mass, like refraction into a denser medium."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "¶2 · eq. (4)",
+          "left": [
+            "Finally, we obtain for the deflexion which a light-ray experiences toward the side $n'$ on any path $(s)$ the expression\n\n$$\\alpha=-\\frac{1}{c^2}\\int\\frac{\\partial\\Phi}{\\partial n'}\\,ds.\\tag{4}$$",
+            "We might have obtained the same result by directly considering the propagation of a ray of light in the uniformly accelerated system $K'$, and transferring the result to the system $K$, and thence to the case of a gravitational field of any form."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Integrated deflection:\n\n$$\\alpha=-\\frac{1}{c^2}\\int\\partial_{n'}\\Phi\\,ds.$$\n\nEquivalent modern Newtonian-limit formula for a refractive index $n\\approx 1-2\\Phi/c^2$ (full GR) vs $n\\approx 1-\\Phi/c^2$ (this 1911 calculation)."
+            },
+            {
+              "type": "why",
+              "body": "Einstein notes an alternate route: compute the ray in accelerated $K'$, then invoke equivalence. Same first-order answer."
+            },
+            {
+              "type": "check",
+              "body": "For a constant gradient $\\partial_{n'}\\Phi$, how does $\\alpha$ scale with path length? Does that match light falling sideways in an accelerating elevator?"
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "¶3 · solar value",
+          "left": [
+            "By equation (4) a ray of light passing along by a heavenly body suffers a deflexion to the side of the diminishing gravitational potential, that is, on the side directed toward the heavenly body, of the magnitude\n\n$$\\alpha=\\frac{1}{c^2}\\int_{\\vartheta=-\\pi/2}^{\\vartheta=+\\pi/2}\\frac{kM}{r^2}\\cos\\vartheta\\,ds=\\frac{2kM}{c^2\\Delta},$$\n\nwhere $k$ denotes the constant of gravitation, $M$ the mass of the heavenly body, $\\Delta$ the distance of the ray from the centre of the body. A ray of light going past the Sun would accordingly undergo deflexion to the amount of $4\\times 10^{-6}=0''.83$ seconds of arc. The angular distance of the star from the centre of the Sun appears to be increased by this amount. As the fixed stars in the parts of the sky near the Sun are visible during total eclipses of the Sun, this consequence of the theory may be compared with experience. With the planet Jupiter the displacement to be expected reaches to about $\\tfrac{1}{100}$ of the amount given. It would be a most desirable thing if astronomers would take up the question here raised. For apart from any theory there is the question whether it is possible with the equipment at present available to detect an influence of gravitational fields on the propagation of light."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Impact parameter $\\Delta$; Newtonian potential $\\Phi=-kM/r$. Limb deflection:\n\n$$\\alpha=\\frac{2kM}{c^2\\Delta}\\approx 0''.83\\quad(\\Delta=R_{\\odot}).$$\n\nModern $G\\equiv k$. Full GR (Schwarzschild null geodesics) doubles this:\n\n$$\\alpha_{\\mathrm{GR}}=\\frac{4GM}{c^2 R}\\approx 1''.75,$$\n\nbecause space curvature contributes as much as the \"time\" ($g_{00}$) effect already counted here."
+            },
+            {
+              "type": "context",
+              "title": "Half of GR—why?",
+              "body": "In 1911 Einstein varies only the speed of light via $\\Phi$ (essentially $g_{00}$). Spatial metric curvature is absent. November 1915 restores the missing factor of two; Eddington's 1919 eclipse favoured the larger value."
+            },
+            {
+              "type": "forward",
+              "body": "Completed classical tests: perihelion (`einstein-1915-perihelion`), field equations (`einstein-1915-field-equations`), systematic exposition (`einstein-1916-general-relativity`), and the exterior metric (`schwarzschild-1916-solution`) that yields $\\alpha_{\\mathrm{GR}}=4GM/(c^2R)$."
+            },
+            {
+              "type": "check",
+              "body": "Compute $2GM_{\\odot}/(c^2 R_{\\odot})$ in radians and convert to arcseconds. Do you get $\\approx 0''.87$ (modern constants) / Einstein's $0''.83$?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

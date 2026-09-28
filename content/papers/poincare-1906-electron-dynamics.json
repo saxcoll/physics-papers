@@ -2,7 +2,570 @@
   "id": "poincare-1906-electron-dynamics",
   "title": "On the Dynamics of the Electron",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of selected passages from Poincaré's 1906 French memoir *Sur la dynamique de l'électron* (Rendiconti del Circolo Matematico di Palermo 21, 129–176; US public domain), written for this project from the French Wikisource / Palermo text. It is not copied from any modern copyrighted translation. Announced selection: Introduction, §4 (Lorentz group), key Lorentz-invariant / 4-vector passages, and the §6 argument for supplementary potential (\"Poincaré stresses\"). §§1–3, 5, 7–8 and the detailed §9 gravitation formulae are omitted aside from brief editorial links. Display mathematics use modern KaTeX; Poincaré's units take $c=1$, so his $k=(1-\\varepsilon^2)^{-1/2}$ is today's Lorentz factor $\\gamma$.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Poincaré motivates the \"Postulate of Relativity,\" reviews Lorentz–FitzGerald contraction and Lorentz's 1904 memoir, contrasts electron models (Abraham, Lorentz, Langevin), and announces both the need for a non-electromagnetic cohesive stress and a Lorentz-covariant theory of gravitation.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "At first sight it seems that the aberration of light, and the optical and electrical phenomena connected with it, will furnish a means of determining the absolute motion of the Earth — or rather its motion not relative to the other stars, but relative to the ether. Fresnel had already attempted this, but he soon recognized that the Earth's motion does not alter the laws of refraction and reflection. Analogous experiments, such as that of the water-filled telescope and all those in which one retains only terms of the first order in the aberration, likewise gave only negative results; an explanation of this was soon found. But Michelson, having devised an experiment in which terms depending on the square of the aberration became appreciable, failed in his turn."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Null results before 1905",
+              "body": "First-order ether-drift tests were already understood (partial ether drag / Fresnel coefficient). Michelson–Morley (1887) pushed sensitivity to second order in $v/c$ and still found a null — the crisis Poincaré is summarizing. See also `michelson-morley-1887` in the collection index (*road-to-relativity*)."
+            },
+            {
+              "type": "why",
+              "body": "The memoir opens as an *explanation of universal null results*, not as a kinematics-first rewrite of space and time (contrast `einstein-1905-electrodynamics`)."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "It seems that this impossibility of making the absolute motion of the Earth experimentally evident is a general law of Nature; we are naturally led to admit this law, which we shall call the *Postulate of Relativity*, and to admit it without restriction. Whether this postulate, hitherto in agreement with experiment, is to be confirmed or disproved later by more precise experiments, it is in any case interesting to see what its consequences may be."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Postulate of Relativity",
+              "body": "Poincaré's *Postulat de Relativité* (1904–06 wording): no experiment can detect absolute terrestrial motion through the ether. In modern terms it is the *relativity principle* for inertial frames — still phrased inside an ether picture."
+            },
+            {
+              "type": "forward",
+              "body": "Einstein 1905 (`einstein-1905-electrodynamics`) elevates the same empirical content to a principle applying to *all* physics and drops the ether as superfluous. Poincaré keeps ether language while enforcing Lorentz covariance of the field equations."
+            },
+            {
+              "type": "check",
+              "body": "Name one optical experiment sensitive to first order in $v/c$ and one to second order. Why does a first-order null not already force the Lorentz contraction?"
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "¶3–5",
+          "left": [
+            "An explanation has been proposed by Lorentz and FitzGerald, who introduced the hypothesis of a contraction undergone by all bodies in the direction of the Earth's motion and proportional to the square of the aberration; this contraction, which we shall call the Lorentzian contraction, would account for Michelson's experiment and for all those hitherto performed. The hypothesis would nevertheless become insufficient if one wished to admit the postulate of relativity in all its generality.",
+            "Lorentz then sought to complete and modify it so as to bring it into perfect agreement with that postulate. This is what he succeeded in doing in his article entitled *Electromagnetic phenomena in a system moving with any velocity smaller than that of light* (*Proceedings* of the Amsterdam Academy, 27 May 1904).",
+            "The importance of the question led me to take it up again; the results I have obtained agree with those of Mr. Lorentz on all the important points; I have only been led to modify and complete them in a few matters of detail; one will see below the differences, which are of secondary importance."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Lorentz 1904",
+              "body": "Lorentz's 1904 Amsterdam memoir (`lorentz-1904-electromagnetic`) introduced local time, the full Lorentz transformation of fields for arbitrary $v\\lt c$, and a deformable electron contracted by $\\sqrt{1-v^2/c^2}$. Poincaré is explicitly continuing that programme."
+            },
+            {
+              "type": "why",
+              "body": "Poincaré presents himself as refining Lorentz, not as founding a rival kinematics. The famous group analysis and the cohesive \"stresses\" are the mathematical and dynamical complements he adds."
+            }
+          ]
+        },
+        {
+          "id": "intro-4",
+          "label": "¶6",
+          "left": [
+            "Lorentz's idea may be summarized thus: if one can, without any of the apparent phenomena being modified, impart to the whole system a common translation, it is because the equations of an electromagnetic medium are not altered by certain transformations, which we shall call *Lorentz transformations*; two systems, one at rest, the other in translation, thus become the exact image of one another."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In modern language: Maxwell's equations in vacuum are form-invariant under the Lorentz group $\\mathrm{O}(1,3)$. A boosted laboratory is electromagnetically indistinguishable from a resting one if matter and measuring rods transform accordingly."
+            },
+            {
+              "type": "forward",
+              "body": "§4 will prove these maps form a *group* and force the scale factor $l=1$. Minkowski (`minkowski-1908-space-time`) will recast the same invariance as rotations of a four-dimensional spacetime."
+            }
+          ]
+        },
+        {
+          "id": "intro-5",
+          "label": "¶7–9",
+          "left": [
+            "Langevin had sought to modify Lorentz's idea; for both authors the moving electron takes the form of a flattened ellipsoid, but for Lorentz two of the ellipsoid's axes remain constant, whereas for Langevin it is the *volume* of the ellipsoid that remains constant. Both investigators have shown, moreover, that these two hypotheses agree with Kaufmann's experiments as well as Abraham's original hypothesis (indeformable spherical electron).",
+            "The advantage of Langevin's theory is that it brings in only electromagnetic forces and constraint forces; but it is incompatible with the postulate of relativity — as Lorentz had shown, and as I find in my turn by another route, appealing to the principles of the theory of groups.",
+            "One must therefore return to Lorentz's theory; but if one wishes to retain it and avoid intolerable contradictions, one must suppose a *special force* that explains at once the contraction and the constancy of two of the axes. I have sought to determine this force; I found that it may be likened to a constant external pressure acting on the deformable and compressible electron, and whose work is proportional to the variations of the volume of that electron."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Three electron models",
+              "body": "- **Abraham:** rigid sphere.\n- **Lorentz:** contracted ellipsoid with transverse axes fixed (volume $\\propto\\sqrt{1-v^2/c^2}$).\n- **Langevin–Bucherer:** constant-volume ellipsoid.\nKaufmann's $e/m$ data (1901–05) did not yet clearly decide; Poincaré treats compatibility with *relativity* as the decisive theoretical test."
+            },
+            {
+              "type": "notation",
+              "title": "Poincaré stresses",
+              "body": "The \"special force\" / constant pressure is what later literature calls **Poincaré stresses**: a non-electromagnetic cohesive stress needed so a Lorentz-contracted deformable electron can be in equilibrium. Without it, pure electromagnetic self-forces (plus volume-preserving constraints) select Langevin's model, which breaks the Lorentz group (§6)."
+            },
+            {
+              "type": "forward",
+              "body": "§6 derives the supplementary potential $F\\propto$ volume. In relativistic continuum language this is a Lorentz-covariant pressure term in the electron's stress–energy; historically it is also the seed of the \"4/3 problem\" for electromagnetic mass."
+            },
+            {
+              "type": "check",
+              "body": "If only EM forces plus a volume constraint act, which model is selected? Why does that clash with $l=1$ from §4?"
+            }
+          ]
+        },
+        {
+          "id": "intro-6",
+          "label": "¶10–14 (condensed)",
+          "left": [
+            "If then the inertia of matter were exclusively of electromagnetic origin, as has generally been admitted since Kaufmann's experiment, and if, apart from this constant pressure of which I have just spoken, all forces were of electromagnetic origin, the postulate of relativity can be established with complete rigor. This I show by a very simple calculation founded on the principle of least action.",
+            "But that is not all. Lorentz, in the work cited, judged it necessary to complete his hypothesis so that the postulate should subsist when there are forces other than electromagnetic ones. According to him, *all* forces, whatever their origin, are affected by the Lorentz transformation (and consequently by a translation) in the same manner as the electromagnetic forces.",
+            "It was important to examine this hypothesis more closely and in particular to inquire what modifications it would compel us to make in the laws of gravitation. One finds first that it forces us to suppose that the propagation of gravitation is not instantaneous, but takes place with the speed of light. … The law thus modified — can it be compatible with astronomical observations? At first sight it seems so, but the question can be settled only by a thorough discussion."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Two programmes in one memoir: (1) close the electron-dynamics loophole with cohesive pressure; (2) extend Lorentz covariance beyond electromagnetism — especially to Newton’s law."
+            },
+            {
+              "type": "context",
+              "body": "Poincaré’s §9 constructs Lorentz-invariant gravitational force laws with finite propagation speed $c$. That detailed force catalogue is *outside* this selected reading; we keep only the group-invariant framing (see [[inv-1]])."
+            },
+            {
+              "type": "forward",
+              "body": "Finite-$c$ gravity here is still an action-at-a-distance correction inside special relativity, not Einstein’s geometric field equations (`einstein-1916-general-relativity`). It is an early covariant alternative to Newton, not GR."
+            }
+          ]
+        },
+        {
+          "id": "intro-7",
+          "label": "¶15–18 (closing)",
+          "left": [
+            "But even granting that discussion turns to the advantage of the new hypothesis, what shall we conclude? If the propagation of attraction takes place with the speed of light, that cannot be by a fortuitous coincidence; it must be because it is a function of the ether; and then one must seek to penetrate the nature of that function and connect it with the other functions of the fluid.",
+            "… If we admitted the postulate of relativity, we should find in the law of gravitation and in the electromagnetic laws a common number which would be the speed of light; and we should find it again in all other forces of whatever origin, which could be explained in only two ways: either there would be nothing in the world that was not of electromagnetic origin; or else that part which would be, so to speak, common to all physical phenomena would be only an appearance, something that would depend on our methods of measurement. … In this theory, two equal lengths are, by definition, two lengths that light takes the same time to traverse.",
+            "Perhaps it would suffice to abandon this definition for Lorentz's theory to be as completely overturned as Ptolemy's system was by the intervention of Copernicus. … I have therefore not hesitated to publish these few partial results, even though at this very moment the whole theory may seem placed in danger by the discovery of the magnetocathode rays."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Measurement and the ether",
+              "body": "Poincaré flirts with the idea that $c$ appearing universally is an artefact of *how lengths and times are defined by light signals* — close in spirit to Einstein’s operational definitions, while still speaking of ether."
+            },
+            {
+              "type": "context",
+              "body": "\"Magnetocathode rays\" alludes to then-new charged-particle / canal-ray anomalies that seemed to threaten pure electromagnetic electron models. July 1905 date at the memoir’s end places composition roughly contemporary with Einstein’s June 1905 relativity paper (published independently)."
+            }
+          ]
+        },
+        {
+          "id": "omit-s1-s3",
+          "label": "[omitted §§1–3]",
+          "left": [
+            "*[Editorial.]* §§1–3 develop the Lorentz transformation of the Maxwell field, the electromagnetic action integral, and the invariance of that action — the technical substrate for the group argument. They are omitted from this selected reading; we resume at §4."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "In §1 Poincaré writes the boost (with $c=1$) $$x'=kl(x+\\varepsilon t),\\quad y'=ly,\\quad z'=lz,\\quad t'=kl(t+\\varepsilon x),$$ $$k=(1-\\varepsilon^2)^{-1/2},$$ and the corresponding field map. §3 shows the electromagnetic action $J=\\int H\\,dt$ is invariant ($J=J'$), which §6 will reuse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. — The Lorentz Group",
+      "intro": "Poincaré proves that Lorentz transformations form a continuous Lie group, identifies the boost and rotation generators, isolates the invariant quadratic form $x^2+y^2+z^2-t^2$, and shows that the scale factor must satisfy $l=1$.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "§4 ¶1–2",
+          "left": [
+            "It is important to remark that the Lorentz transformations form a group.",
+            "If indeed one sets $$x'=kl(x+\\varepsilon t),\\quad y'=ly,\\quad z'=lz,\\quad t'=kl(t+\\varepsilon x),$$ and on the other hand $$x''=k'l'(x'+\\varepsilon't'),\\quad y''=l'y',\\quad z''=l'z',\\quad t''=k'l'(t'+\\varepsilon'x'),$$ with $$k^{-2}=1-\\varepsilon^2,\\qquad k'^{-2}=1-\\varepsilon'^2,$$ one obtains $$x''=k''l''(x+\\varepsilon''t),\\quad y''=l''y,\\quad z''=l''z,\\quad t''=k''l''(t+\\varepsilon''x),$$ with $$\\varepsilon''=\\frac{\\varepsilon+\\varepsilon'}{1+\\varepsilon\\varepsilon'},\\qquad l''=ll',\\qquad k''=kk'(1+\\varepsilon\\varepsilon')=\\frac{1}{\\sqrt{1-\\varepsilon''^2}}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With $c=1$, $\\varepsilon=v$ (in units of $c$) and $k=\\gamma=(1-v^2)^{-1/2}$. The composition law for $\\varepsilon''$ is the relativistic velocity-addition formula. The product rule $l''=ll'$ shows why a nontrivial speed-dependent $l(\\varepsilon)$ is tightly constrained if the set is to stay a group."
+            },
+            {
+              "type": "derivation",
+              "body": "Compose two collinear boosts: substitute $(x',t')$ into the second map and collect coefficients of $x$ and $t$. The $\\varepsilon$ composition is the same algebra as $\\tanh^{-1}$ addition of rapidities $\\phi=\\tanh^{-1}\\varepsilon$."
+            },
+            {
+              "type": "check",
+              "body": "Set $\\varepsilon'=\\varepsilon$. What is $\\varepsilon''$? Does it stay strictly less than $1$?"
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "§4 generators $T_1$, $T_0$",
+          "left": [
+            "If we give $l$ the value $1$, and suppose $\\varepsilon$ infinitely small, $$x'=x+\\delta x,\\; y'=y+\\delta y,\\; z'=z+\\delta z,\\; t'=t+\\delta t,$$ we find $$\\delta x=\\varepsilon t,\\qquad \\delta y=\\delta z=0,\\qquad \\delta t=\\varepsilon x.$$ This is the infinitesimal generating transformation of the group, which I shall call the transformation $T_1$ and which, in Lie's notation, may be written $$T_1=t\\frac{\\partial}{\\partial x}+x\\frac{\\partial}{\\partial t}.$$",
+            "If we suppose $\\varepsilon=0$ and $l=1+\\delta l$, we should find on the contrary $$\\delta x=x\\,\\delta l,\\quad \\delta y=y\\,\\delta l,\\quad \\delta z=z\\,\\delta l,\\quad \\delta t=t\\,\\delta l,$$ and we should have another infinitesimal transformation $T_0$ of the group (supposing $l$ and $\\varepsilon$ regarded as independent variables), $$T_0=x\\frac{\\partial}{\\partial x}+y\\frac{\\partial}{\\partial y}+z\\frac{\\partial}{\\partial z}+t\\frac{\\partial}{\\partial t}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "$T_1$ is an infinitesimal **boost** along $x$ (generator $K_x$ of $\\mathfrak{so}(1,3)$). $T_0$ is a **dilatation** (Euler operator) — not part of the proper Lorentz algebra; Poincaré will eliminate nontrivial dilatations by forcing $l=1$."
+            },
+            {
+              "type": "forward",
+              "body": "The six-dimensional Lorentz algebra $\\mathfrak{so}(1,3)\\cong\\mathfrak{sl}(2,\\mathbb{C})$ has three boosts and three rotations. Poincaré is writing its Lie-theoretic presentation years before Minkowski’s geometric packaging."
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "§4 $T_2$, $T_3$, brackets",
+          "left": [
+            "But one could let the $y$-axis or the $z$-axis play the special role we have assigned to the $x$-axis; one would thus have two further infinitesimal transformations $$T_2=t\\frac{\\partial}{\\partial y}+y\\frac{\\partial}{\\partial t},\\qquad T_3=t\\frac{\\partial}{\\partial z}+z\\frac{\\partial}{\\partial t},$$ which would likewise leave the Lorentz equations unaltered.",
+            "One can form the combinations imagined by Lie, such as $$[T_1,T_2]=x\\frac{\\partial}{\\partial y}-y\\frac{\\partial}{\\partial x};$$ but it is easy to see that this transformation is equivalent to a change of coordinate axes, the axes rotating through a very small angle about the $z$-axis. We need not be surprised, therefore, if such a change does not alter the form of the Lorentz equations, which are evidently independent of the choice of axes."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Boost commutator → rotation",
+              "body": "The Lie bracket of two distinct boosts is a rotation (Thomas rotation / Wigner rotation in the finite case). Explicitly $[K_x,K_y]=-J_z$ in modern relativistic conventions (sign conventions vary). Poincaré records the spatial rotation generator $x\\partial_y-y\\partial_x$."
+            },
+            {
+              "type": "why",
+              "body": "Closure under brackets is what makes \"Lorentz transformations\" a *group* rather than an ad hoc family of substitutions Lorentz wrote down for collinear boosts."
+            },
+            {
+              "type": "check",
+              "body": "Compute $[T_2,T_3]$ by acting on a test function $\\varphi(x,y,z,t)$. What geometric motion do you get?"
+            }
+          ]
+        },
+        {
+          "id": "s4-4",
+          "label": "§4 Lorentz group generators",
+          "left": [
+            "We are thus led to contemplate a continuous group which we shall call the *Lorentz group* and which will admit as infinitesimal transformations:",
+            "1° the transformation $T_0$, which will commute with all the others; 2° the three transformations $T_1$, $T_2$, $T_3$; 3° the three rotations $[T_1,T_2]$, $[T_2,T_3]$, $[T_3,T_1]$."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Including $T_0$ temporarily enlarges the group toward what later writers call the *Lorentz group with dilatations*. Physics (Maxwell + relativity postulate for the electron) will kill $l\\neq 1$."
+            },
+            {
+              "type": "forward",
+              "body": "The six proper generators ($T_1,T_2,T_3$ and the three rotations) span $\\mathfrak{so}(1,3)$. Dilatations $T_0$ are excluded once $l=1$."
+            }
+          ]
+        },
+        {
+          "id": "s4-4b",
+          "label": "§4 quadratic form",
+          "left": [
+            "Any transformation of this group can always be decomposed into a transformation of the form $$x'=lx,\\quad y'=ly,\\quad z'=lz,\\quad t'=lt$$ and a linear transformation that does not alter the quadratic form $$x^2+y^2+z^2-t^2.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Minkowski quadratic form",
+              "body": "The invariant $$\\eta_{\\mu\\nu}x^\\mu x^\\nu = x^2+y^2+z^2-t^2$$ (signature $(+,+,+,-)$ in Poincaré’s ordering; modern mostly $(-,+,+,+)$ or $(+,-,-,-)$) is the squared spacetime interval. Linear maps preserving it are (up to the dilatation $l$) Lorentz transformations."
+            },
+            {
+              "type": "forward",
+              "body": "Minkowski 1908 (`minkowski-1908-space-time`) proclaims this 4D invariant geometry as the natural setting of electrodynamics. Poincaré already has the quadratic form and the rotation analogy here in 1906."
+            }
+          ]
+        },
+        {
+          "id": "s4-5",
+          "label": "§4 why $l=1$",
+          "left": [
+            "We can also generate our group in another way. Every transformation of the group may be regarded as a transformation of the form $$x'=kl(x+\\varepsilon t),\\quad y'=ly,\\quad z'=lz,\\quad t'=kl(t+\\varepsilon x)\\tag{1}$$ preceded and followed by a suitable rotation.",
+            "But for our purpose we need consider only a part of the transformations of this group; we must suppose that $l$ is a function of $\\varepsilon$, and the problem is to choose this function so that this part of the group, which I shall call $P$, still forms a group.",
+            "Let us rotate the system through $180^\\circ$ about the $y$-axis; we must recover a transformation that still belongs to $P$. Now that amounts to changing the signs of $x$, $x'$, $z$ and $z'$; one thus finds $$x'=kl(x-\\varepsilon t),\\quad y'=ly,\\quad z'=lz,\\quad t'=kl(t-\\varepsilon x).\\tag{2}$$ Hence $l$ does not change when $\\varepsilon$ is changed into $-\\varepsilon$.",
+            "On the other hand, if $P$ is a group, the inverse substitution of (1), which reads $$x'=\\frac{k}{l}(x-\\varepsilon t),\\quad y'=\\frac{y}{l},\\quad z'=\\frac{z}{l},\\quad t'=\\frac{k}{l}(t-\\varepsilon x),\\tag{3}$$ must likewise belong to $P$; it must therefore be identical with (2), that is $$l=\\frac{1}{l}.$$ One must therefore have $l=1$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Evenness $l(-\\varepsilon)=l(\\varepsilon)$ comes from a $180^\\circ$ spatial rotation conjugating a boost to its inverse-velocity partner. Group inversion then requires the inverse boost (which carries $1/l$) to match that partner, forcing $l=1/l$, hence $l=\\pm 1$; continuity / orientation gives $l=1$."
+            },
+            {
+              "type": "why",
+              "title": "Ruling out Langevin",
+              "body": "Langevin’s constant-volume electron effectively needs a nontrivial $l(\\varepsilon)=k^{-1/3}=(1-\\varepsilon^2)^{1/6}$. That choice cannot form a subgroup $P$ of boosts. Relativity-as-group selects Lorentz’s $l=1$ contraction law."
+            },
+            {
+              "type": "forward",
+              "body": "§6 will rederive the same clash from energy–momentum consistency of a purely electromagnetic electron, then introduce the supplementary potential so Lorentz’s $l=1$ electron can still be in equilibrium."
+            },
+            {
+              "type": "check",
+              "body": "If $l=k^{-1/3}$, compute $l''=l(\\varepsilon)l(\\varepsilon')$ versus $l(\\varepsilon'')$. Where does the group law fail?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "invariants",
+      "heading": "Lorentz invariants and four-vectors",
+      "intro": "From the quadratic form of §4 and the invariant analysis Poincaré later uses in §9: Lorentz maps are linear substitutions preserving $x^2+y^2+z^2-t^2$, equivalently rotations of a 4-dimensional space; force density $(X,Y,Z,T)$ transforms like $(x,y,z,t)$. The detailed gravitational force catalogue of §9 is only noted, not developed.",
+      "blocks": [
+        {
+          "id": "inv-1",
+          "label": "Invariants ¶1–2",
+          "left": [
+            "To go further one must seek the invariants of the Lorentz group.",
+            "We know that the substitutions of this group (supposing $l=1$) are the linear substitutions that do not alter the quadratic form $$x^2+y^2+z^2-t^2.$$ Set on the other hand $$\\xi=\\frac{\\delta x}{\\delta t},\\;\\eta=\\frac{\\delta y}{\\delta t},\\;\\zeta=\\frac{\\delta z}{\\delta t};\\qquad \\xi_1=\\frac{\\delta_1 x}{\\delta_1 t},\\;\\ldots$$ We see that the Lorentz transformation has the effect of subjecting $\\delta x,\\delta y,\\delta z,\\delta t$ and $\\delta_1 x,\\delta_1 y,\\delta_1 z,\\delta_1 t$ to the same linear substitutions as $x,y,z,t$.",
+            "Regard $$x,y,z,t^{-1}\\quad\\text{and}\\quad \\delta x,\\delta y,\\delta z,\\delta t^{-1}$$ (and likewise for the second displacement) as the coordinates of points $P$, $P'$, $P''$ in four-dimensional space. We see that the Lorentz transformation is nothing but a *rotation of this space about the origin*, regarded as fixed. We shall therefore have no other distinct invariants than the mutual distances of these points among themselves and from the origin — or, if one prefers, the expressions $$x^2+y^2+z^2-t^2,\\qquad x\\,\\delta x+y\\,\\delta y+z\\,\\delta z-t\\,\\delta t,$$ and the analogous ones obtained by permuting the three points."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Four-vectors",
+              "body": "Modern reading: $x^\\mu=(t,x,y,z)$ (order conventional) and $U^\\mu \\propto (\\gamma,\\gamma\\mathbf{v})$ are 4-vectors. Invariants are Minkowski products $x\\cdot x$, $x\\cdot U$, $U\\cdot U_1$, etc. Poincaré’s \"$t^{-1}$\" homogeneous coordinates are a projective trick so that *ratios* transform like points under linear maps."
+            },
+            {
+              "type": "forward",
+              "body": "The \"rotation of 4-dimensional space\" sentence is the conceptual hinge Minkowski will popularize in 1908 (`minkowski-1908-space-time`). Poincaré already uses it as a calculator for invariants in 1905/06."
+            },
+            {
+              "type": "check",
+              "body": "Why is $x\\xi+y\\eta+z\\zeta-t$ *not* automatically an invariant when $\\xi=dx/dt$, while $x\\,dx+y\\,dy+z\\,dz-t\\,dt$ is?"
+            }
+          ]
+        },
+        {
+          "id": "inv-2",
+          "label": "Force as 4-vector",
+          "left": [
+            "Let us now occupy ourselves with the transformations undergone by the components of the force; take up again equations (11) of §1, which relate not to the force $X_1,Y_1,Z_1$ considered here, but to the force $X,Y,Z$ referred to unit volume. Set moreover $$T=\\sum X\\xi;$$ we shall see that those equations (11) may be written ($l=1$) $$X'=k(X+\\varepsilon T),\\quad T'=k(T+\\varepsilon X),\\quad Y'=Y,\\quad Z'=Z,\\tag{6}$$ so that $X,Y,Z,T$ undergo the *same* transformation as $x,y,z,t$. The invariants of the group will therefore be $$\\sum X^2-T^2,\\qquad \\sum Xx-Tt,\\qquad \\sum X\\,\\delta x-T\\,\\delta t,\\qquad \\sum X\\,\\delta_1 x-T\\,\\delta_1 t.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Here $(X,Y,Z)$ is force *density* and $T=\\mathbf{f}\\cdot\\mathbf{v}$ is the corresponding power density. The 4-tuple $(T,X,Y,Z)$ transforms as a 4-vector — the Minkowski force density. Dividing by charge density relates particle force $(X_1,Y_1,Z_1)$ to this density (Poincaré’s factor $\\rho'/\\rho$)."
+            },
+            {
+              "type": "why",
+              "body": "Requiring *every* force — including gravity — to transform like the electromagnetic force is Lorentz’s completion of the relativity postulate beyond pure Maxwell theory. That is the gateway to §9."
+            },
+            {
+              "type": "context",
+              "body": "Electromagnetic invariants more familiar today ($\\mathbf{E}\\cdot\\mathbf{B}$ and $E^2-B^2$) appear in Poincaré’s earlier field-transformation work; the passage here emphasizes *mechanical* 4-vector invariants built from force and displacement."
+            }
+          ]
+        },
+        {
+          "id": "inv-3",
+          "label": "§9 note (not developed)",
+          "left": [
+            "*[Editorial sampling of §9.]* From these invariants Poincaré builds candidate Lorentz-covariant laws of gravitational attraction that reduce to Newton’s law when speeds $\\ll c$, with propagation at light speed ($t=-r$ in his units). He compares components suggestive of an \"electric\" and a \"magnetic\" gravitational field, then declines to push the astronomical discussion further. **That force catalogue is omitted here**; only the invariant / 4-vector framing above is part of the announced selection."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "§9 is historically important as an early attempt at relativistic gravitation *within* special relativity (finite propagation, Lorentz covariance). It is not Einstein’s equivalence principle or curved spacetime."
+            },
+            {
+              "type": "forward",
+              "body": "For the geometric theory of gravity see `einstein-1916-general-relativity`. For the spacetime language that made Poincaré’s quadratic form the default idiom, see `minkowski-1908-space-time`."
+            }
+          ]
+        },
+        {
+          "id": "omit-s5",
+          "label": "[omitted §5]",
+          "left": [
+            "*[Editorial.]* §5 (*Ondes de Langevin*) treats the electromagnetic field of a single moving electron in Langevin’s elegant form. Omitted from this selection; we pass to the electron-contraction and stress argument of §6."
+          ],
+          "right": []
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "heading": "§ 6. — Contraction of Electrons (Poincaré stresses)",
+      "intro": "Poincaré compares Abraham, Lorentz, and Langevin electron models; shows that pure electromagnetism plus constraints selects Langevin’s constant-volume law, contradicting $l=1$; then introduces a supplementary potential proportional to volume — the origin of \"Poincaré stresses.\"",
+      "blocks": [
+        {
+          "id": "s6-1",
+          "label": "§6 ¶1–2",
+          "left": [
+            "Suppose a single electron animated by a rectilinear and uniform translational motion. From what we have just seen, one can, thanks to the Lorentz transformation, reduce the study of the field determined by this electron to the case where the electron would be at rest; the Lorentz transformation therefore replaces the real moving electron by an ideal immobile electron.",
+            "Let $\\alpha,\\beta,\\gamma$; $f,g,h$ be the real field; let $\\alpha',\\beta',\\gamma'$; $f',g',h'$ be what the field becomes after the Lorentz transformation, so that the ideal field $\\alpha',f'$ corresponds to the case of an immobile electron; one has $$\\alpha'=\\beta'=\\gamma'=0,\\qquad f'=-\\frac{\\partial\\psi'}{\\partial x'},\\;\\ldots$$ and for the real field (by formulas (9) of §1) $$\\alpha=0,\\;\\beta=\\varepsilon h,\\;\\gamma=-\\varepsilon g,\\qquad f=l^2 f',\\; g=kl^2 g',\\; h=kl^2 h'.\\tag{1}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Poincaré’s $(\\alpha,\\beta,\\gamma)$ is magnetic field, $(f,g,h)$ electric (Heaviside–Lorentz style; $c=1$). In the electron’s rest frame the field is purely electrostatic. A boost reintroduces $\\mathbf{B}\\sim\\boldsymbol{\\varepsilon}\\times\\mathbf{E}$."
+            },
+            {
+              "type": "why",
+              "body": "Uniform motion $\\leftrightarrow$ electrostatics in the rest frame is the computational engine of classical electron models: compute rest energy, then transform."
+            }
+          ]
+        },
+        {
+          "id": "s6-2",
+          "label": "Abraham vs Lorentz shapes",
+          "left": [
+            "It is now a matter of determining the total energy due to the electron’s motion, the corresponding action, and the electromagnetic momentum, in order to be able to calculate the electromagnetic masses of the electron. … Several hypotheses may be made on this subject.",
+            "According to Abraham’s, the electrons would be spherical and indeformable. Then, when one applied the Lorentz transformation, since the real electron would be spherical, the ideal electron would become an ellipsoid. … If the radius of the real electron is $r$, the axes of the ideal electron would therefore be $$klr,\\quad lr,\\quad lr.$$",
+            "In Lorentz’s hypothesis, on the contrary, the electrons in motion would be deformed in such a way that it would be the *real* electron that became an ellipsoid, while the ideal immobile electron would always be a sphere of radius $r$; the axes of the real electron will then be $$\\frac{r}{lk},\\quad \\frac{r}{l},\\quad \\frac{r}{l}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With $l=1$: Lorentz real electron has axes $r/\\gamma,\\,r,\\,r$ (contraction along the motion). Abraham keeps the *lab* shape spherical, so the rest-frame image is elongated."
+            },
+            {
+              "type": "context",
+              "body": "Abraham (1902) built a rigid-sphere classical electron; Lorentz needed deformability for covariance. Kaufmann’s data were long read as favoring Abraham; later consensus and relativity favored Lorentz–Einstein kinematics."
+            }
+          ]
+        },
+        {
+          "id": "s6-3",
+          "label": "Energies and $l$",
+          "left": [
+            "Denote by $$A=\\tfrac12\\int f^2\\,d\\tau$$ the longitudinal electric energy; by $$B=\\tfrac12\\int(g^2+h^2)\\,d\\tau$$ the transverse electric energy; by $$C=\\tfrac12\\int(\\beta^2+\\gamma^2)\\,d\\tau$$ the transverse magnetic energy. There is no longitudinal magnetic energy, since $\\alpha=\\alpha'=0$. … One finds first $$C'=0,\\qquad C=\\varepsilon^2 B.$$ … $$A'=\\frac{k}{l}A,\\quad B'=\\frac{1}{kl}B,\\qquad A=\\frac{l}{k}A',\\quad B=klB'.$$",
+            "In Lorentz’s hypothesis one has $B'=2A'$, and $A'$, inversely proportional to the electron’s radius, is a constant independent of the real electron’s speed; one thus finds for the total energy $$A+B+C=A'\\frac{l}{k}(3+\\varepsilon^2)$$ and for the action (per unit time) $$A+B-C=3A'\\frac{l}{k}.$$ Electromagnetic momentum: $$D=\\int(g\\gamma-h\\beta)\\,d\\tau=-2\\varepsilon B=-4\\varepsilon kl A'.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Action density $H=A+B-C$ is the electromagnetic Lagrangian density integrated in space (electric minus magnetic). Momentum density involves $\\mathbf{E}\\times\\mathbf{B}$."
+            },
+            {
+              "type": "derivation",
+              "body": "For a Lorentz electron with spherical rest image, equipartition of the three electric components in the rest frame gives $B'=2A'$. Transforming yields the familiar $\\gamma$-dependent field energy and momentum of a boosted Coulomb field."
+            }
+          ]
+        },
+        {
+          "id": "s6-4",
+          "label": "eq. (2) → Langevin",
+          "left": [
+            "But certain relations must hold among the energy $E=A+B+C$, the action per unit time $H=A+B-C$, and the momentum $D$. The first of these relations is $$E=H-\\varepsilon\\frac{dH}{d\\varepsilon};$$ the second is $$\\frac{dD}{d\\varepsilon}=-\\frac{1}{\\varepsilon}\\frac{dE}{d\\varepsilon};$$ whence $$D=\\frac{dH}{d\\varepsilon},\\qquad E=H-\\varepsilon D.\\tag{2}$$",
+            "The second of equations (2) is always satisfied; but the first is satisfied only if $$l=(1-\\varepsilon^2)^{1/6}=k^{-1/3},$$ that is, if the volume of the ideal electron equals that of the real electron, or again if the electron’s volume is constant — Langevin’s hypothesis.",
+            "This contradicts the result of §4 and the result obtained by Lorentz by another route. It is this contradiction that must be explained."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The clash",
+              "body": "Thermodynamic / least-action identities relating $E$, $H$, and $D$ for a *purely electromagnetic* deformable electron force $l=k^{-1/3}$ (Langevin). Group theory (§4) forces $l=1$ (Lorentz). Something non-electromagnetic must enter the energy balance."
+            },
+            {
+              "type": "notation",
+              "body": "Langevin–Bucherer: volume $\\propto r^3/(lk)\\cdot (l)^2$ held fixed leads to $l=k^{-1/3}$. Lorentz: $l=1$ and $kr=\\mathrm{const}$ with $\\theta=k$ in Poincaré’s later notation."
+            },
+            {
+              "type": "check",
+              "body": "From $H=3A' l/k$ with $A'$ constant, compute $dH/d\\varepsilon$ at $l=1$ and compare to $D=-4\\varepsilon k A'$. Where do they disagree?"
+            }
+          ]
+        },
+        {
+          "id": "s6-5",
+          "label": "Three hypotheses",
+          "left": [
+            "Place ourselves in an arbitrary hypothesis, which may be Lorentz’s or Abraham’s or Langevin’s or an intermediate hypothesis. Let $$r,\\quad \\theta r,\\quad \\theta r$$ be the three axes of the real electron; those of the ideal electron will be $$klr,\\quad \\theta l r,\\quad \\theta l r.$$ Then $A'+B'$ will be the electrostatic energy due to an ellipsoid with those axes, of the form $$A'+B'=\\frac{\\varphi(\\theta/k)}{klr},$$ where $\\varphi$ is a known function.",
+            "Abraham’s hypothesis consists in supposing $r=\\mathrm{const}$, $\\theta=1$. Lorentz’s: $l=1$, $kr=\\mathrm{const}$, $\\theta=k$. Langevin’s: $l=k^{-1/3}$, $\\theta=k$, $klr=\\mathrm{const}$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Shape parameter $\\theta$: eccentricity proxy for the real ellipsoid. Lorentz motion corresponds to $\\theta=k=\\gamma$ with $l=1$ so the rest image is spherical ($\\theta/k=1$)."
+            },
+            {
+              "type": "context",
+              "body": "Poincaré recovers Abraham’s $H$ formula (Göttingen Nachr. 1902) as a special case that *defines* $\\varphi$ at argument $1/k$, then uses series expansion of $\\varphi$ near rest."
+            }
+          ]
+        },
+        {
+          "id": "s6-6",
+          "label": "Constraints alone → Langevin",
+          "left": [
+            "That being so, imagine the electron subject to a constraint so that there is a relation between $r$ and $\\theta$; in Lorentz’s hypothesis this relation would be $\\theta r=\\mathrm{const}$, in Langevin’s $\\theta^2 r^3=\\mathrm{const}$. We shall suppose more generally $$r=b\\theta^m.$$ … What form will the electron take when the velocity becomes $-\\varepsilon$, if one does not suppose the intervention of forces other than the constraint forces? That form will be defined by $$\\frac{\\partial H}{\\partial\\theta}=0.\\tag{6}$$ … If we wish equilibrium to occur in such a way that $\\theta=k$, the logarithmic derivative of $\\varphi$ at $\\theta/k=1$ must equal $m$. … One must therefore have $m=-2/3$, in conformity with Langevin’s hypothesis.",
+            "The conclusion is that if the electron is subject to a constraint among its three axes, and if no force intervenes besides the constraint forces, the form this electron will take when animated by a uniform velocity cannot be such that the corresponding ideal electron is a sphere, except in the case where the constraint is that the volume be constant, in conformity with Langevin’s hypothesis."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Near $\\varepsilon=0$, $\\varphi(1)=-\\tfrac23 a$ in logarithmic derivative (Poincaré’s (7)). Matching $\\varphi'/\\varphi=m$ at the spherical point forces $m=-2/3$, i.e. $r\\propto\\theta^{-2/3}$, which is constant volume ($r^3\\theta^2=\\mathrm{const}$)."
+            },
+            {
+              "type": "why",
+              "body": "Pure constraint mechanics cannot stabilize a Lorentz-contracted electron. The relativity group’s preferred shape is *not* an extremum of the electromagnetic action alone."
+            }
+          ]
+        },
+        {
+          "id": "s6-7",
+          "label": "Supplementary potential",
+          "left": [
+            "We are thus led to pose the following problem: what *supplementary forces*, other than the constraint forces, would it be necessary to bring in to account for Lorentz’s law or, more generally, for any law other than Langevin’s?",
+            "The simplest hypothesis, and the first we must examine, is that these supplementary forces derive from a special potential depending on the three axes of the ellipsoid, and consequently on $\\theta$ and $r$; let $F(\\theta,r)$ be this potential; in that case the action will have the expression $$J=\\int\\bigl[H+F(\\theta,r)\\bigr]dt$$ and the equilibrium conditions will be written $$\\frac{\\partial H}{\\partial\\theta}+\\frac{\\partial F}{\\partial\\theta}=0,\\qquad \\frac{\\partial H}{\\partial r}+\\frac{\\partial F}{\\partial r}=0.\\tag{8}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Poincaré stresses",
+              "body": "Modern name for the stress system associated with this $F$: **Poincaré stresses** — non-electromagnetic cohesive stresses (a pressure) holding the deformable electron together. They contribute to energy and momentum so the total transforms as a 4-vector when $l=1$."
+            },
+            {
+              "type": "why",
+              "body": "Adding $F$ changes the variational problem: electromagnetic $H$ need no longer be stationary by itself at the Lorentz shape."
+            }
+          ]
+        },
+        {
+          "id": "s6-8",
+          "label": "$F\\propto$ volume",
+          "left": [
+            "… One way of satisfying these conditions is to set $$F=A r^{\\alpha}\\theta^{\\beta},\\tag{10}$$ with $A,\\alpha,\\beta$ constants. … Identifying, one finds $$\\alpha=3\\gamma,\\quad \\beta=2\\gamma,\\quad \\gamma=-\\frac{m+\\tfrac23}{m+2},\\quad A=\\frac{a}{\\alpha b^{\\alpha+1}}.\\tag{11}$$ But the volume of the ellipsoid is proportional to $r^3\\theta^2$, so that the supplementary potential is proportional to the power $\\gamma$ of the electron’s volume.",
+            "In Lorentz’s hypothesis one has $m=-1$, $\\gamma=1$. One therefore recovers Lorentz’s hypothesis on the condition of adding a supplementary potential *proportional to the volume of the electron*.",
+            "Langevin’s hypothesis corresponds to $\\gamma=\\infty$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "For Lorentz ($m=-1$): $F\\propto r^3\\theta^2\\propto$ volume — equivalently a **constant pressure** (work $\\propto\\Delta V$), as announced in the Introduction. Earlier in §6 with a single constraint he also found $F=a/(3b\\theta)$ on the Lorentz locus, consistent with that pressure picture."
+            },
+            {
+              "type": "forward",
+              "body": "Relativistic continuum mechanics: a Lorentz scalar pressure in the electron’s rest frame supplies the missing stress–energy so total $P^\\mu$ and the inertia transform correctly. The classical \"4/3 problem\" ($m_\\mathrm{em}=\\tfrac43 E/c^2$ for the EM field alone) is the same bookkeeping in another guise."
+            },
+            {
+              "type": "context",
+              "body": "Point electrons and quantum structure later removed the need for a classical charged droplet — but Poincaré’s stresses remain the classic fix inside the 1904–06 Lorentz electron programme."
+            },
+            {
+              "type": "check",
+              "body": "Why does $\\gamma\\to\\infty$ correspond to Langevin? (Hint: the potential becomes an infinite wall enforcing a fixed volume.)"
+            }
+          ]
+        },
+        {
+          "id": "omit-s7-s9",
+          "label": "[omitted §§7–9]",
+          "left": [
+            "*[Editorial.]* §§7–8 extend the dynamics to quasi-stationary and arbitrary motion of the electron; §9 develops Lorentz-covariant gravitational hypotheses in detail. Those sections are omitted from this selected reading (aside from the invariant / 4-vector sampling above). The memoir closes: *Paris, July 1905. — H. Poincaré.*"
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Read next on the relativity path: `einstein-1905-electrodynamics` (kinematics without electron model) and `minkowski-1908-space-time` (geometry of the quadratic form of §4)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

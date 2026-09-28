@@ -2,7 +2,343 @@
   "id": "einstein-1915-perihelion",
   "title": "Explanation of the Perihelion Motion of Mercury from the General Theory of Relativity",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Einstein's Sitzungsberichte note of 18 November 1915 (US public domain German), written for this project from the ADS PDF OCR at https://articles.adsabs.harvard.edu/pdf/1915SPAW.......831E. It is not copied from the Collected Papers of Albert Einstein English translation volumes or any other modern copyrighted translation. The OCR is noisy—especially on equations—so display mathematics are reconstructed in modern KaTeX from the readable German prose, Einstein's equation numbers, and the standard physics of the calculation; reconstructions are flagged in annotations. Where a German sentence was unreadable, an editorial paraphrase is labelled as such. Equation numbering follows Einstein.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Einstein frames the calculation as a decisive test of the nearly-final November 1915 field equations (still under the vanishing matter-scalar / $\\lvert g\\rvert=-1$ gauge hypothesis) and announces both the Mercury result and a doubled light deflection.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "In a paper that appeared recently in these Proceedings I set up gravitational field equations which are covariant with respect to arbitrary transformations of determinant 1. In a supplement I showed that those field equations correspond to generally covariant ones when the scalar of the energy-tensor of \"matter\" vanishes, and I argued that there are no objections of principle to introducing this hypothesis—by which time and space are robbed of the last vestige of objective reality."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The \"recent\" papers are Einstein's Sitzungsberichte communications of 4 and 11 November 1915. He still works with covariance under unimodular ($\\det=1$) transformations, plus the hypothesis that the matter energy-scalar $T$ vanishes—so that the equations can be written as generally covariant. A week later (`einstein-1915-field-equations`, 25 Nov) he drops that hypothesis."
+            },
+            {
+              "type": "notation",
+              "body": "In modern language the vacuum equations under the gauge $\\sqrt{-g}=1$ amount to $R_{\\mu\\nu}=0$ (Ricci flat). The temporary $T=0$ hypothesis was a scaffolding constraint on matter, not a claim that Mercury itself has vanishing stress-energy."
+            },
+            {
+              "type": "why",
+              "body": "Einstein presents the Mercury calculation as confirmation of this \"most radical\" relativity—geometry without leftover absolute structure—before the field equations are in their final textbook form."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2–3",
+          "left": [
+            "In the present paper I find an important confirmation of this most radical relativity theory; namely, it turns out that the theory explains, qualitatively and quantitatively, the secular rotation of Mercury's orbit in the sense of the orbital motion, discovered by Leverrier and amounting to about $45''$ per century, without any special hypothesis having to be laid down.",
+            "It further turns out that the theory entails a stronger (twice as strong) curvature of light rays by gravitational fields than according to my earlier investigations."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Le Verrier's residual perihelion advance of Mercury (~$38''$–$45''$/century after Newtonian planetary perturbations) was the classic nineteenth-century anomaly—sometimes blamed on a hypothetical intra-Mercurial planet \"Vulcan.\" Einstein's $\\sim 43''$/century matches the unexplained remainder."
+            },
+            {
+              "type": "forward",
+              "body": "\"Twice as strong\" light bending revises the 1911 equivalence-principle half-value (`einstein-1911-light-deflection`) to the full GR prediction (~$1.7''$ at the solar limb). Eclipse tests and later VLBI confirm the doubled value. The exact vacuum metric follows soon in `schwarzschild-1916-solution`; the polished 1916 exposition is `einstein-1916-general-relativity`."
+            },
+            {
+              "type": "check",
+              "body": "Why does a purely Newtonian $1/r$ potential produce *no* secular perihelion advance for a two-body ellipse, while a small $1/r^3$ (or $u^2$) correction in the orbit equation does?"
+            }
+          ]
+        },
+        {
+          "id": "intro-fn",
+          "label": "footnotes",
+          "left": [
+            "*Editorial paraphrase of Einstein's footnotes (OCR damaged):* A forthcoming communication will show that the vanishing-matter-scalar hypothesis is dispensable. What matters is only that a reference system can be chosen so that $\\lvert g_{\\mu\\nu}\\rvert=-1$. The investigation below is independent of that hypothesis. Separately, E. Freundlich recently discussed the difficulty of explaining Mercury's anomalies within Newtonian theory (*Astronomische Nachrichten* 4803, Vol. 201, June 1915)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The \"forthcoming\" note is `einstein-1915-field-equations` (25 November 1915), where Einstein writes the final $G_{\\mu\\nu}=\\kappa T_{\\mu\\nu}$ form and removes the $T=0$ scaffold. The $\\lvert g\\rvert=-1$ condition survives as a convenient coordinate gauge ($\\sqrt{-g}=1$), not as a physical restriction on matter."
+            },
+            {
+              "type": "why",
+              "body": "Einstein flags that the perihelion result does not depend on the temporary hypothesis—so the empirical win will survive the final field equations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. The gravitational field",
+      "intro": "Approximate vacuum solution for a point mass (the Sun): Minkowski background, first-order metric, doubled light deflection, then the second-order $\\Gamma^\\sigma_{44}$ needed for planetary orbits.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "eq. (1)–(3)",
+          "left": [
+            "From my last two communications it follows that the gravitational field in vacuum, with a suitably chosen reference system, must satisfy the equations $$\\sum_\\alpha \\frac{\\partial\\Gamma^\\alpha_{\\mu\\nu}}{\\partial x_\\alpha} + \\sum_{\\alpha\\beta}\\Gamma^\\alpha_{\\mu\\beta}\\Gamma^\\beta_{\\nu\\alpha} = 0,\\tag{1}$$ where the $\\Gamma^\\tau_{\\mu\\nu}$ are defined by $$\\Gamma^\\tau_{\\mu\\nu} = -\\begin{Bmatrix}\\tau\\\\ \\mu\\nu\\end{Bmatrix} = -\\tfrac12\\sum_\\sigma g^{\\tau\\sigma}\\!\\left(\\frac{\\partial g_{\\mu\\sigma}}{\\partial x_\\nu}+\\frac{\\partial g_{\\nu\\sigma}}{\\partial x_\\mu}-\\frac{\\partial g_{\\mu\\nu}}{\\partial x_\\sigma}\\right).\\tag{2}$$",
+            "If in addition we adopt the hypothesis, justified in the last communication, that the scalar of the energy-tensor of \"matter\" always vanishes, then there is added the determinant condition $$\\lvert g_{\\mu\\nu}\\rvert = -1.\\tag{3}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Reconstructed (1)–(2)",
+              "body": "OCR of (1)–(2) is essentially unreadable; the forms above are the standard Nov. 1915 vacuum equations under $\\sqrt{-g}=1$, with Einstein's sign convention $\\Gamma=-\\{\\}$ for the Christoffel symbols of the second kind. Modern Ricci-flat vacuum: $R_{\\mu\\nu}=0$."
+            },
+            {
+              "type": "notation",
+              "body": "Coordinates $x_1,x_2,x_3$ spatial, $x_4$ time-like. Signature in the background below is $(-,-,-,+)$."
+            },
+            {
+              "type": "why",
+              "body": "Restricting to vacuum outside the Sun lets Einstein solve by successive approximation without modelling the solar interior."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶ strategy",
+          "left": [
+            "Let a mass-point (the Sun) be situated at the origin of the coordinate system. The gravitational field produced by this mass-point can be computed from these equations by successive approximation.",
+            "It must nevertheless be borne in mind that, for a given solar mass, the $g_{\\mu\\nu}$ are still not completely determined mathematically by equations (1) and (3). This follows because those equations are covariant with respect to arbitrary transformations of determinant 1. It seems justified, however, to assume that all such solutions can be reduced to one another by such transformations, so that (given the boundary conditions) they differ only formally, not physically. Following this conviction I content myself for the present with deriving one solution, without entering into the question whether it is the only possible one."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Coordinate freedom with $\\det=1$ means Einstein cannot yet claim uniqueness of the metric components—only of the physics up to allowed reparametrisations. `schwarzschild-1916-solution` later supplies the exact static spherically symmetric vacuum metric (in different coordinates)."
+            },
+            {
+              "type": "why",
+              "body": "Methodological honesty: pick a convenient approximate solution compatible with spherical symmetry and Minkowski asymptotics; defer uniqueness."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "eq. (4a)–(4b)",
+          "left": [
+            "We proceed as follows. In the \"zeroth approximation\" let the $g_{\\mu\\nu}$ be given by the following scheme, corresponding to the original theory of relativity: $$\\begin{pmatrix}-1&0&0&0\\\\ 0&-1&0&0\\\\ 0&0&-1&0\\\\ 0&0&0&+1\\end{pmatrix}.\\tag{4a}$$",
+            "In what follows we assume that the $g_{\\mu\\nu}$ differ from the values in (4a) only by quantities small compared with unity. We treat these deviations as small quantities of the \"first order,\" and products of degree $n$ in the deviations as \"quantities of the $n$th order.\" Equations (1) and (3) enable us, starting from (4a), to compute the gravitational field by successive approximation to quantities of the $n$th order. In this sense we speak of the \"$n$th approximation\"; equations (4a) form the \"zeroth approximation.\"",
+            "The solution given below has the following properties that fix the coordinate system: (1) all components are independent of $x_4$; (2) the solution is spatially symmetric about the origin, in the sense that a linear orthogonal spatial transformation returns the same solution; (3) $g_{\\rho 4}=g_{4\\rho}=0$ holds exactly ($\\rho=1,2,3$); (4) the $g_{\\mu\\nu}$ take the values (4a) at infinity."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Reconstructed (4a)",
+              "body": "Minkowski background in Einstein's $(-,-,-,+)$ convention. Modern mostly-plus form would flip overall signs; physics is unchanged."
+            },
+            {
+              "type": "why",
+              "body": "Static, spherically symmetric, asymptotically flat, no cross terms $g_{\\rho 4}$: the weakest assumptions that still model the Sun for slow planetary motion."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "first approx.",
+          "left": [
+            "First approximation. It is easy to verify that, to quantities of the first order, equations (1) and (3) and the four conditions just stated are satisfied by the ansatz $$g_{\\rho\\sigma}=-\\delta_{\\rho\\sigma}-\\alpha\\frac{x_\\rho x_\\sigma}{r^3},\\qquad g_{44}=1-\\frac{\\alpha}{r},\\tag{4b}$$ where $\\rho,\\sigma=1,2,3$, the mixed components are fixed by condition 3, $r=+\\sqrt{x_1^2+x_2^2+x_3^2}$, and $\\alpha$ is a constant determined by the solar mass.",
+            "That (3) is satisfied in first-order terms is immediate. To see that the field equations (1) are also satisfied in first approximation, one need only note that, neglecting quantities of second and higher order, the left-hand side of (1) reduces successively to expressions that vanish for (4b). *[OCR of the intermediate identities is destroyed; the verification is standard for the linearised vacuum equations under $\\lvert g\\rvert=-1$.]*"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Reconstructed (4b)",
+              "body": "First-order isotropic-ish point-mass field. Relating $\\alpha$ to Newtonian $GM$: with $c=1$ units as Einstein often uses intermediately, $\\alpha=2GM$ so that $g_{44}\\approx 1-2GM/r$ matches the Newtonian potential $\\Phi=-GM/r$ via $g_{44}\\approx 1+2\\Phi$."
+            },
+            {
+              "type": "derivation",
+              "body": "Determinant condition to $O(\\alpha)$: the spatial block contributes a trace correction that cancels against $g_{44}$'s correction when $\\lvert g\\rvert=-1$ is imposed—hence the particular combination of $-\\alpha x_\\rho x_\\sigma/r^3$ with $-\\alpha/r$."
+            },
+            {
+              "type": "forward",
+              "body": "Schwarzschild's exact solution (`schwarzschild-1916-solution`) reproduces this weak-field expansion in isotropic or curvature coordinates after a coordinate change."
+            }
+          ]
+        },
+        {
+          "id": "s1-5",
+          "label": "light deflection",
+          "left": [
+            "As one sees from (4b), our theory implies that for a resting mass the spatial components $g_{11}$ through $g_{33}$ already differ from zero in quantities of the first order. We shall see later that this produces no contradiction with Newton's law (in first approximation). It does, however, yield a somewhat different influence of the gravitational field on a light ray than according to my earlier papers; for the speed of light is determined by $$\\sum_{\\mu\\nu} g_{\\mu\\nu}\\,dx_\\mu\\,dx_\\nu = 0.\\tag{5}$$ Applying Huygens' principle, one finds from (5) and (4b) by a simple calculation that a light ray passing the Sun at distance $\\Delta$ suffers an angular deflection of magnitude $2\\alpha/\\Delta$, whereas the earlier calculations—which did not rest on the hypothesis $\\sum T^\\mu_{\\mu}=0$—had given the value $\\alpha/\\Delta$. A light ray grazing the surface of the Sun should suffer a deflection of $1.7''$ (instead of $0.85''$). On the other hand, the result concerning the shift of spectral lines by the gravitational potential, which Herr Freundlich has confirmed as to order of magnitude for the fixed stars, remains unchanged, since that effect depends only on $g_{44}$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Null geodesics: $ds^2=0$. Solar-limb deflection $$\\hat\\alpha = \\frac{2\\alpha}{R_\\odot}\\approx 1.7''.$$\n\nModern GR value $\\approx 1.75''$. The 1911 half-value (`einstein-1911-light-deflection`) used only $g_{44}$ (equivalence redshift/time dilation); spatial curvature doubles the bend."
+            },
+            {
+              "type": "why",
+              "body": "This is the first place Einstein states the full GR light-deflection prediction. Spatial $g_{\\rho\\sigma}$ corrections, forced by the field equations + $\\lvert g\\rvert=-1$, are essential—not optional embellishment."
+            },
+            {
+              "type": "context",
+              "body": "Gravitational redshift depends on $g_{44}$ alone, so the 1911 redshift argument survives. Freundlich's early stellar claims were contested; clean redshift tests came later (Pound–Rebka, clocks in gravity)."
+            },
+            {
+              "type": "check",
+              "body": "In isotropic weak-field form $ds^2\\approx -(1-2GM/r)dt^2+(1+2GM/r)d\\mathbf{x}^2$, why do the spatial and temporal pieces contribute equally to the total deflection?"
+            }
+          ]
+        },
+        {
+          "id": "s1-6",
+          "label": "eq. (6a)–(6c)",
+          "left": [
+            "Having obtained the $g_{\\mu\\nu}$ in first approximation, we can also compute the components $\\Gamma^\\tau_{\\mu\\nu}$ of the gravitational field in first approximation. From (2) and (4b) one obtains *[reconstructed]* $$\\Gamma^\\tau_{\\rho\\sigma} = -\\frac{\\alpha}{2}\\delta_{\\rho\\sigma}\\frac{x_\\tau}{r^3}+\\frac{3\\alpha}{2}\\frac{x_\\rho x_\\sigma x_\\tau}{r^5},\\tag{6a}$$ where $\\rho,\\sigma,\\tau$ are any of the indices $1,2,3$, and $$\\Gamma^\\rho_{44}=\\Gamma^4_{4\\rho}=-\\frac{\\alpha}{2}\\frac{x_\\rho}{r^3},\\tag{6b}$$ where $\\rho$ denotes the index $1$, $2$, or $3$. Those components in which the index $4$ occurs once or thrice vanish.",
+            "Second approximation. It will appear later that, to determine the planetary orbits to the corresponding accuracy, we need only the three components $\\Gamma^\\sigma_{44}$ accurate to quantities of the second order. For this the last field equation together with the general conditions imposed on our solution suffices. That last field equation, with regard to (6b) and neglecting quantities of third and higher order, yields *[reconstructed]* $$\\Gamma^\\sigma_{44}=-\\frac{\\alpha}{2}\\frac{x_\\sigma}{r^3}\\left(1-\\frac{\\alpha}{r}\\right).\\tag{6c}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Reconstructed (6a)–(6c)",
+              "body": "OCR for these $\\Gamma$ formulae is garbled. The forms above are the standard first- and second-order results for Einstein's Nov. 1915 calculation with definition (2). Only $\\Gamma^\\sigma_{44}$ at $O(\\alpha^2)$ enters the slow-motion orbit equation at the order needed for perihelion advance."
+            },
+            {
+              "type": "derivation",
+              "body": "For slow motion $dx_i/ds\\ll dx_4/ds\\approx 1$, the geodesic right-hand side is dominated by $\\Gamma^\\nu_{44}$. First order gives Newton; the $O(\\alpha^2)$ piece in (6c), together with first-order spatial $\\Gamma$ acting on velocity terms, produces the relativistic perihelion term."
+            },
+            {
+              "type": "why",
+              "body": "Einstein economises: do not compute the full second-order metric—only the connection components the orbit equation actually needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. The planetary motion",
+      "intro": "From the geodesic equation through the Newtonian limit to the secular perihelion advance $\\varepsilon=24\\pi^3 a^2/(T^2 c^2(1-e^2))$, evaluated for Mercury as $43''$ per century.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "eq. (7)–(7a)",
+          "left": [
+            "The equations of motion of a material point in the gravitational field, as furnished by the general theory of relativity, read $$\\frac{d^2 x_\\nu}{ds^2}=\\sum_{\\sigma\\tau}\\Gamma^\\nu_{\\sigma\\tau}\\frac{dx_\\sigma}{ds}\\frac{dx_\\tau}{ds}.\\tag{7}$$",
+            "From these equations we infer first that they contain Newton's equations of motion as a first approximation. Namely, if the motion of the point takes place with a velocity small compared with the speed of light, then $dx_1$, $dx_2$, $dx_3$ are small compared with $dx_4$. Consequently one obtains a first approximation by retaining on the right-hand side only the term with $\\sigma=\\tau=4$. With regard to (6b) one then has $$\\frac{d^2 x_\\nu}{ds^2}=\\Gamma^\\nu_{44}=-\\frac{\\alpha}{2}\\frac{x_\\nu}{r^3}\\quad(\\nu=1,2,3),\\qquad \\frac{d^2 x_4}{ds^2}=0.\\tag{7a}$$",
+            "These equations show that for a first approximation one may set $s=x_4$. Then the first three equations are exactly Newton's. Introducing polar coordinates $r,\\phi$ in the orbital plane, the energy and area theorems yield as usual the equations $$\\tfrac12\\!\\left[\\left(\\frac{dr}{ds}\\right)^2+r^2\\left(\\frac{d\\phi}{ds}\\right)^2\\right]-\\frac{\\alpha}{2r}=A,\\qquad r^2\\frac{d\\phi}{ds}=B.\\tag{8}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Affinely parametrised geodesic equation. Newtonian potential identification: $\\Phi=-\\alpha/(2r)$ so $\\nabla\\Phi=(\\alpha/2)x/r^3$, matching (7a). With $c$ restored, $\\alpha=2GM/c^2$ (Schwarzschild radius scale)."
+            },
+            {
+              "type": "why",
+              "body": "Mandatory consistency check: GR must reproduce Kepler/Newton before claiming a perihelion correction. The spatial first-order $g_{\\rho\\sigma}$ do not spoil this limit for slow motion."
+            },
+            {
+              "type": "check",
+              "body": "From (8), eliminate $s$ to obtain the Newtonian orbit equation $d^2u/d\\phi^2+u=\\alpha/(2B^2)$ with $u=1/r$. What is the geometric meaning of $B$?"
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "eq. (7b)–(10)",
+          "left": [
+            "*[Reconstructed from damaged OCR of pp. 835–837 and the standard continuation of Einstein's argument:]* Carrying the approximation one order further, and using (6a)–(6c) together with the first integrals (8), one obtains equations of motion accurate to quantities of the second order of the form $$\\frac{d^2 x_\\nu}{ds^2}=-\\frac{\\alpha}{2}\\frac{x_\\nu}{r^3}\\left\\{1-2\\frac{\\alpha}{r}+2\\left(\\frac{dx_i}{ds}\\right)^2\\right\\}+\\cdots\\tag{7b}$$ which, together with the refined first integral corresponding to (8), determine the motion. Incidentally, (7b) and that integral yield no deviations from Kepler's third law for circular motion.",
+            "From (7b) there follows first the exact validity of $$r^2\\frac{d\\phi}{ds}=B\\tag{10}$$ to the order considered: the area law holds exactly to quantities of the second order if one uses the planet's \"proper time\" for the time measurement."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Reconstructed (7b)",
+              "body": "Page images for (7b) are largely illegible in the ADS OCR. The structure shown—Newtonian acceleration multiplied by post-Newtonian braces involving $\\alpha/r$ and velocity squares—is the standard content of Einstein's second-order geodesic equation for this problem. Circular orbits still satisfy $T^2\\propto a^3$ at this order; the new secular effect is apsidal precession for eccentric orbits."
+            },
+            {
+              "type": "derivation",
+              "body": "With $u=1/r$ and (10), the orbit equation becomes schematically $$\\frac{d^2u}{d\\phi^2}+u=\\frac{\\alpha}{2B^2}+3\\alpha u^2.$$ The $3\\alpha u^2$ term (absent in Newton) is the GR correction that advances perihelion."
+            },
+            {
+              "type": "why",
+              "body": "Preserving $r^2 d\\phi/ds=B$ in proper time keeps the problem separable: one quadrature for the radial motion, as in the classical $u(\\phi)$ treatment."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "eq. (11)–(13)",
+          "left": [
+            "To obtain the secular rotation of the orbital ellipse from (7b), one replaces the first-order terms in the braces most advantageously by means of (10) and the first of equations (8); this replacement does not alter the second-order terms on the right-hand side. After a redefinition of the time variable (absorbing a factor $\\sqrt{1-2A}$ into $s$) and a slight change in the meaning of the constant $B$, the radial motion leads to an elliptic integral for the angle swept by the radius vector between perihelion and aphelion: $$\\phi=\\int_{a_1}^{a_2}\\frac{dx}{\\sqrt{(x-a_1)(a_2-x)\\,\\bigl(1-\\alpha(a_1+a_2+x)+\\cdots\\bigr)}},\\tag{11}$$ where $a_1$ and $a_2$ are the roots corresponding to the turning points (reciprocals of perihelion and aphelion distances).",
+            "Expanding to the needed order and integrating yields $$\\phi=\\pi\\left(1+\\frac{3}{2}\\frac{\\alpha}{a(1-e^2)}\\right).\\tag{12}$$ Thus in one full revolution the perihelion advances by $$\\varepsilon=\\frac{3\\pi\\alpha}{a(1-e^2)}\\tag{13}$$ in the sense of the orbital motion, where $a$ is the semi-major axis and $e$ the eccentricity."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Reconstructed (11)–(13)",
+              "body": "OCR of the elliptic integral and root equation is badly broken; (12)–(13) are Einstein's standard perihelion formulae and match the readable closing algebra on pp. 838–839. Here $a_1=(1+e)/[a(1-e^2)]$, $a_2=(1-e)/[a(1-e^2)]$ up to the usual orbital conventions for $u_{\\max},u_{\\min}$."
+            },
+            {
+              "type": "derivation",
+              "body": "Newton: perihelion→aphelion angle $=\\pi$. The fractional excess $\\tfrac32\\alpha/[a(1-e^2)]$ doubles for a full $2\\pi$ orbit, giving $\\varepsilon=3\\pi\\alpha/[a(1-e^2)]$ radians per revolution."
+            },
+            {
+              "type": "forward",
+              "body": "Modern textbook form (restoring $G,c$): $$\\Delta\\omega=\\frac{6\\pi GM}{c^2 a(1-e^2)}$$ per revolution—the same as (13) once $\\alpha=2GM/c^2$."
+            },
+            {
+              "type": "check",
+              "body": "Show that $3\\pi\\alpha/[a(1-e^2)]$ with $\\alpha=2GM/c^2$ equals $6\\pi GM/[c^2 a(1-e^2)]$. Where does the factor $2$ enter?"
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "eq. (14) Mercury",
+          "left": [
+            "Introducing the period of revolution $T$ (in seconds), and writing $c$ for the speed of light in cm/sec, one obtains $$\\varepsilon=24\\pi^3\\frac{a^2}{T^2 c^2(1-e^2)}.\\tag{14}$$",
+            "The calculation yields for the planet Mercury an advance of the perihelion of $43''$ in a hundred years, while the astronomers give $45''\\pm 5''$ as the unexplained remainder between observation and Newtonian theory. This means complete agreement."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Kepler's law $GM=4\\pi^2 a^3/T^2$ eliminates $\\alpha=2GM/c^2$ from (13): $$\\varepsilon=\\frac{6\\pi}{c^2}\\cdot\\frac{4\\pi^2 a^2}{T^2(1-e^2)}=24\\pi^3\\frac{a^2}{T^2 c^2(1-e^2)}$$ radians per revolution. Multiply by revolutions per century and convert to arcseconds → $\\approx 43''$/century for Mercury."
+            },
+            {
+              "type": "context",
+              "body": "This is the first quantitative empirical success of general relativity—achieved a week before the final field equations note. The modern consensus residual is about $42.98''$/century."
+            },
+            {
+              "type": "why",
+              "body": "No adjustable \"Vulcan,\" no ad hoc solar quadrupole: the advance is fixed by $a$, $e$, $T$, and $c$."
+            },
+            {
+              "type": "check",
+              "body": "Order-of-magnitude: Mercury $a\\sim 5.8\\times 10^{12}\\,\\mathrm{cm}$, $T\\sim 7.6\\times 10^6\\,\\mathrm{s}$, $e\\sim 0.2$. Show that (14) is a few $\\times 10^{-7}$ rad/rev, hence tens of arcseconds per century."
+            }
+          ]
+        },
+        {
+          "id": "s2-5",
+          "label": "Earth Mars Newcomb",
+          "left": [
+            "For Earth and Mars the astronomers quote a forward motion of $11''$ and $9''$ per hundred years respectively, while our formula yields only $4''$ and $1''$. These figures appear, however, to have little weight because of the too-small eccentricities of those planets' orbits. What matters for the certainty with which a perihelion motion can be established is its product with the eccentricity. Considering the values given by Newcomb for this quantity $e\\,d\\varpi$—which I owe to Dr. Freundlich—",
+            "$$\\begin{array}{lcc}&e\\,d\\varpi&\\\\\\mathrm{Mercury}&8.48''\\pm 0.43&\\\\\\mathrm{Venus}&-0.05\\pm 0.25&\\\\\\mathrm{Earth}&0.10\\pm 0.13&\\\\\\mathrm{Mars}&0.75\\pm 0.35,\\end{array}$$",
+            "one gains the impression that an advance of the perihelion has been really established only for Mercury. I gladly leave a final judgment on this point, however, to the professional astronomers."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Observationally, perihelion longitude is hard to pin down when $e$ is tiny: the apsides are poorly defined. Newcomb's $e\\,d\\varpi$ (product of eccentricity and perihelion rate) is the statistically meaningful residual. Only Mercury stood clearly above the noise in 1915."
+            },
+            {
+              "type": "why",
+              "body": "Einstein refuses to overclaim Earth/Mars \"discrepancies\": theory predicts small rates there; the large quoted Newtonian residuals were not trustworthy. Mercury is the decisive test."
+            },
+            {
+              "type": "forward",
+              "body": "Later planetary ephemerides and radar ranging confirmed GR perihelia for Earth, Mars, and others at high precision. Binary pulsars and gravitational-wave phasing are modern descendants of the same post-Newtonian logic (`einstein-1916-general-relativity` §22; `schwarzschild-1916-solution`)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

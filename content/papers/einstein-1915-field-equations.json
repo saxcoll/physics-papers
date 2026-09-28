@@ -2,7 +2,290 @@
   "id": "einstein-1915-field-equations",
   "title": "The Field Equations of Gravitation",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Einstein's Sitzungsberichte note of 25 November 1915 (US public domain German), written for this project from the ADS scan / OCR and cross-checked against the readable German prose. It is not copied from the Collected Papers of Albert Einstein (CPAE) English translation or other modern copyrighted translations. Fraktur OCR is noisy: Christoffel symbols, Γ-components, and the unimodular condition √−g = 1 are reconstructed from the printed equations and standard 1915 notation; uncertain spots are flagged in the right column.",
+  "sections": [
+    {
+      "id": "opening",
+      "heading": "The final November field equations",
+      "intro": "Four Academy pages close Einstein's November 1915 week: generally covariant equations with matter, without forcing the trace of the matter energy-momentum tensor to vanish.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "¶1 · p. 844",
+          "left": [
+            "In two communications that appeared a short time ago I have shown how one can arrive at field equations of gravitation that satisfy the postulate of general relativity—that is, that in their general form are covariant with respect to arbitrary substitutions of the space-time variables."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "November 1915 week",
+              "body": "The two prior notes are Sitzungsberichte of **4 Nov** (p. 778) and **11 Nov** (p. 799), 1915. Between them and this **25 Nov** communication sits the **18 Nov** Mercury calculation (`einstein-1915-perihelion`). Hilbert in Göttingen was developing a closely related variational formulation in the same weeks; the historical priority literature is contested (see closing block)."
+            },
+            {
+              "type": "why",
+              "body": "Einstein restates the whole argument so the reader need not keep flipping to the earlier notes—this page is meant to stand alone as the definitive field-equation statement of 1915."
+            },
+            {
+              "type": "forward",
+              "body": "The 1916 Annalen review (`einstein-1916-general-relativity`) embeds these equations in a full exposition; Minkowski's 1908 geometry (`minkowski-1908-space-time`) is the spacetime backdrop Einstein is now making generally covariant."
+            }
+          ]
+        },
+        {
+          "id": "open-2",
+          "label": "¶2 · path so far",
+          "left": [
+            "The course of development was as follows. First I found equations that contain Newton's theory as an approximation and that were covariant with respect to arbitrary substitutions of determinant 1. Thereafter I found that generally covariant equations correspond to these, provided the scalar of the energy tensor of \"matter\" vanishes. The coordinate system was then to be specialized by the simple rule that $\\sqrt{-g}$ be made equal to 1, whereby the equations of the theory experience an eminent simplification. But as mentioned, the hypothesis had to be introduced that the scalar of the energy tensor of matter vanishes."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Unimodular / unit-determinant coordinates: $$\\sqrt{-g}=1,$$ where $g=\\det(g_{\\mu\\nu})$. (ADS OCR often garbles $\\sqrt{-g}$; some online transcriptions write $-g=1$ by mistake.)\n\n\"Scalar of the energy tensor\" = trace $T=g^{\\mu\\nu}T_{\\mu\\nu}$. The Nov 4/11 notes effectively required $T=0$ (electromagnetic matter is traceless; ordinary dust/fluids are not)."
+            },
+            {
+              "type": "why",
+              "body": "Restricting to $\\det=1$ substitutions first, then imposing $T=0$ to recover full general covariance, was a temporary scaffold. This paper removes the $T=0$ crutch."
+            },
+            {
+              "type": "context",
+              "body": "\"Matter\" for Einstein here means everything *non*-gravitational: electromagnetic fields, ordinary matter, etc. The gravitational field has its own (pseudo) energy complex $t^\\lambda_\\sigma$ introduced later."
+            }
+          ]
+        },
+        {
+          "id": "open-3",
+          "label": "¶3 · the new move",
+          "left": [
+            "I now find lately that one can get by without any hypothesis about the energy tensor of matter if one inserts the energy tensor of matter into the field equations in a somewhat different way than was done in my two earlier communications. The field equations for the vacuum, on which I based the explanation of the perihelion motion of Mercury, remain untouched by this modification. I give the whole consideration once more here, so that the reader is not compelled to consult the earlier communications continually."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Why this move",
+              "body": "Put matter in as the *trace-reversed* tensor $T_{im}-\\tfrac12 g_{im}T$ instead of bare $T_{im}$. Then the contracted Bianchi identities / conservation law no longer force $T=0$. Ordinary matter (dust, fluids with $T\\neq 0$) is allowed."
+            },
+            {
+              "type": "forward",
+              "body": "Vacuum ($T_{im}=0$) still yields $R_{im}=0$ in unimodular coordinates—so the Mercury calculation in `einstein-1915-perihelion` and later the exact vacuum solution in `schwarzschild-1916-solution` are unaffected."
+            },
+            {
+              "type": "check",
+              "body": "If $T_{im}=0$, what does Einstein's new right-hand side $T_{im}-\\tfrac12 g_{im}T$ become? Why does that leave the perihelion analysis intact?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curvature",
+      "heading": "Contracted curvature and the vacuum equations",
+      "blocks": [
+        {
+          "id": "vac-1",
+          "label": "eqs. (1)–(1b)",
+          "left": [
+            "From the familiar Riemannian covariant of fourth rank one derives the following covariant of second rank: $$G_{im}=R_{im}+S_{im},\\tag{1}$$ where $$R_{im}=-\\sum_l \\frac{\\partial\\big\\{\\substack{im\\\\l}\\big\\}}{\\partial x_l}+\\sum_{\\rho l}\\big\\{\\substack{i\\rho\\\\l}\\big\\}\\big\\{\\substack{ml\\\\\\rho}\\big\\},\\tag{1a}$$ $$S_{im}=\\sum_l \\frac{\\partial\\big\\{\\substack{il\\\\l}\\big\\}}{\\partial x_m}-\\sum_{\\rho l}\\big\\{\\substack{im\\\\\\rho}\\big\\}\\big\\{\\substack{\\rho l\\\\l}\\big\\}.\\tag{1b}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Modern notation",
+              "body": "Christoffel symbols of the second kind: $\\big\\{\\substack{\\mu\\nu\\\\\\sigma}\\big\\}=\\Gamma^\\sigma_{\\mu\\nu}$ (Einstein's brace notation).\n\nEinstein's $G_{im}$ here is **not** the Einstein tensor. It is the Ricci-like contraction of the Riemann tensor in his then-current splitting $R_{im}+S_{im}$. In modern abstract-index form the Ricci tensor is $$R_{\\mu\\nu}=\\partial_\\lambda\\Gamma^\\lambda_{\\mu\\nu}-\\partial_\\nu\\Gamma^\\lambda_{\\mu\\lambda}+\\Gamma^\\lambda_{\\mu\\nu}\\Gamma^\\rho_{\\lambda\\rho}-\\Gamma^\\rho_{\\mu\\lambda}\\Gamma^\\lambda_{\\nu\\rho}$$ (sign conventions for Riemann vary; match the paper's $\\Gamma=-\\{\\}$ choice below)."
+            },
+            {
+              "type": "context",
+              "body": "\"Riemannian covariant of fourth rank\" = Riemann–Christoffel curvature tensor. Absolute differential calculus (Ricci, Levi-Civita; Grossmann's tutoring) is the toolkit; Minkowski spacetime (`minkowski-1908-space-time`) is the flat special case."
+            },
+            {
+              "type": "derivation",
+              "body": "When $\\sqrt{-g}=1$, the logarithmic derivatives of $\\sqrt{-g}$ vanish and $S_{im}=0$, so $G_{im}$ collapses to $R_{im}$. That is why unimodular coordinates \"eminently simplify\" the equations."
+            }
+          ]
+        },
+        {
+          "id": "vac-2",
+          "label": "eqs. (2)–(4)",
+          "left": [
+            "The generally covariant ten equations of the gravitational field in spaces devoid of \"matter\" are obtained by setting $$G_{im}=0.\\tag{2}$$ These equations can be given a simpler form if one chooses the reference system so that $\\sqrt{-g}=1$. Then $S_{im}$ vanishes by virtue of (1b), so that instead of (2) one obtains $$R_{im}=\\sum_l \\frac{\\partial\\Gamma^l_{im}}{\\partial x_l}+\\sum_{\\rho l}\\Gamma^l_{i\\rho}\\Gamma^\\rho_{ml}=0,\\tag{3}$$ $$\\sqrt{-g}=1.\\tag{3a}$$ Here $$\\Gamma^l_{im}=-\\big\\{\\substack{im\\\\l}\\big\\}\\tag{4}$$ has been set; we call these quantities the \"components\" of the gravitational field."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Vacuum equations in modern Ricci language (unimodular gauge): $$R_{\\mu\\nu}=0.$$ Equivalently, with the Einstein tensor $G_{\\mu\\nu}=R_{\\mu\\nu}-\\tfrac12 g_{\\mu\\nu}R$, vacuum is $G_{\\mu\\nu}=0$ as well (since $R=0$ follows by tracing $R_{\\mu\\nu}=0$).\n\nEinstein's field strengths $\\Gamma^l_{im}$ are just Christoffels up to sign: $\\Gamma^\\lambda_{\\mu\\nu}=-\\{\\substack{\\mu\\nu\\\\\\lambda}\\}$."
+            },
+            {
+              "type": "why",
+              "body": "Ten equations for the ten $g_{\\mu\\nu}$, subject to coordinate freedom. The vacuum theory is already enough for perihelion, light deflection, and the exterior Schwarzschild field."
+            },
+            {
+              "type": "forward",
+              "body": "`schwarzschild-1916-solution` solves (2)/(3) exactly for a point mass; Einstein's approximate integration in `einstein-1915-perihelion` is the same vacuum theory."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matter",
+      "heading": "Matter: the trace-reversed source",
+      "blocks": [
+        {
+          "id": "mat-1",
+          "label": "eqs. (2a)–(5)",
+          "left": [
+            "If \"matter\" is present in the region under consideration, its energy tensor appears on the right-hand side of (2) or (3). We set $$G_{im}=-\\kappa\\Bigl(T_{im}-\\tfrac12 g_{im}T\\Bigr),\\tag{2a}$$ where $$\\sum_{\\rho\\sigma} g^{\\rho\\sigma}T_{\\rho\\sigma}=\\sum_\\sigma T^\\sigma_\\sigma=T\\tag{5}$$ has been put; $T$ is the scalar of the energy tensor of \"matter,\" and the right-hand side of (2a) is a tensor."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Trace-reversed form ↔ Einstein tensor",
+              "body": "Einstein writes Ricci-side = $-\\kappa\\times$(trace-reversed $T$). In four dimensions, $$R_{\\mu\\nu}=\\kappa\\Bigl(T_{\\mu\\nu}-\\tfrac12 g_{\\mu\\nu}T\\Bigr)$$ is equivalent (take the trace, then rearrange) to $$R_{\\mu\\nu}-\\tfrac12 g_{\\mu\\nu}R=\\kappa T_{\\mu\\nu}.$$\n\n(Overall sign of $\\kappa$ and of $R_{\\mu\\nu}$ depends on metric signature and Riemann convention; Einstein's $\\kappa$ is a positive constant fixed by Newtonian limit. Today one usually writes $\\kappa=8\\pi G/c^4$.)\n\nMixed vs covariant indices: $T=T^\\sigma_\\sigma=g^{\\rho\\sigma}T_{\\rho\\sigma}$."
+            },
+            {
+              "type": "derivation",
+              "body": "Trace (2a) with $g^{im}$ (and $G\\equiv g^{im}G_{im}$): $$G=-\\kappa\\bigl(T-2T\\bigr)=\\kappa T.$$ Then $$G_{im}-\\tfrac12 g_{im}G=-\\kappa T_{im}.$$ Identifying Einstein's $G_{im}$ with Ricci, this is $R_{im}-\\tfrac12 g_{im}R=-\\kappa T_{im}$—the Einstein equation with his sign for $\\kappa$."
+            },
+            {
+              "type": "why",
+              "body": "The \"somewhat different way\" of inserting matter is exactly the $-\\tfrac12 g_{im}T$ term. Without it, conservation plus the field equations overconstrained matter ($T=0$). With it, matter need only obey $\\nabla_\\mu T^{\\mu\\nu}=0$."
+            }
+          ]
+        },
+        {
+          "id": "mat-2",
+          "label": "eqs. (6), (3a)",
+          "left": [
+            "If we again specialize the coordinate system in the customary way, we obtain in place of (2a) the equivalent equations $$R_{im}=\\sum_l \\frac{\\partial\\Gamma^l_{im}}{\\partial x_l}+\\sum_{\\rho l}\\Gamma^l_{i\\rho}\\Gamma^\\rho_{ml}=-\\kappa\\Bigl(T_{im}-\\tfrac12 g_{im}T\\Bigr),\\tag{6}$$ $$\\sqrt{-g}=1.\\tag{3a}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Working form most of the paper uses: unimodular coordinates + (6). Fully covariant packaging is (2a); (6) is (2a) after $S_{im}=0$."
+            },
+            {
+              "type": "check",
+              "body": "Show that if $T_{im}=0$, then (6) reduces to (3). Where did the $-\\tfrac12 g_{im}T$ term go?"
+            }
+          ]
+        },
+        {
+          "id": "mat-3",
+          "label": "eqs. (7)–(7a)",
+          "left": [
+            "As always we assume that the divergence of the energy tensor of matter vanishes in the sense of the general differential calculus (momentum-energy theorem). Upon specializing the choice of coordinates according to (3a), this comes down to the requirement that the $T_{im}$ satisfy $$\\sum_\\lambda \\frac{\\partial T^\\lambda_\\sigma}{\\partial x_\\lambda}=-\\tfrac12 \\sum_{\\mu\\nu}\\frac{\\partial g^{\\mu\\nu}}{\\partial x_\\sigma}T_{\\mu\\nu},\\tag{7}$$ or $$\\sum_\\lambda \\frac{\\partial T^\\lambda_\\sigma}{\\partial x_\\lambda}=-\\sum_{\\mu\\nu}\\Gamma^\\mu_{\\sigma\\nu}T_{\\mu\\nu}.\\tag{7a}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Covariant conservation: $$\\nabla_\\mu T^\\mu_{\\ \\nu}=0.$$ In unimodular coordinates the Christoffel terms rearrange into (7)/(7a). This is local energy-momentum balance for *matter*, including gravitational work terms on the right."
+            },
+            {
+              "type": "context",
+              "body": "Einstein treats $\\nabla\\cdot T=0$ as an independent physical postulate here; later one sees it as implied by the Bianchi identities once the Einstein tensor sits on the left-hand side."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conservation",
+      "heading": "Conservation and why the second term is needed",
+      "blocks": [
+        {
+          "id": "cons-1",
+          "label": "eqs. (8)–(8a)",
+          "left": [
+            "If one multiplies (6) by $\\partial g^{im}/\\partial x_\\sigma$ and sums over $i$ and $m$, one obtains—taking account of (7) and of the relation that follows from (3a), $$\\tfrac12\\sum_{im}g^{im}\\frac{\\partial g_{im}}{\\partial x_\\sigma}=-\\frac{\\partial\\,\\lg\\sqrt{-g}}{\\partial x_\\sigma}=0$$—the conservation law for matter and gravitational field together in the form $$\\sum_\\lambda \\frac{\\partial}{\\partial x_\\lambda}\\bigl(T^\\lambda_\\sigma+t^\\lambda_\\sigma\\bigr)=0,\\tag{8}$$ where $t^\\lambda_\\sigma$ (the \"energy tensor\" of the gravitational field) is given by $$\\kappa\\, t^\\lambda_\\sigma=\\tfrac12\\delta^\\lambda_\\sigma\\sum_{\\mu\\nu\\alpha\\beta}g^{\\mu\\nu}\\Gamma^\\alpha_{\\mu\\beta}\\Gamma^\\beta_{\\nu\\alpha}-\\sum_{\\mu\\nu\\alpha}g^{\\mu\\nu}\\Gamma^\\alpha_{\\mu\\sigma}\\Gamma^\\lambda_{\\nu\\alpha}.\\tag{8a}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "$t^\\lambda_\\sigma$ is Einstein's gravitational *energy complex* (a pseudotensor): coordinate-dependent, not a true tensor. Modern treatments often prefer Komar, ADM, or Landau–Lifshitz complexes; the 1915 object is already enough to write a local continuity equation (8)."
+            },
+            {
+              "type": "derivation",
+              "body": "The identity $\\partial_\\sigma\\lg\\sqrt{-g}=\\tfrac12 g^{im}\\partial_\\sigma g_{im}$ vanishes when $\\sqrt{-g}=1$. Multiplying the field equations by $\\partial_\\sigma g^{im}$ and using (7) rearranges all gravitational quadratic-$\\Gamma$ pieces into $\\partial_\\lambda t^\\lambda_\\sigma$. Equation (8a) is reconstructed from the printed structure and the Nov 4 derivation Einstein cites (pp. 784–785); ADS OCR of the Γ-index forest is unreliable."
+            },
+            {
+              "type": "why",
+              "body": "Matter alone is not conserved as an ordinary divergence; matter + gravity is. That is the classical GR lesson about gravitational energy."
+            }
+          ]
+        },
+        {
+          "id": "cons-2",
+          "label": "¶ reasons · eqs. (9)–(8b)",
+          "left": [
+            "The reasons that led me to introduce the second term on the right-hand side of (2a) and (6) become clear only from the following considerations, which are entirely analogous to those given at the place just cited (p. 785).",
+            "If we multiply (6) by $g^{im}$ and sum over the indices $i$ and $m$, we obtain after a simple calculation $$\\sum_{\\alpha\\beta}\\frac{\\partial^2 g^{\\alpha\\beta}}{\\partial x_\\alpha\\,\\partial x_\\beta}-\\kappa(T+t)=0,\\tag{9}$$ where, corresponding to (5), the abbreviation $$\\sum_{\\rho\\sigma}g^{\\rho\\sigma}t_{\\rho\\sigma}=\\sum_\\sigma t^\\sigma_\\sigma=t\\tag{8b}$$ has been introduced. Note that our additional term brings it about that in (9) the energy tensor of the gravitational field appears alongside that of matter in the same way—which was not the case in equation (21) of the earlier paper."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Why $-\\tfrac12 gT$ symmetrizes the traces",
+              "body": "Tracing (6) produces a relation linking $\\partial^2 g^{\\alpha\\beta}$ to $\\kappa(T+t)$ only when the source is $T_{im}-\\tfrac12 g_{im}T$. Without the extra term, the traced equation treats $T$ and $t$ asymmetrically (Einstein's old eq. (21)), and consistency with conservation then forces $T=0$."
+            },
+            {
+              "type": "why",
+              "body": "This paragraph is the logical heart of the note: the second term is not cosmetic—it is what lets matter and gravity enter the contracted equation on the same footing."
+            }
+          ]
+        },
+        {
+          "id": "cons-3",
+          "label": "eqs. (10) · consistency",
+          "left": [
+            "Further, in place of equation (22) of the earlier paper one derives, by the path indicated there and with the help of the energy equation, the relations $$\\frac{\\partial}{\\partial x_\\mu}\\left[\\sum_{\\alpha\\beta}\\frac{\\partial^2 g^{\\alpha\\beta}}{\\partial x_\\alpha\\,\\partial x_\\beta}-\\kappa(T+t)\\right]=0.\\tag{10}$$ Our additional term brings it about that these equations contain, relative to (9), no new condition, so that no other assumption need be made about the energy tensor of matter than that it satisfies the momentum-energy theorem."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Equation (10) is automatically satisfied once (9) holds—no extra constraint on $T$. That is the precise sense in which the vanishing-trace hypothesis is retired."
+            },
+            {
+              "type": "forward",
+              "body": "In modern language: the contracted Bianchi identity $\\nabla^\\mu G_{\\mu\\nu}=0$ matches $\\nabla^\\mu T_{\\mu\\nu}=0$, so the Einstein tensor (not bare Ricci) is the correct left-hand side. Einstein reaches the same structural point by this Γ-coordinate calculation."
+            },
+            {
+              "type": "check",
+              "body": "If (9) holds identically as a scalar equation, why is its coordinate derivative (10) redundant rather than a new field equation?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "heading": "Completion of the logical structure",
+      "blocks": [
+        {
+          "id": "close-1",
+          "label": "¶ final · p. 847",
+          "left": [
+            "Thereby the general theory of relativity is at last completed as a logical structure. The relativity postulate in its most general formulation—which makes the space-time coordinates into physically meaningless parameters—leads with compelling necessity to a quite definite theory of gravitation, which explains the perihelion motion of Mercury. By contrast, the general relativity postulate is unable to reveal to us anything about the nature of the other processes of Nature that the special theory of relativity would not already have taught. My opinion recently expressed on this point in this place was erroneous. Every physical theory compatible with the special theory of relativity can be fitted into the system of the general theory of relativity by means of the absolute differential calculus, without the latter supplying any criterion for the admissibility of that theory."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Hilbert and priority",
+              "body": "Hilbert presented a closely related generally covariant gravitation theory to the Göttingen Academy on **20 Nov 1915** (published later); Einstein's note was presented **25 Nov** (issued 2 Dec). Correspondence and manuscript evidence show intense, near-simultaneous exchange. Historians disagree on how to assign priority for the final equations and on what each man had in hand on which day—the literature is contested. This page states the timeline without a verdict."
+            },
+            {
+              "type": "why",
+              "body": "Einstein retracts an earlier claim (from the Nov notes) that general covariance would severely restrict *non*-gravitational physics. GR constrains gravity; other matter theories need only be written in generally covariant form (minimal coupling / absolute differential calculus)."
+            },
+            {
+              "type": "forward",
+              "body": "Immediate sequels: `schwarzschild-1916-solution` (exact vacuum metric); `einstein-1916-general-relativity` (systematic Annalen account). Empirical thread back to `einstein-1915-perihelion`."
+            },
+            {
+              "type": "notation",
+              "body": "Standard textbook packaging of this paper's result: $$R_{\\mu\\nu}-\\tfrac12 g_{\\mu\\nu}R=\\frac{8\\pi G}{c^4}T_{\\mu\\nu},$$ or equivalently $$R_{\\mu\\nu}=\\frac{8\\pi G}{c^4}\\Bigl(T_{\\mu\\nu}-\\tfrac12 g_{\\mu\\nu}T\\Bigr).$$"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
