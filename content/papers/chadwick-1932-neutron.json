@@ -2,7 +2,209 @@
   "id": "chadwick-1932-neutron",
   "title": "Possible Existence of a Neutron",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "This page is a close paraphrase in our own words — not the published text. Open Chadwick’s Nature letter alongside: [https://doi.org/10.1038/129312a0](https://doi.org/10.1038/129312a0). A longer account followed a few months later as *The Existence of a Neutron*, Proc. R. Soc. A 136 (1932), 692–708 ([https://doi.org/10.1098/rspa.1932.0112](https://doi.org/10.1098/rspa.1932.0112)); this side-by-side covers only the short Nature letter.",
+  "sections": [
+    {
+      "id": "letter",
+      "heading": "Possible Existence of a Neutron",
+      "intro": "A one-page Nature letter (dated Cavendish Laboratory, 17 February 1932; issue of 27 February). Chadwick argues that the penetrating radiation from α-bombarded beryllium is not a γ quantum but a neutral particle of roughly proton mass — the neutron.",
+      "blocks": [
+        {
+          "id": "bothe-becker",
+          "label": "¶1",
+          "left": [
+            "Earlier work by Bothe and collaborators had shown that when beryllium is struck by α particles from polonium, it emits a highly penetrating radiation. In lead the absorption coefficient is about $0.3\\,\\mathrm{cm}^{-1}$ — so the beam survives many centimetres of absorber and looked, at first, like an unusually hard γ ray."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Bothe–Becker radiation",
+              "body": "W. Bothe and H. Becker (1930) bombarded light elements with polonium α particles and found penetrating secondary radiation from Be (and boron, etc.). Contemporaries generally took it to be nuclear γ radiation. Chadwick’s letter says \"Bothe and others\"; Webster and the Joliot–Curies soon measured penetrations even larger than ordinary radioactive γ rays."
+            },
+            {
+              "type": "notation",
+              "body": "Absorption coefficient $\\mu$ in the exponential law $I = I_0 e^{-\\mu x}$. Chadwick’s $\\mu \\approx 0.3\\,\\mathrm{cm}^{-1}$ in lead means an $e$-folding length $\\sim 3\\,\\mathrm{cm}$ of Pb — far more penetrating than soft X-rays, and awkward for ordinary radioactive γ energies."
+            },
+            {
+              "type": "why",
+              "body": "Sets the experimental scene: a Be + α \"radiation\" that looks γ-like by absorption, but whose *identity* is about to be overturned by knock-on kinematics."
+            }
+          ]
+        },
+        {
+          "id": "joliot-curie",
+          "label": "¶2",
+          "left": [
+            "Irène Curie and Frédéric Joliot then found that when this beryllium radiation entered an ionisation chamber with a thin window, the ionisation jumped if hydrogenous material was placed in front of the window. The extra ionisation came from protons knocked out with speeds up to nearly $3\\times 10^{9}\\,\\mathrm{cm\\,s}^{-1}$. They interpreted the energy transfer as a Compton-like collision with a γ quantum, and estimated a quantum energy of order $50\\times 10^{6}$ electron volts."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Joliot–Curie proton knock-on",
+              "body": "In January 1932 the Joliot–Curies reported that paraffin (or other H-rich layers) in the beam produced fast protons. That observation is the immediate spur for Chadwick’s letter. Their Compton-γ reading required an enormous quantum energy ($\\sim 50\\,\\mathrm{MeV}$) — far above known nuclear γ rays — which is already a warning sign."
+            },
+            {
+              "type": "notation",
+              "body": "Proton speed $v \\approx 3\\times 10^{9}\\,\\mathrm{cm\\,s}^{-1} = 3\\times 10^{7}\\,\\mathrm{m\\,s}^{-1} \\approx 0.1\\,c$. Nonrelativistic kinetic energy $$K \\approx \\tfrac{1}{2}m_p v^2 \\sim 5\\,\\mathrm{MeV}.$$ A head-on Compton recoil of a free proton by a photon of energy $E_\\gamma$ has maximum kinetic energy $$K_{\\max} = \\frac{2E_\\gamma^2}{m_p c^2 + 2E_\\gamma}.$$ Matching $K_{\\max}\\sim$ a few MeV forces $E_\\gamma$ into the tens of MeV — their $\\sim 50\\,\\mathrm{MeV}$ estimate."
+            },
+            {
+              "type": "why",
+              "body": "The letter inherits their *fact* (fast protons from H) but will reject their *interpretation* (Compton γ). Everything that follows is a conservation-law critique of that reading."
+            },
+            {
+              "type": "check",
+              "body": "Plug $E_\\gamma = 50\\,\\mathrm{MeV}$ and $m_p c^2 \\approx 938\\,\\mathrm{MeV}$ into $K_{\\max}$. Is the result the right order of magnitude for a $\\sim 5\\,\\mathrm{MeV}$ proton?"
+            }
+          ]
+        },
+        {
+          "id": "valve-counter",
+          "label": "¶3",
+          "left": [
+            "Chadwick repeated and extended the study with a valve counter: a small ionisation chamber feeding an amplifier, so that a single heavily ionising particle (proton or α) produces a sharp oscillograph kick. With that detector he found that the beryllium radiation ejects charged particles from hydrogen, helium, lithium, beryllium, carbon, air, and argon."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The \"valve counter\" is an electronic pulse ionisation chamber of the kind Chadwick and collaborators had already used for light-element disintegration work at the Cavendish — more quantitative than a simple electroscope for counting individual recoils."
+            },
+            {
+              "type": "why",
+              "body": "Listing many target elements matters: if the primary beam is a γ ray, Compton (or photoelectric) recoils should behave one way; if it is a heavy neutral particle, elastic nuclear recoils should scale differently with target mass. The multi-target survey prepares that comparison."
+            }
+          ]
+        },
+        {
+          "id": "recoil-identities",
+          "label": "¶4",
+          "left": [
+            "The particles knocked from hydrogen match protons in range and ionising power, with speeds up to about $3.2\\times 10^{9}\\,\\mathrm{cm\\,s}^{-1}$. From the other elements the ejecta are heavily ionising and look, in each case, like recoil atoms of the struck nucleus itself."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Hydrogen channel: projected protons (confirmed by range–ionisation). Other channels: nuclear recoils ${}^{4}\\mathrm{He}$, Li, Be, C, N/O (\"air\"), Ar — not secondary electrons. That already smells like *nuclear* collisions, not ordinary Compton scattering off atomic electrons."
+            },
+            {
+              "type": "context",
+              "body": "Elastic scattering of a heavy projectile off a nucleus transfers momentum efficiently; a γ quantum of modest energy transfers little momentum to a heavy nucleus. Chadwick is lining up the observable that will break the γ hypothesis."
+            }
+          ]
+        },
+        {
+          "id": "gamma-contradiction",
+          "label": "¶5",
+          "left": [
+            "Suppose the proton ejections really were Compton recoils from a $52\\times 10^{6}\\,\\mathrm{eV}$ quantum. Then a nitrogen nucleus struck by the *same* quantum in an analogous Compton recoil should receive at most about $400\\,000\\,\\mathrm{eV}$, produce no more than about $10\\,000$ ion pairs, and have a range in air at N.T.P. of only about $1.3\\,\\mathrm{mm}$. In fact some nitrogen recoils produce at least $30\\,000$ ions. Working with N. Feather in an expansion chamber, Chadwick saw tracks whose ranges, judged by eye, sometimes reached about $3\\,\\mathrm{mm}$ at N.T.P."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Why γ rays cannot work",
+              "body": "For a photon of fixed $E_\\gamma$, maximum nuclear recoil energy falls rapidly as target mass $M$ rises roughly as $$K_{\\max} \\sim \\frac{2E_\\gamma^2}{Mc^2}$$ when $Mc^2 \\gg E_\\gamma$. Going from proton ($M\\approx m_p$) to nitrogen ($M\\approx 14 m_p$) therefore slashes the allowed recoil energy if the primary is a γ ray. Chadwick’s numbers: predicted N recoil $\\lesssim 400\\,\\mathrm{keV}$ vs observed ionisation and range that imply several times that energy. Energy–momentum conservation under the Compton hypothesis is simply inconsistent with both data sets at once."
+            },
+            {
+              "type": "why",
+              "body": "This is the letter’s decisive negative argument: *one* quantum energy cannot simultaneously explain the fast protons *and* the energetic nitrogen recoils. The γ interpretation fails without abandoning conservation laws."
+            },
+            {
+              "type": "context",
+              "body": "Norman Feather’s cloud-chamber work supplies an independent range check on the nitrogen recoils. The longer Proc. R. Soc. paper expands these collisions with photographs and more kinematics; the Nature letter already states the contradiction."
+            },
+            {
+              "type": "check",
+              "body": "Qualitatively: if a projectile of mass $m$ elastically hits a target of mass $M$ at the same speed, when is more energy transferred — to $M\\approx m$ or to $M\\gg m$? How does that differ from a massless photon?"
+            }
+          ]
+        },
+        {
+          "id": "neutron-hypothesis",
+          "label": "¶6",
+          "left": [
+            "Those results (and further measurements along the same lines) are very hard to reconcile with a quantum radiation if energy and momentum are conserved in the collisions. The difficulties vanish if the radiation consists of particles of mass about $1$ and charge $0$ — neutrons. Capture of the α particle by ${}^{9}\\mathrm{Be}$ can then be pictured as forming ${}^{12}\\mathrm{C}$ and emitting a neutron. Energy balance for that process allows a forward-going neutron speed of order $3\\times 10^{9}\\,\\mathrm{cm\\,s}^{-1}$. Collisions of such neutrons with nuclei produce the observed recoils, with energies in fair agreement with the data."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Proposed reaction: $$^{9}\\mathrm{Be} + ^{4}\\mathrm{He} \\rightarrow ^{12}\\mathrm{C} + n.$$ The neutron $n$ is electrically neutral with mass number $\\sim 1$ (comparable to the proton). In a head-on elastic collision with a proton ($m_n \\approx m_p$), the neutron can hand over nearly all its kinetic energy — so proton speeds $\\sim$ neutron speeds, matching the $\\sim 3\\times 10^{9}\\,\\mathrm{cm\\,s}^{-1}$ scale."
+            },
+            {
+              "type": "derivation",
+              "body": "Maximum fractional energy transfer in a nonrelativistic elastic collision is $$\\frac{K_{\\mathrm{recoil}}}{K_{\\mathrm{in}}} = \\frac{4mM}{(m+M)^2}.$$ For $m\\approx M$ (n–p) this reaches $1$; for $m\\ll M$ it is small; for $m\\approx m_p$ on nitrogen it remains substantial — unlike the photon case. That single change of projectile type repairs both the proton and the nitrogen data."
+            },
+            {
+              "type": "context",
+              "title": "Rutherford’s neutron",
+              "body": "Rutherford had speculated (Bakerian Lecture, 1920) about a close proton–electron combination — a \"neutron\" — as a nuclear building block. Chadwick’s particle is the free, penetrating projectile required by the Be radiation. Whether it is an elementary neutral nucleon or a composite is *not* settled in this letter; the name and the mass–charge assignment are what matter here."
+            },
+            {
+              "type": "forward",
+              "body": "Replacing \"protons + electrons in the nucleus\" with protons + neutrons (and later Yukawa’s meson exchange, Fermi’s β theory, etc.) reshapes nuclear models after 1932. Heisenberg’s neutron–proton nuclear theory follows within months."
+            }
+          ]
+        },
+        {
+          "id": "forward-backward",
+          "label": "¶7",
+          "left": [
+            "Chadwick also notes that protons ejected by radiation emitted *opposite* to the incoming α beam have a distinctly shorter range than those ejected by the forward radiation. On the neutron picture that asymmetry is natural: neutrons emitted forward in the laboratory carry more kinetic energy than those emitted backward."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "In the two-body reaction ${}^{9}\\mathrm{Be}(\\alpha,n)^{12}\\mathrm{C}$, the neutron energy in the lab depends on emission angle. Forward neutrons (along the α direction) are boosted by the centre-of-mass motion; backward neutrons are slower. Faster neutrons knock faster protons — hence longer proton ranges forward than backward. A single-energy γ ray from a decaying compound nucleus would not produce this α-direction correlation in the same way."
+            },
+            {
+              "type": "why",
+              "body": "A positive, directional check that complements the nitrogen-recoil contradiction: the radiation behaves like a particle beam born in a two-body nuclear reaction, not like isotropic hard γ quanta of one energy."
+            }
+          ]
+        },
+        {
+          "id": "mass-defect",
+          "label": "¶8",
+          "left": [
+            "If instead the radiation were quanta, α capture on ${}^{9}\\mathrm{Be}$ would form ${}^{13}\\mathrm{C}$ and emit a γ ray. The mass defect of ${}^{13}\\mathrm{C}$ was already known well enough to cap that quantum’s energy at about $14\\times 10^{6}\\,\\mathrm{eV}$. A quantum that weak cannot account for the observed knock-on effects."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Competing bookkeeping: $$^{9}\\mathrm{Be} + ^{4}\\mathrm{He} \\rightarrow ^{13}\\mathrm{C} + \\gamma,$$ versus the neutron channel that leaves ${}^{12}\\mathrm{C}+n$. Available energy for the photon is bounded by the mass difference (\"mass defect\" in 1932 language) between initial and final nuclei — Chadwick’s ceiling $\\sim 14\\,\\mathrm{MeV}$."
+            },
+            {
+              "type": "why",
+              "body": "Even before the recoil contradictions, nuclear masses forbid a $\\sim 50\\,\\mathrm{MeV}$ γ from this capture. The Joliot–Curie quantum energy and the Be+α energetics cannot both be right."
+            },
+            {
+              "type": "check",
+              "body": "Modern masses: compare $Q$ values for ${}^{9}\\mathrm{Be}(\\alpha,n)^{12}\\mathrm{C}$ vs a hypothetical ${}^{9}\\mathrm{Be}(\\alpha,\\gamma)^{13}\\mathrm{C}$. Does the γ channel really top out near tens of MeV or below Chadwick’s $14\\,\\mathrm{MeV}$ scale? (Use a mass table; exact 1932 mass values are slightly different, but the bound is robust.)"
+            }
+          ]
+        },
+        {
+          "id": "conclusion",
+          "label": "¶9",
+          "left": [
+            "Chadwick closes cautiously: many effects of a fast neutron in matter can resemble those of a high-energy quantum, so absorption alone does not settle the issue. Up to the date of the letter, however, all the evidence favours the neutron, and the quantum hypothesis can be saved only by giving up conservation of energy and momentum at some point in the collisions."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The rhetorical point is sharp: keep conservation laws, drop the γ identification. Chadwick presents the neutron as the economical reading of the Be radiation, not as a metaphysical novelty."
+            },
+            {
+              "type": "forward",
+              "title": "What followed",
+              "body": "The fuller *Proc. R. Soc. A* paper (June 1932) tightens the mass estimate and the collision systematics under the title *The Existence of a Neutron*. Within a few years the neutron is a standard nuclear constituent; Chadwick received the 1935 Nobel Prize for the discovery. Later work (Chadwick–Goldhaber photodisintegration of the deuteron, etc.) refined $m_n$ relative to $m_p$."
+            },
+            {
+              "type": "context",
+              "body": "Uncertainty to flag: this Nature letter gives mass \"$1$\" and charge \"$0$\" qualitatively. Precise kinematic mass bounds and the emphatic title \"existence\" belong to the longer Royal Society paper, which this paraphrase does not cover block-by-block."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -340,7 +340,7 @@
         "rutherford-1911-scattering",
         "planck-1901-distribution"
       ],
-      "estimatedMinutes": 100,
+      "estimatedMinutes": 150,
       "difficulty": 2,
       "tags": [
         "quantum",
@@ -355,13 +355,13 @@
         "source": {
           "name": "Project Gutenberg #72787 (Philosophical Magazine 1913)",
           "url": "https://www.gutenberg.org/ebooks/72787",
-          "edition": "Series 6, Vol. 26 (1913)"
+          "edition": "Series 6, Vol. 26 (1913), Part I"
         },
-        "attribution": "Original English text, Philosophical Magazine 1913. US public domain.",
-        "notes": "English original published 1913 (before 1930). Hosted verbatim from public-domain sources.",
+        "attribution": "Original English text, Philosophical Magazine 1913, via Project Gutenberg #72787. US public domain.",
+        "notes": "English original published 1913 (before 1930). Hosted verbatim from Project Gutenberg ebook #72787 with equations restored from the ebook’s TeX-bearing HTML. Part I only.",
         "scope": "full"
       },
-      "blockCount": 17
+      "blockCount": 47
     },
     {
       "id": "minkowski-1908-space-time",
@@ -528,10 +528,10 @@
       "citation": "Annalen der Physik 17 (1905), 549–560",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Einstein's Brownian-motion paper. Molecular-kinetic theory implies observable random motion of suspended particles; the mean-square displacement yields Avogadro's number from microscope measurements.",
       "prerequisites": [],
-      "estimatedMinutes": 75,
+      "estimatedMinutes": 90,
       "difficulty": 2,
       "tags": [
         "statistical-mechanics",
@@ -545,14 +545,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Annalen der Physik (original German)",
-          "url": "https://einsteinpapers.press.princeton.edu/vol2-doc/223",
-          "edition": "Vol. 17 (1905), 549–560"
+          "name": "Annalen der Physik (Internet Archive OCR)",
+          "url": "https://archive.org/details/sim_annalen-der-physik_1905_17_3",
+          "edition": "4. Folge, Bd. 17 (1905), 549–560"
         },
-        "attribution": "Working translation from Einstein's 1905 German text (US PD).",
-        "notes": "Original German US PD (1905). Fresh working translation; no modern copyrighted translation copied.",
+        "attribution": "Working translation from Einstein's 1905 German Annalen text (US PD), prepared from the Internet Archive scan of Annalen der Physik 17 (1905) Heft 3.",
+        "notes": "Original German is US public domain (1905). Left column is a fresh working translation for this project from the PD Annalen text (IA item sim_annalen-der-physik_1905_17_3). Not copied from the Collected Papers English translation or other modern copyrighted translations.",
         "scope": "full"
-      }
+      },
+      "blockCount": 18
     },
     {
       "id": "rutherford-1911-scattering",
@@ -565,10 +566,10 @@
       "citation": "Philosophical Magazine 21 (1911), 669–688",
       "language": "en",
       "tier": 2,
-      "status": "stub",
-      "overview": "Large-angle α scattering implies a concentrated positive charge — the nuclear atom. Rutherford derives the famous cot²(φ/2) scattering law.",
+      "status": "complete",
+      "overview": "Large-angle α scattering implies a concentrated central charge — the nuclear atom. Rutherford derives the hyperbolic single-scatter orbit and the cosec⁴(φ/2) law, confronts Geiger–Marsden and Geiger foil data (N ~ 100 for gold), and distinguishes single from Thomson compound scattering.",
       "prerequisites": [],
-      "estimatedMinutes": 70,
+      "estimatedMinutes": 90,
       "difficulty": 2,
       "tags": [
         "nuclear",
@@ -581,14 +582,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "Philosophical Magazine (Internet Archive)",
-          "url": "https://archive.org/details/londonedinburghd181lond",
-          "edition": "Series 6, Vol. 21 (1911)"
+          "name": "Philosophical Magazine (public-domain scan / ChemTeam transcription)",
+          "url": "https://doi.org/10.1080/14786440508637080",
+          "edition": "Series 6, Vol. 21 (1911), 669–688"
         },
         "attribution": "Original English, 1911. US public domain.",
-        "notes": "English original 1911. Hosted from public-domain sources.",
+        "notes": "English original published 1911 (before 1930). Hosted near-full verbatim text cleaned from public-domain Phil. Mag. scans; equations restored in KaTeX where OCR was broken.",
         "scope": "full"
-      }
+      },
+      "blockCount": 28
     },
     {
       "id": "einstein-1916-general-relativity",
@@ -641,10 +643,10 @@
       "citation": "Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Math.-Phys. Klasse (1918), 235–257",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Noether's theorems: continuous symmetries of the action yield conservation laws (and a more subtle result for gauge-like identities). Selected working translation.",
       "prerequisites": [],
-      "estimatedMinutes": 90,
+      "estimatedMinutes": 75,
       "difficulty": 3,
       "tags": [
         "symmetry",
@@ -658,14 +660,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Göttinger Nachrichten (original German)",
-          "url": "https://gdz.sub.uni-goettingen.de/id/PPN252457811_1918",
-          "edition": "1918, 235–257"
+          "name": "Göttinger Nachrichten (Internet Archive)",
+          "url": "https://archive.org/details/akademie-der-wissenschaften-zu-goettingen-nachrichten-2_1918",
+          "edition": "Math.-Phys. Klasse (1918), 235–257; selected"
         },
-        "attribution": "Working translation (selected) from Noether's 1918 German text (US PD).",
-        "notes": "Original German US PD (1918). Fresh selected working translation.",
+        "attribution": "Working translation (selected) from Noether's 1918 German text (US PD), prepared from the Internet Archive scan of the Göttinger Nachrichten 1918.",
+        "notes": "Original German US PD (1918). Fresh selected working translation; not copied from Tavel or other modern copyrighted translations. Formulae reconstructed where OCR failed.",
         "scope": "selected"
-      }
+      },
+      "blockCount": 13
     },
     {
       "id": "de-broglie-1924-waves",
@@ -678,7 +681,7 @@
       "citation": "Doctoral thesis, University of Paris (1924); Ann. de Physique 3 (1925), 22–128",
       "language": "fr",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Matter waves: p = h/λ for particles. Selected working translation of the core argument connecting relativity, quanta, and wave mechanics.",
       "prerequisites": [
         "einstein-1905-photoelectric",
@@ -698,12 +701,12 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Annales de Physique / thesis (original French)",
+          "name": "Annales de Physique / thesis (original French, HAL)",
           "url": "https://tel.archives-ouvertes.fr/tel-00006807",
-          "edition": "1924 thesis; 1925 Annales de Physique"
+          "edition": "1924 thesis; Ann. de Physique (10) 3 (1925), 22–128"
         },
         "attribution": "Working translation (selected) from de Broglie's French text (US PD).",
-        "notes": "Original French US PD (1924/25). Fresh selected working translation.",
+        "notes": "Original French is US public domain (1924/25). Left column is a fresh selected working English translation written for this project from the French thesis / Annales text; it is not copied from any modern copyrighted translation. Scope is selected: Chapters I and III (plus sommaire/intro), with editorial markers for omitted Chapters II and IV–VII.",
         "scope": "selected"
       }
     },
@@ -718,7 +721,7 @@
       "citation": "Zeitschrift für Physik 33 (1925), 879–893",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Matrix mechanics begins here. Only observable quantities (transition amplitudes) enter; position and momentum become non-commuting arrays. Working translation.",
       "prerequisites": [
         "bohr-1913-atoms"
@@ -736,12 +739,12 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Zeitschrift für Physik (original German)",
-          "url": "https://doi.org/10.1007/BF01328377",
-          "edition": "33 (1925), 879–893"
+          "name": "Zeitschrift für Physik (German PDF via LMU)",
+          "url": "https://www2.physik.lmu.de/lehre/vorlesungen/sose_23/E4-E4p-Atom-und-Molekuelphysik/etc_/_auth/heisenberg--z-phys-33-879-25.pdf",
+          "edition": "Z. Phys. 33 (1925), 879–893"
         },
         "attribution": "Working translation from Heisenberg's 1925 German text (US PD).",
-        "notes": "Original German US PD (1925). Fresh working translation; modern copyrighted translations not used.",
+        "notes": "Original German is US public domain (1925). Left column is a fresh working English translation written for this project from the German PDF/OCR; it is not copied from van der Waerden, Delphenich, Doria, or other modern copyrighted translations. Also catalogued as DOI https://doi.org/10.1007/BF01328377.",
         "scope": "full"
       }
     },
@@ -756,7 +759,7 @@
       "citation": "Annalen der Physik 79 (1926), 361–376",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Wave mechanics I. The time-independent Schrödinger equation as an eigenvalue problem; hydrogen levels recovered from boundary conditions on ψ.",
       "prerequisites": [
         "de-broglie-1924-waves",
@@ -776,12 +779,12 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Annalen der Physik (original German)",
-          "url": "https://doi.org/10.1002/andp.19263840404",
-          "edition": "79 (1926), 361–376"
+          "name": "Annalen der Physik (Internet Archive scan)",
+          "url": "https://archive.org/details/quantisierung-als-eigenwertproblem",
+          "edition": "Ann. Phys. 79 (1926), 361–376"
         },
         "attribution": "Working translation from Schrödinger's 1926 German text (US PD).",
-        "notes": "Original German US PD (1926). Fresh working translation.",
+        "notes": "Original German is US public domain (1926). Left column is a fresh working English translation written for this project from the Annalen German text (IA item quantisierung-als-eigenwertproblem / journal scan); it is not copied from Collected Papers, Piattella, or other modern copyrighted translations. Also catalogued as DOI https://doi.org/10.1002/andp.19263840404.",
         "scope": "full"
       }
     },
@@ -796,7 +799,7 @@
       "citation": "Zeitschrift für Physik 37 (1926), 863–867",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Born's probability interpretation. The wave function's squared amplitude gives the probability of finding particles — the statistical reading of Schrödinger's ψ.",
       "prerequisites": [
         "schrodinger-1926-eigenvalues"
@@ -814,12 +817,12 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Zeitschrift für Physik (original German)",
+          "name": "Zeitschrift für Physik (German text; DOI)",
           "url": "https://doi.org/10.1007/BF01397477",
-          "edition": "37 (1926), 863–867"
+          "edition": "Z. Phys. 37 (1926), 863–867"
         },
         "attribution": "Working translation from Born's 1926 German text (US PD).",
-        "notes": "Original German US PD (1926). Fresh working translation.",
+        "notes": "Original German is US public domain (1926). Left column is a fresh working English translation written for this project from the Z. Phys. German text; it is not copied from Wheeler–Zurek, Ludwig, or other modern English collections. Covers the short Vorläufige Mitteilung in full (the longer Z. Phys. 38 paper is only referenced).",
         "scope": "full"
       }
     },
@@ -834,12 +837,12 @@
       "citation": "Proceedings of the Royal Society A 117 (1928), 610–624",
       "language": "en",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Dirac's linear relativistic wave equation. Spin and magnetic moment emerge automatically; negative-energy solutions foreshadow antimatter.",
       "prerequisites": [
         "schrodinger-1926-eigenvalues"
       ],
-      "estimatedMinutes": 100,
+      "estimatedMinutes": 120,
       "difficulty": 3,
       "tags": [
         "quantum",
@@ -852,14 +855,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "Proceedings of the Royal Society A",
-          "url": "https://royalsocietypublishing.org/doi/10.1098/rspa.1928.0023",
+          "name": "Proceedings of the Royal Society A (Internet Archive scan)",
+          "url": "https://archive.org/details/dirac-quantum-theory-of-the-electron-1928",
           "edition": "A 117 (1928), 610–624"
         },
-        "attribution": "Original English, 1928. US public domain (published before 1930).",
-        "notes": "English original 1928. Hosted from public-domain sources.",
+        "attribution": "Original English, 1928. US public domain (published before 1930). Text from Internet Archive scan; publisher page also at https://royalsocietypublishing.org/doi/10.1098/rspa.1928.0023",
+        "notes": "English original 1928. Hosted from the IA scan of the Proc. R. Soc. A paper. Display equations restored where OCR failed; prose kept to the 1928 wording. Scope: full paper argument across §§1–6 (some algebraic displays compressed with honest labels).",
         "scope": "full"
-      }
+      },
+      "blockCount": 17
     },
     {
       "id": "chadwick-1932-neutron",
@@ -872,12 +876,12 @@
       "citation": "Nature 129 (1932), 312",
       "language": "en",
       "tier": 3,
-      "status": "stub",
+      "status": "complete",
       "overview": "Chadwick interprets the penetrating radiation from beryllium bombarded by α particles as a neutral particle of proton mass — the neutron.",
       "prerequisites": [
         "rutherford-1911-scattering"
       ],
-      "estimatedMinutes": 30,
+      "estimatedMinutes": 25,
       "difficulty": 1,
       "tags": [
         "nuclear",
@@ -896,7 +900,8 @@
         "attribution": "Paraphrase only. Original may still be in US copyright; read Nature alongside.",
         "notes": "Published 1932 (after US PD cutoff). Left column is our paraphrase; no verbatim text hosted. Open the Nature letter alongside.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 9
     },
     {
       "id": "epr-1935",
@@ -911,12 +916,12 @@
       "citation": "Physical Review 47 (1935), 777–780",
       "language": "en",
       "tier": 3,
-      "status": "stub",
-      "overview": "The EPR argument: if quantum mechanics is complete, then distant entangled measurements imply 'spooky' influences — or else QM is incomplete. Paraphrase mode.",
+      "status": "complete",
+      "overview": "Einstein, Podolsky, and Rosen argue that if quantum mechanics were a complete description of physical reality, then distant measurements on an entangled pair would force simultaneous elements of reality for non-commuting observables — or else an unreasonable dependence of one system's reality on a distant measurement. They conclude the wave-function description is incomplete. Includes a paraphrased note on Bohr's 1935 reply and a historical forward link to Bell 1964.",
       "prerequisites": [
         "born-1926-collisions"
       ],
-      "estimatedMinutes": 40,
+      "estimatedMinutes": 55,
       "difficulty": 2,
       "tags": [
         "quantum",
@@ -931,12 +936,13 @@
         "source": {
           "name": "Physical Review (APS)",
           "url": "https://doi.org/10.1103/PhysRev.47.777",
-          "edition": "47 (1935), 777–780"
+          "edition": "47 (1935), 777–780; Bohr reply 48 (1935), 696–702 summarised separately"
         },
-        "attribution": "Paraphrase only. Original may still be in US copyright; read the Physical Review paper alongside.",
-        "notes": "Published 1935. Left column is our paraphrase; open the APS paper alongside.",
+        "attribution": "Paraphrase only (EPR 1935 and Bohr reply). Originals may still be in US copyright; read the Physical Review papers alongside.",
+        "notes": "Published 1935 (after US PD cutoff of 1930). Left column is our own close paraphrase of EPR; short attributed quotations only where historically essential. Bohr's reply is summarised in a dedicated section, not hosted verbatim. Open https://doi.org/10.1103/PhysRev.47.777 (and for the reply https://doi.org/10.1103/PhysRev.48.696) alongside.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 12
     },
     {
       "id": "meitner-frisch-1939",
@@ -950,12 +956,12 @@
       "citation": "Nature 143 (1939), 239–240",
       "language": "en",
       "tier": 3,
-      "status": "stub",
+      "status": "complete",
       "overview": "Meitner and Frisch interpret Hahn–Strassmann's barium result as nuclear fission, estimating the energy release from the liquid-drop picture.",
       "prerequisites": [
         "chadwick-1932-neutron"
       ],
-      "estimatedMinutes": 30,
+      "estimatedMinutes": 35,
       "difficulty": 1,
       "tags": [
         "nuclear",
@@ -971,10 +977,11 @@
           "url": "https://doi.org/10.1038/143239a0",
           "edition": "143 (1939), 239–240"
         },
-        "attribution": "Paraphrase only. Original may still be in US copyright.",
-        "notes": "Published 1939. Paraphrase only; open Nature alongside.",
+        "attribution": "Paraphrase only. Original may still be in US copyright; read Nature alongside.",
+        "notes": "Published 1939 (after US PD cutoff). Left column is our own-words paraphrase; no verbatim Nature text hosted. Open https://doi.org/10.1038/143239a0 alongside. Short historically essential quoted terms only.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 12
     },
     {
       "id": "bohr-wheeler-1939",
@@ -988,12 +995,12 @@
       "citation": "Physical Review 56 (1939), 426–450",
       "language": "en",
       "tier": 3,
-      "status": "stub",
+      "status": "partial",
       "overview": "Liquid-drop theory of fission: barriers, compound nucleus, and the odd–even pattern of fissility. Selected paraphrase.",
       "prerequisites": [
         "meitner-frisch-1939"
       ],
-      "estimatedMinutes": 60,
+      "estimatedMinutes": 45,
       "difficulty": 2,
       "tags": [
         "nuclear",
@@ -1008,12 +1015,13 @@
         "source": {
           "name": "Physical Review (APS)",
           "url": "https://doi.org/10.1103/PhysRev.56.426",
-          "edition": "56 (1939), 426–450; selected"
+          "edition": "56 (1939), 426–450; selected paraphrase"
         },
-        "attribution": "Paraphrase only (selected). Original may still be in US copyright.",
-        "notes": "Published 1939. Selected paraphrase; open the Physical Review paper alongside.",
+        "attribution": "Paraphrase only (selected). Original may still be in US copyright; read the Physical Review paper alongside.",
+        "notes": "Published 1939 (after US PD cutoff). Left column is our own-words selected paraphrase of the introduction, liquid-drop deformation / Z²/A fissility, and the U-235 vs U-238 slow-neutron argument. No verbatim text hosted. Open https://doi.org/10.1103/PhysRev.56.426 alongside.",
         "scope": "paraphrase"
-      }
+      },
+      "blockCount": 9
     },
     {
       "id": "boltzmann-1872-h-theorem",

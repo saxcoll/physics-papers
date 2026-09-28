@@ -2,7 +2,306 @@
   "id": "meitner-frisch-1939",
   "title": "Disintegration of Uranium by Neutrons: a New Type of Nuclear Reaction",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is our own-words paraphrase of Meitner & Frisch, Nature 143, 239–240 (1939)—not the publisher’s text. Short quoted terms (e.g. ‘fission’) are flagged where historically essential. Open the original alongside: https://doi.org/10.1038/143239a0",
+  "sections": [
+    {
+      "id": "opening",
+      "heading": "The puzzle of uranium + neutrons",
+      "intro": "Meitner and Frisch open from Fermi’s 1934–37 programme of neutron-induced activities in uranium, then turn to Hahn and Strassmann’s Christmas 1938 barium result that overturned the transuranium assignment.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "¶1",
+          "left": [
+            "When Fermi and co-workers bombarded uranium with neutrons, they found several new radioactive species; at least two were assigned atomic numbers greater than 92. Later work—much of it by Meitner, Hahn, and Strassmann—raised the count to nine or more periods, with six attributed to elements beyond uranium. Nuclear isomerism was invoked so that the chemical behaviour and the parent–daughter genetic links could be held together in one scheme."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Fermi’s Rome group (1934) expected neutron capture followed by $\\beta^-$ decay to push $Z$ past uranium—hence “transuranium” elements. Through 1937–38 the Berlin team (Hahn–Meitner–Strassmann) catalogued many half-lives under that assumption. Meitner herself had fled Nazi Germany in mid-1938; this letter is dated from Stockholm and Copenhagen."
+            },
+            {
+              "type": "why",
+              "body": "The opening frames what must be *reinterpreted*: not merely one odd chemical result, but a whole network of periods previously hung on elements with $Z>92$."
+            },
+            {
+              "type": "notation",
+              "body": "Modern reading: neutron capture on $^{238}\\mathrm{U}$ can make $^{239}\\mathrm{U}$, which $\\beta$-decays toward neptunium/plutonium—but most of the 1934–38 “transuranium” activities were actually fission products."
+            }
+          ]
+        },
+        {
+          "id": "open-2",
+          "label": "¶2",
+          "left": [
+            "Chemical identification had rested on a shared premise: products should have atomic numbers near that of the target, because nuclei were known to emit only light charged particles (one or two units of charge). A species behaving chemically like osmium was therefore read as eka-osmium ($Z=94$), not as osmium ($Z=76$) or ruthenium ($Z=44$)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "“Eka-” names follow Mendeleev’s prediction language for missing heavy homologues. In 1939 only $\\alpha$, $\\beta$, proton, and similar light ejecta were established nuclear emissions; large charged fragments were not on the menu."
+            },
+            {
+              "type": "why",
+              "body": "This paragraph names the *inference rule* that made barium look impossible. Once that rule falls, many prior assignments unravel at once."
+            },
+            {
+              "type": "check",
+              "body": "If a product chemically matches barium ($Z=56$), what complementary $Z$ would conserve charge for a uranium ($Z=92$) split into *two* pieces? Why was that pairing invisible under the “near-$Z$” rule?"
+            }
+          ]
+        },
+        {
+          "id": "open-3",
+          "label": "¶3",
+          "left": [
+            "Following Curie and Savitch, Hahn and Strassmann found at least three radioactive bodies from neutron-bombarded uranium that behaved chemically like barium and were therefore first taken as radium isotopes. Sharper tests, however, could not separate those bodies from barium—while a genuine radium isotope (mesothorium) *could* be separated in the same procedure. Hahn and Strassmann were forced to conclude that barium isotopes ($Z=56$) appear when uranium ($Z=92$) is bombarded with neutrons."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Their *Naturwissenschaften* notes (esp. 27, 11, 1939) reported the chemical inseparability from Ba. Hahn wrote Meitner for physical interpretation; the famous “Christmas walk” conversation with Frisch in Sweden produced the liquid-drop picture developed here.",
+              "title": "Hahn–Strassmann, Dec 1938–Jan 1939"
+            },
+            {
+              "type": "why",
+              "body": "The experimental claim is chemical, not kinematic: barium is *present*. Physics must explain how $Z$ can jump by $\\sim 36$ units without many sequential light emissions."
+            },
+            {
+              "type": "forward",
+              "body": "Frisch soon sought *physical* confirmation with an ionization chamber, seeing large ionizing pulses from uranium under neutrons (separate *Nature* letter, same volume). Bohr carried the news to the U.S.; Bohr–Wheeler (1939) then built a quantitative fission theory."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "barrier",
+      "heading": "Why a large $Z$ jump seemed forbidden",
+      "blocks": [
+        {
+          "id": "bar-1",
+          "label": "¶4",
+          "left": [
+            "At first glance the barium result is almost unintelligible. Formation of elements far below uranium had been contemplated before and rejected on physical grounds whenever the chemistry was ambiguous. Emitting many charged particles in a short time looks ruled out by the small penetrability of the Coulomb barrier, as Gamow’s theory of $\\alpha$ decay already indicated."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Gamow (1928): an $\\alpha$ particle tunnels through a Coulomb barrier of height $$V_C \\approx \\frac{2(Z-2)e^2}{4\\pi\\varepsilon_0 R}$$ with transmission exponentially small in $\\sqrt{V_C-E}$. Stacking many such emissions to drop $Z$ from 92 to 56 is vanishingly unlikely on nuclear timescales."
+            },
+            {
+              "type": "why",
+              "body": "They clear the stage: *sequential light-particle emission* cannot salvage the old picture. A qualitatively different mechanism is required."
+            },
+            {
+              "type": "context",
+              "body": "Gamow’s tunnelling argument was the standard reason nuclei do not “climb down” the periodic table by cascading charged ejecta. The barrier for heavier fragments is even higher relative to available energy unless the pieces start already almost separated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liquid-drop",
+      "heading": "Liquid-drop fission",
+      "intro": "Drawing on Bohr’s compound-nucleus / liquid-drop ideas (and Bohr–Kalckar on nuclear surface energy), Meitner and Frisch propose that a heavy nucleus can divide like a charged drop—coining the biological metaphor *fission*.",
+      "blocks": [
+        {
+          "id": "ld-1",
+          "label": "¶5",
+          "left": [
+            "Present ideas about heavy nuclei suggest a wholly different, essentially classical picture. Because nucleons are tightly packed and exchange energy strongly, the motion in a heavy nucleus is collective—resembling a liquid drop. If enough energy is added to make the motion violent, such a drop can split into two smaller drops."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Citation target: Bohr’s 1936 *Nature* essays on the compound nucleus, and Bohr–Kalckar (1937) on the droplet model of nuclear excitations. Gamow had earlier used liquid-drop language for binding systematics; here the drop *divides*."
+            },
+            {
+              "type": "why",
+              "body": "Collective division sidesteps tunnelling of many light charged particles: the whole nucleus deforms until Coulomb repulsion finishes the split. That is the conceptual hinge of the letter."
+            },
+            {
+              "type": "notation",
+              "body": "Modern liquid-drop energy (schematic): $$E = a_V A - a_S A^{2/3} - a_C \\frac{Z^2}{A^{1/3}} + \\cdots.$$ Deformation increases surface area (cost) while lowering Coulomb energy (gain). For large $Z^2/A$ the Coulomb gain can win."
+            }
+          ]
+        },
+        {
+          "id": "ld-2",
+          "label": "¶6",
+          "left": [
+            "When nuclear deformation energies are discussed, one uses a nuclear surface tension estimated from nuclear forces. But the effective surface tension of a *charged* droplet is reduced by its charge. A rough estimate shows that this effective tension falls with rising $Z$ and may vanish near atomic numbers of order 100."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "For a conducting drop of radius $R$, charge $Ze$, surface tension $\\sigma$, the capillary pressure $2\\sigma/R$ is opposed by electrostatic pressure. The fissility parameter (later Bohr–Wheeler) is proportional to $$\\frac{Z^2}{A} \\propto \\frac{\\text{Coulomb energy}}{\\text{surface energy}}.$$ When that ratio approaches a critical value $\\sim 50$, the spherical shape loses stability against elongation—consistent with Meitner–Frisch’s “order of 100” for vanishing effective tension.",
+              "title": "Charged-drop stability"
+            },
+            {
+              "type": "why",
+              "body": "Uranium ($Z=92$) sits near the edge of stability of form: a modest excitation (neutron capture) can tip it into division. Thorium is similar; lighter nuclei are still “stiff.”"
+            },
+            {
+              "type": "forward",
+              "body": "Bohr and Wheeler (1939) sharpen this into a quantitative barrier vs. $Z^2/A$ and explain why slow neutrons fission $^{235}\\mathrm{U}$ far more readily than $^{238}\\mathrm{U}$."
+            },
+            {
+              "type": "check",
+              "body": "Surface energy scales as $A^{2/3}$; Coulomb as $Z^2/A^{1/3}$. Show that their ratio depends on $Z^2/A$. For uranium, $Z^2/A \\approx 36$; for lead $\\approx 32$. Why does that small shift matter near a critical threshold?"
+            }
+          ]
+        },
+        {
+          "id": "ld-3",
+          "label": "¶7a",
+          "left": [
+            "Uranium may therefore have only slight stability of shape and, after capturing a neutron, may divide into two nuclei of roughly equal size—the exact mass ratio fixed by finer structure and partly by chance. Meitner and Frisch name this division “‘fission’.”"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Naming matters: “fission” announces a *new type of nuclear reaction*, not another isomer of a transuranium $\\beta$ chain. Equal-ish fragments ($Z\\sim 46$–$56$) match barium chemically."
+            },
+            {
+              "type": "context",
+              "body": "The letter puts ‘fission’ in quotes for the nuclear split. Frisch later recalled borrowing the biological metaphor (cell division) from a biochemist’s usage; that anecdote is not spelled out in the Nature text itself."
+            },
+            {
+              "type": "notation",
+              "body": "Charge split example: $92 \\rightarrow 56 + 36$ (Ba + Kr), or nearby pairs (Cs+Rb, etc.). Mass numbers near $A\\sim 95$ and $A\\sim 140$ are typical for asymmetric fission of uranium—closer to “roughly equal” than to $\\alpha$ emission, though not always 50/50."
+            }
+          ]
+        },
+        {
+          "id": "ld-4",
+          "label": "¶7b",
+          "left": [
+            "Once separated, the two fragments repel electrically and should acquire a total kinetic energy of about $200\\,\\mathrm{MeV}$, estimated from nuclear radius and charge. That energy is also what one expects from the packing-fraction difference between uranium and mid-periodic-table nuclei. The whole fission process can therefore be told in essentially classical language—without quantum tunnelling, which would be negligible for such large masses."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Model two fragments just after scission as point charges $Z_1 e$, $Z_2 e$ a distance $D\\approx R_1+R_2$ apart. With $R_i = r_0 A_i^{1/3}$ and $r_0 \\approx 1.5\\,\\mathrm{fm}$ (the 1930s nuclear-radius scale), take a near-symmetric split $A_1\\approx A_2\\approx 119$, $Z_1\\approx Z_2\\approx 46$: $$R \\approx 1.5\\,(119)^{1/3}\\,\\mathrm{fm} \\approx 1.5\\times 4.9 \\approx 7.4\\,\\mathrm{fm}, \\qquad D\\approx 2R \\approx 15\\,\\mathrm{fm}.$$ Using $e^2/(4\\pi\\varepsilon_0)\\approx 1.44\\,\\mathrm{MeV}\\cdot\\mathrm{fm}$, $$E_C = \\frac{Z_1 Z_2 e^2}{4\\pi\\varepsilon_0 D} \\approx \\frac{46\\times 46\\times 1.44}{15} \\approx \\frac{3046}{15}\\approx 200\\,\\mathrm{MeV}.$$ (A slightly smaller effective $D$, or a modestly asymmetric charge split, shifts the result by tens of MeV—still “c. $200\\,\\mathrm{MeV}$.”) After separation this electrostatic energy becomes fragment kinetic energy.",
+              "title": "Coulomb kinetic energy $\\sim 200\\,\\mathrm{MeV}$"
+            },
+            {
+              "type": "derivation",
+              "body": "Mid-table nuclei are more tightly bound per nucleon than uranium. Roughly, binding energy per nucleon rises from $\\sim 7.6\\,\\mathrm{MeV}$ near $A=238$ to $\\sim 8.5\\,\\mathrm{MeV}$ near $A\\sim 120$, a gain $\\Delta(\\mathrm{BE}/A)\\sim 0.9\\,\\mathrm{MeV}$. For $238$ nucleons, $$\\Delta E \\sim 238\\times 0.9 \\approx 210\\,\\mathrm{MeV}.$$ Equivalently (Frisch’s recollection of the Christmas calculation): the two fragment masses sum to about $0.2\\,m_p$ less than the parent; with $m_p c^2 \\approx 938\\,\\mathrm{MeV}$, $$0.2\\times 938\\approx 190\\,\\mathrm{MeV}\\approx 200\\,\\mathrm{MeV}.$$ Coulomb estimate and mass defect therefore match—energy conservation closes.",
+              "title": "Mass defect / packing fraction"
+            },
+            {
+              "type": "why",
+              "body": "Two independent bookkeepings (electrostatics of the split; Einstein mass–energy from packing fractions) agree. That agreement made the barium chemistry believable as physics, not laboratory contamination."
+            },
+            {
+              "type": "context",
+              "body": "Calling the process classical distinguishes it from Gamow $\\alpha$ tunnelling: the fragments are already outside each other’s strong-force range once the neck ruptures; Coulomb repulsion does the rest. Quantum corrections matter for the *barrier penetration* of deformation (treated later by Bohr–Wheeler), but not as a cascade of light-particle tunnels."
+            },
+            {
+              "type": "check",
+              "body": "Repeat $E_C$ for an asymmetric split $Z_1=56$, $Z_2=36$ with $A_1=140$, $A_2=96$ and the same $r_0=1.5\\,\\mathrm{fm}$. Is the result still of order $200\\,\\mathrm{MeV}$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aftermath",
+      "heading": "Fragment chains and reinterpreted “transuraniums”",
+      "blocks": [
+        {
+          "id": "af-1",
+          "label": "¶8",
+          "left": [
+            "After the split, uranium’s high neutron-to-proton ratio is too large for the lighter fragments; each side should $\\beta^-$-decay toward a stabler $N/Z$. If one fragment is a barium isotope, the other is krypton ($Z=92-56$), which might decay through Rb, Sr, and Y toward Zr. Some chains previously read as Ba–La–Ce might actually be Sr–Y–Zr chains."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Charge conservation: $Z_1+Z_2=92$ (ignoring prompt charged emission). Neutron-rich fragments lie above the valley of stability and cascade by $\\beta^-$ (raising $Z$, lowering $N$) until a stable isobar is reached."
+            },
+            {
+              "type": "why",
+              "body": "One fission event seeds *two* $\\beta$ chains—exploding the apparent multiplicity of “transuranium” periods without new elements beyond uranium."
+            },
+            {
+              "type": "forward",
+              "body": "Modern fission-yield curves peak near $A\\approx 95$ and $A\\approx 140$; Ba and Kr (or neighbouring pairs) are textbook asymmetric-fission products of $^{235}\\mathrm{U}$."
+            }
+          ]
+        },
+        {
+          "id": "af-2",
+          "label": "¶9–10",
+          "left": [
+            "It is possible—and, they judge, rather probable—that periods ascribed to elements beyond uranium are also light-element activities. From the chemistry, the two short periods (about $10\\,\\mathrm{s}$ and $40\\,\\mathrm{s}$) formerly assigned to $^{239}\\mathrm{U}$ might be masurium ($Z=43$, today’s technetium) isotopes decaying through Ru, Rh, Pd, and Ag toward Cd. Nuclear isomerism may then be unnecessary: different half-lives for the same chemical element can be different isotopes, since the two fragments need not share neutrons equally."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "“Masurium” was the then-current (contested) name for element 43; Segrè’s technetium identification came in 1937–38 from molybdenum bombardment, but the older name still appears in nuclear literature of 1939."
+            },
+            {
+              "type": "why",
+              "body": "This is the cleanup crew: once fission is admitted, the pre-1939 transuranium catalogue is largely reassigned to fission products. True $^{239}\\mathrm{U}$ remains as a separate, quieter story (next paragraph)."
+            },
+            {
+              "type": "check",
+              "body": "Why does unequal neutron sharing between fragments produce multiple isotopes of the *same* $Z$, hence multiple half-lives in one chemical fraction?"
+            }
+          ]
+        },
+        {
+          "id": "af-3",
+          "label": "¶11",
+          "left": [
+            "Thorium bombarded by neutrons yields activities once ascribed to radium and actinium isotopes; some half-lives match barium and lanthanum periods from uranium. Meitner and Frisch suggest thorium also fissions, sometimes into the same products. Isolating one such product from a *light* target (e.g. by neutron capture) would be especially decisive."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Thorium ($Z=90$) is another fissile actinide under fast neutrons; the parallel strengthens the liquid-drop claim that high-$Z$ nuclei sit near shape instability."
+            },
+            {
+              "type": "why",
+              "body": "A cross-check: identical fragment chemistry from two different parents is hard to reconcile with “near-$Z$” transmutation but natural for fission."
+            },
+            {
+              "type": "forward",
+              "body": "Cross-section and threshold differences among Th, $^{238}\\mathrm{U}$, and $^{235}\\mathrm{U}$ become central in Bohr–Wheeler and in wartime reactor/bomb physics."
+            }
+          ]
+        },
+        {
+          "id": "af-4",
+          "label": "¶12",
+          "left": [
+            "They note separately that the $24$-minute body chemically identified with uranium is probably genuine $^{239}\\mathrm{U}$, decaying to an eka-rhenium (element 93) that looks inactive but may decay slowly, perhaps by $\\alpha$ emission. Natural systematics suggest $^{239}\\mathrm{U}$ should give only one or two $\\beta$ decays—not the long chains that had puzzled them. Forming this body is a typical resonance process: the compound state lives perhaps a million times longer than a fission timescale. That state may correspond to a highly symmetric motion of nuclear matter that does not favour fission."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "This rescues one true “transuranium pathway”: $^{238}\\mathrm{U}(n,\\gamma)^{239}\\mathrm{U}\\xrightarrow{\\beta}{}^{239}\\mathrm{Np}$ (eka-rhenium). Plutonium ($^{239}\\mathrm{Pu}$) lies one more $\\beta$ down the chain—recognized fully only after 1940–41 work by McMillan, Abelson, Seaborg and others."
+            },
+            {
+              "type": "notation",
+              "body": "Resonance capture: a narrow compound-nucleus level (Bethe–Placzek) with lifetime $\\tau\\sim\\hbar/\\Gamma$. If $\\tau$ greatly exceeds the time for fission deformation, radiative capture (or other non-fission exits) can win for that entrance channel—here associated with a non-fissile mode of motion."
+            },
+            {
+              "type": "why",
+              "body": "The letter carefully *does not* throw away every uranium activity. Distinguishing real $^{239}\\mathrm{U}$ from fission-product impostors is part of making the new picture precise."
+            },
+            {
+              "type": "forward",
+              "body": "Frisch’s ionization-chamber experiment (same *Nature* issue) detected the $\\sim 100\\,\\mathrm{MeV}$-scale ionizing pulses expected from fragment kinetic energy—direct physical evidence that the liquid-drop energy estimate was not merely numerology."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

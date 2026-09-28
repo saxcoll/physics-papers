@@ -2,7 +2,223 @@
   "id": "bohr-wheeler-1939",
   "title": "The Mechanism of Nuclear Fission",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "partial",
+  "readerNote": "This page is a selected paraphrase in our own words — not the original text. Open Bohr and Wheeler, Phys. Rev. 56, 426–450 (1939) at https://doi.org/10.1103/PhysRev.56.426 alongside this reader. Coverage focuses on the introduction, liquid-drop deformation energy and the fissility parameter $Z^2/A$, and why $^{235}\\mathrm{U}$ and $^{238}\\mathrm{U}$ differ for slow neutrons.",
+  "missing": "Omitted (preferred for this ~25-page paper): §I quantitative energy-release tables and fragment charts; most of §II beyond the small-deformation / fissility arguments (large-deformation saddle shapes, irreversibility of fission vs fusion, tunneling lifetime estimates); all of §III (statistical fission widths, competition formulae, Breit–Wigner cross sections); most of §IV observational analysis beyond the thermal-fission isotope assignment (resonance capture details, fast-neutron thresholds for Th and Pa); §V secondary and delayed neutrons; §VI fission of other elements and charged-particle / photon excitation. Barrier heights and binding energies quoted here follow the paper’s 1939 estimates (e.g. $E_f\\sim6\\,\\mathrm{MeV}$, $(Z^2/A)_{\\mathrm{lim}}\\approx47.8$), which modern fits revise numerically while preserving the structure of the argument.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Bohr and Wheeler place Hahn–Strassmann’s discovery inside the compound-nucleus picture and the liquid-drop analogy already stressed by Meitner and Frisch.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "Fermi’s group had shown that neutrons can be captured by heavy nuclei, producing radioactive species — and, for uranium, nuclei heavier and more highly charged than any previously known. Follow-up work by Meitner, Hahn, and Strassmann, and by Curie and Savitch, led to Hahn and Strassmann’s finding that uranium also yields elements of much smaller atomic weight and charge. Meitner and Frisch named the process *fission* and compared it to a charged liquid drop splitting after an external disturbance. For the heaviest nuclei, they stressed, electrostatic repulsion largely cancels the short-range attractions that act like surface tension, so only a modest deformation energy is needed — while the subsequent division liberates a very large energy."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Winter 1938–39",
+              "body": "Hahn–Strassmann’s barium chemistry (1938–39) overturned the ‘transuranium’ interpretation of uranium + neutrons. Meitner and Frisch’s *Nature* note (1939) introduced the liquid-drop fission picture and the ~200 MeV energy scale; Bohr and Wheeler’s long paper (received June 1939) builds the quantitative mechanism."
+            },
+            {
+              "type": "why",
+              "body": "The introduction commits to two ingredients at once: (1) the liquid drop (surface tension vs Coulomb) as the *energetics* of splitting, and (2) the compound-nucleus cascade as the *kinetics* of how neutron capture leads to that split."
+            },
+            {
+              "type": "forward",
+              "body": "The Meitner–Frisch liquid-drop estimate is the immediate predecessor; this paper supplies the deformation barrier, the fissility parameter, and the isotope-dependent excitation that explains slow-neutron selectivity."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "The large energy release made fission directly observable: highly ionizing fragments (Frisch and others), chemical separation of the new nuclei by their range, characteristic beta activities, and neutron emission — some prompt with the split, some delayed and tied to later beta decays of the fragments."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "By mid-1939, Frisch’s ionization chamber, several U.S. and European groups, and chemical isolation of fission products had already confirmed that uranium really breaks into mid-mass fragments."
+            },
+            {
+              "type": "forward",
+              "body": "Prompt neutrons open the possibility of a chain reaction; delayed neutrons (treated later in the paper’s §V) become crucial for reactor control. This introduction only flags that both classes exist."
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "¶3–4",
+          "left": [
+            "In the compound-nucleus picture, a nuclear reaction proceeds in two steps: first a long-lived, highly excited compound system forms; then that system either emits radiation or disintegrates. For a heavy nucleus the competing disintegrations are neutron escape and — newly — fission. Neutron escape needs concentrating enough excitation on one particle at the surface; fission needs converting part of the shared excitation into deformation energy past a critical shape.",
+            "Competition among fission, neutron re-emission, and radiative capture shows up in how fission cross sections of thorium and uranium vary with neutron energy. The striking difference between those elements, Bohr and Wheeler argue, also fits this picture once one remembers that uranium has several isotopes: much of the observed fission can be ascribed to the rare isotope $^{235}\\mathrm{U}$, which, for a given neutron energy, forms a compound nucleus with higher excitation and lower stability against fission than the abundant isotope does."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Compound nucleus: target + projectile $\\to$ excited system $(Z,A)^*$, then decay. Branching is governed by partial widths $\\Gamma_f$, $\\Gamma_n$, $\\Gamma_\\gamma$ (fission, neutron emission, radiation). Fission requires excitation above a barrier $E_f$ set by the liquid-drop deformation energy."
+            },
+            {
+              "type": "why",
+              "title": "Why isotopes matter already in the intro",
+              "body": "Natural uranium is mostly $^{238}\\mathrm{U}$; $^{235}\\mathrm{U}$ is ~1/139 by abundance (Nier’s value, cited later). If thermal fission were ascribed to the abundant isotope, cross sections would be modest; attributing it to the rare isotope makes the *per-nucleus* cross section huge — and, as §IV shows, consistent with pairing and barrier heights."
+            },
+            {
+              "type": "check",
+              "body": "If fission and neutron re-emission compete, what should happen to the fission yield as the bombarding neutron energy rises well above both the fission barrier and the neutron binding energy? (Hint: more exit channels open for neutron emission.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deformation",
+      "heading": "§II. Liquid-drop deformation energy (selected)",
+      "intro": "The nucleus is compared to an incompressible charged drop. Surface energy resists deformation; Coulomb repulsion favors it. Their balance defines a fissility parameter and a critical energy $E_f$ to reach the fission saddle.",
+      "blocks": [
+        {
+          "id": "def-1",
+          "label": "¶ deformation",
+          "left": [
+            "Nuclear matter under strong short-range attraction is expected to oscillate much like a fluid sphere under surface tension. For heavy nuclei the large charge produces a long-range repulsion that largely offsets that restoring force — the effect Meitner and Frisch had emphasized. Bohr and Wheeler treat small deformations of a uniformly charged, incompressible drop of volume $\\tfrac{4}{3}\\pi R^3 = \\tfrac{4}{3}\\pi r_0^3 A$, charge $Ze$, and surface tension $O$, expanding the surface in Legendre modes."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Radius $R = r_0 A^{1/3}$. Surface energy of the sphere $\\sim 4\\pi R^2 O$. Coulomb self-energy of a uniformly charged sphere $\\sim \\tfrac{3}{5}(Ze)^2/R$. A quadrupole ($n=2$) elongation changes both; the *net* stiffness of that mode decides stability against fission-like distortions."
+            },
+            {
+              "type": "context",
+              "body": "Related contemporary calculations: Feenberg and Weizsäcker on spheroidal deformation energies; Frenkel independently treated stability against small deformations. Bohr–Wheeler’s distinctive contribution is tying the barrier height systematically to $Z^2/A$ and to the observed fission thresholds."
+            },
+            {
+              "type": "why",
+              "body": "Once fission is a passage over a *collective* deformation barrier, isotope and element differences become questions of surface vs Coulomb balance and of how much excitation a captured neutron deposits — not of mysterious nuclear chemistry unique to uranium."
+            }
+          ]
+        },
+        {
+          "id": "def-2",
+          "label": "eq. fissility",
+          "left": [
+            "For a small quadrupole distortion, the change in surface-plus-Coulomb energy is proportional to a factor of the form $\\{1 - (Z^2/A)/(Z^2/A)_{\\mathrm{lim}}\\}$. When $Z^2/A$ reaches the limiting value\n\n$$(Z^2/A)_{\\mathrm{lim}} = \\frac{10\\,(4\\pi/3)\\,r_0^3 O}{e^2},$$\n\nthe sphere becomes unstable against even infinitesimal $n=2$ deformations. With Feenberg’s revised semi-empirical constants ($r_0 \\approx 1.4\\times10^{-13}\\,\\mathrm{cm}$, $4\\pi r_0^2 O \\approx 14\\,\\mathrm{MeV}$), that limit lies only about 17% above $(92)^2/238$ for uranium — so Th and U sit near the cliff of Coulomb-driven instability."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Fissility parameter",
+              "body": "Define the dimensionless fissility\n\n$$x = \\frac{Z^2/A}{(Z^2/A)_{\\mathrm{lim}}}.$$\n\nModern nuclear physics still calls $x$ (or $Z^2/A$) the fissility; Bohr and Wheeler’s limiting ratio is the classical point where the quadrupole stiffness vanishes. Below that limit the sphere is stable for *small* distortions but can still fission over a finite barrier."
+            },
+            {
+              "type": "derivation",
+              "body": "Schematically: surface energy rises $\\propto \\alpha^2$ under elongation amplitude $\\alpha$; Coulomb energy *falls* $\\propto \\alpha^2$ because charge is farther apart on average. Net coefficient $\\propto (1-x)$. At $x=1$ the linear restoring force disappears; for $x$ slightly less than 1 a finite $\\alpha$ still reaches a saddle where the energy turns downhill toward scission."
+            },
+            {
+              "type": "check",
+              "body": "Compute $Z^2/A$ for $^{238}\\mathrm{U}$ ($Z=92$) and for $^{208}\\mathrm{Pb}$ ($Z=82$). Which is closer to a limiting value near $48$? Why does that matter for whether fission is a laboratory curiosity or a near-threshold process?"
+            }
+          ]
+        },
+        {
+          "id": "def-3",
+          "label": "¶ critical energy",
+          "left": [
+            "Even when $Z^2/A$ is below the limit, a large enough deformation lets Coulomb repulsion win: there is a critical (saddle) shape of unstable equilibrium. The energy needed to reach it — the critical fission energy $E_f$ — is the height of the pass on the deformation-energy surface. Dimensionally,\n\n$$E_f = 4\\pi r_0^2 O\\, A^{2/3}\\, f(x),$$\n\nwhere $f$ is a dimensionless function of the fissility $x$. Near $x\\to 1$, only a small distortion is needed and $f(x)$ vanishes as a power of $(1-x)$; at $x=0$ (no charge) the barrier is that of pulling the drop into two spheres in contact, $f(0)\\approx0.260$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Think of configuration space of shape coordinates: the spherical ground state sits in a well; the fission channel is a saddle (Fig. 3 of the paper). Classically, neutron capture is an impulse that starts a complicated oscillation; fission occurs if the system eventually crosses the saddle before radiating or boiling off a neutron."
+            },
+            {
+              "type": "derivation",
+              "body": "Near the instability limit Bohr and Wheeler expand the distortion energy to fourth order in the quadrupole amplitude (coupling in a hexadecapole correction), minimize, and obtain\n\n$$f(x) = \\frac{98}{135}(1-x)^2 - \\frac{11368}{34425}(1-x)^3 + \\cdots$$\n\nThey then interpolate between this near-$x=1$ result and the $x=0$ two-sphere value to draw $f(x)$ for heavy nuclei (their Fig. 4)."
+            },
+            {
+              "type": "why",
+              "body": "Writing $E_f$ as (surface energy scale)$\\times f(x)$ separates a slowly varying bulk factor from the sensitive dependence on $Z^2/A$. That is why neighboring isotopes can have noticeably different barriers even when $A$ barely changes."
+            }
+          ]
+        },
+        {
+          "id": "def-4",
+          "label": "¶ (Z²/A)lim ≈ 47.8",
+          "left": [
+            "Semi-empirical surface and Coulomb constants are too uncertain to fix $(Z^2/A)_{\\mathrm{lim}}$ precisely, so the authors calibrate from fission itself. From the observations they estimate $E_f \\approx 6\\,\\mathrm{MeV}$ for $^{239}\\mathrm{U}$. Matching that height on their $f(x)$ curve gives $x\\approx0.74$, and therefore\n\n$$(Z^2/A)_{\\mathrm{lim}} = \\frac{(92)^2/239}{0.74} \\approx 47.8.$$\n\nWith that scale they read off barriers for other Th and U isotopes; protactinium is singled out as especially interesting. Using Feenberg’s $4\\pi r_0^2 O \\approx 14\\,\\mathrm{MeV}$ then yields $r_0 \\approx 1.47\\times10^{-13}\\,\\mathrm{cm}$ — an independent check on the nuclear radius."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern fits often quote a limiting fissility near $Z^2/A \\sim 50$ rather than $47.8$; the 1939 number is an empirical calibration to then-available thresholds and mass formulae. The *structure* — barrier height collapsing as $x\\to1$ — is what survives."
+            },
+            {
+              "type": "forward",
+              "body": "The same liquid-drop saddle underlies later fission-barrier systematics, the actinide fission landscape, and the idea of a ‘island of stability’ where shell corrections (absent from the pure drop) raise barriers again at still higher $Z$."
+            },
+            {
+              "type": "check",
+              "body": "If $E_f \\approx 4\\pi r_0^2 O\\,A^{2/3}\\,f(x)$ and the surface energy $4\\pi r_0^2 O\\,A^{2/3}$ is a few hundred MeV for $A\\sim235$, how small must $f(x)$ be to give $E_f\\sim6\\,\\mathrm{MeV}$? Does that match $x$ being a large fraction of 1?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotopes",
+      "heading": "Why $^{235}\\mathrm{U}$ and $^{238}\\mathrm{U}$ differ for slow neutrons (selected from §IV)",
+      "intro": "Thermal fission in natural uranium is assigned to the rare isotope $^{235}\\mathrm{U}$. The decisive physics is odd–even (pairing) binding of the captured neutron relative to the fission barrier of the compound nucleus.",
+      "blocks": [
+        {
+          "id": "iso-1",
+          "label": "¶ thermal fission",
+          "left": [
+            "Thermal neutrons on uranium produce a rich set of fission-fragment activities, with a fission cross section (averaged over the natural isotopic mix) of order $2$–$3\\times10^{-24}\\,\\mathrm{cm}^2$ — comparable to radiative capture. That effect cannot come mainly from $^{238}\\mathrm{U}$: neutrons of a few tens of eV that resonantly capture on $^{238}\\mathrm{U}$ yield the familiar 23-minute uranium activity *without* the fission-period complex, so for slow neutrons $\\Gamma_f$ on that compound system is far smaller than $\\Gamma_\\gamma$. Bohr had already argued that almost all thermal fission must therefore belong to a rarer isotope; the detailed cross-section and level-spacing estimates here assign it to\n\n$$^{235}\\mathrm{U} + n \\to {}^{236}\\mathrm{U}^* \\to \\text{fission}.$$"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Nier’s abundances: $^{235}\\mathrm{U}/^{238}\\mathrm{U} \\approx 1/139$, $^{234}\\mathrm{U}$ still rarer. Multiplying the mix-averaged thermal fission cross section by ~139 gives a huge *isotopic* cross section for $^{235}\\mathrm{U}$ — consistent with fission dominating over radiation when many overlapping compound levels are open."
+            },
+            {
+              "type": "why",
+              "body": "Separating isotopes in the argument matters: without it, one would wrongly conclude that ‘uranium’ as a whole has a low fission barrier for thermal neutrons. The barrier story is about the *compound* nucleus formed after capture."
+            },
+            {
+              "type": "forward",
+              "body": "This isotope assignment is the theoretical backbone of later enrichment and of reactor design: slow-neutron chain reactions run on $^{235}\\mathrm{U}$; $^{238}\\mathrm{U}$ is fertile (captures to $^{239}\\mathrm{U} \\to \\cdots \\to ^{239}\\mathrm{Pu}$) and fissions mainly with fast neutrons."
+            }
+          ]
+        },
+        {
+          "id": "iso-2",
+          "label": "¶ odd–even",
+          "left": [
+            "The reason $^{235}\\mathrm{U}$ fissions with slow neutrons while $^{238}\\mathrm{U}$ does not is a pairing / odd–even effect on the excitation available after capture. Capture on odd-$A$ $^{235}\\mathrm{U}$ forms even–even $^{236}\\mathrm{U}$, releasing a large neutron separation energy (Table III of the paper: about $6.4\\,\\mathrm{MeV}$). Capture on even–even $^{238}\\mathrm{U}$ forms odd-$A$ $^{239}\\mathrm{U}$, with a smaller separation energy (about $5.2$–$5.4\\,\\mathrm{MeV}$). The fission barrier $E_f$ for these heavy compound nuclei is of order $6\\,\\mathrm{MeV}$ and is if anything slightly *higher* for the heavier isotope. Thus thermal capture on $^{235}\\mathrm{U}$ leaves $^{236}\\mathrm{U}^*$ above the barrier, while thermal capture on $^{238}\\mathrm{U}$ leaves $^{239}\\mathrm{U}^*$ below it — so $^{238}\\mathrm{U}$ needs fast neutrons to fission."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "After capture of a neutron with kinetic energy $K_n\\approx0$ (thermal),\n\n$$E^* \\approx S_n(\\text{compound}),$$\n\nthe neutron separation energy of the compound nucleus. Fission is open when $E^* \\gtrsim E_f$. Pairing: even–even nuclei are more tightly bound, so $S_n$ into an even–even compound nucleus is larger by roughly the pairing gap than $S_n$ into an odd-$A$ compound nucleus."
+            },
+            {
+              "type": "derivation",
+              "body": "Schematic numbers (1939 Table III order of magnitude):\n\n- $^{235}\\mathrm{U}+n \\to ^{236}\\mathrm{U}^*$: $E^*\\sim6.4\\,\\mathrm{MeV}$, $E_f\\lesssim6\\,\\mathrm{MeV}$ $\\Rightarrow$ fission competes strongly with $\\gamma$ emission.\n- $^{238}\\mathrm{U}+n \\to ^{239}\\mathrm{U}^*$: $E^*\\sim5.3\\,\\mathrm{MeV}$, $E_f\\sim6\\,\\mathrm{MeV}$ $\\Rightarrow$ $E^*<E_f$; need $K_n \\gtrsim E_f - S_n$ (about $1\\,\\mathrm{MeV}$ scale) before fission opens against neutron re-emission."
+            },
+            {
+              "type": "check",
+              "body": "Same logic for thorium: $^{232}\\mathrm{Th}$ is even–even. Do you expect a large thermal fission cross section, or only a fast-neutron threshold? How does that compare with the paper’s remarks on Th vs U?"
+            },
+            {
+              "type": "forward",
+              "body": "The odd–even fissility pattern — odd-$N$ targets easier to fission with slow neutrons — remains a standard rule of thumb in actinide physics and in explanations of why $^{239}\\mathrm{Pu}$ and $^{233}\\mathrm{U}$ (like $^{235}\\mathrm{U}$) are ‘fissile’ while $^{238}\\mathrm{U}$ and $^{232}\\mathrm{Th}$ are ‘fertile’."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

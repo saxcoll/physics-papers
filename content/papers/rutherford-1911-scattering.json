@@ -2,7 +2,570 @@
   "id": "rutherford-1911-scattering",
   "title": "The Scattering of α and β Particles by Matter and the Structure of the Atom",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original from Philosophical Magazine 21 (1911), 669–688 (US public domain). Text cleaned from public-domain scans (Taylor & Francis reprint PDF / ChemTeam transcription of the Phil. Mag. pages); Greek letters normalized to α/β; display equations restored in KaTeX where the scan had broken OCR. Footnotes folded into the commentary. Geiger–Marsden follow-up data (1913) are noted where Rutherford anticipates them.",
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "§ 1. Introduction",
+      "intro": "Large-angle α scattering cannot be a pile-up of tiny Thomson deflections. Rutherford poses single scattering from an intense central field.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1",
+          "left": [
+            "It is well known that the α and β particles suffer deflexions from their rectilinear paths by encounters with atoms of matter. This scattering is far more marked for the β than for the α particle on account of the much smaller momentum and energy of the former particle. There seems to be no doubt that such swiftly moving particles pass through the atoms in their path, and that the deflexions observed are due to the strong electric field traversed within the atomic system."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "By 1911 α and β rays were established as helium nuclei and electrons (roughly). Both are deflected inside matter — so atoms are mostly empty enough to traverse, yet contain strong fields."
+            },
+            {
+              "type": "notation",
+              "body": "α: charge $+2e$, mass $\\approx 4m_p$; β: charge $-e$, mass $m_e$. Momentum $p=mv$ and kinetic energy $K$ of an α are far larger than those of a typical β of the same speed class Rutherford has in mind — hence smaller deflection angles for α at equal impact parameter."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶2",
+          "left": [
+            "It has generally been supposed that the scattering of a pencil of α or β rays in passing through a thin plate of matter is the result of a multitude of small scatterings by the atoms of matter traversed. The observations, however, of Geiger and Marsden on the scattering of α rays indicate that some of the α particles must suffer a deflexion of more than a right angle at a single encounter. They found, for example, that a small fraction of the incident α particles, about 1 in 20,000, were turned through an average angle of 90° in passing through a layer of gold-foil about $0.00004$ cm. thick, which was equivalent in stopping-power of the α particle to $1.6$ millimetres of air. Geiger showed later that the most probable angle of deflexion for a pencil of α particles traversing a gold foil of this thickness was about $0°.87$. A simple calculation based on the theory of probability shows that the chance of an α particle being deflected through $90°$ is vanishingly small. In addition, it will be seen later that the distribution of the α particles for various angles of large deflexion does not follow the probability law to be expected if such large deflexions are made up of a large number of small deviations."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Geiger & Marsden, *Proc. Roy. Soc.* A 82 (1909) 495: ~1 in 8000 α particles from RaC rebound from a thick Pt plate; for thin Au foil ~1 in 20,000 at ~90°. Geiger, *Proc. Roy. Soc.* A 83 (1910) 492: most probable deflection through that foil is under a degree.",
+              "title": "Geiger–Marsden 1909"
+            },
+            {
+              "type": "why",
+              "body": "Multiple small scatters (compound scattering) cannot produce rare ~90° events at the observed rate — the Gaussian tail is far too small. That forces the *single-encounter* hypothesis."
+            },
+            {
+              "type": "check",
+              "body": "If the rms single-atom deflection is $\\theta_1\\sim 0°.01$ and $N$ encounters give $\\theta_{\\mathrm{rms}}\\sim\\theta_1\\sqrt{N}\\sim 1°$, estimate $N$ and the probability of a $90°$ compound deflection. Is it compatible with $1/20000$?"
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶3",
+          "left": [
+            "It seems reasonable to suppose that the deflexion through a large angle is due to a single atomic encounter, for the chance of a second encounter of a kind to produce a large deflexion must in most cases be exceedingly small. A simple calculation shows that the atom must be a seat of an intense electric field in order to produce such a large deflexion at a single encounter."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "One hard scatter ≫ two successive hard scatters when the single-scatter probability per foil is $\\ll 1$. The field that can turn an α by $90°$ in one pass must be enormous — pointing to a concentrated charge."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "¶4–5",
+          "left": [
+            "Recently Sir J. J. Thomson has put forward a theory to explain the scattering of electrified particles in passing through small thicknesses of matter. The atom is supposed to consist of a number $N$ of negatively charged corpuscles, accompanied by an equal quantity of positive electricity uniformly distributed throughout a sphere. The deflexion of a negatively electrified particle in passing through the atom is ascribed to two causes—(1) the repulsion of the corpuscles distributed through the atom, and (2) the attraction of the positive electricity in the atom. The deflexion of the particle in passing through the atom is supposed to be small, while the average deflexion after a large number $m$ of encounters was taken as $\\sqrt{m}\\,\\theta$, where $\\theta$ is the average deflexion due to a single atom. It was shown that the number $N$ of the electrons within the atom could be deduced from observations of the scattering of electrified particles. The accuracy of this theory of compound scattering was examined experimentally by Crowther in a later paper. His results apparently confirmed the main conclusions of the theory, and he deduced, on the assumption that the positive electricity was continuous, that the number of electrons in an atom was about three times its atomic weight.",
+            "The theory of Sir J. J. Thomson is based on the assumption that the scattering due to a single atomic encounter is small, and the particular structure assumed for the atom does not admit of a very large deflexion of an α particle in traversing a single atom, unless it be supposed that the diameter of the sphere of positive electricity is minute compared with the diameter of the sphere of influence of the atom."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Thomson's 1904/1910 atom: $+Ne$ smeared over a sphere of atomic radius $\\sim 10^{-8}$ cm, with $N$ electrons inside. Crowther (*Proc. Roy. Soc.* A 84, 1910) fitted β scattering to that compound-scattering picture and got $N\\approx 3A$ — later superseded.",
+              "title": "Plum pudding"
+            },
+            {
+              "type": "why",
+              "body": "Rutherford's punchline: a diffuse positive sphere cannot produce rare large-angle α scatters unless that sphere shrinks to nuclear size. The large-angle data force a *concentrated* charge."
+            }
+          ]
+        },
+        {
+          "id": "s1-5",
+          "label": "¶6",
+          "left": [
+            "Since the α and β particles traverse the atom, it should be possible from a close study of the nature of the deflexion to form some idea of the constitution of the atom to produce the effects observed. In fact, the scattering of high-speed charged particles by the atoms of matter is one of the most promising methods of attack of this problem. The development of the scintillation method of counting single α particles affords unusual advantages of investigation, and the researches of H. Geiger by this method have already added much to our knowledge of the scattering of α rays by matter."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Scattering as a probe of subatomic structure — the programme that leads through Geiger–Marsden 1913 angular distributions to Mott scattering, Rutherford backscattering analysis, and ultimately deep inelastic scattering."
+            },
+            {
+              "type": "context",
+              "body": "ZnS scintillation counting (Crookes, Regener, Rutherford–Geiger) made single-α statistics possible — essential for rare large-angle events."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. Single scattering by a central charge",
+      "intro": "Nuclear atom model; hyperbolic Coulomb orbit; impact parameter vs scattering angle.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶1",
+          "left": [
+            "We shall first examine theoretically the single encounters with an atom of simple structure, which is able to produce large deflexions of an α particle, and then compare the deductions from the theory with the experimental data available.",
+            "*(Footnote.)* The deviation of a particle throughout a considerable angle from an encounter with a single atom will in this paper be called \"single\" scattering. The deviation of a particle resulting from a multitude of small deviations will be termed \"compound\" scattering."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Single scattering** = one hard Coulomb encounter. **Compound scattering** = random walk of many soft encounters (Thomson). Modern language often says \"plural\" or \"multiple\" scattering for the compound case."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "¶2",
+          "left": [
+            "Consider an atom which contains a charge $\\pm Ne$ at its centre surrounded by a sphere of electrification containing a charge $\\mp Ne$ supposed uniformly distributed throughout a sphere of radius $R$. $e$ is the fundamental unit of charge, which in this paper is taken as $4.65\\times 10^{-10}$ E.S. unit. We shall suppose that for distances less than $10^{-12}$ cm. the central charge and also the charge on the α particle may be supposed to be concentrated at a point. It will be shown that the main deductions from the theory are independent of whether the central charge is supposed to be positive or negative. For convenience, the sign will be assumed to be positive. The question of the stability of the atom proposed need not be considered at this stage, for this will obviously depend upon the minute structure of the atom, and on the motion of the constituent charged parts."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Nuclear charge $+Ne$ (Rutherford's $N$ is today's atomic number $Z$), neutralizing cloud $-Ne$ in radius $R\\sim 10^{-8}$ cm. Point-charge approximation for $r\\lesssim 10^{-12}$ cm. His $e=4.65\\times 10^{-10}$ esu is close to the modern $4.80\\times 10^{-10}$ esu."
+            },
+            {
+              "type": "why",
+              "body": "Stability is deferred — classically a static nucleus+electrons radiates. Bohr 1913 will supply quantum stationary states. Sign of the nucleus is left open until the end of the paper."
+            },
+            {
+              "type": "forward",
+              "body": "This is the nuclear atom. Bohr's 1913 trilogy starts from exactly this model."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "¶3–4",
+          "left": [
+            "In order to form some idea of the forces required to deflect an α particle through a large angle, consider an atom containing a positive charge $Ne$ at its centre, and surrounded by a distribution of negative electricity $Ne$ uniformly distributed within a sphere of radius $R$. The electric force $X$ and the potential $V$ at a distance $r$ from the centre of an atom for a point inside the atom are given by\n\n$$X = Ne\\left(\\frac{1}{r^2}-\\frac{r}{R^3}\\right),\\qquad V = Ne\\left(\\frac{1}{r}-\\frac{3}{2R}+\\frac{r^2}{2R^3}\\right).$$",
+            "Suppose an α particle of mass $m$, velocity $u$ and charge $E$ shot directly towards the centre of the atom. It will be brought to rest at a distance $b$ from the centre given by\n\n$$\\tfrac12 m u^2 = Ne\\,E\\left(\\frac{1}{b}-\\frac{3}{2R}+\\frac{b^2}{2R^3}\\right).$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Uniform sphere of charge $-Ne$ plus point $+Ne$: inside, Gauss's law gives $E_r = Ne(1/r^2 - r/R^3)$ (esu). Potential follows by integrating $E_r=-\\mathrm{d}V/\\mathrm{d}r$ with $V(\\infty)=0$ matching at $r=R$. Head-on: convert KE to PE at turning point $r=b$."
+            },
+            {
+              "type": "notation",
+              "body": "Rutherford's $E$ is the α charge ($=+2e$ in magnitude for an α). Modern closest-approach distance for a head-on collision with a bare nucleus: in esu, $b\\approx 2NeE/(mu^2)$ when $b\\ll R$."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "¶5",
+          "left": [
+            "It will be seen that $b$ is an important quantity in later calculations. Assuming that the central charge is $100e$, it can be calculated that the value of $b$ for an α particle of velocity $2.09\\times 10^9$ cms. per second is about $3.4\\times 10^{-12}$ cm. In this calculation $b$ is supposed to be very small compared with $R$. Since $R$ is supposed to be of the order of the radius of the atom, viz. $10^{-8}$ cm., it is obvious that the α particle before being turned back penetrates so close to the central charge that the field due to the uniform distribution of negative electricity may be neglected. In general, a simple calculation shows that for all deflexions greater than a degree, we may without sensible error suppose the deflexion due to the field of the central charge alone. Possible single deviations due to the negative electricity, if distributed in the form of corpuscles, are not taken into account at this stage of the theory. It will be shown later that its effect is in general small compared with that due to the central field."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "With $b\\ll R$, drop cloud terms: $$\\tfrac12 mu^2 \\approx \\frac{NeE}{b}\\quad\\Rightarrow\\quad b = \\frac{2NeE}{mu^2}.$$ For $N=100$, $u=2.09\\times 10^9$ cm/s he quotes $b\\approx 3.4\\times 10^{-12}$ cm — four orders inside $R\\sim 10^{-8}$ cm."
+            },
+            {
+              "type": "why",
+              "body": "Large-angle scattering \"sees\" only the nucleus; the electron cloud is a soft spectator. That is why nuclear charge can be read off from large-angle rates."
+            },
+            {
+              "type": "check",
+              "body": "Estimate $b$ with modern constants for 5 MeV α on Au ($Z=79$). Compare with nuclear radius $\\sim 7$ fm. Are we probing the Coulomb field outside the nucleus?"
+            }
+          ]
+        },
+        {
+          "id": "s2-5",
+          "label": "¶6–7",
+          "left": [
+            "Consider the passage of a positive electrified particle close to the centre of an atom. Supposing that the velocity of the particle is not appreciably changed by its passage through the atom, the path of the particle under the influence of a repulsive force varying inversely as the square of the distance will be an hyperbola with the centre of the atom $S$ as the external focus. Suppose the particle enters in the direction PO and escapes along OP$'$. OP and OP$'$ make equal angles with the line SA, where A is the apse of the hyperbola. Let $p=SN$ be the perpendicular distance from the centre on the direction of initial motion of the particle (the impact parameter).",
+            "Let angle POA $=\\theta$. Let $V$ be the velocity of the particle on entering the atom and $v$ its velocity at A. From angular momentum, $p V = (\\mathrm{SA})\\, v$. From conservation of energy,\n\n$$\\tfrac12 m V^2 = \\tfrac12 m v^2 + \\frac{NeE}{\\mathrm{SA}},$$\n\nhence $v^2 = V^2\\bigl(1 - b/\\mathrm{SA}\\bigr)$. Since the eccentricity is $\\sec\\theta$,\n\n$$\\mathrm{SA} = p\\,\\csc\\theta\\,(1+\\cos\\theta) = p\\cot(\\theta/2).$$\n\nThen $p^2 = \\mathrm{SA}(\\mathrm{SA}-b)$ yields $$b = 2p\\cot\\theta.$$ The angle of deviation $\\phi$ of the particle is $\\pi-2\\theta$, and\n\n$$\\cot\\frac{\\phi}{2} = \\frac{2p}{b}. \\qquad(1)$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Repulsive $1/r^2$ force ⇒ Kepler hyperbola with nucleus at the external focus. Geometry: scattering angle $\\phi=\\pi-2\\theta$ where $\\theta$ is the angle from asymptote to apse line. Eccentricity $\\varepsilon=\\sec\\theta$. Relating periapsis distance to impact parameter $p$ and distance of closest approach $b=2NeE/(mV^2)$ gives the textbook relation $$b = 2p\\cot(\\phi/2)\\quad\\Leftrightarrow\\quad \\tan\\frac{\\phi}{2}=\\frac{b}{2p}.$$\n\n(Rutherford writes $\\cot(\\phi/2)=2p/b$ — same statement.)",
+              "title": "Hyperbolic orbit → Rutherford formula"
+            },
+            {
+              "type": "notation",
+              "body": "Modern symbols: impact parameter $b_{\\mathrm{imp}}$ (his $p$), distance of closest approach in head-on collision $d$ (his $b$), scattering angle $\\theta$ (his $\\phi$). Differential cross section will be $\\mathrm{d}\\sigma/\\mathrm{d}\\Omega \\propto 1/\\sin^4(\\theta/2)$."
+            },
+            {
+              "type": "check",
+              "body": "From $\\cot(\\phi/2)=2p/b$, verify the table: $p/b=1\\Rightarrow\\phi=53°$; $p/b=1/2\\Rightarrow\\phi=90°$; $p/b=1/8\\Rightarrow\\phi=152°$."
+            }
+          ]
+        },
+        {
+          "id": "s2-6",
+          "label": "table",
+          "left": [
+            "For illustration, the angle of deviation $\\phi$ for different values of $p/b$ is shown in the following table:\n\n- $p/b = 10,\\ 5,\\ 2,\\ 1,\\ 0.5,\\ 0.25,\\ 0.125$\n- $\\phi = 5°.7,\\ 11°.4,\\ 28°,\\ 53°,\\ 90°,\\ 127°,\\ 152°$"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Even $p\\sim b$ already gives $\\phi\\sim 50°$–$90°$. Large angles require impact parameters of nuclear size — hence the tiny solid angle and the $1$ in $10^4$ rates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Probability of single deflexion through any angle",
+      "intro": "From impact-parameter geometry to the $\\csc^4(\\phi/2)$ intensity law.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "¶1–3",
+          "left": [
+            "Suppose a pencil of electrified particles to fall normally on a thin screen of matter of thickness $t$. With the exception of the few particles which are scattered through a large angle, the particles are supposed to pass nearly normally through the plate with only a small change of velocity. Let $n=$ number of atoms in unit volume of material. Then the number of collisions of the particle with the atom of radius $R$ is $\\pi R^2 n t$ in the thickness $t$.",
+            "The probability $m$ of entering an atom within a distance $p$ of its centre is $$m=\\pi p^2 n t.$$ The chance $\\mathrm{d}m$ of striking within radii $p$ and $p+\\mathrm{d}p$ is $$\\mathrm{d}m = 2\\pi p\\, n t\\,\\mathrm{d}p = \\frac{\\pi}{4} n t b^2 \\cot\\frac{\\phi}{2}\\,\\csc^2\\frac{\\phi}{2}\\,\\mathrm{d}\\phi,\\qquad(2)$$ since $\\cot(\\phi/2)=2p/b$. The value of $\\mathrm{d}m$ gives the fraction of the total number of particles which are deflected between $\\phi$ and $\\phi+\\mathrm{d}\\phi$.",
+            "*(Footnote.)* A simple consideration shows that the deflexion is unaltered if the forces are attractive instead of repulsive."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Ring cross section $2\\pi p\\,\\mathrm{d}p$. Substitute $p=(b/2)\\cot(\\phi/2)$: $$\\mathrm{d}p = -\\frac{b}{4}\\csc^2\\frac{\\phi}{2}\\,\\mathrm{d}\\phi.$$ Absolute value and the Jacobian produce eq. (2). Integrating $\\phi\\to\\pi$ gives the cumulative $$P(>\\phi)=\\frac{\\pi}{4} n t b^2 \\cot^2\\frac{\\phi}{2}.\\qquad(3)$$"
+            },
+            {
+              "type": "why",
+              "body": "Attractive vs repulsive hyperbolae give the same $|\\phi|(p)$ for a pure Coulomb field — Rutherford cannot yet sign the nucleus from the angular law alone."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "¶4–5",
+          "left": [
+            "The fraction of particles deflected through an angle greater than $\\phi$ is $$P = \\frac{\\pi}{4} n t b^2 \\cot^2\\frac{\\phi}{2}.\\qquad(3)$$ Between $\\phi_1$ and $\\phi_2$, $$P = \\frac{\\pi}{4} n t b^2\\Bigl(\\cot^2\\frac{\\phi_1}{2}-\\cot^2\\frac{\\phi_2}{2}\\Bigr).\\qquad(4)$$",
+            "For comparison with scintillation counts on a screen of constant area at distance $r$, if $Q$ is the total number of incident particles, the number $y$ per unit area deflected through angle $\\phi$ is $$y = \\frac{Q\\,\\mathrm{d}m}{2\\pi r^2\\sin\\phi\\,\\mathrm{d}\\phi} = \\frac{n t b^2 Q}{16 r^2}\\csc^4\\frac{\\phi}{2}.\\qquad(5)$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Solid angle of a ring: $\\mathrm{d}\\Omega = 2\\pi\\sin\\phi\\,\\mathrm{d}\\phi$. Number per unit area on a sphere of radius $r$ is $Q\\,\\mathrm{d}m/(r^2\\mathrm{d}\\Omega)$. Using $\\mathrm{d}m$ from (2) and the identity $\\sin\\phi = 2\\sin(\\phi/2)\\cos(\\phi/2)$ yields $$\\frac{\\mathrm{d}\\sigma}{\\mathrm{d}\\Omega} = \\left(\\frac{NeE}{2mu^2}\\right)^2\\frac{1}{\\sin^4(\\phi/2)} = \\frac{b^2}{16}\\csc^4\\frac{\\phi}{2},$$ hence (5).",
+              "title": "The $\\csc^4(\\phi/2)$ law"
+            },
+            {
+              "type": "forward",
+              "body": "Equation (5) is the Rutherford differential cross section — still the first approximation for Coulomb scattering, and the template for Mott (spin) and Rutherford backscattering spectrometry."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "¶6",
+          "left": [
+            "Since $b=2NeE/mu^2$, we see from this equation that the number of α particles (scintillations) per unit area of zinc sulphide screen at a given distance $r$ from the point of incidence of the rays is proportional to (1) $\\csc^4(\\phi/2)$ or $1/\\phi^4$ if $\\phi$ be small; (2) thickness of scattering material $t$ provided this is small; (3) magnitude of central charge $Ne$; (4) and is inversely proportional to $(mu^2)^2$, or to the fourth power of the velocity if $m$ be constant."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern checklist for Rutherford scattering rate: $$\\frac{\\mathrm{d}N}{\\mathrm{d}\\Omega}\\propto \\frac{n t\\, Z^2 e^4}{K^2}\\,\\frac{1}{\\sin^4(\\theta/2)},$$ with $K=\\tfrac12 mu^2$. Linear in $t$ (thin target), $Z^2$, and $1/K^2$."
+            },
+            {
+              "type": "check",
+              "body": "At small $\\phi$, $\\csc(\\phi/2)\\approx 2/\\phi$, so $\\csc^4(\\phi/2)\\propto 1/\\phi^4$. Does Geiger's small-angle work show that power?"
+            }
+          ]
+        },
+        {
+          "id": "s3-4",
+          "label": "¶7–8",
+          "left": [
+            "In these calculations it is assumed that the α particles scattered through a large angle suffer only one large deflexion. For this to hold, it is essential that the thickness of the scattering material should be so small that the chance of a second encounter involving another large deflexion is very small. If, for example, the probability of a single deflexion $\\phi$ in passing through a thickness $t$ is $1/1000$, the probability of two successive deflexions each of value $\\phi$ is $1/10^6$ and is negligibly small.",
+            "The angular distribution of the α particles scattered from a thin metal sheet affords one of the simplest methods of testing the general correctness of this theory of single scattering. This has been done recently for α rays by Dr. Geiger, who found that the distribution for particles deflected between $30°$ and $150°$ from a thin gold-foil was in substantial agreement with the theory. A more detailed account of these and other experiments to test the validity of the theory will be published later."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Geiger's preliminary Manchester check (1910–11) already favoured $\\csc^4(\\phi/2)$. The definitive Geiger–Marsden angular map appears in *Phil. Mag.* 25 (1913) 604–620 — after this paper."
+            },
+            {
+              "type": "forward",
+              "body": "Geiger & Marsden 1913 confirm eq. (5) over a wide angular range and extract $N\\approx Z$ for Au."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. Alteration of velocity in an atomic encounter",
+      "intro": "Elastic recoil corrections — tiny for gold, measurable for aluminium.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "¶1–3",
+          "left": [
+            "It has so far been assumed that an α or β particle does not suffer an appreciable change of velocity as the result of a single atomic encounter resulting in a large deflexion of the particle. The effect of such an encounter in altering the velocity of the particle can be calculated on certain assumptions. It is supposed that only two systems are involved, viz. the swiftly moving particle and the atom which it traverses supposed initially at rest. It is supposed that the principle of conservation of momentum and of energy applies, and that there is no appreciable loss of energy or momentum by radiation.",
+            "Let $m$ be the mass of the particle, $\\nu_1$ its velocity of approach, $\\nu_2$ its velocity of recession, $M$ the mass of the atom, and $V$ the recoil velocity of the atom. With $\\phi$ the laboratory scattering angle, momentum and energy give $$(MV)^2 = (m\\nu_1)^2+(m\\nu_2)^2-2m^2\\nu_1\\nu_2\\cos\\phi,\\qquad MV^2 = m\\nu_1^2 - m\\nu_2^2.$$ Writing $K=M/m$ and $\\nu_2=\\rho\\nu_1$ ($\\rho<1$), these determine $\\rho(\\phi,K)$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Elastic two-body kinematics in the lab frame. For $M\\gg m$ (gold), $\\rho\\approx 1$ even at $\\phi=90°$. For aluminium ($K\\approx 6.75$), a $90°$ α scatter drops speed by $\\sim 14\\%$ — and range $\\propto u^3$ amplifies that."
+            },
+            {
+              "type": "why",
+              "body": "Justifies treating the α energy as constant for heavy targets when deriving the angular law; flags light-target corrections for later (hydrogen, helium)."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "¶4–5",
+          "left": [
+            "Consider the case of an α particle of atomic weight 4, deflected through an angle of $90°$ by an encounter with an atom of gold of atomic weight 197. Since $K=49$ nearly, the velocity of the particle is reduced only about 2 per cent. by the encounter. In the case of aluminium $K=27/4$ and for $\\phi=90°$, $\\rho=0.86$.",
+            "It is seen that the reduction of velocity of the α particle becomes marked on this theory for encounters with the lighter atoms. Since the range of an α particle in air or other matter is approximately proportional to the cube of the velocity, it follows that an α particle of range 7 cms. has its range reduced to 4.5 cms. after incurring a single deviation of $90°$ in traversing an aluminium atom. This is of a magnitude to be easily detected experimentally. Since the value of $K$ is very large for an encounter of a β particle with an atom, the reduction of velocity on this formula is very small. Some very interesting cases of the theory arise in considering the changes of velocity and the distribution of scattered particles when the α particle encounters a light atom, for example a hydrogen or helium atom. A discussion of these and similar cases is reserved until the question has been examined experimentally."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "Range $\\propto u^3$: if $\\rho=0.86$, new range / old $=\\rho^3\\approx 0.64$. For 7 cm → $\\approx 4.5$ cm — matches Rutherford's arithmetic."
+            },
+            {
+              "type": "forward",
+              "body": "α–H and α–He kinematics become Blackett's cloud-chamber collisions and, later, Rutherford's 1919 nitrogen disintegration work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "heading": "§ 5. Comparison of single and compound scattering",
+      "intro": "When the scattered fraction is small, single scattering dominates the high-angle tail.",
+      "blocks": [
+        {
+          "id": "s5-1",
+          "label": "¶1–4",
+          "left": [
+            "Before comparing the results of theory with experiment, it is desirable to consider the relative importance of single and compound scattering in determining the distribution of the scattered particles. Since the atom is supposed to consist of a central charge surrounded by a uniform distribution of the opposite sign through a sphere of radius $R$, the chance of encounters with the atom involving small deflexions is very great compared with the chance of a single large deflexion.",
+            "Thomson's average small deflexion for a uniform positive sphere of charge $Ne$ and radius $R$ was of order $\\phi_1\\sim NeE/(mu^2 R)$. For Rutherford's central-charge atom the average *small* deflexion (excluding the hard core of large angles) is $$\n\\phi_1 = \\frac{3\\pi b}{8R},\n$$ three times Thomson's value for the same $Ne$. Combining with soft electron scatters, the electron term is small for heavy atoms ($N\\sim 100$)."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Small-angle impulse $\\Delta p_\\perp = \\int F_\\perp\\mathrm{d}t$ with the interior/exterior field of §2, averaged over impact parameters $p\\sim R$ but cutting out $p\\lesssim b$. Result: $\\langle\\theta\\rangle = 3\\pi b/(8R)$."
+            },
+            {
+              "type": "why",
+              "body": "Even the soft scattering is larger for a point nucleus than for Thomson's pudding — but the *qualitative* novelty is the hard single-scatter tail, not the rms soft angle."
+            }
+          ]
+        },
+        {
+          "id": "s5-2",
+          "label": "¶5–7",
+          "left": [
+            "Following Thomson, the average compound deflexion after thickness $t$ grows as $\\sqrt{n\\pi R^2 t}\\,\\phi_1$. The probability $p_1$ that compound scattering alone exceeds angle $\\phi$ is of Gaussian form $e^{-\\phi^2/\\theta_t^2}$. Single scattering instead gives $P(>\\phi)\\propto n t b^2\\cot^2(\\phi/2)$. Comparing the two probabilities for small $\\phi$ yields roughly $p_2\\log p_1 \\approx -0.72$ (Rutherford's numerical factor).",
+            "If $p_2=0.5$ then $p_1\\approx 0.24$; if $p_2=0.1$ then $p_1\\approx 0.0004$. It is evident that the probability for any given deflexion is always greater for single than for compound scattering. The difference is especially marked when only a small fraction of the particles are scattered through any given angle. It follows that the distribution of particles due to encounters with the atoms is for small thicknesses mainly governed by single scattering."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "At large angles / small probabilities, single scattering dominates compound scattering by orders of magnitude — exactly the Geiger–Marsden regime."
+            },
+            {
+              "type": "check",
+              "body": "Why does $p_2=0.1$ crush $p_1$ to $\\sim 4\\times 10^{-4}$? Sketch the Gaussian vs $1/\\phi^2$ cumulative tails."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "heading": "§ 6. Comparison of theory with experiments",
+      "intro": "Geiger–Marsden backscattering, $A^{3/2}$ law, Geiger foil angles → $N\\sim 100$ for gold; Crowther β data reinterpreted.",
+      "blocks": [
+        {
+          "id": "s6-1",
+          "label": "¶1–2",
+          "left": [
+            "On the present theory, the value of the central charge $Ne$ is an important constant, and it is desirable to determine its value for different atoms. This can be most simply done by determining the small fraction of α or β particles of known velocity falling on a thin metal screen which are scattered between $\\phi$ and $\\phi+\\mathrm{d}\\phi$. The influence of compound scattering should be small when this fraction is small.",
+            "Experiments in these directions are in progress, but it is desirable at this stage to discuss in the light of the present theory the data already published on scattering of α and β particles: (a) diffuse reflexion of α particles (Geiger and Marsden); (b) its variation with atomic weight; (c) average scattering of a transmitted pencil (Geiger); (d) Crowther's β-ray scattering."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Programme: extract $N$ (≈ atomic number) from absolute large-angle rates where single scattering is clean."
+            }
+          ]
+        },
+        {
+          "id": "s6-2",
+          "label": "¶3 (a)",
+          "left": [
+            "In the paper of Geiger and Marsden on the diffuse reflexion of α particles it was shown that about $1/8000$ of the α particles from radium C falling on a thick plate of platinum are scattered back in the direction of incidence. This fraction is deduced on the assumption that the α particles are uniformly scattered in all directions, the observation being made for a deflexion of about $90°$. The form of experiment is not very suited for accurate calculation, but from the data available it can be shown that the scattering observed is about that to be expected on the theory if the atom of platinum has a central charge of about $100e$."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Thick-target backscattering integrates over depth and energy loss — messy, but order-of-magnitude $N\\sim 100$ for Pt already matches $Z(\\mathrm{Pt})=78$ within the uncertainties of 1911."
+            },
+            {
+              "type": "notation",
+              "body": "\"About $100e$\" for Pt/Au is the first quantitative nuclear charge estimate; today's $Z$ is 78 (Pt) and 79 (Au)."
+            }
+          ]
+        },
+        {
+          "id": "s6-3",
+          "label": "¶4–5 (b)",
+          "left": [
+            "Geiger and Marsden gave the relative number $z$ of α particles diffusely reflected from thick layers of different metals. On single scattering, the fraction scattered through a given angle in thickness $t$ is $\\propto n A^2 t$ if $N\\propto A$. For a thick layer the effective $t$ is limited by α range; Bragg's rule that stopping power per atom $\\propto\\sqrt{A}$ implies $nt\\propto 1/\\sqrt{A}$. Hence $z\\propto A^{3/2}$, or $z/A^{3/2}$ should be constant.",
+            "Their table (Pb, Au, Pt, Sn, Ag, Cu, Fe, Al) gives $z/A^{3/2}$ values clustering around $\\sim 230$–$250$ (average 233). Considering the difficulty of the experiments, the agreement between theory and experiment is reasonably good."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Thin-slab rate $\\propto n N^2 t$ with $N\\propto A$. Thick target: integrate until residual range vanishes. With atomic stopping $\\propto\\sqrt{A}$, column density $\\sim 1/\\sqrt{A}$, so rate $\\propto A^2/\\sqrt{A}=A^{3/2}$."
+            },
+            {
+              "type": "check",
+              "body": "From the table, pick Al ($A=27$, $z=3.4$) and Au ($A=197$, $z=67$). Is $z/A^{3/2}$ roughly the same?"
+            }
+          ]
+        },
+        {
+          "id": "s6-4",
+          "label": "¶6–8 (c)",
+          "left": [
+            "Geiger determined the most probable angle through which α particles are deflected in passing through known thicknesses of foil. For gold equivalent to $0.76$ cm air, the most probable angle was $1°40'$; half the particles are turned through about $2°$. Using $t=0.00017$ cm, $n=6.07\\times 10^{22}$, average $u=1.8\\times 10^9$ cm/s, and taking the single-scatter probability $\\approx 0.46$ when half are beyond $\\phi$, Rutherford finds $N\\approx 97$ for gold. A second foil (2.12 cm air equivalent) gives $N\\approx 114$.",
+            "Geiger showed that the most probable angle of deflexion for an atom was nearly proportional to its atomic weight. It consequently follows that $N$ for different atoms should be nearly proportional to their atomic weights, at any rate between gold and aluminium. Thus both the large-angle diffuse reflexion from gold and the small-angle foil scattering are explained by a central charge of about $100e$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From $P(>\\phi)=(\\pi/4)ntb^2\\cot^2(\\phi/2)$ with $b=2NeE/(mu^2)$ and $\\phi$ small ($\\cot(\\phi/2)\\approx 2/\\phi$), solve for $N$. Mixing single and compound probabilities as in §5 ($p_2\\approx 0.46$ when $q=1/2$) is an approximation — later pure large-angle work is cleaner."
+            },
+            {
+              "type": "context",
+              "body": "These $N\\sim 100$ extractions for Au are the quantitative heart of the paper. Moseley's 1913–14 X-ray work will identify $N$ with atomic number more sharply."
+            },
+            {
+              "type": "check",
+              "body": "Why should most probable angle $\\propto A$ if $N\\propto A$ and $b\\propto N$? Sketch using $\\phi\\propto b\\sqrt{nt}$ for the compound/single mix Geiger measures."
+            }
+          ]
+        },
+        {
+          "id": "s6-5",
+          "label": "¶9–12 (d)",
+          "left": [
+            "Crowther's β-scattering thicknesses $t_m$ for which half the particles exceed a fixed $\\phi$ satisfy $\\phi/\\sqrt{t_m}$ and $(mu^2/E)\\sqrt{t_m}$ constant for a given material — relations that hold on *both* single- and compound-scattering formulae (they differ only by a numerical factor when $P=1/2$). The theories diverge when $P(\\phi)$ is small: single scattering predicts a nearly linear drop of the unscattered fraction with $t$, whereas Thomson–Crowther compound scattering predicts $1-e^{-\\mathrm{const}\\cdot t}$.",
+            "Marsden's β data favour the linear (single-scatter) onset. From Crowther's $\\phi/\\sqrt{t_m}$ table Rutherford extracts $N\\approx 22$ (Al), $42$ (Cu), $138$ (Ag), $138$ (Pt) — same order as the α-derived $N\\sim 100$ for gold/platinum. The scattering data for β as well as α rays indicate that the central charge is approximately proportional to atomic weight."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Half-angle thickness tests cannot decide single vs compound — need the *shape* of the angular distribution or the thin-target large-angle rate. α data already chose single scattering; β should follow."
+            },
+            {
+              "type": "context",
+              "body": "Crowther's earlier \"confirmation\" of Thomson is reinterpreted: the same scaling laws, different mechanism. Schmidt's absorption coefficient $\\propto n A^2$ also matches $N\\propto A$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-7",
+      "heading": "§ 7. General considerations",
+      "intro": "Charge is concentrated; $N\\propto A$; sign still open; forward glance to Geiger–Marsden tests and the nuclear atom’s consequences.",
+      "blocks": [
+        {
+          "id": "s7-1",
+          "label": "¶1",
+          "left": [
+            "In comparing the theory outlined in this paper with the experimental results, it has been supposed that the atom consists of a central charge supposed concentrated at a point, and that the large single deflexions of the α and β particles are mainly due to their passage through the strong central field. The effect of the equal and opposite compensation charge supposed distributed uniformly throughout a sphere has been neglected. Remembering that the mass, momentum, and kinetic energy of the α particle are very large compared with those of an electron, it does not seem possible from dynamic considerations that an α particle can be deflected through a large angle by a close approach to an electron. The chance of large single deflexions due to electrons, if not zero, must be exceedingly small compared with that due to the central charge."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Maximum lab deflection in elastic α–electron collision is $\\sim 2m_e/m_\\alpha\\sim 1/3700$ radian — milliradians, never $90°$."
+            },
+            {
+              "type": "why",
+              "body": "Large-angle α scattering is a nuclear, not electronic, observable."
+            }
+          ]
+        },
+        {
+          "id": "s7-2",
+          "label": "¶2",
+          "left": [
+            "Suppose the central charge were instead $N$ unit charges spread so that large deflexions came from individuals. Then the large-angle fraction would scale as $N e^2$ rather than $(Ne)^2$. Matching gold's observed rate would demand $N\\gtrsim 10^4$ scattered centres — incompatible with masses and with Geiger's small-angle widths. Considering the evidence as a whole, it seems simplest to suppose that the atom contains a central charge distributed through a very small volume, and that the large single deflexions are due to the central charge as a whole. At the same time, the experimental evidence is not precise enough to negative the possibility that a small fraction of the positive charge may be carried by satellites extending some distance from the centre."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Rules out a swarm of loosely bound $+e$ scatterers as the source of hard α scatters — the charge must act coherently, i.e. be packed in a tiny volume (the nucleus)."
+            },
+            {
+              "type": "forward",
+              "body": "Nuclear radius bounds tighten with higher-energy probes; Rutherford here only needs $R_{\\mathrm{nuc}}\\ll 10^{-8}$ cm, actually $\\lesssim 10^{-12}$ cm."
+            }
+          ]
+        },
+        {
+          "id": "s7-3",
+          "label": "¶3–4",
+          "left": [
+            "The general data available indicate that the value of this central charge for different atoms is approximately proportional to their atomic weights, at any rate for atoms heavier than aluminium. It will be of great interest to examine experimentally whether such a simple relation holds also for the lighter atoms. In cases where the mass of the deflecting atom (hydrogen, helium, lithium) is not very different from that of the α particle, the general theory of single scattering will require modification, for it is necessary to take into account the movements of the atom itself.",
+            "It is of interest to note that Nagaoka has mathematically considered the properties of the Saturnian atom which he supposed to consist of a central attracting mass surrounded by rings of rotating electrons. He showed that such a system was stable if the attracting force was large. From the point of view considered in this paper, the chance of large deflexion would practically be unaltered whether the atom is considered to be a disk or a sphere. It may be remarked that the approximate value found for the central charge of the atom of gold ($100e$) is about that to be expected if the atom of gold consisted of 49 atoms of helium, each carrying a charge of $2e$. This may be only a coincidence, but it is certainly suggestive in view of the expulsion of helium atoms carrying two unit charges from radioactive matter."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Hantaro Nagaoka's Saturnian atom (*Phil. Mag.* 7, 1904) had a central positive mass and electron rings — a precursor morphology, not Rutherford's scattering derivation.",
+              "title": "Nagaoka 1904"
+            },
+            {
+              "type": "context",
+              "body": "Gold as ~49 helium units: speculative packing inspired by α radioactivity. Real Au has $Z=79$, not 98; the helium-unit idea is a heuristic, not a structure theory."
+            },
+            {
+              "type": "forward",
+              "body": "Proportionality $N\\propto A$ is refined to $Z\\approx A/2$ for light nuclei once isotopes and the neutron (Chadwick 1932) are known."
+            }
+          ]
+        },
+        {
+          "id": "s7-4",
+          "label": "¶5–6",
+          "left": [
+            "The deductions from the theory so far considered are independent of the sign of the central charge, and it has not so far been found possible to obtain definite evidence to determine whether it be positive or negative. It may be possible to settle the question of sign by consideration of the difference of the laws of absorption of the β particles to be expected on the two hypotheses, for the effect of radiation in reducing the velocity of the β particle should be far more marked with a positive than with a negative centre. If the central charge be positive, it is easily seen that a positively charged mass if released from the centre of a heavy atom would acquire a great velocity in moving through the electric field. It may be possible in this way to account for the high velocity of expulsion of α particles without supposing that they are initially in rapid motion within the atom.",
+            "Further consideration of the application of this theory to these and other questions will be reserved for a later paper, when the main deductions of the theory have been tested experimentally. Experiments in this direction are already in progress by Geiger and Marsden.",
+            "University of Manchester, April 1911."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Angular Coulomb law is charge-sign blind for classical point scatterers. Radiative β energy loss and α emission energetics are proposed as sign diagnostics — both later confirm a *positive* nucleus."
+            },
+            {
+              "type": "forward",
+              "body": "Geiger & Marsden's 1913 confirmation of $\\csc^4(\\phi/2)$ locks in the nuclear atom. Bohr (*Phil. Mag.* 26, 1913) then quantizes electron orbits around Rutherford's positive nucleus — stationary states, $h\\nu=E_m-E_n$, and the Balmer formula. Read the Bohr 1913 entry next in the quantum path (and this paper first in \"The nucleus\" path).",
+              "title": "To Bohr 1913"
+            },
+            {
+              "type": "check",
+              "body": "List three predictions unique to single scattering off a concentrated charge that compound scattering off a Thomson atom fails. Which did Geiger–Marsden 1913 test most cleanly?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

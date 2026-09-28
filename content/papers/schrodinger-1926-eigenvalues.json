@@ -2,7 +2,590 @@
   "id": "schrodinger-1926-eigenvalues",
   "title": "Quantization as a Problem of Proper Values (Part I)",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Schrödinger's Erste Mitteilung (Ann. Phys. 79, 361–376, 1926; US public domain German), written for this project from the German argument (Tübingen / Internet Archive scans). It is not copied from Collected Papers, Piattella, or other modern translations. Display mathematics use modern KaTeX equivalent to Schrödinger's numbered equations; a few OCR-garbled intermediate formulae are reconstructed from the surrounding physics and labelled where uncertain. Schrödinger's n (spherical-harmonic order) and l (principal quantum number) are kept as in 1926—modern textbooks swap those letters.",
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "§ 1. Programme: replace integer quantum conditions by an eigenvalue problem",
+      "intro": "Schrödinger proposes a variational wave equation whose finiteness and single-valuedness force integers to appear—like nodes of a vibrating string—then announces discrete Balmer vs continuous hyperbolic spectra for hydrogen.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1",
+          "left": [
+            "In this communication I should like first to show, for the simplest case of the (non-relativistic and unperturbed) hydrogen atom, that the usual quantization rule can be replaced by another requirement in which the word \"integer\" no longer appears at all. Rather, the property of being an integer arises in the same natural way as, for instance, the integer number of nodes of a vibrating string. The new conception is capable of generalization and touches, I believe, very deeply upon the true nature of the quantum rules."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The programme sentence",
+              "body": "Old quantum theory imposed $\\oint p\\,dq = nh$ by hand. Schrödinger wants integers to *emerge* from boundary-value regularity of a continuous field $\\psi$, exactly as standing-wave nodes do."
+            },
+            {
+              "type": "context",
+              "body": "January 1926, Zürich. Matrix mechanics (Heisenberg–Born–Jordan) already existed; de Broglie's phase waves (1924–25) were the main stimulus Schrödinger later names in §3. This is Part I of four *Annalen* papers that year."
+            },
+            {
+              "type": "forward",
+              "body": "The analogy with vibrating systems becomes wave mechanics: bound states = normal modes of $\\psi$."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶2–eq.(2)",
+          "left": [
+            "The usual form of those rules attaches to the Hamilton–Jacobi partial differential equation $$H\\!\\left(q,\\frac{\\partial S}{\\partial q}\\right)=E.\\tag{1}$$ One seeks a solution of this equation that can be written as a sum of functions each depending on only one of the independent variables $q$.",
+            "We now introduce, in place of $S$, a new unknown $\\psi$ such that $\\psi$ would appear as a *product* of suitable functions of the separate coordinates. That is, we set $$S=K\\log\\psi.\\tag{2}$$ The constant $K$ must be introduced for dimensional reasons; it has the dimension of action. With this one obtains $$H\\!\\left(q,\\frac{K}{\\psi}\\frac{\\partial\\psi}{\\partial q}\\right)=E.\\tag{1'}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Hamilton–Jacobi: classical $S$ is the action function; momenta are $p=\\partial S/\\partial q$. The substitution $S=K\\log\\psi$ turns an *additive* separation of $S$ into a *multiplicative* separation of $\\psi$. $K$ will later be fixed as $h/2\\pi$."
+            },
+            {
+              "type": "derivation",
+              "body": "If $S=\\sum_i S_i(q_i)$ then $\\psi=e^{S/K}=\\prod_i e^{S_i/K}$, a product ansatz. Differentiating: $\\partial S/\\partial q=(K/\\psi)\\partial\\psi/\\partial q$."
+            },
+            {
+              "type": "why",
+              "body": "This is the bridge from classical HJ theory to a linear equation for $\\psi$. Schrödinger does *not* keep solving (1′) as an HJ equation; he replaces it by a variational demand on $\\psi$."
+            },
+            {
+              "type": "check",
+              "body": "Confirm that $K$ must have dimension of action (energy$\\times$time) if $S$ does and $\\psi$ is dimensionless (or absorbs its own dimension into a constant)."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶3 variational demand",
+          "left": [
+            "We do not now seek a solution of equation (1′), but impose the following requirement. Neglecting the variability of mass—or allowing for it at least in the one-electron problem—equation (1′) can always be brought to the form: a quadratic form in $\\psi$ and its first derivatives equals zero. We seek such *real* functions $\\psi$, single-valued throughout configuration space, finite, and twice continuously differentiable, that make the integral of that quadratic form, extended over the whole of configuration space, an *extremum*. By this variational problem we replace the quantum conditions.",
+            "(It does not escape me that this formulation is not wholly unambiguous.)"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Quantum conditions → variation",
+              "body": "Instead of discrete action integrals, demand that a quadratic functional of $\\psi$ be stationary. The Euler–Lagrange equation will be the wave equation; eigenvalues $E$ are those for which admissible $\\psi$ exist."
+            },
+            {
+              "type": "context",
+              "body": "Footnote honesty: turning HJ into a quadratic form and then varying it is a heuristic leap, not a unique derivation. Schrödinger later prefers the \"Hamiltonian integral\" form given in the note added in proof."
+            },
+            {
+              "type": "forward",
+              "body": "In modern language this is the Rayleigh–Ritz principle for the Schrödinger operator: stationary $\\langle\\psi|H|\\psi\\rangle$ under constraints yields eigenfunctions."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "¶4 spectrum announced",
+          "left": [
+            "We shall take for $H$ first the Hamiltonian of Kepler motion and show that the requirement just stated is satisfiable for *all positive*, but only for a *discrete set of negative*, values of $E$. That is, the variational problem has a discrete and a continuous eigenvalue spectrum. The discrete spectrum corresponds to the Balmer terms, the continuous spectrum to the energies of the hyperbolic orbits. For numerical agreement, $K$ must take the value $h/2\\pi$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Discrete vs continuous",
+              "body": "Bound ($E<0$) Kepler ellipses ↔ discrete Balmer–Bohr levels. Unbound ($E>0$) hyperbolae ↔ continuum. The same differential equation yields both; only the allowed $E$ differ by boundary behaviour at infinity."
+            },
+            {
+              "type": "notation",
+              "body": "$K=h/2\\pi=\\hbar$ in modern notation. Schrödinger introduces $K$ before naming Planck's $h$; matching Bohr energies fixes $K$."
+            },
+            {
+              "type": "forward",
+              "body": "Hydrogen continuum → photoelectric / ionization continuum in later spectroscopy; discrete part → Rydberg formula."
+            },
+            {
+              "type": "check",
+              "body": "Classically, $E<0$ bound ellipses and $E>0$ unbound hyperbolae. Why is it natural that wave finiteness at infinity should be stricter for $E<0$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1-kepler",
+      "heading": "§ 1 (continued). Kepler problem: wave equation and surface condition",
+      "blocks": [
+        {
+          "id": "s1-5",
+          "label": "eq.(3)–(6)",
+          "left": [
+            "Since the choice of coordinates is irrelevant for setting up the variational equations, we choose rectangular Cartesian ones. Then (1′) reads, in our case ($e$, $m$ charge and mass of the electron), $$\\left(\\frac{\\partial\\psi}{\\partial x}\\right)^2+\\left(\\frac{\\partial\\psi}{\\partial y}\\right)^2+\\left(\\frac{\\partial\\psi}{\\partial z}\\right)^2-\\frac{2m}{K^2}\\left(E+\\frac{e^2}{r}\\right)\\psi^2=0,\\tag{1''}$$ with $r=\\sqrt{x^2+y^2+z^2}$.",
+            "Our variational problem is $$\\delta J=\\delta\\!\\iiint\\!\\left[\\left(\\frac{\\partial\\psi}{\\partial x}\\right)^2+\\left(\\frac{\\partial\\psi}{\\partial y}\\right)^2+\\left(\\frac{\\partial\\psi}{\\partial z}\\right)^2-\\frac{2m}{K^2}\\left(E+\\frac{e^2}{r}\\right)\\psi^2\\right]dx\\,dy\\,dz=0,\\tag{3}$$ the integral extending over all space. In the usual way one finds $$\\tfrac12\\delta J=\\iint\\delta\\psi\\,\\frac{\\partial\\psi}{\\partial n}\\,df-\\iiint\\delta\\psi\\left[\\Delta\\psi+\\frac{2m}{K^2}\\left(E+\\frac{e^2}{r}\\right)\\psi\\right]dx\\,dy\\,dz=0.\\tag{4}$$",
+            "Hence first $$\\Delta\\psi+\\frac{2m}{K^2}\\left(E+\\frac{e^2}{r}\\right)\\psi=0,\\tag{5}$$ and second the surface integral over the infinitely distant closed surface must vanish: $$\\iint\\delta\\psi\\,\\frac{\\partial\\psi}{\\partial n}\\,df=0.\\tag{6}$$ (It will turn out that because of this last demand we must still supplement the variational problem by a condition on the behaviour of $\\delta\\psi$ at infinity if the continuous spectrum claimed above is truly to exist. Of that later.)"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Time-independent Schrödinger equation",
+              "body": "Equation (5) is $$\\nabla^2\\psi+\\frac{2m}{K^2}\\bigl(E-V\\bigr)\\psi=0$$ with $V=-e^2/r$ (Gaussian units). With $K=\\hbar$ this is today's $$\\left(-\\frac{\\hbar^2}{2m}\\nabla^2+V\\right)\\psi=E\\psi.$$"
+            },
+            {
+              "type": "derivation",
+              "body": "From (1′): kinetic energy $T=p^2/2m$ with $p=(K/\\psi)\\nabla\\psi$ gives $(\\nabla\\psi)^2=(2m/K^2)(E-V)\\psi^2$. Moving all terms to one side yields the quadratic form in (1′′). Varying $\\iiint\\mathcal{L}\\,dV$ with $\\mathcal{L}=(\\nabla\\psi)^2-(2m/K^2)(E-V)\\psi^2$ produces the Laplacian term after integration by parts—hence (5)—plus the surface term (6)."
+            },
+            {
+              "type": "why",
+              "body": "The volume Euler equation (5) is the wave equation; (6) is a natural boundary condition at infinity. Continuum eigenfunctions decay only as $1/r$, so (6) needs an extra stipulation on $\\delta\\psi$ (see later)."
+            },
+            {
+              "type": "check",
+              "body": "Show that if $\\psi\\sim 1/r$ at large $r$, then $\\partial\\psi/\\partial n\\sim 1/r^2$ on a sphere of radius $R$, and the surface integrand is order $(\\delta\\psi)/R^2$ times area $\\sim R^2$—hence sensitive to whether $\\delta\\psi\\to 0$."
+            }
+          ]
+        },
+        {
+          "id": "s1-6",
+          "label": "eq.(7) separation",
+          "left": [
+            "The solution of (5) can be carried out, for example, in spatial polar coordinates $r$, $\\vartheta$, $\\varphi$ by setting $\\psi$ as a product of a function of $r$, one of $\\vartheta$, and one of $\\varphi$. The method is thoroughly familiar. For the angular dependence one obtains a spherical harmonic; for the radial dependence—we shall call that function $\\chi$—one readily finds the differential equation $$\\frac{d^2\\chi}{dr^2}+\\frac{2}{r}\\frac{d\\chi}{dr}+\\left(\\frac{2mE}{K^2}+\\frac{2me^2}{K^2 r}-\\frac{n(n+1)}{r^2}\\right)\\chi=0,\\tag{7}$$ with $n=0,1,2,3,\\ldots$. The restriction of $n$ to integers is, as is well known, necessary if the angular dependence is to be single-valued.",
+            "We need solutions of (7) that remain finite for all non-negative real $r$. Now equation (7) has, in the complex $r$-plane, two singularities, at $r=0$ and $r=\\infty$, of which the second is a place of indeterminacy (an essential singularity) of *all* integrals, whereas the first is not (for no integral). These two singularities are precisely the endpoints of our real interval. In such a case one knows that the demand of remaining finite at the endpoints amounts, for $\\chi$, to a *boundary condition*. In general the equation has no integral at all that stays finite at *both* endpoints; such an integral exists only for certain distinguished values of the constants appearing in the equation. Those distinguished values are what we must determine.",
+            "The fact just emphasized is the crucial point of the whole investigation. (For guidance in treating (7) I am greatly indebted to Hermann Weyl. For claims not proved below I refer to L. Schlesinger, *Differentialgleichungen*, Sammlung Schubert Nr. 13, Göschen 1900, especially Chs. 3 and 5.)"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern hydrogen: $\\psi=R(r)Y_{\\ell}^{m}(\\vartheta,\\varphi)$. Schrödinger's $n$ is today's orbital quantum number $\\ell$; his radial $\\chi$ is $R(r)$. The centrifugal barrier is $\\ell(\\ell+1)/r^2$."
+            },
+            {
+              "type": "why",
+              "title": "Integers from single-valuedness",
+              "body": "Angular integers appear first because $\\varphi\\mapsto\\varphi+2\\pi$ (and regularity on the sphere) force spherical harmonics—already the vibrating-string idea on $S^2$."
+            },
+            {
+              "type": "context",
+              "body": "Weyl (colleague at Zürich) advised on the ODE analysis; Schlesinger's textbook supplies the Laplace-transform method used below for the radial equation."
+            },
+            {
+              "type": "forward",
+              "body": "\"Distinguished values\" = eigenvalues. Finiteness at $0$ and $\\infty$ replaces Bohr–Sommerfeld quantization of closed orbits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1-frobenius",
+      "heading": "§ 1 (continued). Behaviour at $r=0$; reduction to a Laplace equation",
+      "blocks": [
+        {
+          "id": "s1-7",
+          "label": "eq.(8)–(10)",
+          "left": [
+            "We consider first the singular point $r=0$. The so-called determining fundamental equation (indicial equation), which fixes the behaviour of the integrals there, is $$\\varrho(\\varrho-1)+2\\varrho-n(n+1)=0\\tag{8}$$ with roots $$\\varrho_1=n,\\qquad\\varrho_2=-(n+1).\\tag{8'}$$ The two canonical integrals at this point therefore belong to the exponents $n$ and $-(n+1)$. Of these, since $n$ is non-negative, only the first is usable for us. Belonging to the larger exponent, it is represented by an ordinary power series beginning with $r^n$. (The other integral, which does not interest us, may contain a logarithm because of the integer difference of the exponents.) Since the next singular point lies only at infinity, that power series converges everywhere and represents an entire transcendental function. We thus establish: the sought solution is (up to an irrelevant constant factor) a uniquely determined entire transcendental that belongs at $r=0$ to the exponent $n$.",
+            "It remains to study the behaviour of this function at positive real infinity. To that end we simplify (7) by the substitution $$\\chi=r^{\\alpha}U,\\tag{9}$$ choosing $\\alpha$ so that the $1/r^2$ term drops out. One easily verifies that $\\alpha$ must be one of $n$, $-(n+1)$. Equation (7) then becomes $$\\frac{d^2U}{dr^2}+\\frac{2(\\alpha+1)}{r}\\frac{dU}{dr}+\\frac{2m}{K^2}\\left(E+\\frac{e^2}{r}\\right)U=0.\\tag{7'}$$ Its integrals belong at $r=0$ to the exponents $0$ and $-2\\alpha-1$. For $\\alpha=n$ the first of these is an entire transcendental; for $\\alpha=-(n+1)$ the second is, and either choice recovers the unique sought $\\chi$ via (9). We therefore lose nothing by restricting to one value and choose $$\\alpha=n.\\tag{10}$$ Our solution $U$ then belongs at $r=0$ to the exponent $0$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Frobenius: insert $\\chi\\sim r^{\\varrho}$ near $0$ into (7); the lowest power yields (8). Regular solution $\\chi\\sim r^{n}=r^{\\ell}$ matches modern $R(r)\\sim r^{\\ell}$ near the origin."
+            },
+            {
+              "type": "notation",
+              "body": "With $\\alpha=n$, (9) is $\\chi=r^{n}U$. The function $U$ is entire (no finite singularities); all spectral drama happens at $r=\\infty$."
+            },
+            {
+              "type": "why",
+              "body": "Rejecting $\\varrho=-(n+1)$ discards solutions that blow up at the nucleus—another boundary condition that \"quantizes\" without saying the word integer yet for $E$."
+            }
+          ]
+        },
+        {
+          "id": "s1-8",
+          "label": "eq.(11)–(14′′)",
+          "left": [
+            "Mathematicians call equation (7′) a Laplace equation. The general type is $$\\frac{d^2U}{dr^2}+\\left(\\delta_0+\\frac{\\delta_1}{r}\\right)\\frac{dU}{dr}+\\left(\\varepsilon_0+\\frac{\\varepsilon_1}{r}\\right)U=0.\\tag{7''}$$ In our case the constants are $$\\delta_0=0,\\quad\\delta_1=2(\\alpha+1),\\quad\\varepsilon_0=\\frac{2mE}{K^2},\\quad\\varepsilon_1=\\frac{2me^2}{K^2}.\\tag{11}$$ This type is comparatively easy because the so-called Laplace transformation, which in general again yields a second-order equation, here reduces to first order and is solvable by quadratures. That permits a representation of the solutions of (7′′) by integrals in the complex plane. I quote only the final result. The integral $$U=\\int_L e^{zr}(z-c_1)^{\\alpha_1-1}(z-c_2)^{\\alpha_2-1}\\,dz\\tag{12}$$ is a solution of (7′′) for a path $L$ such that $$\\int_L\\frac{d}{dz}\\bigl[e^{zr}(z-c_1)^{\\alpha_1}(z-c_2)^{\\alpha_2}\\bigr]dz=0.\\tag{13}$$ Here $c_1$, $c_2$ are the roots of $$z^2+\\delta_0 z+\\varepsilon_0=0,\\tag{14}$$ and $$\\alpha_1=\\frac{\\varepsilon_1+\\delta_1 c_1}{c_1-c_2},\\qquad\\alpha_2=\\frac{\\varepsilon_1+\\delta_1 c_2}{c_2-c_1}.\\tag{14'}$$ For equation (7′), using (11) and (10), $$c_1=+\\frac{\\sqrt{-2mE}}{K},\\quad c_2=-\\frac{\\sqrt{-2mE}}{K},\\qquad\\alpha_1=\\frac{me^2}{K\\sqrt{-2mE}}+n+1,\\quad\\alpha_2=-\\frac{me^2}{K\\sqrt{-2mE}}+n+1.\\tag{14''}$$ (cf. L. Schlesinger, loc. cit.; the theory is due to H. Poincaré and J. Horn.)"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "\"Laplace's equation\" here means an ODE with coefficients linear in $r$ (Laplace's method / contour integrals)—not Laplace's $\\nabla^2\\phi=0$. Schrödinger follows Schlesinger rather than the generating-function route textbooks use for Laguerre polynomials."
+            },
+            {
+              "type": "notation",
+              "body": "For $E<0$, $c_1>0$ and $c_2<0$ are real opposites. The combination $$\\frac{me^2}{K\\sqrt{-2mE}}$$ will become the principal quantum number when it is a positive integer."
+            },
+            {
+              "type": "derivation",
+              "body": "Contour integral (12) converts the linear-coefficient ODE into an algebraic problem for branch points $c_1$, $c_2$. Asymptotics as $r\\to+\\infty$ follow from which saddle/branch the path encircles (Poincaré)."
+            }
+          ]
+        },
+        {
+          "id": "s1-9",
+          "label": "eq.(15)–(17)",
+          "left": [
+            "The integral representation (12) lets one survey not only the asymptotic behaviour of the *totality* of solutions as $r$ tends to infinity in a definite way, but also that behaviour for a *particular* solution—always much harder.",
+            "We first exclude the case that $\\alpha_1$ and $\\alpha_2$ are real integers. When that occurs it always occurs for both at once, and then and only then when $$\\frac{me^2}{K\\sqrt{-2mE}}=\\text{a real integer}.\\tag{15}$$ Assume now that (15) is *not* satisfied.",
+            "The behaviour of the totality of solutions for a definite manner of $r\\to\\infty$—we always think of real positive infinity—is then characterised by two linearly independent solutions $U_1$, $U_2$ obtained by specialising the path $L$: in both cases $z$ comes from infinity and returns along the same path in a direction such that $$\\lim_{z\\to\\infty}e^{zr}=0,\\tag{16}$$ i.e. $\\mathrm{Re}(zr)\\to-\\infty$, which secures (13); in between, for $U_1$ one encircles $c_1$ once, for $U_2$ one encircles $c_2$ once. For very large real positive $r$ these solutions are represented asymptotically (in Poincaré's sense) by $$\\begin{aligned}U_1&\\sim e^{c_1 r}r^{-\\alpha_1}(-1)^{\\alpha_1}(e^{2\\pi i\\alpha_1}-1)\\Gamma(\\alpha_1)(c_1-c_2)^{\\alpha_2-1},\\\\U_2&\\sim e^{c_2 r}r^{-\\alpha_2}(-1)^{\\alpha_2}(e^{2\\pi i\\alpha_2}-1)\\Gamma(\\alpha_2)(c_2-c_1)^{\\alpha_1-1},\\end{aligned}\\tag{17}$$ where we content ourselves with the leading term of the asymptotic series in descending integer powers of $r$. (When (15) holds, at least one of these two paths becomes useless because it yields a vanishing result.)"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Condition (15) is the quantization condition",
+              "body": "When $me^2/(K\\sqrt{-2mE})$ is a positive integer, the contour analysis changes and a solution finite at infinity becomes possible. That integer will be Schrödinger's principal quantum number $l$."
+            },
+            {
+              "type": "notation",
+              "body": "For $E<0$: $e^{c_1 r}$ *grows* ($c_1>0$) while $e^{c_2 r}$ *decays* ($c_2<0$). Bound states require killing the growing piece."
+            },
+            {
+              "type": "check",
+              "body": "If $E>0$, $\\sqrt{-2mE}$ is imaginary. Why does that automatically evade (15) as a real-integer condition?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1-spectrum",
+      "heading": "§ 1 (continued). Positive $E$ (continuum) and negative $E$ (discrete)",
+      "blocks": [
+        {
+          "id": "s1-10",
+          "label": "E > 0",
+          "left": [
+            "We must now distinguish $E\\gtrless 0$.",
+            "**1. $E>0$.** First, non-fulfilment of (15) is then automatic, because that quantity becomes purely imaginary. Further, by (14′′) $c_1$ and $c_2$ are also purely imaginary. The exponentials in (17) are therefore, for real $r$, bounded periodic functions. The values of $\\alpha_1$ and $\\alpha_2$ show that both $U_1$ and $U_2$ tend to zero like $r^{-n-1}$. The same must hold for our entire transcendental solution $U$, however it is composed linearly from $U_1$ and $U_2$. Moreover (9) with (10) shows that $\\chi$, the entire transcendental solution of the original equation (7), still tends to zero like $1/r$, since it arises from $U$ by multiplication with $r^n$. We may therefore state:",
+            "The Euler differential equation (5) of our variational problem has, for every positive $E$, solutions that are single-valued, finite and continuous throughout space and that tend to zero at infinity under perpetual oscillations like $1/r$. — The surface condition (6) will still have to be discussed."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Continuous spectrum",
+              "body": "Every $E>0$ works: oscillatory (not exponential) decay at infinity, like scattering states. These are the wave analogues of classical hyperbolic orbits."
+            },
+            {
+              "type": "notation",
+              "body": "Modern continuum Coulomb waves: $\\psi_E$ with $E>0$, asymptotically oscillating; density of states continuous. Schrödinger's $1/r$ envelope matches the free spherical-wave factor."
+            },
+            {
+              "type": "forward",
+              "body": "Photoionization and electron–proton scattering live in this continuum; Balmer absorption edges mark the discrete-to-continuous join."
+            }
+          ]
+        },
+        {
+          "id": "s1-11",
+          "label": "E < 0, (15) false",
+          "left": [
+            "**2. $E<0$.** Condition (15) is no longer automatically excluded, but we provisionally keep to its exclusion. Then, by (14′′) and (17), $U_1$ grows beyond all bounds as $r\\to\\infty$, while $U_2$ vanishes exponentially. Our entire transcendental $U$ (and likewise $\\chi$) therefore remains finite if and only if $U$ coincides with $U_2$ up to a numerical factor. But that is not the case. One sees this as follows: choose in (12) for $L$ a closed circuit about both points $c_1$ and $c_2$; because $\\alpha_1+\\alpha_2$ is an integer that circuit is genuinely closed on the Riemann surface of the integrand and therefore satisfies (13) of itself. One can readily show that (12) then represents our entire transcendental $U$: it expands in a series of positive powers of $r$ convergent for small $r$, hence satisfies (7′), hence must coincide with the series for $U$.",
+            "So $U$ is given by (12) when $L$ is a closed circuit about both $c_1$ and $c_2$. But that closed circuit can be distorted so as to appear as an additive combination of the two earlier paths belonging to $U_1$ and $U_2$, with non-vanishing factors (say $1$ and $e^{2\\pi i\\alpha_1}$). Therefore $U$ cannot coincide with $U_2$; it must also contain $U_1$. Q.E.D.",
+            "Hence under the assumptions made our entire transcendental $U$—the only candidate among the solutions of (7′) for the physical problem—does *not* remain finite for large $r$. Subject to a completeness investigation (that our procedure finds all linearly independent solutions), we may state: for negative $E$ that do *not* satisfy (15), our variational problem has no solution."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Generic $E<0$: the regular-at-origin solution is a mixture of growing and decaying exponentials at infinity. Unless a coefficient vanishes by accident (the integer case), $U$ blows up. No square-integrable / finite bound state."
+            },
+            {
+              "type": "why",
+              "body": "This is the vibrating-string mechanism for *energy*: continuous $E$ is not allowed; only special values cancel the growing mode."
+            },
+            {
+              "type": "context",
+              "body": "Schrödinger postpones a full completeness proof—standard for a first communication—but the contour argument already isolates where eigenvalues can hide: condition (15)."
+            }
+          ]
+        },
+        {
+          "id": "s1-12",
+          "label": "eq.(15′)–(18) discrete",
+          "left": [
+            "It remains only to examine that discrete set of negative $E$-values that *do* satisfy (15). Then $\\alpha_1$ and $\\alpha_2$ are both integers. Of the two paths that formerly gave the fundamental system $U_1$, $U_2$, the first must certainly be altered to yield something non-vanishing: $\\alpha_1-1$ is surely positive, so $c_1$ is now neither a branch point nor a pole but an ordinary zero. The point $c_2$ may also become regular if $\\alpha_2-1$ is non-negative. In any case two suitable paths are easily given and the integrations can even be performed in closed form by known functions, so that the behaviour of the solutions is completely surveyed.",
+            "Let namely $$\\frac{me^2}{K\\sqrt{-2mE}}=l,\\qquad l=1,2,3,4,\\ldots.\\tag{15'}$$ Then by (14′′) $$\\alpha_1-1=l+n,\\qquad\\alpha_2-1=-l+n.\\tag{14'''}$$ Distinguish $l\\le n$ and $l>n$.",
+            "**a) $l\\le n$.** Then $c_1$ and $c_2$ lose all singular character but become eligible as start or end points of the path so as to satisfy (13). A third suitable point is negative real infinity. Any path joining two of these three points yields a solution, and of these three solutions any two are linearly independent (verified by evaluating the integrals in closed form). In particular the entire transcendental solution is given by the path from $c_1$ to $c_2$: regularity at $r=0$ is immediate without evaluation (I stress this because the actual evaluation rather tends to obscure it). But evaluation shows that the integral grows beyond all bounds for positively infinite $r$. Of the other two integrals, one stays finite at large $r$ but becomes infinite at $r=0$. Thus in the case $l\\le n$ we obtain *no* solution of the problem.",
+            "**b) $l>n$.** Then by (14′′′) $c_1$ is a zero and $c_2$ a pole of at least first order. Two independent integrals: one along a path from $z=-\\infty$ to the zero (avoiding the pole); the other from the residue at the pole. The latter is the entire transcendental. Multiplying at once by $r^n$ so as to recover $\\chi$ via (9)–(10), and adjusting the irrelevant constant, one finds *[reconstructed from the residue evaluation and standard associated form; OCR of (18) in the scan is damaged]* $$\\chi=f\\!\\left(\\frac{r\\sqrt{-2mE}}{K}\\right),\\qquad f(x)=x^{n}e^{-x/l}\\sum_{k=0}^{l-n-1}\\binom{l+n}{l-n-1-k}\\frac{(-2x)^{k}}{k!}.\\tag{18}$$ One recognises that this is indeed a usable solution: it remains finite for all real non-negative $r$, and its exponential vanishing at infinity moreover guarantees the surface condition (6)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Schrödinger's $l$ vs modern $n$",
+              "body": "Here $l=1,2,3,\\ldots$ is the *principal* quantum number (modern $n$). Schrödinger's $n$ is modern $\\ell$, with $0\\le n\\le l-1$ i.e. $\\ell\\le n_{\\mathrm{principal}}-1$. Radial quantum number $n_r=l-n-1$ (modern $n-\\ell-1$)."
+            },
+            {
+              "type": "derivation",
+              "body": "When (15′) holds, the residue at the pole $c_2$ produces a *polynomial* times $e^{c_2 r}$—hence exponential decay. The degree of the polynomial is $l-n-1$, giving $l-n-1$ positive zeros (nodal spheres)."
+            },
+            {
+              "type": "why",
+              "body": "Case $l\\le n$ fails: no function finite at *both* $0$ and $\\infty$. Case $l>n$ succeeds: polynomial termination cancels the growing exponential—quantum numbers as termination conditions."
+            },
+            {
+              "type": "check",
+              "body": "For ground state $l=1$, $n=0$: $f(x)\\propto e^{-x}$ (no sum terms). Recover $\\chi\\propto e^{-r/a_0}$ once $K=h/2\\pi$."
+            }
+          ]
+        },
+        {
+          "id": "s1-13",
+          "label": "summary + gaps",
+          "left": [
+            "We summarise the results for negative $E$: for negative $E$ our variational problem has solutions then and only then when $E$ satisfies (15). To the integer $n$ that gives the order of the spherical harmonic appearing in the solution one may then assign only values smaller than $l$ (of which at least one is always available). The $r$-dependent part of the solution is given by (18).",
+            "Counting constants in the spherical harmonics (as is well known, $2n+1$) one finds further: for an admissible pair $(n,l)$ the solution contains exactly $2n+1$ arbitrary constants; for a prescribed $l$-value, therefore, $l^2$ arbitrary constants.",
+            "We have thus confirmed in its main features the claims made at the outset about the eigenvalue spectrum of our variational problem; gaps remain nevertheless. First, the proof of completeness of the whole system of eigenfunctions found—I shall not take that up in this note; from experience elsewhere one may surmise that no eigenvalues have been missed. Second, the eigenfunctions established for positive $E$ do not immediately solve the variational problem in the form originally stated, because they tend to zero at infinity only like $1/r$, so $\\partial\\psi/\\partial n$ on a large sphere only like $1/r^2$. The surface integral (6) therefore remains just of the order of $\\delta\\psi$ at infinity. If one wishes the continuous spectrum truly to be included, one must still add a condition: e.g. that $\\delta\\psi$ vanish at infinity, or at least that it tend to a constant independent of the direction of approach to spatial infinity; in the latter case the spherical harmonics make the surface integral vanish."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Degeneracy of level $l$: $$\\sum_{n=0}^{l-1}(2n+1)=l^2.$$ Modern: for principal quantum number $n$, degeneracy $n^2$ (ignoring spin)."
+            },
+            {
+              "type": "why",
+              "body": "Honest unfinished business: completeness deferred; continuum needs a refined boundary condition at infinity—technically important, physically already announced."
+            },
+            {
+              "type": "forward",
+              "body": "Hydrogen $n^2$ degeneracy is broken by fine structure / Lamb shift; Schrödinger notes the counting already matches old quantum theory's \"degeneracy.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. Bohr levels, $K=h/2\\pi$, and nodal quantum numbers",
+      "intro": "Condition (15) becomes the Balmer–Bohr formula once $K$ is identified with $h/2\\pi$; nodal counts match the old radial and azimuthal quantum numbers.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "eq.(19)–(20)",
+          "left": [
+            "Condition (15) yields $$-E_l=\\frac{me^4}{2K^2 l^2}.\\tag{19}$$ Thus one obtains the well-known Bohr energy levels, corresponding to the Balmer terms, when the constant $K$, which we had to introduce in (2) for dimensional reasons, is given the value $$K=\\frac{h}{2\\pi}.\\tag{20}$$ Then of course $$-E_l=\\frac{2\\pi^2 me^4}{h^2 l^2}.\\tag{19'}$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From (15′): $\\sqrt{-2mE}=me^2/(Kl)$, square both sides: $-2mE=m^2 e^4/(K^2 l^2)$, hence (19). Insert $K=h/2\\pi$: $$E_l=-\\frac{m e^4}{2\\hbar^2 l^2}=-\\frac{13.6\\,\\mathrm{eV}}{l^2}$$ (modern constants)."
+            },
+            {
+              "type": "why",
+              "title": "Role of $K=h/2\\pi$",
+              "body": "$K$ was a free action-scale in $S=K\\log\\psi$. Matching the empirical / Bohr spectrum *fixes* it as $\\hbar$. No separate quantum postulate $\\oint p\\,dq=nh$ is needed once this scale is set."
+            },
+            {
+              "type": "notation",
+              "body": "Rydberg energy $Ry=me^4/(2\\hbar^2)$ in Gaussian units; Balmer frequencies from $E_l-E_{l'}$."
+            },
+            {
+              "type": "check",
+              "body": "Show that (19′) agrees with Bohr's $E_n=-\\tfrac12 mc^2\\alpha^2/n^2$ when $\\alpha=e^2/(\\hbar c)$."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "quantum numbers & nodes",
+          "left": [
+            "Our $l$ is the principal quantum number. $n+1$ is analogous to the azimuthal quantum number; the further splitting of that number in the detailed determination of the spherical harmonics can be set in analogy with the splitting of the azimuthal quantum into an \"equatorial\" and a \"polar\" quantum. These numbers here determine the system of nodal lines on the sphere. Also the \"radial quantum number\" $l-n-1$ determines exactly the number of \"nodal spheres,\" for one easily convinces oneself that the function $f(x)$ in (18) has exactly $l-n-1$ positive real roots.",
+            "The positive $E$-values correspond to the continuum of hyperbolic orbits, to which one can in a certain sense ascribe radial quantum number $\\infty$. That matches what we saw: the corresponding solution functions run out to infinity under perpetual oscillations."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Dictionary (1926 → modern): principal $l\\to n$; azimuthal-like $n+1\\to\\ell+1$ so $n\\to\\ell$; radial $l-n-1\\to n-\\ell-1$; magnetic splitting of spherical harmonics $\\to m=-\\ell\\ldots\\ell$."
+            },
+            {
+              "type": "why",
+              "title": "Nodes = quantum numbers",
+              "body": "This is the vibrating-string thesis made explicit: integers count zeros of $\\psi$ (nodal spheres, nodal cones/meridians), not ad hoc action quanta."
+            },
+            {
+              "type": "context",
+              "body": "Sommerfeld's azimuthal / equatorial / polar quanta organised Kepler ellipses in old quantum theory; Schrödinger reinterprets them as nodal structure of a single spatial function."
+            },
+            {
+              "type": "forward",
+              "body": "Orbital shapes in chemistry (nodes of $s$, $p$, $d$ orbitals) are direct descendants of this paragraph."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "eq.(21) size",
+          "left": [
+            "It is also of interest that the region within which the functions (18) differ appreciably from zero, and within which their oscillations take place, is in any case of the general order of magnitude of the major axis of the associated ellipse. The factor by which the radius vector is multiplied as argument of the constant-free function $f$ is—obviously—the reciprocal of a length, and this length is $$\\frac{K}{\\sqrt{-2mE}}=\\frac{K^2 l}{me^2}=\\frac{h^2 l}{4\\pi^2 me^2}=\\frac{a_l}{l},\\tag{21}$$ where $a_l$ is the semi-major axis of the $l$-th elliptical orbit. The equations follow from (19) together with the known relation $E_l=-e^2/(2a_l)$.",
+            "The quantity (21) gives the order of magnitude of the root region for small $l$ and $n$, for then the roots of $f(z)$ may be taken as of order unity. That is of course no longer so when the polynomial coefficients are large numbers. I do not wish to enter into a finer estimate of the roots now, but believe the above claim will be confirmed rather accurately."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Bohr radius $a_0=h^2/(4\\pi^2 me^2)=\\hbar^2/(me^2)$; for level $l$, $a_l=l^2 a_0$ and the scale in (21) is $a_l/l=l a_0$—the characteristic radial scale of the wave function."
+            },
+            {
+              "type": "why",
+              "body": "Wave mechanics reproduces not only energies but the *spatial size* of old orbits: $\\psi$ is appreciable on the classical elliptical scale."
+            },
+            {
+              "type": "check",
+              "body": "From $E=-e^2/(2a)$ and (19), derive $a_l=K^2 l^2/(me^2)$ and hence (21)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Interpretation: vibrations, de Broglie, and the Bohr frequency condition",
+      "intro": "Schrödinger links $\\psi$ to an atomic vibration, credits de Broglie, reconciles $E\\propto\\nu^2$ vs $E\\propto\\nu$ by a large additive constant, and reads emission frequencies as difference tones (beats).",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "¶1 essence",
+          "left": [
+            "It is of course very natural to refer the function $\\psi$ to a vibrational process in the atom, to which a higher degree of reality accrues than to the electron orbits whose reality is today often doubted. I had originally intended to justify the new form of the quantum rule in this more intuitive way, but then preferred the above neutrally mathematical form because it lets the essential point stand out more clearly. As essential it appears to me that in the quantum rule the mysterious \"demand of integrality\" no longer occurs; rather that demand is, so to speak, traced one step further back: it has its ground in the finiteness and single-valuedness of a certain spatial function.",
+            "I do not yet wish to enter more closely into the possibilities of picturing this vibrational process before somewhat more complicated cases have been successfully computed in the new form. It is not settled that the latter will be a mere carbon-copy of the usual quantum theory in its results. For example the relativistic Kepler problem, if one works it through exactly according to the prescription given at the outset, leads curiously to half-integer partial quanta (radial and azimuthal)."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Essence of the paper",
+              "body": "Integrality is demoted from a postulate to a *consequence* of requiring $\\psi$ finite and single-valued—the vibrating-string principle for atoms."
+            },
+            {
+              "type": "context",
+              "body": "Electron orbits were already under philosophical fire (Heisenberg's matrix mechanics avoided picturing them). Schrödinger offers standing waves as a more \"real\" substitute—while warning results may deviate (relativistic hydrogen → half-integers; historically a spur toward Dirac / careful relativity)."
+            },
+            {
+              "type": "forward",
+              "body": "Part II–IV develop perturbation theory, the time-dependent equation, and the harmonic oscillator / rigid rotor—showing the method is not a one-off hydrogen trick."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "de Broglie",
+          "left": [
+            "Still, a few remarks on the vibrational picture may be allowed. Above all I should not leave unmentioned that the stimulus to these considerations came in the first instance from the ingenious *Thèses* of M. Louis de Broglie and from reflection on the spatial distribution of those \"phase waves\" of which he showed that an integer number of them, measured along the orbit, always falls to each period or quasi-period of the electron. The chief difference is that de Broglie thinks of travelling waves, whereas we, if we put a vibrational interpretation under our formulae, are led to standing proper vibrations. I have recently shown that one can found Einstein's gas theory on the consideration of such standing proper vibrations for which one assumes the dispersion law of de Broglie's phase waves. The above considerations for the atom could have been presented as a generalization of those reflections on the gas model. (L. de Broglie, *Ann. de Physique* (10) 3, 22, 1925; *Thèses*, Paris 1924. Gas note to appear in *Physikalische Zeitschrift*.)"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "de Broglie: $\\oint dq/\\lambda = n$ along a Bohr orbit (travelling phase wave). Schrödinger: replace the orbit by a 3D standing eigenmode of a field $\\psi$."
+            },
+            {
+              "type": "forward",
+              "body": "Standing matter waves in a box → Bose–Einstein counting (Schrödinger's gas paper). Atomic bound states → discrete spectrum of the same idea with a Coulomb \"cavity.\""
+            },
+            {
+              "type": "why",
+              "body": "Credit where due: wave mechanics is framed as completing de Broglie's programme by changing travelling → standing and orbit → configuration-space field."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "eq.(22) frequency",
+          "left": [
+            "If one regards the individual functions (18), each multiplied by a spherical harmonic of order $n$, as describing proper vibrations, then the quantity $E$ must have something to do with the frequency of that process. Now one is accustomed, in vibration problems, to having the \"parameter\" (usually called $\\lambda$) proportional to the *square* of the frequency. But firstly such an ansatz would, in the present case, lead for negative $E$ precisely to imaginary frequencies; secondly the quantum theorist's feeling says that the energy must be proportional to the frequency itself and not to its square.",
+            "The contradiction resolves as follows. For the \"parameter\" $E$ of the variational equation (5) no natural zero level is yet fixed—especially since the unknown $\\psi$ is multiplied not only by $E$ but also by a function of $r$ that can be altered by a constant if one correspondingly shifts the zero of $E$. Hence the vibration theorist's expectation is to be corrected: not $E$ itself—what we have so called and shall continue to call so—but $E$ *plus a certain constant* is expected to be proportional to the square of the frequency. Let that constant now be very large compared with the magnitudes of all occurring negative $E$-values [which are bounded by (15)]. Then firstly the frequencies are real, and secondly our $E$-values, corresponding only to relatively small frequency differences, are in fact very nearly proportional to those frequency differences. That again is all the quantum theorist's \"natural feeling\" can demand so long as the energy zero is not fixed.",
+            "The view that the frequency of the vibrational process is given roughly by $$\\nu=C'\\sqrt{C+E}\\approx C'\\sqrt{C}+\\frac{C'}{2\\sqrt{C}}E+\\cdots,\\tag{22}$$ where $C$ is a constant large compared with all $E$, has yet another very welcome advantage. It mediates an understanding of Bohr's frequency condition. According to the latter the emission frequencies are proportional to $E$-differences, hence by (22) also to differences of the proper frequencies $\\nu$ of those hypothetical vibrations. And indeed the proper frequencies are all very large compared with the emission frequencies and nearly agree among themselves. The emission frequencies therefore appear as deep \"difference tones\" of the proper vibrations that themselves proceed at much higher frequency. That when energy migrates from one normal mode to another something—I mean the light wave—appears whose frequency is that difference frequency is very intelligible: one need only imagine that the light wave is causally tied to the beats necessarily arising at every point of space during the transition, and that the light frequency is fixed by how often the intensity maximum of the beat process recur per second."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Write $\\nu\\propto\\sqrt{C+E}$. Then $$\\nu_i-\\nu_j\\propto\\sqrt{C+E_i}-\\sqrt{C+E_j}\\approx\\frac{E_i-E_j}{2\\sqrt{C}}$$ for $C\\gg|E|$. So $\\Delta E\\propto\\Delta\\nu$ approximately—Bohr's $h\\nu_{\\mathrm{light}}=\\Delta E$ read as a beat note between two nearly equal high eigenfrequencies."
+            },
+            {
+              "type": "notation",
+              "body": "Relativistically $C$ ties to the rest energy $mc^2$: the time-dependent phase $e^{-iEt/\\hbar}$ sits on top of $e^{-imc^2 t/\\hbar}$. Schrödinger flags that the fully relativistic treatment (then still troubled) clarifies the bookkeeping."
+            },
+            {
+              "type": "why",
+              "body": "Ingenious but transitional: he wants classical wave intuition (beats) to explain quantum jumps' frequencies without instantaneous electron leaps."
+            },
+            {
+              "type": "forward",
+              "body": "Modern view: time-dependent superposition of energy eigenstates oscillates at Bohr frequencies; the electromagnetic field couples to $\\langle\\psi|\\mathbf{d}|\\psi\\rangle$ beats. Schrödinger's beat picture is a qualitative ancestor."
+            }
+          ]
+        },
+        {
+          "id": "s3-4",
+          "label": "transitions vs jumps",
+          "left": [
+            "It may raise misgivings that these conclusions rest on (22) in its approximate form (after expanding the square root), whereby Bohr's frequency condition itself seems to acquire the character of an approximation formula. That is only apparent and is entirely avoided when one develops the relativistic theory, which alone mediates a deeper understanding. The large additive constant $C$ is of course intimately connected with the rest energy $mc^2$ of the electron. Also the seemingly repeated and independent appearance of the constant $h$ [already introduced by (20)] in the frequency condition is clarified or avoided by the relativistic theory. But unfortunately its unobjectionable execution still meets certain difficulties touched on above.",
+            "It is hardly necessary to emphasize how much more sympathetic would be the idea that in a quantum transition the energy passes from one mode of vibration into another than the idea of jumping electrons. The change of vibrational form can take place continuously in space and time; it may gladly last as long as experience (canal-ray experiments of W. Wien) shows the emission process to last; and yet, if during this transition the atom is for a comparatively short time exposed to an electric field that detunes the proper frequencies, the beat frequencies are immediately detuned with them—and only so long as the field acts. This experimentally established fact has hitherto presented the greatest difficulties to understanding; compare e.g. the discussion in the well-known attempt at a solution by Bohr–Kramers–Slater."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Wien's canal-ray lifetime measurements and Stark-effect timing constrained emission models. BKS (1924) tried virtual oscillators and non-conserved energy; Schrödinger offers continuous mode-to-mode transfer with beat light."
+            },
+            {
+              "type": "why",
+              "body": "Rhetorical aim: replace discontinuous orbital jumps by continuous redistribution among eigenmodes—while still recovering sharp spectral lines via beats."
+            },
+            {
+              "type": "forward",
+              "body": "Quantum electrodynamics later restores photons and jumps in a controlled way; the continuous $\\psi(t)$ evolution Schrödinger wants survives in the Schrödinger picture between measurements."
+            }
+          ]
+        },
+        {
+          "id": "s3-5",
+          "label": "potpourri & degeneracy",
+          "left": [
+            "For the rest, in the joy of humanly approaching all these things one must not forget that the idea that the atom, when it is not radiating, vibrates each time in the form of a single proper vibration—that this idea, if it must be retained, still departs very strongly from the natural picture of a vibrating system. For a macroscopic system does not behave so, but in general delivers a potpourri of its proper vibrations. Yet one should not fix one's view prematurely on this point. Even a potpourri of proper vibrations on the individual atom would do no harm, provided no beat frequencies occur other than those the atom is empirically capable of emitting. Simultaneous real emission of many of these spectral lines by the same atom contradicts no experience. One could well imagine that only in the normal state (and approximately in certain \"metastable\" states) the atom vibrates with a single proper frequency and for that very reason does not radiate, because no beats occur. Excitation would consist in the simultaneous excitation of one or more other proper frequencies, whereby beats arise that call forth the light emission.",
+            "Under all circumstances I should like to believe that the eigenfunctions belonging to the same frequency are in general all excited simultaneously. Multiplicity of eigenvalues corresponds, in the language of the theory hitherto, to degeneracy. The reduction of the quantization of degenerate systems should correspond to the arbitrary partition of the energy among the eigenfunctions belonging to one eigenvalue."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Ground state = single mode ⇒ no beats ⇒ no radiation (stability without extra postulates). Excited states may be superpositions ⇒ beats ⇒ light."
+            },
+            {
+              "type": "notation",
+              "body": "Degeneracy: several orthogonal $\\psi$ share one $E$ (hydrogen's $l^2$ set). \"Reduction of degeneracy\" under perturbations ↔ choosing a preferred basis and splitting energies—Part II will treat perturbations systematically."
+            },
+            {
+              "type": "context",
+              "body": "Metastable states were already spectroscopic vocabulary; Schrödinger sketches how a wave picture might mark them as nearly pure single-frequency motions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "note-proof",
+      "heading": "Note added in proof (28 February 1926)",
+      "blocks": [
+        {
+          "id": "note-1",
+          "label": "eq.(23)–(24)",
+          "left": [
+            "For the case of classical mechanics of conservative systems the variational task can be formulated more neatly than at the outset, without express reference to the Hamilton–Jacobi partial differential equation, as follows. Let $T(q,p)$ be the kinetic energy as a function of the coordinates and momenta, $V$ the potential energy, $d\\tau$ the volume element of configuration space \"rationally measured,\" i.e. not simply the product $dq_1\\,dq_2\\ldots dq_n$ but that product divided by the square root of the discriminant of the quadratic form $T(q,p)$ (cf. Gibbs, *Statistical Mechanics*). Then $\\psi$ is to make the \"Hamiltonian integral\" $$\\int\\!\\left[K^2\\,T\\!\\left(q,\\frac{\\partial\\psi}{\\partial q}\\right)+V\\psi^2\\right]d\\tau\\tag{23}$$ stationary under the normalizing side condition $$\\int\\psi^2\\,d\\tau=1.\\tag{24}$$ The eigenvalues of this variational problem are, as is well known, the stationary values of the integral (23) and yield, according to our thesis, the quantum levels of the energy.",
+            "Concerning (14′′) it may further be remarked that in the quantity $\\alpha_1$ one has essentially before one the well-known Sommerfeld expression (cf. *Atombau*, 4th ed., p. 775).",
+            "Zürich, Physical Institute of the University. (Received 27 January 1926.)"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Modern Rayleigh quotient",
+              "body": "With $T=p^2/2m$ and $p\\mapsto K\\nabla\\psi$ (up to the precise kinetic substitution), (23)–(24) is $$\\delta\\int\\!\\bigl(\\tfrac{K^2}{2m}|\\nabla\\psi|^2+V\\psi^2\\bigr)d\\tau=0\\quad\\text{at}\\quad\\|\\psi\\|_2=1,$$ whose Euler equation is again (5). Eigenvalues = energy levels."
+            },
+            {
+              "type": "why",
+              "body": "Cleaner postulate: skip the HJ detour; state wave mechanics as a constrained variational principle on configuration space with Gibbs's invariant measure $d\\tau$."
+            },
+            {
+              "type": "context",
+              "body": "Gibbs's \"rational\" volume element makes the kinetic quadratic form's geometry explicit—useful in curvilinear coordinates. Sommerfeld cross-check ties $\\alpha_1$ to the old radial/azimuthal action formulae."
+            },
+            {
+              "type": "forward",
+              "body": "This note is the conceptual ancestor of the variational methods and of $\\langle H\\rangle$ minimization in quantum chemistry."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

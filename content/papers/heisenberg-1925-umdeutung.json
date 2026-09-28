@@ -2,7 +2,544 @@
   "id": "heisenberg-1925-umdeutung",
   "title": "Quantum-Theoretical Re-Interpretation of Kinematic and Mechanical Relations",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Heisenberg's 1925 Zeitschrift für Physik paper (US public domain German), written for this project from the German OCR/PDF at LMU and the journal scan. It is not copied from van der Waerden's *Sources of Quantum Mechanics*, Delphenich, Doria, or other modern copyrighted translations. Heisenberg's amplitude symbols and quantum numbers are kept on the left; the right column modernizes to matrix/operator language. Where OCR of individual formulae is damaged, the reconstructed equation is stated carefully and flagged in a reader note on that block.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Heisenberg rejects unobservable orbital quantities and states the programme: a mechanics built only from relations among observables, in the spirit of the Einstein–Bohr frequency condition and Kramers dispersion theory.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "p. 879 ¶1",
+          "left": [
+            "In this paper an attempt will be made to secure foundations for a quantum-theoretical mechanics that is based exclusively on relations between quantities which are in principle observable."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Observables only",
+              "body": "Programme sentence of matrix mechanics: drop electron position-in-orbit and orbital period as ingredients of the theory; keep only what spectroscopy and radiation theory actually measure (frequencies, intensities, polarizations)."
+            },
+            {
+              "type": "context",
+              "body": "Mid-1925 Göttingen: Bohr–Sommerfeld quantization still worked for hydrogen and the Stark effect, but failed for crossed fields, multi-electron atoms, and the response to oscillating fields. Heisenberg had just coauthored the Kramers–Heisenberg dispersion paper (1925)."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "p. 879 ¶2",
+          "left": [
+            "It is well known that a serious objection can be raised against the formal rules generally used in quantum theory for calculating observable quantities (for example the energy of the hydrogen atom): those computational rules contain, as an essential constituent, relations among quantities that apparently cannot in principle be observed (such as the position and period of the electron). Those rules therefore evidently lack every intuitive physical foundation—unless one still clings to the hope that quantities hitherto unobservable might later be made experimentally accessible.",
+            "That hope could be regarded as justified if the rules in question were internally consistent and applicable to a well-delimited domain of quantum-theoretical problems. Experience shows, however, that only the hydrogen atom and the Stark effect of that atom submit to those formal rules of quantum theory; that already for the problem of \"crossed fields\" (hydrogen atom in electric and magnetic fields of different directions) fundamental difficulties appear; that the reaction of atoms to periodically varying fields certainly cannot be described by the said rules; and that finally an extension of the quantum rules to the treatment of atoms with several electrons has proved impossible."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Where old quantum theory broke",
+              "body": "Bohr–Sommerfeld phase integrals $\\oint p\\,dq = nh$ used classical orbits. Crossed $\\mathbf{E}$ and $\\mathbf{B}$ fields, dispersion, and helium resisted a consistent orbital quantization. Heisenberg treats that failure as evidence against the *kinematic* picture (orbits), not merely a tweak of the force law."
+            },
+            {
+              "type": "why",
+              "body": "If the rules only work for a few special cases, agreement with experiment for hydrogen may be \"more or less accidental\"—so one should rebuild from observables rather than wait for orbital radii to become measurable."
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "p. 879–880",
+          "left": [
+            "It has become customary to designate this failure of the quantum-theoretical rules—which were characterized essentially by the application of classical mechanics—as a departure from classical mechanics. That designation can hardly be regarded as appropriate when one reflects that already the (quite generally valid) Einstein–Bohr frequency condition represents so complete a renunciation of classical mechanics—or rather, from the standpoint of wave theory, of the kinematics underlying that mechanics—that even for the simplest quantum-theoretical problems one simply cannot contemplate a validity of classical mechanics.",
+            "In this situation it seems more advisable to abandon altogether the hope of observing the previously unobservable quantities (such as position and period of the electron), and at the same time to concede that the partial agreement of the said quantum rules with experience is more or less accidental, and to attempt to develop a quantum-theoretical mechanics analogous to classical mechanics in which only relations between observable quantities occur.",
+            "As the most important first approaches to such a quantum-theoretical mechanics one may regard, besides the frequency condition, Kramers's dispersion theory and the works that build further upon that theory. In what follows we shall try to bring out some new quantum-mechanical relations and use them for the complete treatment of a few special problems. We shall restrict ourselves to problems of one degree of freedom."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Einstein–Bohr: $$\\nu_{n\\to m}=\\frac{W_n-W_m}{h}.$$ Classically a periodic motion of fundamental frequency $\\omega$ radiates at harmonics $k\\omega$; quantum jumps need not share a common fundamental period. That already breaks classical *kinematics* of $x(t)$ as a single orbit."
+            },
+            {
+              "type": "forward",
+              "body": "Cited lineage: Kramers (Nature 1924); Born (Z. Phys. 1924); Kramers–Heisenberg (Z. Phys. 1925); Born–Jordan \"in appearance\" (the matrix paper of late 1925). Heisenberg's multiplication rule below is the kinematic seed of that matrix calculus."
+            },
+            {
+              "type": "check",
+              "body": "Why does incommensurability of quantum frequencies $\\nu(n,n-\\alpha)$ prevent assembling them into one classical Fourier series for a single $x(t)$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. Quantum kinematics: from $x(t)$ to transition amplitudes",
+      "intro": "Replace the classical Fourier series of a coordinate by an array of transition amplitudes; define products by the frequency combination rule—the rule that is matrix multiplication.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "§1 ¶1–2",
+          "left": [
+            "In classical theory the radiation of a moving electron is not given solely by the expressions involving the acceleration (the dipole terms in the wave zone), but in the next approximation further terms appear—for example of quadrupole form—and in still higher approximation further multipole contributions; the approximation can be carried arbitrarily far. (Here $\\mathfrak{E}$, $\\mathfrak{H}$ denote the field strengths at the observation point, $e$ the electron charge, $r$ the distance from the electron to the observation point, and $v$ the electron's velocity.)",
+            "One may ask how those higher terms would have to look in quantum theory. Since in classical theory the higher approximations can be computed simply once the motion of the electron—or its Fourier representation—is given, one will expect something analogous in quantum theory. This question has nothing to do with electrodynamics; it is, this seems to us particularly important, of a purely kinematic nature. We can put it in simplest form as follows: given a quantum-theoretical quantity that takes the place of the classical quantity $x(t)$, what quantum-theoretical quantity then takes the place of $x(t)^2$?"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Kinematics before dynamics",
+              "body": "Before solving $\\ddot{x}+f(x)=0$, Heisenberg asks how *functions of* $x$ are represented when $x$ itself is no longer a classical orbit. Multipoles need products and powers of the coordinate—so the product rule is the first technical problem."
+            },
+            {
+              "type": "context",
+              "body": "OCR of the classical multipole formulae on p. 880 is badly damaged in the source scan used here; the physical point (dipole, then quadrupole, … from the Fourier motion) is unambiguous and is what the translation retains."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "§1 frequencies",
+          "left": [
+            "Before we can answer that question we must recall that in quantum theory it was not possible to assign to the electron a point in space as a function of time by means of observable quantities. One *can*, however, assign to the electron a radiation even in quantum theory. That radiation is described first by the frequencies, which appear as functions of two variables—quantum-theoretically in the form $$\\nu(n,n-\\alpha)=\\frac{1}{h}\\bigl\\{W(n)-W(n-\\alpha)\\bigr\\},$$ and in classical theory in the form $$\\nu(n,\\alpha)=\\alpha\\,\\nu(n)=\\frac{\\alpha}{h}\\frac{dW}{dn}$$ (here $n h=J$, one of the canonical constants).",
+            "As characteristic for the comparison of classical with quantum theory regarding frequencies one may write the combination relations:\n\nClassical: $$\\nu(n,\\alpha)+\\nu(n,\\beta)=\\nu(n,\\alpha+\\beta).$$\n\nQuantum-theoretical: $$\\nu(n,n-\\alpha)+\\nu(n-\\alpha,n-\\alpha-\\beta)=\\nu(n,n-\\alpha-\\beta),$$\nand $$\\nu(n-\\beta,n-\\alpha-\\beta)+\\nu(n,n-\\beta)=\\nu(n,n-\\alpha-\\beta).$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern labels: transition frequency $\\omega_{nm}=(E_n-E_m)/\\hbar$ between stationary states $|n\\rangle$ and $|m\\rangle$. Heisenberg's $\\alpha$ is the jump size; classical $\\alpha$ is the harmonic index. The quantum combination rule is the additive property of energy differences—Ritz's combination principle."
+            },
+            {
+              "type": "why",
+              "body": "Frequencies already depend on *two* indices. That forces amplitudes to be two-index objects as well, and forces any product rule to compose intermediate indices so that frequencies still add."
+            },
+            {
+              "type": "check",
+              "body": "Verify algebraically that if $\\nu(a,b)=(W_a-W_b)/h$, then $\\nu(n,n-\\alpha)+\\nu(n-\\alpha,n-\\alpha-\\beta)=\\nu(n,n-\\alpha-\\beta)$."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "eq. (1)–(2)",
+          "left": [
+            "Besides the frequencies, amplitudes are needed to describe the radiation; the amplitudes can be regarded as complex vectors (with six independent real components each) and determine polarization and phase. They too are functions of the two variables $n$ and $\\alpha$, so that the relevant part of the radiation is represented by the following expression:\n\nQuantum-theoretical: $$\\mathrm{Re}\\Bigl\\{\\mathfrak{A}(n,n-\\alpha)\\,e^{i\\omega(n,n-\\alpha)t}\\Bigr\\}.\\tag{1}$$\n\nClassical: $$\\mathrm{Re}\\Bigl\\{\\mathfrak{A}_\\alpha(n)\\,e^{i\\omega(n)\\alpha t}\\Bigr\\}.\\tag{2}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Today $\\mathfrak{A}(n,n-\\alpha)$ is (proportional to) a matrix element of the dipole operator between levels $n$ and $n-\\alpha$. Intensity $\\propto |\\mathfrak{A}|^2$; polarization follows from the vector character of $\\mathfrak{A}$."
+            },
+            {
+              "type": "forward",
+              "body": "The move from orbits to *transition amplitudes* is the conceptual core of the paper. Born and Jordan (1925) will identify the whole array $(\\mathfrak{A}(n,m))$ with a matrix; Dirac will write $q(n,m)e^{i\\omega(n,m)t}$."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "§1 phases; $x(t)$",
+          "left": [
+            "At first the phase (contained in (2)) seems to have no physical meaning in quantum theory, because the frequencies of quantum theory are in general not commensurable with their overtones. We shall see at once, however, that the phase also has in quantum theory a definite meaning analogous to that in classical theory.",
+            "If we now consider a definite quantity $x(t)$ in classical theory, one can think of it as represented by a set of quantities of the form $a_\\alpha(n)e^{i\\omega(n)\\alpha t}$, which—according as the motion is periodic or not—combine into a sum or an integral representing $x(t)$: $$x(n,t)=\\sum_{-\\infty}^{\\infty}a_\\alpha(n)\\,e^{i\\omega(n)\\alpha t},$$ or $$x(n,t)=\\int_{-\\infty}^{\\infty}a_\\alpha(n)\\,e^{i\\omega(n)\\alpha t}\\,d\\alpha.\\tag{2a}$$",
+            "Such a combining of the corresponding quantum-theoretical quantities seems not possible without arbitrariness, because of the equal standing of the quantities $n$ and $n-\\alpha$, and is therefore not meaningful; but one *can* regard the set of quantities $$\\mathfrak{A}(n,n-\\alpha)\\,e^{i\\omega(n,n-\\alpha)t}$$ as representative of the quantity $x(t)$, and then try to answer the question posed above: by what is the quantity $x(t)^2$ represented?"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "No single Fourier series in one time variable can host incommensurable Bohr frequencies. The substitute is the *table* of amplitudes labeled by pairs of terms—not a trajectory $x(t)$."
+            },
+            {
+              "type": "notation",
+              "body": "Classical: $x(t)=\\sum_\\alpha a_\\alpha e^{i\\alpha\\omega t}$ with $a_{-\\alpha}=a_\\alpha^*$ for real $x$. Quantum: replace the harmonic index $\\alpha$ by a transition $(n\\to n-\\alpha)$."
+            }
+          ]
+        },
+        {
+          "id": "s1-5",
+          "label": "eq. (3)–(8)",
+          "left": [
+            "Classically the answer is evidently: $$\\sum_\\alpha\\mathfrak{A}_\\alpha(n)\\,e^{i\\omega(n)\\alpha t}\\cdot\\sum_\\beta\\mathfrak{A}_\\beta(n)\\,e^{i\\omega(n)\\beta t}=\\sum_\\beta\\Bigl(\\sum_\\alpha\\mathfrak{A}_\\alpha\\mathfrak{A}_{\\beta-\\alpha}\\Bigr)e^{i\\omega(n)\\beta t},\\tag{3}$$ or the analogous integral form (4); then $$x(t)^2=\\sum_\\beta\\mathfrak{B}_\\beta(n)\\,e^{i\\omega(n)\\beta t}\\tag{5}$$ with $\\mathfrak{B}_\\beta=\\sum_\\alpha\\mathfrak{A}_\\alpha\\mathfrak{A}_{\\beta-\\alpha}$ (and the integral analogue (6)).",
+            "Quantum-theoretically the simplest and most natural assumption seems to be to replace the relations (3), (4) by $$\\mathfrak{B}(n,n-\\beta)\\,e^{i\\omega(n,n-\\beta)t}=\\sum_\\alpha\\mathfrak{A}(n,n-\\alpha)\\,\\mathfrak{A}(n-\\alpha,n-\\beta)\\,e^{i\\omega(n,n-\\beta)t},\\tag{7}$$ or $$\\mathfrak{B}(n,n-\\beta)=\\int \\mathfrak{A}(n,n-\\alpha)\\,\\mathfrak{A}(n-\\alpha,n-\\beta)\\,d\\alpha.\\tag{8}$$ This manner of composition follows almost forcibly from the combination relation of the frequencies. If one makes this assumption (7) and (8), one also recognizes that the phases of the quantum-theoretical $\\mathfrak{A}$ have just as great a physical significance as those in classical theory: only the origin of time, and therefore a phase constant common to all $\\mathfrak{A}$, is arbitrary and without physical meaning; but the phase of the individual $\\mathfrak{A}$ enters essentially into the quantity $\\mathfrak{B}$. A geometrical interpretation of such quantum-theoretical phase relations in analogy with classical theory seems at first scarcely possible."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Matrix multiplication",
+              "body": "Write $A_{n,m}=\\mathfrak{A}(n,m)$. Then (7) is $$(A^2)_{n,\\,n-\\beta}=\\sum_{k}A_{n,k}A_{k,\\,n-\\beta},$$ i.e. ordinary matrix multiplication. Heisenberg does not yet use the word \"matrix\"; Born recognized the pattern on reading the manuscript."
+            },
+            {
+              "type": "derivation",
+              "body": "Frequency check: $\\omega(n,n-\\alpha)+\\omega(n-\\alpha,n-\\beta)=\\omega(n,n-\\beta)$ by the combination principle, so every term in the sum carries the *same* time factor $e^{i\\omega(n,n-\\beta)t}$. That is why the product of two transition arrays is again a transition array."
+            },
+            {
+              "type": "forward",
+              "body": "Born and Jordan (Z. Phys. 1925) axiomatize this as matrix algebra and derive $[q,p]=i\\hbar$ from the quantum condition. Dirac's Poisson-bracket paper (1925) reaches the same commutation relation from a different route."
+            },
+            {
+              "type": "check",
+              "body": "For a $2\\times 2$ Hermitian matrix $X$ with zeros on the diagonal, compute $(X^2)_{12}$ from (7) and compare with ordinary matrix arithmetic."
+            }
+          ]
+        },
+        {
+          "id": "s1-6",
+          "label": "eq. (9)–(10); products",
+          "left": [
+            "If we ask further for the representative of $x(t)^3$, we find without difficulty:\n\nClassical: $$\\mathfrak{C}_\\gamma(n)=\\sum_{\\alpha}\\sum_{\\beta}\\mathfrak{A}_\\alpha(n)\\,\\mathfrak{A}_\\beta(n)\\,\\mathfrak{A}_{\\gamma-\\alpha-\\beta}(n).\\tag{9}$$\n\nQuantum-theoretical: $$\\mathfrak{C}(n,n-\\gamma)=\\sum_{\\alpha}\\sum_{\\beta}\\mathfrak{A}(n,n-\\alpha)\\,\\mathfrak{A}(n-\\alpha,n-\\alpha-\\beta)\\,\\mathfrak{A}(n-\\alpha-\\beta,n-\\gamma),\\tag{10}$$ or the corresponding integrals.",
+            "In a similar way all quantities of the form $x(t)^n$ can be represented quantum-theoretically, and if any function $f[x(t)]$ is given, one can evidently always find the quantum-theoretical analogue whenever that function is expandable in power series in $x$.",
+            "An essential difficulty arises, however, when we consider two quantities $x(t)$, $y(t)$ and ask for the product $x(t)y(t)$. Let $x(t)$ be characterized by $\\mathfrak{A}$ and $y(t)$ by $\\mathfrak{B}$; then as representation of $x(t)\\cdot y(t)$ one obtains:\n\nClassical: $$\\mathfrak{C}_\\beta(n)=\\sum_\\alpha\\mathfrak{A}_\\alpha(n)\\,\\mathfrak{B}_{\\beta-\\alpha}(n).$$\n\nQuantum-theoretical: $$\\mathfrak{C}(n,n-\\beta)=\\sum_\\alpha\\mathfrak{A}(n,n-\\alpha)\\,\\mathfrak{B}(n-\\alpha,n-\\beta).$$\n\nWhile classically $x(t)\\cdot y(t)$ is always equal to $y(t)\\cdot x(t)$, this need not in general be the case in quantum theory. In special cases—e.g. in forming $x(t)\\cdot x(t)$—this difficulty does not appear."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Noncommutativity appears",
+              "body": "The order of factors matters because the intermediate index runs $n\\to n-\\alpha\\to n-\\beta$ for $xy$, versus a different path for $yx$. Same-power products $x\\cdot x$ are symmetric; mixed products need not be."
+            },
+            {
+              "type": "forward",
+              "body": "This is the first explicit appearance of noncommuting kinematic quantities in the new mechanics. Within months Born–Jordan turn it into $[x,p]=i\\hbar$."
+            },
+            {
+              "type": "check",
+              "body": "Symbolically, why is $\\sum_\\alpha A(n,n-\\alpha)A(n-\\alpha,n-\\beta)$ symmetric in the two $A$'s when both factors come from the same array, but $\\sum_\\alpha A(n,n-\\alpha)B(n-\\alpha,n-\\beta)$ need not equal $\\sum_\\alpha B(n,n-\\alpha)A(n-\\alpha,n-\\beta)$?"
+            }
+          ]
+        },
+        {
+          "id": "s1-7",
+          "label": "§1 closing",
+          "left": [
+            "When, as in the question posed at the beginning of this section, one deals with constructions of the form $v(t)\\dot{x}(t)$, one should quantum-theoretically replace $v\\dot{x}$ by $$\\frac{v\\dot{x}+\\dot{x}v}{2}$$ in order that $v\\dot{x}$ appear as the time derivative of $\\tfrac{1}{2}v^2$ (up to the mass factor). In a similar way one can always indicate natural quantum-theoretical mean values, which are, to be sure, still more hypothetical than formulae (7) and (8).",
+            "Apart from the difficulty just described, formulae of the type (7), (8) should generally suffice to express also the interaction of the electrons in an atom through the characteristic amplitudes of the electrons."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Symmetrized product: $\\tfrac{1}{2}(AB+BA)$. Heisenberg wants the quantum analogue of $\\frac{d}{dt}(\\tfrac{1}{2}mv^2)=mv\\dot{v}$ to stay consistent when $v$ and $\\dot{x}$ fail to commute."
+            },
+            {
+              "type": "context",
+              "body": "He notes (footnote) that phases already enter essentially in the Kramers–Heisenberg induced-moment formulae—so phase-sensitive products are not an idle formal luxury."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. The mechanical problem and the quantum condition",
+      "intro": "Keep the classical equation of motion but rewrite it for transition amplitudes; replace $\\oint p\\,dq=nh$ by a difference relation among amplitudes that reduces to the Thomas–Kuhn sum rule.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "eq. (11)–(12)",
+          "left": [
+            "After these considerations, which had the kinematics of quantum theory as their object, we pass to the mechanical problem, which aims at the determination of the $\\mathfrak{A}$, $\\nu$, $W$ from the given forces of the system. In the previous theory this problem is solved in two steps: (1) integration of the equation of motion $$\\ddot{x}+f(x)=0;\\tag{11}$$ (2) determination of the constant for periodic motions by $$\\oint m\\dot{x}\\,dx=J(=nh).\\tag{12}$$",
+            "If one sets out to build a quantum-theoretical mechanics as nearly analogous to the classical as possible, it lies very near to take over the equation of motion (11) directly into quantum theory, it being only necessary—in order not to depart from the secure foundation of quantities that are in principle observable—to set in place of the quantities $x$, $f(x)$ their quantum-theoretical representatives known from §1."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Dynamics is not replaced: Newton's law (or $\\ddot{x}=-\\partial V/\\partial x$) stays. What changes is the *algebra* in which $x$ and $f(x)$ live—amplitude arrays with the product rule (7)."
+            },
+            {
+              "type": "notation",
+              "body": "In matrix language: $\\ddot{X}+f(X)=0$ with $f(X)$ defined by power series and matrix multiplication. Time dependence sits in the Heisenberg-picture phases $e^{i\\omega(n,m)t}$, or equivalently $i\\hbar\\dot{X}=[X,H]$ after Born–Jordan."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "§2 solution method",
+          "left": [
+            "In classical theory it is possible to seek the solution of (11) by assuming $x$ as a Fourier series or Fourier integrals with undetermined coefficients (and frequencies); in general one then obtains infinitely many equations with infinitely many unknowns, or integral equations, which can be reshaped into simple recursion formulae for the $\\mathfrak{A}$ only in special cases. In quantum theory, however, we are for the present dependent on this manner of solving (11), because—as discussed above—no quantum-theoretical function directly analogous to the function $x(n,t)$ could be defined. This has the consequence that the quantum-theoretical solution of (11) is at first practicable only in the simplest cases.",
+            "Before we enter upon such simple examples, let the quantum-theoretical determination of the constant according to (12) still be derived."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "No Schrödinger wave function yet (1926). Heisenberg can only equate coefficients in the amplitude arrays—perturbation/recursion in the anharmonic oscillator and rotator."
+            },
+            {
+              "type": "why",
+              "body": "Classically a Fourier series for one orbit has one time $t$; quantum-theoretically each amplitude already carries its own transition frequency $\\omega(n,n-\\alpha)$. So the equation of motion becomes a system of algebraic relations among those amplitudes, not an ODE for $x(t)$."
+            },
+            {
+              "type": "notation",
+              "body": "Modern reading: the Heisenberg equation $\\ddot{x}=f(x)$ is an operator/matrix equation. Expanding in the energy basis yields recursion relations for matrix elements $x_{n,n-\\alpha}$—exactly the \"infinitely many equations with infinitely many unknowns\" Heisenberg describes."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "eq. (13)–(15)",
+          "left": [
+            "We assume, then, that the motion is (classically) periodic: $$x=\\sum_{-\\infty}^{\\infty}a_\\alpha(n)\\,e^{i\\omega(n)\\alpha t};\\tag{13}$$ then $$\\dot{x}=\\sum_{-\\infty}^{\\infty}a_\\alpha(n)\\cdot i\\omega(n)\\alpha\\,e^{i\\omega(n)\\alpha t},$$ and $$\\oint m\\dot{x}\\,dx=2\\pi m\\sum_{-\\infty}^{\\infty}|a_\\alpha(n)|^2\\,\\alpha\\,\\omega(n).$$ Since further $a_{-\\alpha}(n)=a_\\alpha^*(n)$ ($x$ is to be real), one obtains the usual phase-integral expression (14).",
+            "Hitherto one has mostly set this phase integral equal to an integral multiple of $h$, hence equal to $n\\cdot h$; but such a condition not only fits the mechanical calculation only very forcedly—it also appears arbitrary even from the previous standpoint in the sense of the correspondence principle; for by correspondence the $J$ are fixed as integral multiples of $h$ only up to an additive constant, and in place of (14) there should naturally have stood $$h=2\\pi m\\sum_{-\\infty}^{\\infty}\\alpha\\frac{d}{dn}\\bigl(|a_\\alpha|^2\\omega\\bigr).\\tag{15}$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From $J=\\oint p\\,dq=2\\pi m\\sum_\\alpha \\alpha\\omega|a_\\alpha|^2$ and correspondence $dJ/dn=h$, differentiate the Fourier amplitudes with respect to the action-like label $n$ to get (15). Half-integer quantum numbers in band spectra were an empirical symptom that the additive constant in $J=nh+\\mathrm{const}$ mattered."
+            },
+            {
+              "type": "why",
+              "body": "Heisenberg wants a quantum condition stated *only* in differences of observable amplitudes—so that the ground-state boundary condition can fix the constant that old quantum theory had to insert by hand."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "eq. (16)",
+          "left": [
+            "If we ask for a quantum-theoretical relation among observable quantities corresponding to (14) and (15), the sought uniqueness restores itself of its own accord. Only equation (15) possesses a simple quantum-theoretical transcription connecting with Kramers's dispersion theory: $$h=4\\pi m\\sum_{\\alpha=0}^{\\infty}\\Bigl\\{|a(n,n+\\alpha)|^2\\omega(n,n+\\alpha)-|a(n,n-\\alpha)|^2\\omega(n,n-\\alpha)\\Bigr\\}.\\tag{16}$$ Yet this relation suffices here for the unique determination of the $a$; for the constant at first undetermined in the quantities $a$ is fixed of itself by the condition that there should be a normal state from which no radiation takes place any longer; if the normal state is denoted by $n_0$, then all $$a(n_0,n_0-\\alpha)=0\\qquad(\\alpha>0)$$ are to vanish.",
+            "The question of half-integral or integral quantization therefore cannot arise in a quantum-theoretical mechanics that uses only relations among observable quantities.",
+            "Equations (11) and (16) together contain, if they can be solved, a complete determination not only of the frequencies and energies but also of the quantum-theoretical transition probabilities."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Thomas–Kuhn sum rule",
+              "body": "Equation (16) is the Thomas–Kuhn sum rule (Kuhn and Thomas, 1925; cited by Heisenberg). In modern form, for a single electron, $$\\sum_m\\frac{2m_e}{\\hbar}\\,\\omega_{mn}|x_{mn}|^2=1,$$ equivalent to $\\langle n|[x,[H,x]]|n\\rangle$ bookkeeping—or to the diagonal part of $[x,p]=i\\hbar$."
+            },
+            {
+              "type": "forward",
+              "body": "Born and Jordan show that (16) plus the equations of motion imply the commutation relation $$\\sum_k\\bigl(q_{nk}p_{kn}-p_{nk}q_{kn}\\bigr)=i\\hbar$$ (no sum on $n$), i.e. $[q,p]=i\\hbar$ as a matrix equation."
+            },
+            {
+              "type": "why",
+              "body": "Ground-state truncation $a(0,-\\alpha)=0$ replaces ad hoc half-integer quantum numbers: amplitudes that would connect below the lowest level are simply absent."
+            },
+            {
+              "type": "check",
+              "body": "For a harmonic oscillator with only $\\Delta n=\\pm 1$ amplitudes nonzero, reduce (16) to a two-term relation between $|a(n,n+1)|^2\\omega(n,n+1)$ and $|a(n,n-1)|^2\\omega(n,n-1)$."
+            }
+          ]
+        },
+        {
+          "id": "s2-5",
+          "label": "§2 consistency",
+          "left": [
+            "The actual mathematical execution succeeds at first only in the simplest cases; a particular complication arises also for many systems, as for example the hydrogen atom, because the solutions correspond partly to periodic, partly to aperiodic motions, with the consequence that the quantum-theoretical series (7), (8) and equation (16) always split into a sum and an integral. Quantum-mechanically a separation into \"periodic and aperiodic motions\" cannot in general be carried through.",
+            "Nevertheless one might perhaps regard equations (11) and (16) at least in principle as a satisfactory solution of the mechanical problem if it could be shown that this solution agrees with—or at least does not contradict—the quantum-mechanical relations known hitherto; that is, that a small perturbation of a mechanical problem gives rise to additional terms in the energy or in the frequencies that correspond just to the expressions found by Kramers and Born—in contrast to those which classical theory would supply. Further it would have to be investigated whether in general equation (11), also in the quantum-theoretical conception proposed here, corresponds to an energy integral $\\tfrac{1}{2}m\\dot{x}^2+U(x)=\\mathrm{const}$, and whether the energy thus obtained satisfies—analogously to the classical $v=dW/dJ$—the condition $\\Delta W=h\\nu$.",
+            "A general answer to these questions alone could exhibit the inner connection of the previous quantum-mechanical attempts and lead to a quantum mechanics operating consistently only with observable quantities. Apart from a general relation between Kramers's dispersion formula and equations (11) and (16), we can answer the questions posed above only in the quite special cases solvable by simple recursion."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Born's perturbation theory and Kramers's dispersion formula were the best \"quantum mechanics\" available before matrices. Heisenberg demands that his amplitude mechanics reproduce those successes as a consistency check."
+            },
+            {
+              "type": "forward",
+              "body": "The energy-integral and $\\Delta W=h\\nu$ questions are settled affirmatively for the oscillator examples in §3, and in general by Born–Jordan's matrix Hamiltonian mechanics shortly afterward."
+            }
+          ]
+        },
+        {
+          "id": "s2-6",
+          "label": "§2 dispersion link",
+          "left": [
+            "That general relation between Kramers's dispersion theory and our equations (11), (16) consists in this: from equation (11) (i.e. its quantum-theoretical analogue) it follows, just as in classical theory, that the oscillating electron, toward light of wavelength much shorter than all proper oscillations of the system, behaves like a free electron. This result also follows from Kramers's theory if one still takes account of equation (16). Indeed Kramers finds for the moment induced by the wave $E\\cos 2\\pi\\nu t$ an expression whose high-frequency limit, by virtue of (16), passes over into $$M=\\frac{e^2 E}{4\\pi^2 m\\nu^2}\\cos 2\\pi\\nu t,$$ the Thomson free-electron scattering amplitude."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Kramers's polarizability is a sum over virtual transitions $\\propto |a|^2\\omega/(\\omega^2-\\nu^2)$. For $\\nu\\gg\\omega_{n,n\\pm\\alpha}$ each term $\\sim -|a|^2\\omega/\\nu^2$; the weighted sum of those residues is fixed by (16) to $e^2/(4\\pi^2 m\\nu^2)$ (in Heisenberg's units), matching a free charge."
+            },
+            {
+              "type": "why",
+              "body": "This is Heisenberg's external check that (11)+(16) mesh with dispersion theory before any oscillator is solved in detail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3-anharmonic",
+      "heading": "§ 3. Anharmonic oscillator",
+      "intro": "Worked example: quadratic then cubic anharmonicity. The quantum multiplication rule yields half-integer oscillator energies without inserting half-quanta by hand.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "eq. (17)–(19)",
+          "left": [
+            "As simplest example the anharmonic oscillator shall be treated in what follows: $$\\ddot{x}+\\omega_0^2 x+\\lambda x^2=0.\\tag{17}$$",
+            "Classically this equation can be satisfied by an ansatz of the form $$x=\\lambda a_0+a_1\\cos\\omega t+\\lambda a_2\\cos 2\\omega t+\\lambda^2 a_3\\cos 3\\omega t+\\cdots,$$ the $a$ being power series in $\\lambda$ beginning with a term free of $\\lambda$. We try quantum-theoretically an analogous ansatz and represent $x$ by terms of the form $$\\lambda a(n,n);\\quad a(n,n-1)\\cos\\omega(n,n-1)t;\\quad \\lambda a(n,n-2)\\cos\\omega(n,n-2)t;\\quad \\ldots$$",
+            "The recursion formulae for determining the $a$ and $\\omega$ (up to terms of order $\\lambda$) follow from (3), (4) or (7), (8). Classically one obtains the usual harmonic-balance relations among $a_0,a_1,a_2,\\ldots$ (18). Quantum-theoretically the corresponding relations replace ordinary products of Fourier coefficients by the composed amplitudes of (7)—for example terms such as $a(n,n-1)a(n-1,n-2)$ in the equation for the $(n\\to n-2)$ harmonic (19)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Perturbation in $\\lambda$: the quadratic term $\\lambda x^2$ mixes harmonics. Quantum mechanically each \"harmonic\" is a transition with $\\Delta n=0,\\pm 1,\\pm 2,\\ldots$, and products use virtual intermediate levels."
+            },
+            {
+              "type": "context",
+              "body": "Several individual lines of the printed recursion (18)–(19) are OCR-garbled in the German source file; the structure (classical harmonic balance vs. quantum amplitude composition) is clear from the surrounding text and is what is translated here. Numerical coefficients in later energy formulae are taken from passages where the OCR is stable enough to reconstruct."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "eq. (20)–(21)",
+          "left": [
+            "To this comes the quantum condition. Classically ($J=nh$): $$1=\\frac{2\\pi m}{h}\\sum_{-\\infty}^{\\infty}|a_\\alpha|^2\\,\\alpha\\,\\omega.$$ Quantum-theoretically (16) applies. This yields in first approximation, both classically and quantum-theoretically, $$a_1^2(n)=\\frac{(n+\\mathrm{const})\\,h}{2\\pi m\\,\\omega_0}\\qquad\\text{or}\\qquad a^2(n,n-1)=\\frac{(n+\\mathrm{const})\\,h}{2\\pi m\\,\\omega_0}.\\tag{20}$$",
+            "Quantum-theoretically the constant in (20) can be determined by the condition that $a(n_0,n_0-1)$ vanish in the normal state. Numbering the $n$ so that $n=0$ in the normal state ($n_0=0$), one finds $$a^2(n,n-1)=\\frac{n h}{2\\pi m\\omega_0}.$$",
+            "From the classical recursion (18) it then follows that classically $a_\\nu$ (to first order in $\\lambda$) has the form $u(\\nu)n^{\\nu/2}$, with $u(\\nu)$ independent of $n$. In quantum theory one obtains from (19) $$a(n,n-\\nu)\\propto u(\\nu)\\sqrt{\\frac{n!}{(n-\\nu)!}},\\tag{21}$$ with the same $n$-independent factor $u(\\nu)$. For large $n$ the quantum-theoretical value of $a_\\nu$ passes asymptotically into the classical one."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "With only nearest-neighbor amplitudes, (16) relates $|a(n,n-1)|^2\\omega(n,n-1)$ to $|a(n,n+1)|^2\\omega(n,n+1)$. Setting $a(0,-1)=0$ and $\\omega\\approx\\omega_0$ yields $|a(n,n-1)|^2\\propto n$. The same cutoff produces the factorial structure (21) for higher harmonics."
+            },
+            {
+              "type": "check",
+              "body": "Show that $\\sqrt{n!/(n-\\nu)!}\\sim n^{\\nu/2}$ for $n\\gg\\nu$, recovering the classical $n$-scaling in (21)."
+            }
+          ]
+        },
+        {
+          "id": "s3-2b",
+          "label": "eq. (22)–(23)",
+          "left": [
+            "For the energy it is natural to try the classical expression $$W=\\frac{m}{2}\\dot{x}^2+\\frac{m\\omega_0^2}{2}x^2+\\frac{\\lambda}{3}x^3,$$ which in the approximation carried through here is indeed constant also quantum-theoretically and, by (19)–(21), has the value:\n\nClassical: $$W=\\frac{n h\\omega_0}{2\\pi}.\\tag{22}$$\n\nQuantum-theoretical [after (7), (8)]: $$W=\\left(n+\\tfrac{1}{2}\\right)\\frac{h\\omega_0}{2\\pi}\\tag{23}$$ (up to quantities of order $\\lambda^2$).",
+            "According to this view, therefore, already for the harmonic oscillator the energy is not representable by the \"classical mechanics\" (22), but has the form (23)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern: $E_n=\\hbar\\omega_0\\bigl(n+\\tfrac{1}{2}\\bigr)$ with $\\hbar=h/2\\pi$. Heisenberg obtains the zero-point energy from the amplitude algebra plus the ground-state cutoff—not by replacing $n\\to n+\\tfrac{1}{2}$ in the old quantum condition by fiat."
+            },
+            {
+              "type": "forward",
+              "body": "Zero-point energy of the oscillator becomes a hallmark of matrix/wave mechanics (and of quantum field vacuum energy). Old quantum theory often hid it inside half-integer quantum numbers for rotors and oscillators."
+            },
+            {
+              "type": "why",
+              "body": "Equation (23) is the paper's clearest early win: the harmonic oscillator already disagrees with $W=nh\\omega_0/2\\pi$ once only observables enter."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "eq. (24)–(27)",
+          "left": [
+            "The more precise calculation of the higher approximations in $\\lambda$ shall be carried through for the simpler example of the anharmonic oscillator of type $$\\ddot{x}+\\omega_0^2 x+\\lambda x^3=0.$$ Classically one may set $$x=a_1\\cos\\omega t+\\lambda a_3\\cos 3\\omega t+\\lambda^2 a_5\\cos 5\\omega t+\\cdots;$$ analogously we try quantum-theoretically the ansatz $$a(n,n-1)\\cos\\omega(n,n-1)t;\\quad \\lambda a(n,n-3)\\cos\\omega(n,n-3)t;\\quad \\ldots$$",
+            "The quantities $a$ are again power series in $\\lambda$, whose leading term has the form (21). Carrying the calculation of $\\omega$ and $a$ according to (18), (19) through to order $\\lambda^2$, one obtains (among other relations) $$\\omega(n,n-1)=\\omega_0+\\lambda\\cdot\\frac{3nh}{8\\pi\\,\\omega_0 m}+\\lambda^2\\cdot\\frac{3h^2}{256\\pi^2\\omega_0^3 m^2}(17n^2+\\cdots)+\\cdots\\tag{24}$$ and corresponding expansions for $a(n,n-1)$ and $a(n,n-3)$ (25), (26).",
+            "The energy, defined as the constant term of $$\\frac{m}{2}\\dot{x}^2+\\frac{m\\omega_0^2}{2}x^2+\\frac{\\lambda}{4}x^4$$ (that the periodic terms really all vanish I could not prove generally; in the terms calculated through it was the case), turns out to be $$W=\\left(n+\\tfrac{1}{2}\\right)\\frac{h\\omega_0}{2\\pi}+\\lambda\\cdot\\frac{3}{8}\\frac{\\bigl(n^2+n+\\tfrac{1}{2}\\bigr)h^2}{4\\pi^2\\omega_0 m}+\\cdots\\tag{27}$$ (higher $\\lambda^2$ terms involving $17n^3+\\cdots$ appear in the paper).",
+            "This energy can also be computed by the Kramers–Born procedure, treating the term $\\tfrac{\\lambda}{4}x^4$ as a perturbation on the harmonic oscillator. One then really comes again exactly to the result (27), which seems to me a noteworthy support for the quantum-mechanical equations underlying the work. Further, the energy calculated from (27) satisfies $$\\omega(n,n-1)=\\frac{2\\pi}{h}\\bigl[W(n)-W(n-1)\\bigr]$$ [cf. (24)], which is likewise to be regarded as a necessary condition for the possibility of determining the transition probabilities in correspondence with equations (11) and (16)."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Cubic force $\\lambda x^3$ is an even potential perturbation $\\propto x^4$ in the energy. First-order perturbation theory in matrices: $W_n^{(1)}\\propto\\langle n|x^4|n\\rangle$, which evaluates (with harmonic $x$ matrix elements) to a quadratic polynomial in $n$—matching (27)'s $(n^2+n+\\tfrac{1}{2})$ structure."
+            },
+            {
+              "type": "why",
+              "body": "Two independent routes—direct recursion in the nonlinear equation of motion, versus Born–Kramers perturbation—agree. That is Heisenberg's strongest internal check that (7) and (16) are not merely kinematic wordplay."
+            },
+            {
+              "type": "check",
+              "body": "From (27), form $W(n)-W(n-1)$ and compare the $n$-dependence with the first-order piece of (24). Do they match through order $\\lambda$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3-rotator",
+      "heading": "§ 3 (continued). Rotator and intensities",
+      "intro": "Rigid rotator recovers band-spectrum formulae of Kratzer type; a slow precession yields the Goudsmit–Kronig–Hönl intensity pattern from the multiplication rule.",
+      "blocks": [
+        {
+          "id": "s3-4",
+          "label": "eq. (28)–(29)",
+          "left": [
+            "Finally let the rotator be adduced as an example, and attention be drawn to the relation of equations (7), (8) to the intensity formulae in the Zeeman effect and in multiplets.",
+            "Let the rotator be represented by an electron that circles a nucleus at constant distance $a$. The \"equations of motion\" then state, classically as quantum-theoretically, only that the electron describes a plane, uniform rotation about the nucleus at constant distance $a$ with angular velocity $\\omega$. The \"quantum condition\" (16) yields, after (12), $$\\frac{d}{dn}(2\\pi m a^2\\omega)=h,$$ and after (16) the analogous amplitude form, whence in both cases $$\\omega(n,n-1)=\\frac{h\\,(n+\\mathrm{const})}{2\\pi m a^2}.$$ The condition that in the normal state ($n_0=0$) the radiation should vanish leads to $$\\omega(n,n-1)=\\frac{h n}{2\\pi m a^2}.\\tag{28}$$",
+            "The energy becomes, classically or after (7), (8), $$W=\\frac{h^2}{8\\pi^2 m a^2}\\left(n^2+n+\\tfrac{1}{2}\\right),\\tag{29}$$ which again satisfies $\\omega(n,n-1)=(2\\pi/h)\\bigl[W(n)-W(n-1)\\bigr]$.",
+            "As support for the formulae (28) and (29), which deviate from the theory customary hitherto, one may regard the fact that many band spectra (including ones for which the existence of an electronic angular momentum is improbable) seem, according to Kratzer, to require formulae of the type (28), (29)—formulae which one had previously tried to explain, for the sake of classical-mechanical theory, by half-integral quantization."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Rigid rotor: $I=ma^2$, $E\\propto J(J+1)\\hbar^2/2I$. Heisenberg's $(n^2+n+\\tfrac{1}{2})$ is the same quadratic structure (up to how the zero of energy and the labeling of $n$ are chosen) that half-integer $J$ produced in old quantum theory."
+            },
+            {
+              "type": "context",
+              "body": "Kratzer's empirical band formulae had pushed spectroscopists toward half-integral rotational quantum numbers. Heisenberg's ground-state boundary condition manufactures the same algebra from integral labels plus vanishing amplitudes at the edge."
+            },
+            {
+              "type": "check",
+              "body": "Compute $W(n)-W(n-1)$ from (29) and verify it equals $(h/2\\pi)\\omega(n,n-1)$ with (28)."
+            }
+          ]
+        },
+        {
+          "id": "s3-5",
+          "label": "eq. (30)–(32)",
+          "left": [
+            "In order to arrive, for the rotator, at the Goudsmit–Kronig–Hönl formulae, we must leave the domain of problems with one degree of freedom and assume that the rotator, oriented somehow in space, executes about the $z$-axis of an external field a very slow precession $\\Omega$. Let the quantum number corresponding to this precession be called $m$.",
+            "Then the motion is represented by the quantities $$z:\\ a(n,n-1;m,m)\\cos\\omega(n,n-1)t,$$ $$x+iy:\\ b(n,n-1;m,m-1)\\,e^{i[\\omega(n,n-1)+\\Omega]t},$$ $$b(n,n-1;m-1,m)\\,e^{i[\\omega(n,n-1)-\\Omega]t}.$$",
+            "The equations of motion are simply $x^2+y^2+z^2=a^2$, which after (7) give rise to the amplitude relations (30) and (31) (quadratic constraints among $a$ and $b$ connecting neighboring $n$ and $m$). To this comes, after (16), the quantum condition (32) involving $b^2\\omega$ differences in $m$. The corresponding classical relations (33) fix $a_0$, $b_{+1}$, $b_{-1}$ uniquely up to the undetermined constant in $m$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Space-fixed components of a vector operator between rotor states $|n,m\\rangle$. The square roots are (up to normalization) the same angular factors that appear in modern $3j$-symbol intensity rules for dipole radiation in a magnetic field."
+            },
+            {
+              "type": "why",
+              "body": "Even without a full multi-dimensional matrix mechanics, the multiplication rule (7) plus $r^2=a^2$ and (16) force the Zeeman intensity pattern—another empirical win for the kinematic replacement of orbits by amplitudes."
+            }
+          ]
+        },
+        {
+          "id": "s3-5b",
+          "label": "Goudsmit–Kronig–Hönl",
+          "left": [
+            "The simplest solution of the quantum-theoretical equations (30)–(32) reads $$b(n,n-1;m,m-1)=a\\sqrt{\\frac{(n+m+1)(n+m)}{4(n+\\tfrac{1}{2})n}},\\qquad b(n,n-1;m-1,m)=a\\sqrt{\\frac{(n-m)(n-m+1)}{4(n+\\tfrac{1}{2})n}},$$ $$a(n,n-1;m,m)=a\\sqrt{\\frac{(n+m+1)(n-m)}{(n+\\tfrac{1}{2})n}}.$$ These expressions agree with the formulae of Goudsmit, Kronig and Hönl; one cannot, however, simply see that they are the only solution of (30)–(32)—though that seems to me probable when the boundary conditions (vanishing of the $a$, $b$ at the \"edge\") are taken into account.",
+            "(Equation (30) is essentially identical with the Ornstein–Burger sum rules.)"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With $n$ the rotational quantum number and $m$ its projection, the three amplitudes are the $\\Delta m=0,\\pm 1$ dipole components. Their squares give relative Zeeman / multiplet line strengths; the edge condition $a,b\\to 0$ when $|m|$ exceeds $n$ selects the physical branch."
+            },
+            {
+              "type": "forward",
+              "body": "Ornstein–Burger sum rules and Hönl–Kronig intensities become standard spectroscopic practice; quantum mechanics later derives them from representation theory of rotations ($\\mathrm{SO}(3)$ / angular-momentum algebra)."
+            },
+            {
+              "type": "check",
+              "body": "Set $m=n$ (stretched state). Which of $b(n,n-1;m,m-1)$, $b(n,n-1;m-1,m)$, and $a(n,n-1;m,m)$ vanish, and why does that match a circularly polarized transition?"
+            }
+          ]
+        },
+        {
+          "id": "s3-6",
+          "label": "p. 893 closing",
+          "left": [
+            "A consideration similar to that just carried through leads also, for the intensity formulae of multiplets, to the result that the said intensity rules stand in agreement with equations (7) and (16). This result may again be regarded as support particularly for the correctness of the kinematic equation (7).",
+            "Whether a method of determining quantum-theoretical data by relations among observable quantities, such as the one proposed here, can already be regarded as satisfactory in principle, or whether this method still represents a far too crude attack on the physical problem—evidently very involved at first—of a quantum-theoretical mechanics, will be recognizable only through a deeper mathematical investigation of the method here used only very superficially.",
+            "Göttingen, Institute for Theoretical Physics."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "What happened next",
+              "body": "Within months: Born–Jordan matrix mechanics and $[q,p]=i\\hbar$ (1925); Dirac's $q$-number theory (1925); Born–Heisenberg–Jordan \"three-man paper\" (1926); Schrödinger's wave mechanics (1926) and the proof of equivalence. Heisenberg's Umdeutung is the opening move."
+            },
+            {
+              "type": "why",
+              "body": "Heisenberg himself flags the paper as a beginning: kinematics of amplitudes + a quantum condition, tested on oscillators and rotors—not yet a finished mathematical theory."
+            },
+            {
+              "type": "check",
+              "body": "In one sentence each: (i) what replaces $x(t)$? (ii) what replaces $x\\cdot y$? (iii) what replaces $\\oint p\\,dq=nh$?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

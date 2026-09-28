@@ -2,7 +2,347 @@
   "id": "dirac-1928-electron",
   "title": "The Quantum Theory of the Electron",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original, Proceedings of the Royal Society A 117 (1928), 610–624 (US public domain). Prose hosted from the Internet Archive scan (item dirac-quantum-theory-of-the-electron-1928). Many inline formulae in that OCR are corrupted; display equations below restore Dirac's standard expressions (first-order Hamiltonian, α/β matrices, magnetic moment) so the argument is readable, while surrounding English is kept close to the 1928 wording. Where a stretch of algebra was unreadable, a short bracketed restoration is used rather than inventing new claims.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "The new quantum mechanics, when applied to the problem of the structure of the atom with point-charge electrons, does not give results in agreement with experiment. The discrepancies consist of \"duplexity\" phenomena, the observed number of stationary states for an electron in an atom being twice the number given by the theory. To meet the difficulty, Goudsmit and Uhlenbeck have introduced the idea of an electron with a spin angular momentum of half a quantum and a magnetic moment of one Bohr magneton. This model for the electron has been fitted into the new mechanics by Pauli, and Darwin, working with an equivalent theory, has shown that it gives results in agreement with experiment for hydrogen-like spectra to the first order of accuracy."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "By late 1927, Schrödinger–Heisenberg quantum mechanics without spin under-counted alkali fine structure and Zeeman patterns. Goudsmit–Uhlenbeck spin ($s=1/2$, $\\mu=e\\hbar/2mc$) plus Pauli's two-component theory patched the spectra—but spin was an extra assumption."
+            },
+            {
+              "type": "why",
+              "body": "Dirac asks why Nature needs that model: can relativity + quantum mechanics *force* duplexity without putting spin in by hand?"
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "The question remains as to why Nature should have chosen this particular model for the electron instead of being satisfied with the point-charge. One would like to find some incompleteness in the previous methods of applying quantum mechanics to the point-charge electron such that, when removed, the whole of the duplexity phenomena follow without arbitrary assumptions. In the present paper it is shown that this is the case, the incompleteness of the previous theories lying in their disagreement with relativity, or, alternatively, with the general transformation theory of quantum mechanics. It appears that the simplest Hamiltonian for a point-charge electron satisfying the requirements of both relativity and the general transformation theory leads to an explanation of all duplexity phenomena without further assumption."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "The Dirac equation will yield $g=2$ and spin-$1/2$ as consequences of linearizing the relativistic energy–momentum relation for a four-component wave function."
+            },
+            {
+              "type": "check",
+              "body": "What goes wrong with the second-order Klein–Gordon equation as a single-particle probability amplitude? (Hint: probability density, negative energies.)"
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "¶3",
+          "left": [
+            "All the same there is a great deal of truth in the spinning electron model, at least as a first approximation. The most important failure of the model seems to be that the magnitude of the resultant orbital angular momentum of an electron moving in an orbit in a central field of force is not a constant, as the model leads one to expect."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In the Dirac theory, $\\mathbf{L}$ alone is not conserved in a central field; $\\mathbf{J}=\\mathbf{L}+\\mathbf{S}$ is. The Pauli spin model had already suggested coupling; Dirac derives the algebra from the Hamiltonian."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. Previous Relativity Treatments",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1",
+          "left": [
+            "The relativity Hamiltonian according to the classical theory for a point electron moving in an arbitrary electromagnetic field with scalar potential $A_0$ and vector potential $\\mathbf{A}$ is $$F \\equiv \\left(\\frac{W}{c}+\\frac{e}{c}A_0\\right)^2 + \\left(\\mathbf{p}+\\frac{e}{c}\\mathbf{A}\\right)^2 + m^2 c^2 = 0,$$ where $\\mathbf{p}$ is the momentum vector. It has been suggested by Gordon that the operator of the wave equation of the quantum theory should be obtained from this $F$ by the same procedure as in non-relativity theory, namely by putting $$W = ih\\frac{\\partial}{\\partial t},\\qquad \\mathbf{p}=-ih\\nabla$$ [restoration of Dirac's (classical constraint) and Gordon's second-order wave operator; OCR of the printed formulae is damaged]."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Klein–Gordon / Gordon equation from $p^\\mu p_\\mu=m^2c^2$ with minimal coupling. Second order in $\\partial/\\partial t$."
+            },
+            {
+              "type": "why",
+              "body": "Dirac will reject a second-order-in-time wave equation because the general transformation theory wants a Schrödinger-like $$i\\hbar\\partial_t\\psi=H\\psi$$ linear in $\\partial_t$—so the Hamiltonian is an operator on the wave function at one time."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶2",
+          "left": [
+            "This wave equation has been removed further from the Hamiltonian form by Schrödinger, who introduced the operators $\\alpha_\\mu$ in the form of four-dimensional gradients. The resulting wave equation is $$\\left\\{\\sum_{\\mu=1}^{4}\\left(p_\\mu+\\frac{e}{c}A_\\mu\\right)^2 + m^2c^2\\right\\}\\psi=0$$ with $p_\\mu=-ih\\partial/\\partial x_\\mu$, and is the foundation of a theory that has been developed by Gordon and Klein. [Prose follows Dirac; display restored.]",
+            "The lack of this equation, in spite of its agreement with relativity, is that it does not appear in the form of the equations of the general transformation theory of quantum mechanics, namely $$\\frac{\\partial\\psi}{\\partial t}=\\frac{2\\pi i}{h}H\\psi,$$ or $$i\\hbar\\frac{\\partial\\psi}{\\partial t}=H\\psi$$ in modern constants. From the latter, probability conservation and the physical interpretation follow; a second-order equation in $t$ does not determine $\\psi$ from initial data of the Schrödinger type alone and does not fit that interpretive scheme."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Core methodological demand: first-order in time so that $H$ generates unitary evolution and $|\\psi|^2$ (suitably defined) is a probability density."
+            },
+            {
+              "type": "context",
+              "body": "Dirac's 'general transformation theory' (1927) is his $q$-number / transformation theory unifying matrix and wave mechanics—probability amplitudes between complete sets of commuting observables."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶3",
+          "left": [
+            "One cannot simply take the square root of the Gordon operator in an elementary way, because $$\\sqrt{p_1^2+p_2^2+p_3^2+m^2c^2}$$ is not linear in the momenta and does not yield a simple Schrödinger equation of the required form. Previous attempts (including Darwin's) either abandon exact relativity or introduce spin by hand. The present paper constructs matrices that *do* linearize the relativistic relation."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Want $$H=c\\,\\boldsymbol{\\alpha}\\cdot\\mathbf{p}+\\beta mc^2$$ with matrices $\\alpha_i,\\beta$ such that $H^2=c^2\\mathbf{p}^2+m^2c^4$. That forces anticommutation relations—Clifford algebra—hence at least $4\\times 4$ matrices."
+            },
+            {
+              "type": "check",
+              "body": "Show that no $2\\times 2$ Hermitian matrices $\\alpha_i,\\beta$ can satisfy $\\{\\alpha_i,\\alpha_j\\}=2\\delta_{ij}$, $\\{\\alpha_i,\\beta\\}=0$, $\\beta^2=1$ simultaneously for $i=1,2,3$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. The Hamiltonian for No Field",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶1",
+          "left": [
+            "Our problem is to obtain a wave equation of Hamiltonian form which shall be invariant under a Lorentz transformation and shall be equivalent to the relativistic energy equation in the limit of large quantum numbers. We shall consider first the case of no field, when the classical condition reduces to $$-p_0^2+\\mathbf{p}^2+m^2c^2=0$$ with $p_0=W/c$. The symmetry between $p_0$ and $p_1,p_2,p_3$ required by relativity shows that, since the Hamiltonian we want is linear in $p_0$, it must also be linear in $p_1,p_2,p_3$. We are thus led to consider a wave equation of the type $$\\big(p_0 + \\boldsymbol{\\alpha}\\cdot\\mathbf{p} + \\beta m c\\big)\\psi=0,$$ or equivalently $$i\\hbar\\partial_t\\psi = \\big(c\\,\\boldsymbol{\\alpha}\\cdot\\mathbf{p}+\\beta mc^2\\big)\\psi.$$"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Linearity in all four $p_\\mu$ is the relativity + first-order-in-time requirement combined."
+            },
+            {
+              "type": "notation",
+              "body": "Dirac Hamiltonian (no field): $$H=c\\sum_{k=1}^{3}\\alpha_k p_k + \\beta m c^2,$$ with $\\psi$ a multi-component column."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "¶2",
+          "left": [
+            "Squaring the operator by multiplying by its conjugate structure requires the matrices $\\alpha_1,\\alpha_2,\\alpha_3,\\beta$ to satisfy $$\\alpha_i\\alpha_j+\\alpha_j\\alpha_i=2\\delta_{ij},\\qquad \\alpha_i\\beta+\\beta\\alpha_i=0,\\qquad \\beta^2=1.$$ These conditions cannot be fulfilled by ordinary numbers; they can be fulfilled by $4\\times 4$ matrices. One may take, for example, $$\\beta=\\begin{pmatrix}I&0\\\\0&-I\\end{pmatrix},\\qquad \\alpha_k=\\begin{pmatrix}0&\\sigma_k\\\\\\sigma_k&0\\end{pmatrix},$$ where $\\sigma_k$ are the Pauli matrices and $I$ is the $2\\times 2$ unit matrix. [Standard representation restored; Dirac's printed arrays are garbled in OCR.]"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From $( \\boldsymbol{\\alpha}\\cdot\\mathbf{p}+\\beta mc)^2=\\mathbf{p}^2+m^2c^2$ one reads off the anticommutators. Pauli matrices are $2\\times 2$; extending to four $\\alpha,\\beta$ needs $4\\times 4$. Wave function has four components."
+            },
+            {
+              "type": "forward",
+              "body": "Four components = two spin states × positive/negative energy. The negative-energy sea / positron interpretation comes later (Dirac 1929–31; Anderson 1932)."
+            },
+            {
+              "type": "check",
+              "body": "Verify explicitly that the block matrices above obey $\\alpha_1\\alpha_2=-\\alpha_2\\alpha_1=i\\alpha_3\\beta$-type identities needed for $H^2=c^2p^2+m^2c^4$."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "¶3",
+          "left": [
+            "The wave function now has four components. In the absence of a field the four equations are equivalent, for plane-wave solutions, to the relativistic connection between energy and momentum, with both signs of the energy, $W=\\pm c\\sqrt{\\mathbf{p}^2+m^2c^2}$. The theory thus contains negative-energy solutions from the start."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Dirac notes the negative-energy difficulty already in 1928; the hole theory and positron come after this paper. Do not read Anderson (1932) back into this text."
+            },
+            {
+              "type": "forward",
+              "body": "Forward link: negative-energy continuum → Dirac sea / pair production → positron as hole (or as positive-energy solution of the charge-conjugate equation in QED)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Proof of Invariance under a Lorentz Transformation",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "¶1",
+          "left": [
+            "Dirac shows that the first-order equation can be rewritten so that the four operators $p_\\mu$ enter symmetrically, and that under a Lorentz transformation of the $p_\\mu$ one can find a corresponding transformation of the four-component $\\psi$ (a spinor transformation) leaving the equation form-invariant. Multiplication by suitable matrices and a canonical transformation among the matrix operators establish equivalence to a covariant four-vector form. [Algebraic details compressed: OCR of the matrix identities is unreliable; the claim is Lorentz covariance of the Dirac equation.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern covariant form: $$\\big(i\\hbar\\gamma^\\mu\\partial_\\mu - mc\\big)\\psi=0,$$ with $\\{\\gamma^\\mu,\\gamma^\\nu\\}=2g^{\\mu\\nu}$. Dirac's $\\alpha,\\beta$ relate by $\\gamma^0=\\beta$, $\\gamma^k=\\beta\\alpha_k$."
+            },
+            {
+              "type": "why",
+              "body": "Without a spinor transformation law for $\\psi$, a multi-component first-order equation would not be relativistically covariant."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "¶2",
+          "left": [
+            "The upshot is that the theory is invariant under Lorentz transformations (and under translations), so the duplexity-producing Hamiltonian is not a preferred-frame construct. Probability density constructed from the four components transforms as the time component of a conserved four-current."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Continuity equation $\\partial_\\mu j^\\mu=0$ with $j^\\mu=c\\bar\\psi\\gamma^\\mu\\psi$ (modern). Probability density $j^0=\\psi^\\dagger\\psi\\ge 0$—an advantage over the Klein–Gordon charge density, which is not positive definite."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. The Hamiltonian for an Arbitrary Field",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "¶1",
+          "left": [
+            "To obtain the Hamiltonian for an electron in an electromagnetic field with scalar potential $A_0$ and vector potential $\\mathbf{A}$, we adopt the usual procedure of substituting $p_0+(e/c)A_0$ for $p_0$ and $\\mathbf{p}+(e/c)\\mathbf{A}$ for $\\mathbf{p}$ in the Hamiltonian for no field. One thus obtains $$\\left[p_0+\\frac{e}{c}A_0 + \\boldsymbol{\\alpha}\\cdot\\left(\\mathbf{p}+\\frac{e}{c}\\mathbf{A}\\right) + \\beta m c\\right]\\psi=0.$$ This wave equation appears to be sufficient to account for all the duplexity phenomena. On account of the matrices containing four rows and columns, it is equivalent to four simultaneous first-order equations."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Minimal coupling $p_\\mu\\to p_\\mu+(e/c)A_\\mu$ (Dirac's electron charge convention)."
+            },
+            {
+              "type": "why",
+              "body": "Four components automatically double the nonrelativistic Schrödinger counting (duplexity) before any Pauli term is added by hand."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "¶2–3",
+          "left": [
+            "By a second-order reduction (multiplying by the conjugate operator structure), Dirac recovers a Gordon-like equation plus extra terms involving the electromagnetic field strengths. Those extra terms include an interaction $$\\frac{e\\hbar}{2mc}\\,\\boldsymbol{\\sigma}\\cdot\\mathbf{B}$$ with the magnetic field—i.e. a magnetic moment of one Bohr magneton with $g=2$ for spin $1/2$—and a spin–orbit / electric-field term corresponding to the fine structure. [Restored from Dirac's known reduction; OCR of the lengthy displayed equation is unusable.]",
+            "Thus the magnetic moment and spin appear automatically from the first-order relativistic equation with minimal coupling; they are not independent hypotheses."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "$g=2$",
+              "body": "Nonrelativistic limit / Foldy–Wouthuysen or Dirac's squaring: the Pauli equation emerges with $$H\\approx \\frac{(\\mathbf{p}-e\\mathbf{A}/c)^2}{2m} + eA_0 - \\boldsymbol{\\mu}\\cdot\\mathbf{B},\\quad \\boldsymbol{\\mu}=\\frac{e}{mc}\\mathbf{S}=g\\frac{e}{2mc}\\mathbf{S}$$ and $g=2$. Classically a spinning charged sphere need not give $g=2$; here it is fixed by the Dirac algebra."
+            },
+            {
+              "type": "forward",
+              "body": "Schwinger's $\\alpha/2\\pi$ correction to $g-2$ is QED radiative; Dirac's tree-level value is exactly $2$."
+            },
+            {
+              "type": "check",
+              "body": "Dimensional check: $e\\hbar/(2mc)$ is the Bohr magneton. Why does orbital motion give $g_L=1$ while Dirac spin gives $g_S=2$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "heading": "§ 5. The Angular Momentum Integrals for Motion in a Central Field",
+      "blocks": [
+        {
+          "id": "s5-1",
+          "label": "¶1",
+          "left": [
+            "We shall consider in greater detail the motion of an electron in a central field of force. Put $\\mathbf{A}=0$ and $eA_0=V(r)$, an arbitrary function of the radius $r$. The Hamiltonian becomes $$F=p_0 + V/c + \\boldsymbol{\\alpha}\\cdot\\mathbf{p} + \\beta m c.$$ We shall determine the periodic solutions of the wave equation $F=0$, which means that $p_0$ is to be counted as a parameter instead of an operator; it is, in fact, just $1/c$ times the energy level."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Stationary states: $\\psi=e^{-iEt/\\hbar}\\chi(\\mathbf{r})$ with $E=c p_0$."
+            }
+          ]
+        },
+        {
+          "id": "s5-2",
+          "label": "¶2",
+          "left": [
+            "The orbital angular momentum $\\mathbf{m}=\\mathbf{r}\\times\\mathbf{p}$ is not a constant of the motion by itself. Dirac forms a spin matrix $\\boldsymbol{\\sigma}$ from the $\\alpha$'s and shows that $$\\mathbf{j}=\\mathbf{m}+\\tfrac12\\hbar\\boldsymbol{\\sigma}$$ *does* commute with the Hamiltonian in a central field—so total angular momentum is conserved, while $\\mathbf{L}^2$ alone need not be in the way the naive spinning-electron model suggested for the magnitude of orbital angular momentum."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "$[H,\\mathbf{L}]\\neq 0$ because of spin–orbit structure hidden in the Dirac operator; $[H,\\mathbf{J}]=0$ with $\\mathbf{J}=\\mathbf{L}+\\mathbf{S}$, $\\mathbf{S}=\\frac{\\hbar}{2}\\boldsymbol{\\Sigma}$."
+            },
+            {
+              "type": "why",
+              "body": "Explains the intro's remark that the Goudsmit–Uhlenbeck model's orbital-magnitude expectation fails: the conserved quantity is $\\mathbf{J}$, not $\\mathbf{L}$."
+            },
+            {
+              "type": "check",
+              "body": "In the nonrelativistic Pauli limit, when is $\\mathbf{L}^2$ approximately conserved?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "heading": "§ 6. The Energy Levels for Motion in a Central Field",
+      "blocks": [
+        {
+          "id": "s6-1",
+          "label": "¶1",
+          "left": [
+            "Dirac reduces the angular dependence using non-commutative algebra with the conserved $\\mathbf{j}$, obtaining an effective radial problem. The resulting fine-structure formula for hydrogen-like atoms agrees with the Sommerfeld formula (to the order considered) and therefore with the experimental alkali / hydrogen fine structure that had motivated spin—now without an independent spin postulate. [Radial algebra and Sommerfeld-like spectrum restored in sense; detailed OCR equations omitted.]"
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "The exact Dirac–Coulomb spectrum $$E_{n j}=mc^2\\left(1+\\frac{Z^2\\alpha^2}{(n-|\\kappa|+\\sqrt{\\kappa^2-Z^2\\alpha^2})^2}\\right)^{-1/2}$$ reproduces Sommerfeld's fine structure with $\\kappa$ tied to $j$."
+            },
+            {
+              "type": "context",
+              "body": "Darwin and Gordon soon solved the hydrogen Dirac equation in full detail (1928); Dirac's §6 is the sketch."
+            }
+          ]
+        },
+        {
+          "id": "s6-2",
+          "label": "¶2",
+          "left": [
+            "The theory still admits negative-energy levels. Dirac remarks on this outstanding difficulty: transitions into negative-energy states would seem to threaten stability. The present paper does not resolve that problem; it shows that a relativistic first-order equation accounts for spin and duplexity, while leaving the negative-energy interpretation for later work."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "To the positron",
+              "body": "Dirac's hole theory (1929–31) fills negative-energy states with an infinite sea; a hole behaves as a positive charge—the positron, observed by Anderson (1932). Modern QED rephrases this via field operators and antiparticles without a literal infinite sea, but the 1928 equation already contained both."
+            },
+            {
+              "type": "why",
+              "body": "Honest endpoint: triumph on $g=2$ and fine structure; open wound on negative energy—exactly the historical situation in February 1928."
+            },
+            {
+              "type": "check",
+              "body": "If free Dirac plane waves include $E=-\\sqrt{c^2p^2+m^2c^4}$, what forbids an electron from radiating into that continuum in the one-particle theory?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -2,7 +2,392 @@
   "id": "einstein-1905-brownian",
   "title": "On the Movement of Small Particles Suspended in Stationary Liquids Required by the Molecular-Kinetic Theory of Heat",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Einstein's 1905 German Annalen paper (US public domain), written for this project from the German argument as recovered from the Internet Archive OCR of Annalen der Physik 17 (1905), Heft 3 (pp. 549–560). It is not copied from the Collected Papers of Albert Einstein English translation, Dover reprints, or other modern copyrighted translations. Display mathematics uses modern LaTeX equivalent to Einstein's formulae; his symbols N (Avogadro), R, P (particle radius), and k (viscosity) are kept where they structure the argument. OCR of the German scan is noisy in places—wording follows the readable German; a few equation layouts were reconstructed from the surrounding prose and standard 1905 forms.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "In this paper it will be shown that, according to the molecular-kinetic theory of heat, bodies of microscopically visible size suspended in liquids must, as a consequence of the molecular motions of heat, perform movements of such magnitude that these movements can easily be detected with a microscope. It is possible that the movements to be treated here are identical with the so-called \"Brownian molecular motion\"; the information available to me concerning the latter is, however, so imprecise that I could form no judgment on this point."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Brownian motion had been observed since Robert Brown (1827), but was often dismissed as convection, vibration, or vitality. Einstein writes before Perrin's definitive campaigns (1908–11); he deliberately leaves the identification open."
+            },
+            {
+              "type": "why",
+              "body": "The claim is not merely that something wiggles, but that kinetic theory *requires* a definite, measurable random motion of suspended particles—large enough for a microscope."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "If the motion to be treated here, together with the regularities to be expected for it, can really be observed, then classical thermodynamics can no longer be regarded as exactly valid even for microscopically distinguishable regions, and an exact determination of the true size of atoms becomes possible. If, conversely, the prediction of this motion should prove incorrect, then a weighty argument against the molecular-kinetic conception of heat would have been provided."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Stakes: either Avogadro's number $N$ becomes measurable from microscope data, or kinetic theory fails at visible scales. Classical continuum thermodynamics assigns no osmotic pressure to suspended dust."
+            },
+            {
+              "type": "forward",
+              "body": "Jean Perrin (1908–11) measured $\\langle x^2\\rangle$ and sedimentation equilibria; his $N$ agreed with kinetic-theory estimates—Nobel 1926. This paper is the theoretical template those experiments used."
+            },
+            {
+              "type": "check",
+              "body": "Why does continuum thermodynamics forbid an osmotic pressure for suspended particles while kinetic theory does not? What changes when particles are treated as discrete?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. On the Osmotic Pressure to Be Ascribed to Suspended Particles",
+      "intro": "Einstein first contrasts the classical thermodynamic treatment of a semipermeable wall with the kinetic-theory expectation that suspended particles behave like dissolved molecules.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1",
+          "left": [
+            "In a partial volume $V^*$ of a liquid of total volume $V$, let there be dissolved $z$ gram-molecules of a non-electrolyte. If the volume $V^*$ is separated from the pure solvent by a wall permeable to the solvent but not to the dissolved substance, then there acts on this wall the so-called osmotic pressure, which for sufficiently large values of $V^*/z$ satisfies the equation $$p V^* = R T z.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "van't Hoff's law: $p=cRT$ with molar concentration $c=z/V^*$. $R$ is the gas constant, $T$ absolute temperature. Dilute ideal solution."
+            },
+            {
+              "type": "context",
+              "body": "By 1905 osmotic pressure of true solutions was standard physical chemistry; the question is whether *visible* suspended particles count the same way."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶2",
+          "left": [
+            "If, however, instead of the dissolved substance there are present in the partial volume $V^*$ of the liquid small suspended bodies which likewise cannot pass through the wall permeable to the solvent, then according to the classical theory of thermodynamics—at least if one neglects gravity, which does not interest us here—one is not to expect a force on the wall; for the \"free energy\" of the system appears, on the usual view, not to depend on the position of the wall and of the suspended bodies, but only on the total masses and qualities of the suspended substance, the liquid, and the wall, as well as on pressure and temperature. Energy and entropy of the interfaces (capillary forces) would in principle enter the free energy; we may set those aside by considering displacements of the wall and particles that do not change the size or character of the contact surfaces."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Classical thermo treats suspended matter as a continuous phase whose free energy is extensive in bulk properties—no dependence on how many discrete particles sit behind the wall—so no osmotic pressure."
+            },
+            {
+              "type": "context",
+              "body": "This is the continuum prejudice Einstein will overturn: counting particles, not bulk \"suspended substance,\" is what kinetic theory demands."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶3",
+          "left": [
+            "From the standpoint of the molecular-kinetic theory of heat one arrives at a different view. According to that theory a dissolved molecule differs from a suspended body only in size, and one does not see why a number of suspended bodies should not correspond to the same osmotic pressure as the same number of dissolved molecules. One must assume that the suspended bodies, owing to the molecular motion of the liquid, execute an irregular motion in the liquid—albeit a very slow one; if the wall prevents them from leaving the volume $V^*$, they will exert forces on the wall just as dissolved molecules do.",
+            "If therefore $n$ suspended bodies are present in the volume $V^*$, hence $n/V^*=\\nu$ per unit volume, and neighbouring ones are sufficiently far apart, there will correspond to them an osmotic pressure $p$ of magnitude $$p = \\frac{R T}{N}\\nu = \\frac{R T}{N}\\frac{n}{V^*},$$ where $N$ denotes the number of actual molecules contained in a gram-molecule. In the next section it will be shown that the molecular-kinetic theory of heat really leads to this extended conception of osmotic pressure."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With Boltzmann's constant $k=R/N$, $$p=\\nu k T$$—the ideal-gas law for the number density of suspended particles. Einstein's $N$ is Avogadro's number."
+            },
+            {
+              "type": "why",
+              "body": "The decisive conceptual move: suspended particles are just large \"molecules.\" Osmosis follows from counting and thermal motion, not from chemical \"solution\" status."
+            },
+            {
+              "type": "check",
+              "body": "For $\\nu=10^{10}\\,\\mathrm{cm}^{-3}$ at $T=290\\,\\mathrm{K}$, estimate $p$ in dyn/cm$^2$. Tiny compared with atmospheric pressure—yet enough, later, to balance a weak force or drive diffusion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. Osmotic Pressure from the Standpoint of the Molecular-Kinetic Theory of Heat",
+      "intro": "Einstein sketches (referring to his 1902–03 statistical papers) why the free energy of diluted particles depends on $V^*$ like an ideal gas. Footnote: detailed mastery of those papers is not needed for the later results.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶1",
+          "left": [
+            "Let $p_1,p_2,\\ldots$ be state variables of a physical system that completely determine its instantaneous state (e.g. the coordinates and velocity components of all atoms), and suppose the complete system of evolution equations for these variables has the form assumed in the molecular theory of heat. Then the entropy is given by an integral expression involving the energy $E$ as a function of the $p_i$ and the absolute temperature $T$; the integral extends over all combinations of the $p_i$ compatible with the conditions of the problem. The constant $\\varkappa$ appearing there is connected with the constant $N$ mentioned above by $2\\varkappa N=R$. For the free energy $F$ one obtains the corresponding logarithmic expression involving the phase integral $B$."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Einstein points to his own Ann. Phys. 9 (1902) and 11 (1903) on the foundations of thermodynamics—early statistical mechanics in the Boltzmann–Gibbs spirit. His footnote says the *results* of the present paper do not require working through that apparatus."
+            },
+            {
+              "type": "notation",
+              "body": "Modern reading: $S=k\\log W$ (up to conventions on $\\varkappa$), $F=E-TS$, with $B=\\int e^{-E/\\varkappa T}\\,dp_1\\cdots$ the canonical partition integral. OCR of the German formulae here is badly broken; the logical claim is what matters."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "¶2–3",
+          "left": [
+            "Imagine a liquid enclosed in volume $V$; in a partial volume $V^*$ of $V$ let there be $n$ dissolved molecules or suspended bodies, held in $V^*$ by a semipermeable wall. The total volume of the dissolved molecules or suspended bodies is small compared with $V^*$. This system is completely represented, in the sense of the theory mentioned, by state variables $p_1,\\ldots,p_s$.",
+            "Even if the molecular picture were fixed in every detail, evaluating the integral $B$ would be so difficult that an exact calculation of $F$ could scarcely be contemplated. Here, however, we need only know how $F$ depends on the size of the volume $V^*$ in which all the dissolved molecules or suspended bodies (hereafter called \"particles\") are contained."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Only the $V^*$-dependence of $F$ enters the osmotic force on the wall ($p=-\\partial F/\\partial V^*$ at fixed $T$). Full molecular dynamics is unnecessary."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "¶4–5",
+          "left": [
+            "Let $x_1,y_1,z_1$ be the Cartesian coordinates of the centre of mass of the first particle, and so on up to the $n$th. Assign to the centres of mass infinitely small parallelepipedal domains $dx_1 dy_1 dz_1,\\ldots,dx_n dy_n dz_n$, all lying in $V^*$. The contribution to the phase integral with centres so restricted can be written $$dB = dx_1 dy_1\\cdots dz_n\\, J,$$ where $J$ is independent of the $dx_i$ and of $V^*$ (i.e. of the position of the semipermeable wall).",
+            "Independence of $J$ from the particular placement of the domains inside $V^*$ follows because $dB/B$ equals the probability that the centres lie in those domains at a randomly chosen instant. If the particles move independently, the liquid is homogeneous, and no forces act on the particles, equal-sized domains are equally probable—hence $J$ is constant. Integrating over $V^*$ then yields a free energy whose $V^*$-dependent part is $$-n\\frac{R T}{N}\\log V^*$$ (up to terms independent of $V^*$), and therefore an osmotic pressure $$p=\\frac{R T}{N}\\frac{n}{V^*}.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Ideal-gas / van't Hoff bookkeeping: each particle contributes a factor $V^*$ to the configuration integral, so $F=-n kT\\log V^*+\\cdots$ with $k=R/N$. Then $$p=-\\left(\\frac{\\partial F}{\\partial V^*}\\right)_T = \\frac{n k T}{V^*}.$$"
+            },
+            {
+              "type": "why",
+              "body": "This paragraph *proves* §1's extended osmotic law from kinetic theory: dissolved molecules and suspended particles of equal number behave alike at high dilution."
+            },
+            {
+              "type": "check",
+              "body": "If a weak external potential $U(x)$ acts on each particle, how does the equilibrium density $\\nu(x)\\propto e^{-U/kT}$ follow from the same free-energy logic? (Used implicitly in §3.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Theory of the Diffusion of Small Suspended Spheres",
+      "intro": "Balance an external force against the osmotic pressure gradient; equate the resulting drift flux to the opposing diffusion flux to read off $D$.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "¶1–2",
+          "left": [
+            "Let suspended particles be distributed irregularly in a liquid. We investigate their state of dynamical equilibrium on the assumption that a force $K$ acts on the individual particles, depending on position but not on time. For simplicity let the force everywhere have the direction of the $x$-axis.",
+            "Let $\\nu$ be the number of suspended particles per unit volume. In thermodynamic equilibrium $\\nu$ is such a function of $x$ that for an arbitrary virtual displacement $\\delta x$ of the suspended substance the variation of the free energy vanishes. Assuming the liquid has unit cross-section perpendicular to the $x$-axis between $x=0$ and $x=\\ell$, the equilibrium condition becomes $$K\\nu - \\frac{R T}{N}\\frac{\\partial\\nu}{\\partial x}=0.$$ The last equation states that the force $K$ is balanced by osmotic pressure forces."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From $p=\\nu kT$ with $k=R/N$, $\\nabla p = kT\\,\\nabla\\nu$. Force balance per unit volume: $\\nu K = \\partial p/\\partial x$, i.e. $$K\\nu = \\frac{RT}{N}\\frac{\\partial\\nu}{\\partial x}$$ (sign depending on whether $K$ is the force component in $+x$). Equivalently $\\nu\\propto\\exp\\!\\int (N K/RT)\\,dx$."
+            },
+            {
+              "type": "notation",
+              "body": "Modern: $\\mathbf{j}_\\mathrm{drift}=\\nu\\,\\mathbf{v}_\\mathrm{drift}$, $\\mathbf{j}_\\mathrm{diff}=-D\\nabla\\nu$; equilibrium when total flux vanishes."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "¶3–4",
+          "left": [
+            "We use equation (1) to determine the diffusion coefficient of the suspended substance. The dynamical equilibrium just considered may be regarded as the superposition of two processes running in opposite senses: (1) a motion of the suspended substance under the force $K$ acting on each particle; (2) a diffusion process arising from the irregular motions of the particles caused by the molecular motion of heat.",
+            "If the suspended particles are spherical (radius $P$) and the liquid has friction coefficient $k$, then the force $K$ imparts to each particle the velocity $$\\frac{K}{6\\pi k P},$$ and through unit cross-section there pass, per unit time, $$\\frac{\\nu K}{6\\pi k P}$$ particles. [Stokes resistance; cf. Kirchhoff, *Vorlesungen über Mechanik*.]"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Stokes' law: drag $=6\\pi\\eta a v$ with $\\eta=k$ (Einstein's friction coefficient) and $a=P$. Mobility $$B=\\frac{1}{6\\pi\\eta a},\\qquad v=BK.$$"
+            },
+            {
+              "type": "context",
+              "body": "Low-Reynolds-number hydrodynamics for a sphere in a viscous continuum—standard continuum mechanics applied to a colloidal particle."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "¶5–6",
+          "left": [
+            "Further, if $D$ denotes the diffusion coefficient of the suspended substance, then owing to diffusion there pass through the same cross-section, per unit time, $$-D\\frac{\\partial\\nu}{\\partial x}$$ particles. For dynamical equilibrium the two fluxes must cancel: $$\\frac{\\nu K}{6\\pi k P}=D\\frac{\\partial\\nu}{\\partial x}.$$",
+            "From the two equilibrium conditions one can compute the diffusion coefficient. One obtains $$D=\\frac{R T}{N}\\cdot\\frac{1}{6\\pi k P}.$$ The diffusion coefficient of the suspended substance therefore depends, aside from universal constants and the absolute temperature, only on the friction coefficient of the liquid and on the size of the suspended particles."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Einstein–Stokes relation",
+              "body": "Eliminate $K$ and $\\partial\\nu/\\partial x$ between force balance $\\nu K=(RT/N)\\partial\\nu/\\partial x$ and flux balance $\\nu K/(6\\pi k P)=D\\partial\\nu/\\partial x$: $$D=\\frac{RT}{N\\,6\\pi k P}=\\frac{k_B T}{6\\pi\\eta a}.$$ This is the Stokes–Einstein diffusion coefficient."
+            },
+            {
+              "type": "forward",
+              "body": "Same $D$ appears in fluctuation–dissipation / Langevin theory: $D=B k_B T$ with mobility $B=1/(6\\pi\\eta a)$."
+            },
+            {
+              "type": "check",
+              "body": "For water at $17^\\circ\\mathrm{C}$ ($\\eta\\approx 1.35\\times 10^{-2}\\,\\mathrm{g\\,cm^{-1}s^{-1}}$) and $a=0.5\\,\\mu\\mathrm{m}$, estimate $D$. Does it match Einstein's later numerical example for $\\sqrt{\\langle x^2\\rangle}$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. On the Irregular Motion of Particles Suspended in a Liquid and Its Relation to Diffusion",
+      "intro": "Random independent displacements over short intervals $\\tau$ imply the diffusion equation and $\\langle x^2\\rangle=2Dt$.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "¶1–2",
+          "left": [
+            "We now turn to a closer investigation of the irregular motions which, produced by the molecular motion of heat, give rise to the diffusion studied in the last section.",
+            "It must evidently be assumed that each individual particle executes a motion independent of the motion of all other particles; the motions of one and the same particle in different time intervals are likewise to be regarded as independent processes, so long as we do not choose those intervals too small."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Independence in space (different particles) and in time (successive intervals) is the random-walk hypothesis that turns molecular chaos into a diffusion PDE."
+            },
+            {
+              "type": "context",
+              "body": "\"Not too small\" anticipates a momentum-relaxation time: below that scale the motion is ballistic / Ornstein–Uhlenbeck, not yet diffusive."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "¶3–4",
+          "left": [
+            "We introduce a time interval $\\tau$ which is very small compared with observable intervals, yet large enough that the motions executed by a particle in two successive intervals $\\tau$ may be treated as independent events.",
+            "Suppose altogether $n$ suspended particles are present in a liquid. In a time interval $\\tau$ the $x$-coordinates of the individual particles increase by $\\Delta$, where $\\Delta$ has a different (positive or negative) value for each particle. A frequency law will hold for $\\Delta$: the number $dn$ of particles which in time $\\tau$ suffer a displacement between $\\Delta$ and $\\Delta+d\\Delta$ is $$dn = n\\,\\varphi(\\Delta)\\,d\\Delta,$$ where $\\varphi$ is even, $\\varphi(\\Delta)=\\varphi(-\\Delta)$, normalized to $1$, and appreciably different from zero only for very small $\\Delta$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Single-step displacement PDF $\\varphi(\\Delta)$ on timescale $\\tau$: mean zero (no drift), finite variance $\\overline{\\Delta^2}=\\int\\Delta^2\\varphi(\\Delta)\\,d\\Delta$."
+            },
+            {
+              "type": "check",
+              "body": "Why must $\\varphi$ be even if no external force acts along $x$? What changes if a constant force $K$ is present?"
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "¶5–6",
+          "left": [
+            "We investigate how the diffusion coefficient depends on $\\varphi$, again restricting to the case that the number $\\nu$ of particles per unit volume depends only on $x$ and $t$. Let $\\nu=f(x,t)$. From the definition of $\\varphi$ one finds the number of particles between $x$ and $x+dx$ at time $t+\\tau$: $$f(x,t+\\tau)=\\int_{-\\infty}^{+\\infty} f(x+\\Delta,t)\\,\\varphi(\\Delta)\\,d\\Delta.$$",
+            "Since $\\tau$ is small, expand $f(x,t+\\tau)$ in $\\tau$ and $f(x+\\Delta,t)$ in powers of $\\Delta$. Odd moments of $\\varphi$ vanish; retaining the second moment and writing $$D=\\frac{1}{2\\tau}\\int_{-\\infty}^{+\\infty}\\Delta^2\\varphi(\\Delta)\\,d\\Delta$$ yields $$\\frac{\\partial f}{\\partial t}=D\\frac{\\partial^2 f}{\\partial x^2}.$$ This is the familiar differential equation of diffusion, and one recognizes that $D$ is the diffusion coefficient."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Random walk → diffusion",
+              "body": "Chapman–Kolmogorov / master equation to Fokker–Planck: $$f(t+\\tau)=f+\\tau\\partial_t f+\\cdots=\\int\\big(f+\\Delta\\partial_x f+\\tfrac12\\Delta^2\\partial_x^2 f+\\cdots\\big)\\varphi\\,d\\Delta.$$ With $\\overline{\\Delta}=0$ and $D=\\overline{\\Delta^2}/(2\\tau)$: $$\\partial_t f=D\\partial_x^2 f.$$"
+            },
+            {
+              "type": "forward",
+              "body": "Same PDE as continuum diffusion—but $D$ is now microscopic, fixed by the step statistics (and, via §3, by $T,\\eta,a$)."
+            }
+          ]
+        },
+        {
+          "id": "s4-4",
+          "label": "¶7–8",
+          "left": [
+            "An important remark attaches to this development. We assumed all particles referred to the same coordinate system. That is unnecessary, since the motions of the particles are independent. Refer each particle's motion to a coordinate system whose origin coincides with that particle's centre of mass at $t=0$; now $f(x,t)\\,dx$ is the number of particles whose $x$-coordinate has increased, from $t=0$ to time $t$, by an amount between $x$ and $x+dx$. The function $f$ still obeys the diffusion equation, with the initial condition that at $t=0$ all particles sit at the origin. The solution is $$f(x,t)=\\frac{n}{\\sqrt{4\\pi D t}}\\,e^{-x^2/(4Dt)}.$$",
+            "The frequency distribution of the displacements occurring in an arbitrary time $t$ is thus the same as that of accidental errors, as was to be expected. What matters is how the constant in the exponent is connected with the diffusion coefficient. We now compute the displacement $\\lambda_x$ in the $x$-direction which a particle experiences on average—or more precisely, the square root of the arithmetic mean of the squares of the displacements in the $x$-direction: $$\\lambda_x=\\sqrt{\\overline{x^2}}=\\sqrt{2Dt}.$$ The mean displacement is therefore proportional to the square root of the time. One can easily show that the square root of the mean square of the total (spatial) displacements of the particles has the value $\\lambda_x\\sqrt{3}$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Gaussian Green's function of $1\\mathrm{D}$ diffusion. Variance: $$\\overline{x^2}=\\int_{-\\infty}^{\\infty}x^2 f\\,dx\\Big/\\int f=2Dt.$$ In $3\\mathrm{D}$, $\\overline{r^2}=\\overline{x^2}+\\overline{y^2}+\\overline{z^2}=6Dt$, so $\\sqrt{\\overline{r^2}}=\\sqrt{3}\\,\\lambda_x$."
+            },
+            {
+              "type": "why",
+              "body": "This is the observable Einstein wants: track particles, measure mean-square displacement versus time, read off $D$—then $N$."
+            },
+            {
+              "type": "forward",
+              "body": "Modern single-particle tracking and microrheology still use $\\langle x^2\\rangle=2Dt$ (or $2dDt$ in $d$ dimensions) as the first data reduction."
+            },
+            {
+              "type": "check",
+              "body": "From $\\overline{x^2}=2Dt$ and $D=k_BT/(6\\pi\\eta a)$, show $\\overline{x^2}\\propto T t/(\\eta a)$. Which experimental knobs did Perrin vary?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "heading": "§ 5. Formula for the Mean Displacement of Suspended Particles. A New Method of Determining the True Size of Atoms",
+      "blocks": [
+        {
+          "id": "s5-1",
+          "label": "¶1–2",
+          "left": [
+            "In §3 we found for the diffusion coefficient $D$ of a substance suspended in a liquid in the form of small spheres of radius $P$ the value $$D=\\frac{R T}{N}\\cdot\\frac{1}{6\\pi k P}.$$ Further, in §4 we found for the mean value of the displacements of the particles in the $x$-direction in time $t$: $$\\lambda_x=\\sqrt{2Dt}.$$ Eliminating $D$ we obtain $$\\lambda_x=\\sqrt{t}\\cdot\\sqrt{\\frac{R T}{N}\\cdot\\frac{1}{3\\pi k P}}.$$ This equation shows how $\\lambda_x$ must depend on $T$, $k$, and $P$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "$$\\lambda_x^2=2Dt=2t\\frac{RT}{N 6\\pi k P}=t\\frac{RT}{N 3\\pi k P}.$$ Hence $$\\lambda_x=\\sqrt{\\frac{R T\\, t}{N\\, 3\\pi \\eta a}}$$ with $\\eta=k$, $a=P$."
+            },
+            {
+              "type": "notation",
+              "body": "Solving for Avogadro: $$N=\\frac{R T\\, t}{\\lambda_x^2\\, 3\\pi k P}.$$ Every quantity on the right except $N$ is macroscopic or microscopically measurable."
+            }
+          ]
+        },
+        {
+          "id": "s5-2",
+          "label": "¶3",
+          "left": [
+            "We wish to calculate how large $\\lambda_x$ is for one second when $N$ is set equal to $6\\times 10^{23}$ in accordance with the results of the kinetic theory of gases; let water at $17^\\circ\\mathrm{C}$ be chosen as the liquid ($k=1.35\\times 10^{-2}$) and let the particle diameter be $0.001\\,\\mathrm{mm}$. One obtains $$\\lambda_x=8\\times 10^{-5}\\,\\mathrm{cm}=0.8\\,\\mu\\mathrm{m}.$$ The mean displacement in one minute is then several micrometers."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Diameter $1\\,\\mu\\mathrm{m}$ ($P=0.5\\,\\mu\\mathrm{m}$): colloidal, visible in an ordinary microscope. Predicted $\\sim 0.8\\,\\mu\\mathrm{m}$ rms along $x$ per second—large enough to see, small enough that patience and statistics are needed."
+            },
+            {
+              "type": "check",
+              "body": "Reproduce Einstein's arithmetic with $N=6\\times 10^{23}$, $T=290\\,\\mathrm{K}$, $k=1.35\\times 10^{-2}\\,\\mathrm{g\\,cm^{-1}s^{-1}}$, $P=5\\times 10^{-5}\\,\\mathrm{cm}$, $t=1\\,\\mathrm{s}$."
+            }
+          ]
+        },
+        {
+          "id": "s5-3",
+          "label": "¶4–5",
+          "left": [
+            "Conversely, the relation found can be used to determine $N$. One obtains $$N=\\frac{t}{\\lambda_x^2}\\cdot\\frac{R T}{3\\pi k P}.$$",
+            "May some investigator soon succeed in deciding the question raised here, which is so important for the theory of heat!"
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Perrin and Avogadro's number",
+              "body": "Jean Perrin (notably *Comptes rendus* 1908–09 and *Les Atomes*, 1913) tracked gamboge and mastic emulsions, measured $\\langle x^2\\rangle$ vs $t$, and also used sedimentation density profiles $\\nu(h)\\propto e^{-mgh/kT}$. His values of $N$ clustered near $6$–$7\\times 10^{23}$, matching kinetic-gas and electrolytic estimates—decisive evidence for atoms."
+            },
+            {
+              "type": "why",
+              "body": "Einstein's closing line is not rhetorical ornament: in 1905 atomism was still contested (Ostwald, Mach). A *quantitative* microscope test was the missing link."
+            },
+            {
+              "type": "context",
+              "body": "Dated Bern, May 1905; received 11 May 1905—same *annus mirabilis* as the light-quantum and special-relativity papers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

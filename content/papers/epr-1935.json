@@ -2,7 +2,281 @@
   "id": "epr-1935",
   "title": "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?",
   "textMode": "paraphrase",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Paraphrase only — the 1935 Physical Review text may still be under US copyright. Open the original at https://doi.org/10.1103/PhysRev.47.777 alongside this page. Left-column wording is ours except briefly quoted, attributed phrases. A separate section summarises Bohr's October 1935 reply (Phys. Rev. 48, 696–702; https://doi.org/10.1103/PhysRev.48.696), also paraphrased.",
+  "sections": [
+    {
+      "id": "completeness-and-reality",
+      "heading": "Completeness and the criterion of reality",
+      "intro": "EPR open by stating what a satisfactory theory must do, then give a sufficient condition for counting something as an \"element of physical reality.\" The left column paraphrases Phys. Rev. 47 (1935), 777–778.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "p. 777",
+          "left": [
+            "Any satisfactory physical theory, EPR write, must be correct and complete. Correctness is judged by experiment. Completeness is harder: they propose only a *necessary* condition — that every element of the physical reality must have a counterpart in the physical theory. Without a clear sense of what counts as an \"element of reality,\" the completeness question cannot even be posed."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Why this paper?",
+              "body": "By 1935 the Copenhagen reading of quantum mechanics — especially Bohr's complementarity and the interpretive role of measurement disturbance — dominated. Einstein had long pressed whether the wave function gave a *complete* description of an individual system, or only statistical information. This short paper, drafted by Podolsky after discussions with Einstein and Rosen at the Institute for Advanced Study, is their published challenge."
+            },
+            {
+              "type": "why",
+              "body": "They separate empirical success from ontological completeness. Even if quantum mechanics gets every probability right, it might still omit real properties that a fuller theory would name."
+            }
+          ]
+        },
+        {
+          "id": "open-2",
+          "label": "criterion",
+          "left": [
+            "They do not define \"element of reality\" from first principles. Instead they offer a sufficient *criterion of reality*. In their words (Phys. Rev. 47, 777): \"If, without in any way disturbing a system, we can predict with certainty (i.e., with probability equal to unity) the value of a physical quantity, then there exists an element of physical reality corresponding to this physical quantity.\" They call the criterion in agreement with classical and quantum ideas of reality, and note that it is only a sufficient condition — not every real property need be reachable this way."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The historically load-bearing sentence",
+              "body": "The quoted criterion is the hinge of the paper. Certainty of prediction *without disturbance* is meant to underwrite ascribing a real value even when no measurement is performed on that system — the key move in the two-particle argument that follows."
+            },
+            {
+              "type": "notation",
+              "body": "If a measurement protocol lets us assign probability $1$ to outcome $a$ of observable $A$ on system $S$, and the protocol does not disturb $S$, then EPR treat $a$ as corresponding to an element of reality for $S$."
+            },
+            {
+              "type": "forward",
+              "body": "Bohr's reply will attack the phrase \"without in any way disturbing a system\" as ambiguous for complementary measurements (see [[bohr-1]])."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qm-description",
+      "heading": "Quantum description and non-commuting quantities",
+      "intro": "EPR recall how quantum mechanics assigns states and observables, then state a dilemma: incompleteness, or else no simultaneous reality for non-commuting quantities.",
+      "blocks": [
+        {
+          "id": "qm-1",
+          "label": "wave function",
+          "left": [
+            "In quantum mechanics the physical state of a system is described by a wave function $\\psi$. Every physical quantity is associated with an operator (or matrix). If $\\psi$ is an eigenfunction of the operator for quantity $A$ with eigenvalue $a$, then $A$ has the definite value $a$ — probability one. EPR treat that definite value as an element of reality. If $\\psi$ is *not* an eigenfunction of $A$, one can still expand $\\psi$ in $A$'s eigenbasis and read off probabilities for the possible eigenvalues; until a measurement of $A$ is made, they say, $A$ has no definite value according to the quantum description."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern shorthand: if $\\hat{A}|\\psi\\rangle = a|\\psi\\rangle$, then $A$ is sharp with value $a$. Otherwise Born's rule gives $P(a_n)=|\\langle a_n|\\psi\\rangle|^2$. The eigenvalue–eigenstate link (a quantity has a definite value iff the state is an eigenstate) is what EPR are testing against a stronger notion of \"elements of reality.\""
+            },
+            {
+              "type": "context",
+              "body": "This is textbook Dirac–von Neumann language of 1930s quantum mechanics: states as wave functions (or vectors), quantities as Hermitian operators, measurement updating the state to an eigenstate when a sharp value is found."
+            }
+          ]
+        },
+        {
+          "id": "qm-2",
+          "label": "non-commuting",
+          "left": [
+            "If two quantities $A$ and $B$ have non-commuting operators, no wave function can be a simultaneous eigenfunction of both. Precise knowledge of one then precludes precise knowledge of the other: measuring $A$ leaves the system in an $A$-eigenstate that is generally a superposition of $B$-eigenstates. Hence, EPR argue, either (1) the wave-function description is incomplete — there are elements of reality without counterparts in $\\psi$ — or (2) when the operators do not commute, the corresponding quantities cannot have simultaneous reality."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Canonical example: position and momentum along one axis, $[\\hat{x},\\hat{p}]=i\\hbar$. No normalisable state is a simultaneous eigenstate of both; the Heisenberg relation $\\Delta x\\,\\Delta p\\ge\\hbar/2$ quantifies the trade-off for spreads."
+            },
+            {
+              "type": "why",
+              "body": "This is Premise 1 of their dilemma: *completeness* $\\Rightarrow$ *no simultaneous reality for incompatible observables* — because a complete $\\psi$ would have to encode every real element, and no $\\psi$ encodes sharp $x$ and $p$ together."
+            },
+            {
+              "type": "check",
+              "body": "Why can a $\\delta$-function \"eigenstate\" of position not also be an eigenstate of momentum? Expand a sharply localised wave packet in the momentum basis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-particle",
+      "heading": "Two systems after interaction",
+      "intro": "The heart of the paper: after two systems interact and separate, a measurement on one lets us predict a quantity of the other without touching it. Choice of which quantity to measure on the first system assigns different states — and, EPR claim, different elements of reality — to the second.",
+      "blocks": [
+        {
+          "id": "epr-1",
+          "label": "setup",
+          "left": [
+            "Consider two systems, I and II, that interact from $t=0$ to $t=T$ and thereafter do not interact. Before $t=0$ the states are known; after $t=T$ quantum mechanics supplies a joint wave function $\\Psi(x_1,x_2)$ for the combined system, but — EPR stress — generally *not* separate wave functions for I and II alone. Only after a measurement on one subsystem can one assign a state to the other."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In modern language $\\Psi$ is typically *entangled*: not a product $\\psi_\\mathrm{I}(x_1)\\psi_\\mathrm{II}(x_2)$. Reduced states for each subsystem are mixed; only the joint state is pure."
+            },
+            {
+              "type": "context",
+              "body": "EPR assume that after separation the systems \"no longer interact,\" so a measurement on I does not mechanically disturb II. That locality / separability assumption is doing essential work; Einstein later called a related idea a \"separation principle.\""
+            },
+            {
+              "type": "why",
+              "body": "The point of the setup is to manufacture *indirect*, disturbance-free predictions about II by measuring only I — undercutting Bohr's picture that every definite quantum value arises from an uncontrollable disturbance of the measured object."
+            }
+          ]
+        },
+        {
+          "id": "epr-2",
+          "label": "collapse choice",
+          "left": [
+            "Expand $\\Psi$ in eigenfunctions $u_n(x_1)$ of some quantity $A$ measured on I. A result $a_k$ leaves II in a corresponding state $\\varphi_k(x_2)$. Expand instead in eigenfunctions $v_s(x_1)$ of a different quantity $B$ on I: result $b_r$ leaves II in a different state $\\psi_r(x_2)$. So, depending solely on *which* measurement one chooses to perform on the distant system I, quantum mechanics assigns different wave functions to II — even though, by assumption, nothing has disturbed II."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Schematically $$\\Psi(x_1,x_2)=\\sum_n \\varphi_n(x_2)\\,u_n(x_1)=\\sum_s \\psi_s(x_2)\\,v_s(x_1).$$\n\nProjecting onto $u_k$ (outcome $a_k$ for $A$ on I) yields $\\varphi_k$ for II; projecting onto $v_r$ yields $\\psi_r$. The two expansions are related by a change of basis on I; the conditional states of II generally differ."
+            },
+            {
+              "type": "why",
+              "body": "If each such conditional wave function were a *complete* description of one and the same real state of II, then two incompatible complete descriptions would attach to the same undisturbed reality — absurd, unless the wave-function description is incomplete. This is Einstein's preferred emphasis in later reformulations; Podolsky's text intertwines it with the simultaneous $x$–$p$ claim."
+            }
+          ]
+        },
+        {
+          "id": "epr-3",
+          "label": "entangled state",
+          "left": [
+            "EPR exhibit an explicit continuous-variable example. They take a joint wave function (up to normalisation and conventions) of the schematic form $$\\Psi(x_1,x_2)=\\int_{-\\infty}^{\\infty} e^{\\,(2\\pi i/h)(x_1-x_2+x_0)p}\\,\\mathrm{d}p,$$ correlating the particles so that a momentum measurement on I with result $p$ implies momentum $-p$ for II, while a position measurement on I with result $x$ implies position $x-x_0$ (relative separation $x_0$) for II. Either prediction can be made with certainty without measuring II itself."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Ideal EPR correlations: total momentum $P=p_1+p_2$ sharply zero (or fixed) and relative coordinate $x_1-x_2$ sharply fixed. Measuring $p_1$ fixes $p_2=-p_1$; measuring $x_1$ fixes $x_2=x_1-x_0$. (The plane-wave integral is an idealisation; later authors replace it with well-defined entangled states, e.g. Bohm's spin singlet.)"
+            },
+            {
+              "type": "derivation",
+              "body": "Formally, $\\Psi$ is (in this idealisation) an eigenfunction of $\\hat{x}_1-\\hat{x}_2$ and of $\\hat{p}_1+\\hat{p}_2$. Those two operators *do* commute, so the joint state can be sharp in both. The single-particle operators $\\hat{x}_2$ and $\\hat{p}_2$ still do not commute — yet each can be inferred from a suitable measurement on particle 1."
+            },
+            {
+              "type": "check",
+              "body": "Verify $[\\hat{x}_1-\\hat{x}_2,\\,\\hat{p}_1+\\hat{p}_2]=0$, while $[\\hat{x}_2,\\hat{p}_2]=i\\hbar$. Why does that matter for the argument?"
+            }
+          ]
+        },
+        {
+          "id": "epr-4",
+          "label": "simultaneous reality",
+          "left": [
+            "Apply the criterion of reality. By measuring momentum on I one predicts II's momentum with certainty and without disturbing II — so that momentum is an element of reality for II. By measuring position on I instead, one likewise certifies II's position as an element of reality. Since one could have chosen either measurement, and (by locality) neither choice disturbs II, EPR conclude that *both* position and momentum of II correspond to elements of reality. But no wave function of II can encode both at once. Therefore the quantum-mechanical description is incomplete."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Locality is what lets them combine the two *counterfactual* measurement choices into one simultaneous reality for II. Without it, one could say \"II has a real position only if we measure position on I,\" making II's reality depend on a distant measurement — which EPR call unreasonable."
+            },
+            {
+              "type": "context",
+              "title": "Einstein vs Podolsky's emphasis",
+              "body": "Einstein later told Schrödinger that Podolsky's draft \"smothered\" the essential point in formalism, and that simultaneous $x$ and $p$ were secondary (\"ist's mir Wurst\"). Einstein's preferred dilemma: locality–separability *or* completeness of the $\\psi$-description for a single system — not both."
+            }
+          ]
+        },
+        {
+          "id": "epr-5",
+          "label": "conclusion",
+          "left": [
+            "They close by rejecting an escape hatch: one might insist that two quantities count as simultaneous elements of reality only if they can be simultaneously measured or predicted. That, they say, would make the reality of II depend on which measurement is performed on I — even though that measurement \"does not in any way disturb\" II. \"No reasonable definition of reality,\" they write, \"could be expected to permit this.\" Starting from the opposite assumption — that the wave function *is* a complete description — one is led to this unreasonable dependence; hence that assumption should be abandoned. They end hoping that a complete theory is possible."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The final move rules out \"contextual\" ascription of reality tied to the distant apparatus setting. EPR want elements of reality for II that are independent of what is done to I."
+            },
+            {
+              "type": "forward",
+              "title": "What \"complete\" would mean",
+              "body": "They are gesturing toward a more complete description — additional parameters fixing outcomes that $\\psi$ leaves open. Whether any *local* completion of that sort can match quantum predictions is the question Bell later made precise (see [[bell-forward]])."
+            },
+            {
+              "type": "check",
+              "body": "Restate EPR's dilemma in one sentence using only the words *completeness*, *locality*, and *simultaneous values of incompatible observables*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bohr-reply",
+      "heading": "Bohr's 1935 reply (annotated note)",
+      "intro": "Niels Bohr answered in Physical Review 48 (1935), 696–702, under the same title. The blocks below paraphrase his reply only — they do not host its text. DOI: https://doi.org/10.1103/PhysRev.48.696.",
+      "blocks": [
+        {
+          "id": "bohr-1",
+          "label": "Phys. Rev. 48",
+          "left": [
+            "Bohr argues that EPR's criterion of reality contains an essential ambiguity when applied to quantum phenomena — specifically in the phrase \"without in any way disturbing a system.\" He grants that in the EPR arrangement there is no *mechanical* disturbance of the distant system during the critical stage of measurement. But, he insists, there is still an influence on the very conditions that define which types of predictions about that system are possible. Those conditions, on his view, are part of any phenomenon to which \"physical reality\" can properly be attached."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Complementarity as completeness",
+              "body": "Bohr reframes the debate: physical reality is not a set of spectator-independent property ascriptions detachable from the experimental arrangement. Choosing to measure $x$ on I rather than $p$ is choosing a complementary experimental context; one may not combine the two contexts into simultaneous elements of reality for II."
+            },
+            {
+              "type": "context",
+              "body": "Bohr's paper develops this with measuring-instrument thought experiments (diaphragms, movable vs fixed slits, etc.) familiar from his complementarity writings. He concludes that EPR's argument does not justify calling the quantum-mechanical description essentially incomplete; within its scope, complementarity meets \"all rational demands of completeness.\""
+            },
+            {
+              "type": "forward",
+              "body": "Einstein never accepted this dissolution. In later remarks he cast the issue as: either the $\\psi$-description is incomplete, or the real states of spatially separated objects are not independent — a dilemma Bohr's wording does not eliminate for Einstein's standards of what \"reality\" and \"completeness\" require."
+            }
+          ]
+        },
+        {
+          "id": "bohr-2",
+          "label": "aftermath",
+          "left": [
+            "The exchange did not settle the interpretation of quantum mechanics. Most working physicists continued to use the quantum formalism successfully while leaving the EPR–Bohr dispute to foundations. Einstein kept arguing that quantum mechanics, though empirically powerful, was incomplete as a description of individual systems; Bohr kept arguing that demands for classical-style simultaneous elements of reality misread what \"description of physical reality\" can mean in the quantum domain."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Related 1935–36 reactions include Schrödinger's \"cat\" essay and his coinage of *Verschränkung* (entanglement) in discussing EPR-type correlations. The dispute is one chapter in the longer Bohr–Einstein debate stretching back to Solvay 1927 and earlier."
+            },
+            {
+              "type": "check",
+              "body": "In one sentence each: what does EPR mean by \"complete,\" and what does Bohr mean when he says quantum mechanics already meets the demands of completeness?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after-epr",
+      "heading": "Later developments (historical forward link)",
+      "intro": "Bell's theorem (1964) lies outside this collection's 1865–1945 window; it is mentioned only as historical context for why EPR still matters.",
+      "blocks": [
+        {
+          "id": "bell-forward",
+          "label": "Bell 1964",
+          "left": [
+            "In 1964 John S. Bell showed that a broad class of local hidden-variable completions — theories that assign predetermined outcomes in the spirit of EPR's hoped-for elements of reality, with no dependence on distant measurement settings — must satisfy inequalities that quantum mechanics violates for suitable entangled states. Experiments from the 1970s–80s onward (Aspect and others; later loophole-focused tests) have agreed with quantum mechanics. The upshot is not a simple verdict on Bohr vs Einstein, but a sharp constraint: you cannot keep EPR-style locality *and* reproduce all quantum correlations with shared predetermined variables alone."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Outside this collection",
+              "body": "Bell, \"On the Einstein Podolsky Rosen Paradox,\" *Physics* 1 (1964), 195–200. Bohm's 1951 spin-singlet version of EPR is the usual textbook setup for Bell tests. Neither paper is hosted here; treat this block as a signpost, not a reading of Bell."
+            },
+            {
+              "type": "notation",
+              "body": "Schematic Bell idea: local hidden variables $\\lambda$ fix outcomes $A(a,\\lambda)$, $B(b,\\lambda)$ for settings $a,b$. Then correlators obey bounds (CHSH, etc.) that entangled quantum states can exceed: $$|\\langle AB\\rangle+\\langle AB'\\rangle+\\langle A'B\\rangle-\\langle A'B'\\rangle|\\le 2$$\nclassically/locally, while QM can reach $2\\sqrt{2}$."
+            },
+            {
+              "type": "why",
+              "body": "EPR argued incompleteness from locality plus the reality criterion. Bell showed that *locality plus predetermined outcomes* conflicts with quantum predictions — so the \"complete local theory\" EPR hoped for cannot match QM, whatever one thinks of Bohr's reply."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -2,7 +2,604 @@
   "id": "de-broglie-1924-waves",
   "title": "Researches on the Quantum Theory",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Selected working translation from de Broglie's French thesis (1924; Ann. Phys. 10e série, 3, 1925), US public domain. Fresh English written for this project from the Annales OCR/PDF — not copied from any modern copyrighted translation. Coverage: historical introduction, Chapter I (phase wave, phase harmony, $\\lambda=h/p$), and Chapter III (Bohr–Sommerfeld as standing phase waves). Chapters II and IV–VII are marked omitted. Display mathematics use modern KaTeX; a few OCR-garbled formulae are reconstructed from the surrounding argument and labelled in the right column.",
+  "missing": "Announced selection is complete. Omitted from this side-by-side (present in the full thesis): Chapter II (Maupertuis–Fermat identity for non-uniform motion), Chapter IV (two electrically interacting centres), Chapters V–VI (light quanta, optics, X-ray scattering), Chapter VII (statistical mechanics / black-body gas of light quanta). Short editorial markers appear where those chapters fall in the thesis order.",
+  "sections": [
+    {
+      "id": "sommaire",
+      "heading": "Summary of the thesis (programme)",
+      "intro": "De Broglie opens with a one-page map of the whole argument. The selected chapters below develop the phase-wave hypothesis (Ch. I) and the standing-wave reading of Bohr orbits (Ch. III).",
+      "blocks": [
+        {
+          "id": "sommaire-1",
+          "label": "Sommaire",
+          "left": [
+            "The history of optical theories shows that scientific thought long hesitated between a dynamical and a wave conception of light: the two representations are therefore doubtless less opposed than was once supposed, and the development of the quantum theory seems to confirm that conclusion.",
+            "Guided by the idea of a general relation between the notions of frequency and energy, we admit in the present work the existence of a periodic phenomenon — of a nature still to be specified — linked to every isolated piece of energy and depending on its proper mass through the Planck–Einstein equation. The theory of relativity then leads one to associate with the uniform motion of every material point the propagation of a certain wave whose phase travels through space faster than light (Ch. I)."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Programme in one sentence",
+              "body": "Every free packet of energy (electron, atom of light, …) carries an internal clock fixed by $E_0=m_0c^2=h\\nu_0$; relativity then forces a co-moving *phase wave* with $V>c$."
+            },
+            {
+              "type": "forward",
+              "body": "Schrödinger (1926) will promote this phase wave into a complex amplitude obeying a wave equation; Davisson–Germer (1927) and G. P. Thomson will diffract electrons and confirm $\\lambda=h/p$ experimentally."
+            }
+          ]
+        },
+        {
+          "id": "sommaire-2",
+          "label": "Sommaire (cont.)",
+          "left": [
+            "To generalise this result to non-uniform motion, one is led to admit a proportionality between the universe-momentum vector of a material point and a vector characteristic of the associated wave, whose time component is the frequency. Fermat's principle applied to the wave then becomes identical with the principle of least action applied to the mobile; the rays of the wave are identical with the possible trajectories of the mobile (Ch. II).",
+            "The preceding statement applied to the periodic motion of an electron in Bohr's atom recovers the quantum stability conditions as expressions of resonance of the wave on the length of the trajectory (Ch. III). That result can be extended to the circular motions of nucleus and electron about their common centre of gravity in the hydrogen atom (Ch. IV).",
+            "Application of these general ideas to Einstein's light quantum leads to many very interesting concordances and, despite remaining difficulties, holds out hope of an optics that is at once atomistic and undulatory, establishing a kind of statistical correspondence between the wave tied to the luminous energy grain and Maxwell's electromagnetic wave (Ch. V–VI). Finally, introducing the phase-wave notion into statistical mechanics justifies the intervention of quanta in the dynamical theory of gases and recovers the laws of black-body radiation as the distribution of energy among atoms in a gas of light quanta (Ch. VII)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Ch. II is the relativistic Hamilton–Jacobi / Fermat bridge; Ch. III is the standing-wave reading of $\\oint p\\,dq=nh$. Later chapters apply the same idea to light quanta and to radiation statistics — outside this selected reading."
+            },
+            {
+              "type": "forward",
+              "body": "The Ch. II identity (rays = trajectories) is the geometric-optics limit of what becomes wave mechanics; the Ch. VII light-quantum gas foreshadows Bose–Einstein counting (de Broglie cites related fluctuation ideas from Einstein)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "heading": "Historical introduction",
+      "intro": "Condensed from the two historical sections. De Broglie rehearses the corpuscle–wave duel in optics, then Kelvin's \"two clouds,\" relativity, Planck's quanta, Einstein's light quanta, and Bohr's atom — the setting for a synthesis.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "I ¶1–3",
+          "left": [
+            "Modern science was born at the end of the sixteenth century in the intellectual renewal of the Renaissance. While positional astronomy grew ever more precise, the sciences of equilibrium and of motion — statics and dynamics — took shape slowly. It was Newton who first made dynamics a homogeneous body of doctrine and who, by his memorable law of universal gravitation, opened to the new science an enormous field of applications and checks. Through the eighteenth and nineteenth centuries a great number of geometers, astronomers, and physicists developed Newton's principles, and mechanics reached such a degree of beauty and rational harmony that one almost forgot its character as a physical science. In particular, the whole science was made to flow from a single principle — the principle of least action, stated first by Maupertuis and then in another form by Hamilton — whose mathematical form is remarkably elegant and condensed.",
+            "Through its intervention in acoustics, hydrodynamics, optics, and capillarity, mechanics seemed for a moment to reign over every domain. It had somewhat more difficulty absorbing a new branch born in the nineteenth century: thermodynamics. Of the two great principles of that science, energy conservation is easily interpreted by mechanical conceptions; not so the increase of entropy. The work of Clausius and Boltzmann on analogies between thermodynamic quantities and quantities entering periodic motions — work that today is again entirely of the moment — did not completely restore agreement between the two points of view. But Maxwell and Boltzmann's kinetic theory of gases, and the more general doctrine called statistical mechanics of Boltzmann and Gibbs, showed that dynamics, completed by considerations of probability, permits an interpretation of the fundamental notions of thermodynamics."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Least action (Maupertuis–Hamilton) is planted early because Chapter II will identify it with Fermat's principle for the phase wave."
+            },
+            {
+              "type": "context",
+              "body": "De Broglie writes in 1924, with Bohr–Sommerfeld atom theory and Einstein's light quanta already on the table; the historical survey is argumentative, not merely ornamental."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "I ¶4–6",
+          "left": [
+            "From the seventeenth century onward, the science of light attracted investigators. The most familiar phenomena (rectilinear propagation, reflection, refraction) — those that today form our geometrical optics — were naturally the first known. Several savants, notably Descartes and Huygens, worked to disentangle their laws, and Fermat summarised them by a synthetic principle that bears his name and that, stated in our present mathematical language, recalls by its form the principle of least action. Huygens had inclined toward a wave theory of light, but Newton, sensing in the great laws of geometrical optics a deep analogy with the dynamics of the material point of which he was the creator, developed a corpuscular theory of light — the \"emission theory\" — and even managed, with somewhat artificial hypotheses, to account for phenomena now classified in wave optics (Newton's rings).",
+            "The beginning of the nineteenth century saw a reaction against Newton's ideas in favour of Huygens'. Interference experiments, the first of which are due to Young, were difficult if not impossible to interpret from the corpuscular standpoint. Fresnel then developed his admirable elastic theory of the propagation of light waves, and from then on the credit of Newton's conception steadily diminished. One of Fresnel's great successes was to explain the rectilinear propagation of light, whose interpretation had been so intuitive in the emission theory. When two theories founded on ideas that seem to us entirely different account with equal elegance for the same experimental truth, one may always ask whether the opposition of the two points of view is real, or is due only to the insufficiency of our efforts at synthesis. That question was not posed in Fresnel's time, and the notion of a light corpuscle was regarded as naïve and abandoned."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Dual theories, one phenomenon",
+              "body": "The methodological hint: corpuscle and wave need not be mutually exclusive. The thesis will extend that hint from light to *matter*."
+            },
+            {
+              "type": "context",
+              "body": "Fermat ↔ Maupertuis is the classical optical–mechanical analogy (Hamilton). De Broglie will revive it with $h$ built in."
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "II ¶1–3",
+          "left": [
+            "Yet some shadows remained on the picture. Lord Kelvin, in 1900, announced that two black clouds appeared menacing on the horizon of physics. One represented the difficulties raised by the famous Michelson–Morley experiment, which seemed incompatible with then-accepted ideas. The second cloud represented the failure of the methods of statistical mechanics in the domain of black-body radiation: the equipartition theorem, a rigorous consequence of statistical mechanics, leads to a well-defined distribution of energy among the various frequencies in radiation at thermodynamic equilibrium; yet that law — the Rayleigh–Jeans law — is in gross contradiction with experience and is even almost absurd, for it predicts an infinite value for the total energy density, which obviously has no physical sense.",
+            "In the first years of the twentieth century, Kelvin's two clouds condensed, if I may say so, one into the theory of relativity, the other into the theory of quanta. How the difficulties raised by Michelson's experiment were first studied by Lorentz and FitzGerald, and how they were then resolved by A. Einstein through an intellectual effort perhaps without example — that we shall not develop here. We shall therefore assume known the essential conclusions of the theory of relativity, at least in its restricted form, and shall appeal to them whenever need arises.",
+            "We shall, on the contrary, indicate rapidly the development of the quantum theory. The notion of quanta was introduced into science in 1900 by Max Planck. That savant was then studying theoretically the question of black-body radiation and, since thermodynamic equilibrium must not depend on the nature of the emitters, he had imagined a very simple emitter — \"Planck's resonator\" — constituted by an electron subject to a quasi-elastic constraint and thus possessing a vibration frequency independent of its energy. If one applies to the energy exchanges between such resonators and the radiation the classical laws of electromagnetism and of statistical mechanics, one recovers Rayleigh's law, whose undeniable inexactitude we have already noted. To avoid that conclusion and find results more in conformity with experimental facts, Planck admitted a strange postulate: \"Energy exchanges between the resonators (or matter) and the radiation take place only by finite quantities equal to $h$ times the frequency, $h$ being a new universal constant of physics.\" To each frequency there therefore corresponds a sort of atom of energy, an energy quantum. Observational data furnished Planck the bases necessary for calculating the constant $h$, and the value then found ($h=6.55\\times10^{-27}$ in cgs units) has scarcely been modified by the innumerable later determinations made by the most diverse methods."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Kelvin's 1900 Baltimore / Royal Institution \"clouds\" speech is a standard framing. De Broglie treats relativity as given and spends the introduction on quanta."
+            },
+            {
+              "type": "notation",
+              "body": "Planck's postulate in modern form: energy is exchanged in multiples of $\\varepsilon=h\\nu$. De Broglie's $h$ is Planck's constant (same symbol)."
+            },
+            {
+              "type": "forward",
+              "body": "See also this collection's Planck 1901 paper for the combinatorial derivation of $h$; Einstein's 1905 light-quantum paper is listed as a prerequisite."
+            }
+          ]
+        },
+        {
+          "id": "intro-4",
+          "label": "II ¶4–6",
+          "left": [
+            "The study of the photoelectric effect raised a new enigma. One calls the photoelectric effect the expulsion by matter of electrons in motion under the influence of radiation. Experiment shows — a paradoxical fact — that the energy of the expelled electrons depends on the frequency of the exciting radiation and not on its intensity. Einstein, in 1905, accounted for this strange phenomenon by admitting that radiation can be absorbed only by quanta $h\\nu$; thence if the electron absorbs energy $h\\nu$ and must expend a work $w$ to leave the matter, its final kinetic energy will be $h\\nu-w$. That law has been well verified. With his deep intuition, Einstein felt that there was reason to return in some manner to the corpuscular conception of light, and put forward the hypothesis that every radiation of frequency $\\nu$ is divided into atoms of energy of value $h\\nu$. This hypothesis of light quanta (*Lichtquanten*), in opposition to all the facts of wave optics, was judged too simplistic and rejected by most physicists.",
+            "In 1913 there appeared Niels Bohr's theory of the atom. He admitted with Rutherford and van den Broek that the atom is formed of a positive nucleus surrounded by a cloud of electrons, the nucleus carrying $N$ elementary positive charges and the number of electrons being $N$ so that the whole is neutral. $N$ is the atomic number, equal to the ordinal number of the element in Mendeleev's periodic series. To be in a position to predict optical frequencies — in particular for hydrogen, whose atom with a single electron is specially simple — Bohr makes two hypotheses: (1) among the infinity of trajectories that an electron revolving about the nucleus can describe, only certain ones are stable, and the stability condition involves Planck's constant (we shall specify the nature of these conditions in Chapter III); (2) when an intra-atomic electron passes from one stable trajectory to another, there is emission or absorption of an energy quantum of frequency $\\nu$. The emitted or absorbed frequency $\\nu$ is therefore related to the variation $\\delta E$ of the total energy of the atom by $|\\delta E|=h\\nu$.",
+            "One knows what magnificent fortune Bohr's theory has had these ten years. … But the deep meaning of the quanta has remained unknown. … In short, the moment seemed to have come to attempt an effort toward unifying the corpuscular and undulatory points of view and toward deepening a little the true meaning of the quanta. That is what we have done recently, and the present thesis has as its principal object to present a more complete exposition of the new ideas we have proposed, of the successes to which they have led us, and also of the very numerous gaps they contain."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Photoelectric law $K_{\\max}=h\\nu-w$: see the prerequisite Einstein 1905 paper. Bohr (1913) supplies the discrete orbits that Chapter III will reinterpret as standing phase waves."
+            },
+            {
+              "type": "why",
+              "body": "Thesis mission statement: unify corpuscle and wave, and give the quanta a \"true meaning\" — here, a periodic phenomenon tied to every isolated energy packet."
+            },
+            {
+              "type": "forward",
+              "body": "Compton scattering (mentioned in the full French paragraph) had just strengthened the corpuscular reading of X-rays (1923); wave successes (Laue, Bragg) remained. De Broglie wants both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-i-quantum",
+      "heading": "Chapter I. The phase wave — § I. The quantum relation and relativity",
+      "intro": "Core of the thesis: $E=mc^2$ plus $E=h\\nu$ imply an internal frequency for every proper mass; Lorentz transformation creates an apparent clash of frequencies, resolved by the theorem of phase harmony and a superluminal *phase* wave.",
+      "blocks": [
+        {
+          "id": "ch1-1",
+          "label": "§I ¶1–2",
+          "left": [
+            "One of the most important new conceptions introduced by relativity is that of the inertia of energy. According to Einstein, energy must be regarded as having mass, and every mass represents energy. Mass and energy are always related to one another by the general relation $$\\text{energy} = \\text{mass}\\times c^2,$$ $c$ being the constant called the \"speed of light,\" but which we prefer to name the \"limiting speed of energy,\" for reasons set out later. Since there is always proportionality between mass and energy, one must regard matter and energy as two synonymous terms designating the same physical reality.",
+            "Atomic theory first, and electronic theory next, have taught us to regard matter as essentially discontinuous, and that leads us to admit that all forms of energy — contrary to the old ideas about light — are if not entirely concentrated in small portions of space, at least condensed around certain singular points."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Rest energy $E_0=m_0c^2$; for a particle moving at $v=\\beta c$ relative to a \"fixed\" observer, $$E=\\frac{m_0c^2}{\\sqrt{1-\\beta^2}}.$$"
+            },
+            {
+              "type": "context",
+              "body": "Einstein 1905 inertia-of-energy paper plus the relativistic dynamics of 1905–07. De Broglie's \"piece of energy\" is deliberately broader than \"electron\": any localised energy packet."
+            }
+          ]
+        },
+        {
+          "id": "ch1-2",
+          "label": "§I ¶3",
+          "left": [
+            "The principle of the inertia of energy attributes to a body whose proper mass (that is, measured by an observer tied to it) is $m_0$ a proper energy $m_0c^2$. If the body is in uniform motion with speed $v=\\beta c$ relative to an observer whom we shall call for simplicity the fixed observer, its mass for him will have the value $m_0/\\sqrt{1-\\beta^2}$ in accordance with a well-known result of relativistic dynamics, and consequently its energy will be $m_0c^2/\\sqrt{1-\\beta^2}$. Defining kinetic energy as the increase that the body's energy undergoes for the fixed observer when it passes from rest to speed $v=\\beta c$, one finds $$E_{\\mathrm{kin}}=m_0c^2\\left(\\frac{1}{\\sqrt{1-\\beta^2}}-1\\right),$$ which naturally, for small values of $\\beta$, leads to the classical form $\\tfrac12 m_0v^2$."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "Expand $1/\\sqrt{1-\\beta^2}=1+\\tfrac12\\beta^2+\\cdots$ and recover $E_{\\mathrm{kin}}\\approx\\tfrac12 m_0v^2$. Where does the next term appear?"
+            },
+            {
+              "type": "why",
+              "body": "Sets the relativistic energy that will be fed into $E=h\\nu$ for the fixed observer."
+            }
+          ]
+        },
+        {
+          "id": "ch1-3",
+          "label": "§I ¶4–5",
+          "left": [
+            "This recalled, let us seek in what form we can make the quanta intervene in the dynamics of relativity. It seems to us that the fundamental idea of the quantum theory is the impossibility of contemplating an isolated quantity of energy without associating with it a certain frequency. This connection is expressed by what I shall call the *quantum relation*: $$\\text{energy}=h\\times\\text{frequency},$$ $h$ being Planck's constant.",
+            "The progressive development of the quantum theory has several times brought mechanical *action* into prominence, and one has often sought to give the quantum relation a statement involving action instead of energy. Assuredly the constant $h$ has the dimensions of an action, namely $ML^2T^{-1}$, and that is not due to chance, since the theory of relativity teaches us to class action among the principal \"invariants\" of physics. But action is a magnitude of a very abstract character, and after numerous meditations on light quanta and the photoelectric effect we have been led back to take the energetic statement as basis — leaving until later the question why action plays so great a role in many problems."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Quantum relation: $E=h\\nu$. Combined with rest energy: $$h\\nu_0=m_0c^2\\qquad\\Rightarrow\\qquad\\nu_0=\\frac{m_0c^2}{h}.$$"
+            },
+            {
+              "type": "why",
+              "title": "Energy first, action later",
+              "body": "De Broglie deliberately starts from $E=h\\nu$ (Planck–Einstein), not from $\\oint p\\,dq=nh$. Action re-enters in Chapters II–III via Fermat = Maupertuis."
+            },
+            {
+              "type": "context",
+              "body": "\"Meditations on light quanta and the photoelectric effect\" — his brother Maurice de Broglie's X-ray work and Einstein 1905 are the experiential background."
+            }
+          ]
+        },
+        {
+          "id": "ch1-4",
+          "label": "§I ¶6–7",
+          "left": [
+            "The quantum relation would doubtless not have much meaning if energy could be distributed continuously in space, but we have just seen that that is doubtless not so. One may therefore conceive that, by virtue of a great law of Nature, to every piece of energy of proper mass $m_0$ there is linked a periodic phenomenon of frequency $\\nu_0$ such that $$h\\nu_0=m_0c^2,$$ $\\nu_0$ being measured, of course, in the system tied to the piece of energy. This hypothesis is the basis of our system: it is worth, like all hypotheses, whatever the consequences one can deduce from it are worth.",
+            "Must we suppose the periodic phenomenon localised in the interior of the piece of energy? That is by no means necessary, and it will result from §III that it is doubtless spread through an extended portion of space. Besides, what would one have to understand by the interior of a piece of energy? The electron is for us the type of the isolated piece of energy, the one we believe — perhaps wrongly — we know best; yet according to received conceptions the electron's energy is spread through all space with a very strong condensation in a region of very small dimensions whose properties are moreover very poorly known to us. What characterises the electron as an atom of energy is not the small place it occupies in space — I repeat that it occupies the whole of it — it is the fact that it is indivisible, not subdivisible, that it forms a unity."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The central hypothesis",
+              "body": "Every free rest mass is an oscillator of Compton frequency $\\nu_0=m_0c^2/h$. The \"wave\" is not required to be trapped *inside* a tiny ball — it can fill space while the *indivisibility* of the packet remains."
+            },
+            {
+              "type": "notation",
+              "body": "Modern language: Compton wavelength $\\lambda_C=h/(m_0c)=c/\\nu_0$. De Broglie's $\\nu_0$ is the rest-frame clock rate."
+            },
+            {
+              "type": "forward",
+              "body": "In quantum field theory the electron is still \"everywhere\" as a field excitation; de Broglie's remark about energy spread through space is rhetorically close to that later picture, though his 1924 ontology is classical-plus-phase-wave."
+            }
+          ]
+        },
+        {
+          "id": "ch1-5",
+          "label": "§I ¶8",
+          "left": [
+            "Having admitted the existence of a frequency linked to the piece of energy, let us seek how this frequency manifests itself to the fixed observer mentioned above. The Lorentz–Einstein transformation of time teaches us that a periodic phenomenon tied to the moving body appears slowed for the fixed observer in the ratio of $1$ to $\\sqrt{1-\\beta^2}$ — that is the famous slowing of clocks. Therefore the frequency observed by the fixed observer will be $$\\nu_1=\\nu_0\\sqrt{1-\\beta^2}=\\frac{m_0c^2}{h}\\sqrt{1-\\beta^2}.$$",
+            "On the other hand, since the energy of the mobile for the same observer is equal to $m_0c^2/\\sqrt{1-\\beta^2}$, the corresponding frequency according to the quantum relation is $$\\nu=\\frac{1}{h}\\frac{m_0c^2}{\\sqrt{1-\\beta^2}}.$$ The two frequencies $\\nu_1$ and $\\nu$ are essentially different, since the factor $\\sqrt{1-\\beta^2}$ does not figure in them in the same way. There is there a difficulty that long intrigued me; I have succeeded in removing it by demonstrating the following theorem, which I shall call the *theorem of the harmony of phases*."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Two frequencies",
+              "body": "- Clock / time-dilation frequency: $\\nu_1=\\nu_0\\sqrt{1-\\beta^2}$ (what a co-moving oscillator *looks like* when followed by eye).\n- Quantum frequency from total energy: $\\nu=E/h=\\nu_0/\\sqrt{1-\\beta^2}$.\n\nThey differ by a factor $(1-\\beta^2)$: $$\\nu_1=\\nu(1-\\beta^2).$$"
+            },
+            {
+              "type": "why",
+              "body": "Without a further construct, relativity and $E=h\\nu$ seem to disagree about \"the\" frequency of a moving particle. Phase harmony invents the phase wave to reconcile them."
+            },
+            {
+              "type": "check",
+              "body": "Show $\\nu/\\nu_1=1/(1-\\beta^2)$. At $\\beta=0$ both equal $\\nu_0$; as $\\beta\\to1$, $\\nu\\to\\infty$ while $\\nu_1\\to0$."
+            }
+          ]
+        },
+        {
+          "id": "ch1-6",
+          "label": "§I ¶9 (phase harmony)",
+          "left": [
+            "\"The periodic phenomenon linked to the mobile, and whose frequency for the fixed observer is equal to $\\nu_1=(m_0c^2/h)\\sqrt{1-\\beta^2}$, appears to him constantly in phase with a wave of frequency $\\nu=(m_0c^2/h)/\\sqrt{1-\\beta^2}$ propagating in the same direction as the mobile with the speed $V=c/\\beta$.\"",
+            "The demonstration is very simple. Suppose that at time $t=0$ there is agreement of phase between the periodic phenomenon linked to the mobile and the wave defined above. At time $t$, the mobile has covered since the initial instant a distance $x=\\beta c\\,t$, and the phase of the periodic phenomenon has varied by $2\\pi\\nu_1 t$. The phase of the portion of wave that covers the mobile has varied by $$2\\pi\\nu\\left(t-\\frac{x}{V}\\right)=2\\pi\\nu\\left(t-\\frac{\\beta c\\,t}{c/\\beta}\\right)=2\\pi\\nu\\,t(1-\\beta^2).$$ But $\\nu(1-\\beta^2)=\\nu_1$, so the phase advance is $2\\pi\\nu_1 t$. As we had announced, the agreement of phases persists."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Phase harmony",
+              "body": "Wave phase at the particle: $\\phi_{\\mathrm{wave}}=2\\pi\\nu(t-x/V)$ with $V=c/\\beta$ and $x=vt=\\beta c\\,t$, so $x/V=\\beta^2 t$. Hence $\\phi_{\\mathrm{wave}}=2\\pi\\nu t(1-\\beta^2)=2\\pi\\nu_1 t=\\phi_{\\mathrm{clock}}.$"
+            },
+            {
+              "type": "notation",
+              "body": "Phase velocity $$V=\\frac{c}{\\beta}=\\frac{c^2}{v}>c.$$ Energy rides with the particle at $v$; the phase pattern sweeps ahead at $V$."
+            },
+            {
+              "type": "why",
+              "body": "This is the conceptual heart of Chapter I: the \"internal clock\" stays locked to a co-propagating phase wave even though $\\nu\\neq\\nu_1$."
+            }
+          ]
+        },
+        {
+          "id": "ch1-7",
+          "label": "§I ¶10–11",
+          "left": [
+            "It is possible to give this theorem another demonstration, identical in substance but perhaps more striking. If $t_0$ denotes time for an observer tied to the mobile (proper time of the mobile), the Lorentz transformation gives $t_0=\\sqrt{1-\\beta^2}\\,(t-\\beta x/c)$ along the trajectory (or $t_0=t\\sqrt{1-\\beta^2}$ at the particle). The periodic phenomenon we imagine is represented for the co-moving observer by a sinusoidal function of $\\nu_0 t_0$. For the fixed observer it is represented by the same sinusoidal function of $\\nu_0\\sqrt{1-\\beta^2}\\,(t-\\beta x/c)$, a function that represents a wave of frequency $\\nu=\\nu_0/\\sqrt{1-\\beta^2}$ propagating with speed $V=c/\\beta$ in the same direction as the mobile.",
+            "It is now indispensable to reflect on the nature of the wave whose existence we have just conceived. The fact that its speed $V=c/\\beta$ is necessarily greater than $c$ ($\\beta$ being always less than $1$, otherwise the mass would be infinite or imaginary) shows us that there can be no question of a wave transporting energy. Our theorem teaches us besides that it represents the distribution in space of the phases of a phenomenon; it is a \"phase wave.\""
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Substitute $t_0=(t-vx/c^2)\\sqrt{1-\\beta^2}$ into $\\cos(2\\pi\\nu_0 t_0)$: $$\\cos\\bigl(2\\pi\\nu(t-x/V)\\bigr),\\quad\\nu=\\frac{\\nu_0}{\\sqrt{1-\\beta^2}},\\quad V=\\frac{c^2}{v}.$$"
+            },
+            {
+              "type": "context",
+              "body": "Superluminal *phase* velocity was already familiar from dispersive media; de Broglie insists no energy or signal travels at $V$. Group velocity will equal $v$ in the next section."
+            },
+            {
+              "type": "forward",
+              "body": "In modern QM the de Broglie wave is complex; $|\\psi|^2$ carries probability, not the 1924 \"phase only\" story — but the phase velocity $E/(p)=c^2/v$ for a free relativistic particle is the same."
+            }
+          ]
+        },
+        {
+          "id": "ch1-8",
+          "label": "§I ¶12–13",
+          "left": [
+            "To make this last point precise we shall set out a somewhat crude mechanical comparison, but one that speaks to the imagination. Suppose a horizontal circular platform of very great radius; from this platform are suspended identical systems formed of a spiral spring with a weight hung from it. The number of systems thus suspended per unit area of the platform — their density — decreases very rapidly as one leaves the centre of the platform, so that there is condensation of the systems about that centre. All the spring–weight systems being identical, they all have the same period; let us make them oscillate with the same amplitude and the same phase. The surface passing through the centres of gravity of all the weights will be a plane that rises and falls with an alternating motion. The whole thus obtained presents a very crude analogy with the isolated piece of energy as we conceive it.",
+            "The description we have just given suits an observer tied to the platform. If another observer sees the platform displace itself with a uniform translational motion at speed $v=\\beta c$, each weight will appear to him a little clock undergoing Einstein slowing; moreover the platform and the distribution of oscillating systems will no longer be isotropic about the centre because of the Lorentz contraction. But the fundamental fact for us is the dephasing of the motions of the various weights. If, at a given moment of his time, our fixed observer considers the geometrical locus of the centres of gravity of the various weights, he obtains a cylindrical surface in the horizontal sense whose vertical sections parallel to the platform's velocity are sinusoids. It corresponds, in the particular case envisaged, to our phase wave; according to the general theorem, this surface is animated with a speed $c/\\beta$ parallel to that of the platform. … One sees clearly on this example how the phase wave corresponds to the transport of phase and in no way to that of energy."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Thought-experiment: a spatially extended, phase-locked \"cloud\" of identical oscillators looks, when boosted, like a travelling sinusoid — pure phase transport."
+            },
+            {
+              "type": "context",
+              "body": "OCR of the French comparison is mostly clean; a few words near page breaks are noisy. The mechanical image is de Broglie's own pedagogical device, not a literal model of the electron."
+            }
+          ]
+        },
+        {
+          "id": "ch1-9",
+          "label": "§I ¶14",
+          "left": [
+            "The preceding results seem to us of extreme importance because, with the help of a hypothesis strongly suggested by the very notion of quantum, they establish a link between the motion of a mobile and the propagation of a wave, and thus let one glimpse the possibility of a synthesis of the antagonistic theories on the nature of radiations. Already we can note that the rectilinear propagation of the phase wave is linked to the rectilinear motion of the mobile; Fermat's principle applied to the phase wave determines the form of these rays, which are straight lines, while Maupertuis's principle applied to the mobile determines its rectilinear trajectory, which is one of the rays of the wave. In Chapter II we shall try to generalise this coincidence."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Free-particle case: straight rays ↔ straight trajectories. Chapter II (omitted here in full) extends $O_\\mu\\propto J_\\mu$ so Fermat = Maupertuis in a force field — the bridge to geometrical optics of matter waves."
+            },
+            {
+              "type": "why",
+              "body": "Closes §I by advertising the optical–mechanical synthesis that justifies calling the construction a *wave* associated with every mobile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-i-group",
+      "heading": "Chapter I — § II. Phase velocity and group velocity",
+      "intro": "The particle rides with the *group*; combining $V=c^2/v$ with $\\nu=E/h$ yields the wavelength $\\lambda=h/p$.",
+      "blocks": [
+        {
+          "id": "ch1-10",
+          "label": "§II ¶1–2",
+          "left": [
+            "We must now demonstrate an important relation existing between the speed of the mobile and that of the phase wave. If waves of very neighbouring frequencies propagate in the same direction $Ox$ with speeds $V$ that we shall call phase-propagation speeds, these waves will give by their superposition beat phenomena if the speed $V$ varies with the frequency $\\nu$. These phenomena have been studied notably by Lord Rayleigh in the case of dispersive media.",
+            "Consider two waves of neighbouring frequencies $\\nu$ and $\\nu'=\\nu+\\delta\\nu$ and of speeds $V$ and $V'=V+(dV/d\\nu)\\delta\\nu$; their superposition translates analytically into a resultant sinusoidal wave whose amplitude is modulated at frequency $\\delta\\nu$. If one denotes by $U$ the propagation speed of the beat, or *group speed* of the waves, one finds $$U=\\frac{d\\nu}{d(\\nu/V)}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Standard dispersive-media identity: $$U=\\frac{d\\omega}{dk}\\quad\\text{with}\\quad k=\\frac{2\\pi}{\\lambda}=\\frac{2\\pi\\nu}{V},$$ so $U=d\\nu/d(\\nu/V)$ as de Broglie writes."
+            },
+            {
+              "type": "context",
+              "body": "Rayleigh's group-velocity theory (and Brillouin's later lectures, which de Broglie cites) are the classical backdrop."
+            }
+          ]
+        },
+        {
+          "id": "ch1-11",
+          "label": "§II ¶3",
+          "left": [
+            "Return to the phase waves. If one attributes to the mobile a speed $v=\\beta c$, without giving $\\beta$ a wholly determined value but only requiring it to lie between $\\beta$ and $\\beta+\\delta\\beta$, the frequencies of the corresponding waves fill a small interval $\\nu$, $\\nu+\\delta\\nu$.",
+            "We shall establish the following theorem, which will be useful to us later: \"The group speed of the phase waves is equal to the speed of the mobile.\" Indeed this group speed is determined by the formula given above, in which $V$ and $\\nu$ may be regarded as functions of $\\beta$ since one has $$V=\\frac{c}{\\beta},\\qquad\\nu=\\frac{1}{h}\\frac{m_0c^2}{\\sqrt{1-\\beta^2}}.$$ One can write $$U=\\frac{d\\nu/d\\beta}{d(\\nu/V)/d\\beta}.$$ Now $$\\frac{d\\nu}{d\\beta}=\\frac{m_0c^2}{h}\\frac{\\beta}{(1-\\beta^2)^{3/2}},\\qquad\\frac{d(\\nu/V)}{d\\beta}=\\frac{m_0c}{h}\\frac{1}{(1-\\beta^2)^{3/2}},$$ and therefore $$U=\\beta c=v.$$ The group speed of the phase waves is indeed equal to the speed of the mobile. This result calls for a remark: in the wave theory of dispersion, if one excepts the zones of absorption, the speed of energy is equal to the group speed. Here, although placed at a quite different point of view, we recover an analogous result, for the speed of the mobile is nothing other than the speed of displacement of the energy."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Group velocity = particle velocity",
+              "body": "With $V=c/\\beta$ and $\\nu\\propto(1-\\beta^2)^{-1/2}$, $$\\frac{\\nu}{V}=\\frac{m_0c}{h}\\frac{\\beta}{\\sqrt{1-\\beta^2}}=\\frac{p}{h},$$ since $p=m_0v/\\sqrt{1-\\beta^2}$. Differentiating vs $\\beta$ yields $U=v$."
+            },
+            {
+              "type": "notation",
+              "title": "Wavelength $\\lambda=h/p$",
+              "body": "Phase wavelength: $$\\lambda=\\frac{V}{\\nu}=\\frac{c/\\beta}{\\nu}=\\frac{h}{m_0v/\\sqrt{1-\\beta^2}}=\\frac{h}{p}.$$ Equivalently the spatial wave number is $\\nu/V=p/h$. This is the relation usually written $\\lambda=h/p$ — already implicit in Chapter I once $V$ and $\\nu$ are known. (Chapter II states the same link as proportionality of the universe wave vector to the universe momentum.)"
+            },
+            {
+              "type": "forward",
+              "body": "Electron diffraction: Davisson–Germer (1927) measured $\\lambda$ from Bragg peaks of slow electrons and found agreement with $h/p$. Schrödinger's wave mechanics takes $p\\leftrightarrow -i\\hbar\\nabla$ as the operator form of the same association."
+            },
+            {
+              "type": "check",
+              "body": "Non-relativistic limit: $p\\approx m_0v$, $E_{\\mathrm{kin}}\\approx p^2/(2m_0)$, phase velocity $V=E/p\\approx p/(2m_0)=v/2$. Why is $V\\neq v$ even classically for a free Schrödinger wave packet?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-i-spacetime",
+      "heading": "Chapter I — § III. The phase wave in space-time",
+      "intro": "Geometric re-derivation in Minkowski space: equiphase slices of the co-moving observer sweep the fixed observer's space at $V=c/\\beta$. Condensed; the French text includes figures 1–2 (not reproduced here).",
+      "blocks": [
+        {
+          "id": "ch1-12",
+          "label": "§III (condensed)",
+          "left": [
+            "Minkowski showed first that one obtains a simple geometric representation of the space and time relations introduced by Einstein by considering a Euclidean manifold of four dimensions called the Universe or space-time. … Consider space-time referred to the four rectangular axes of the so-called \"fixed\" observer. We shall take as $x$-axis the rectilinear trajectory of the mobile and shall represent on our paper the plane $ct$–$x$ containing the time axis and that trajectory. In these conditions the universe line of the mobile is figured by a straight line inclined at less than $45^\\circ$ to the time axis; that line is moreover the time axis for the observer tied to the mobile.",
+            "If the space surrounding the mobile is the seat of a periodic phenomenon, the state of space will become the same again for the co-moving observer each time a proper period $T_0=h/(m_0c^2)$ has elapsed. The straight lines parallel to the co-moving space axis $ox'$ are therefore the traces of these \"equiphase spaces\" of the co-moving observer on the plane $x$–$ct$. When time elapses for the fixed observer, one sees easily that the equiphase planes displace themselves in the fixed observer's space with a speed $V=c/\\beta$. The set of equiphase planes constitutes what we have named the phase wave.",
+            "Examining frequencies on the same diagram, one recovers: the frequency $\\nu_1$ that the periodic phenomenon appears to have for the fixed observer who follows it with his eyes in its displacement, $\\nu_1=\\nu_0\\sqrt{1-\\beta^2}$; and the frequency $\\nu$ of the waves at a fixed point of space for the fixed observer, $\\nu=\\nu_0/\\sqrt{1-\\beta^2}$. We thus recover all the results obtained analytically in §I, but now we see better how they are connected with the general conception of space-time and why the dephasing of periodic motions taking place at different points of space depends on the way simultaneity is defined by the theory of relativity."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In a Minkowski diagram, boosts tilt the time axis; simultaneity slices ($t'=\\mathrm{const}$) are correspondingly tilted. Their intersections with successive $t=\\mathrm{const}$ lines march through $x$ at $V=c^2/v$."
+            },
+            {
+              "type": "why",
+              "body": "Phase wave = relativity of simultaneity applied to a spatially extended, phase-locked proper oscillation. No new dynamics beyond Lorentz geometry plus $h\\nu_0=m_0c^2$."
+            },
+            {
+              "type": "context",
+              "body": "Figures 1–2 in the Annales printing show the $ct$–$x$ construction; the OCR labels are partly garbled. Open the PDF/Archive scan for the drawings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omitted-chapter-ii",
+      "heading": "Chapter II (omitted from this selection)",
+      "intro": "Not translated here. In the full thesis this chapter identifies Fermat's principle for the phase wave with Maupertuis's principle for the particle by setting the universe wave vector proportional to the universe momentum — the natural extension of $E=h\\nu$ that also implies $\\mathbf{p}=h\\boldsymbol{\\sigma}$ (spatial wave number).",
+      "blocks": [
+        {
+          "id": "omit-ch2",
+          "label": "Editorial note",
+          "left": [
+            "*[Chapter II — \"Maupertuis's principle and Fermat's principle\" — is omitted from this selected reading.]*",
+            "Its climax is the statement: \"Fermat's principle applied to the phase wave is identical with Maupertuis's principle applied to the mobile; the dynamically possible trajectories of the mobile are identical with the possible rays of the wave.\" For uniform motion one recovers $V=c/\\beta$; for an electron in an electrostatic field the phase speed varies with the potential. Chapter III will use the resulting identification $$\\int\\frac{ds}{\\lambda}=\\frac{1}{h}\\int p\\,ds$$ when it turns Bohr–Sommerfeld quantisation into a resonance condition."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Full French text: Ann. Phys. 10e série, t. III (1925), following Chapter I; also in the 1924 thesis. Archive.org and TEL scans linked in the license."
+            },
+            {
+              "type": "forward",
+              "body": "This optical–mechanical identity is the geometrical-optics limit of Schrödinger wave mechanics: classical paths are rays of $\\psi$ where the wavelength is short."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-iii-stability",
+      "heading": "Chapter III. Quantum stability conditions for trajectories",
+      "intro": "Bohr–Sommerfeld rules as resonance (standing waves) of the phase wave on a closed orbit. Section I recalls the quantisation conditions; §II gives the standing-wave interpretation; §III extends the argument to Sommerfeld's multiple conditions for quasi-periodic motion.",
+      "blocks": [
+        {
+          "id": "ch3-1",
+          "label": "§I ¶1–2",
+          "left": [
+            "In his theory of the atom, Bohr was the first to put forward the idea that, among the closed trajectories an electron can describe about a positive centre, only certain ones are stable — the others being unrealisable in nature or at least so unstable that there is no occasion to take account of them. Limiting himself to circular trajectories bringing into play a single degree of freedom, Bohr stated the following condition: \"Only those circular trajectories are stable for which the moment of momentum is an integer multiple of $h/(2\\pi)$, $h$ being Planck's constant.\" This is written $$m_0 v R=n\\frac{h}{2\\pi}\\qquad(n\\text{ integer}),$$ or again $$\\oint p\\,dq=nh,$$ $\\varphi$ being the azimuth chosen as Lagrange coordinate $q$ and $p_\\varphi$ the corresponding momentum.",
+            "Sommerfeld and Wilson, to extend this statement to cases where several degrees of freedom intervene, showed that it is generally possible to choose coordinates $q_i$ such that the orbit-quantisation conditions are $$\\oint p_i\\,dq_i=n_i h\\qquad(n_i\\text{ integers}),$$ the sign $\\oint$ indicating an integral extended over the whole range of variation of the coordinate."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Bohr (circular): $L=mvr=n\\hbar$ with $\\hbar=h/(2\\pi)$. Action form: $\\oint p\\,dq=nh$. Sommerfeld–Wilson: one such condition per separable coordinate."
+            },
+            {
+              "type": "context",
+              "body": "Wilson (1915) and Sommerfeld (1915–16) independently generalised Bohr. Einstein (1917) gave a coordinate-invariant form next."
+            }
+          ]
+        },
+        {
+          "id": "ch3-2",
+          "label": "§I ¶3–4",
+          "left": [
+            "In 1917 Einstein gave the quantisation condition a form invariant under changes of coordinates. We shall state it for the case of closed trajectories; it is then the following: $$\\oint\\sum_{i=1}^{3}p_i\\,dq_i=nh\\qquad(n\\text{ integer}),$$ the integral being extended over the whole length of the trajectory. One recognises the Maupertuis action integral, whose role thus becomes capital in the quantum theory. This integral does not moreover depend on the choice of space coordinates, by a known property that expresses in sum the covariant character of the components $p_i$ of the momentum vector.",
+            "… In the end the problem of quantisation reduces entirely in principle to Einstein's condition for closed orbits. If one succeeds in interpreting that condition, one will at the same stroke have clarified the whole question of stable trajectories."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Einstein's 1917 invariant: $\\oint\\mathbf{p}\\cdot d\\mathbf{q}=nh$ on a closed orbit in configuration space (for multiply periodic systems, reduced to the Sommerfeld set)."
+            },
+            {
+              "type": "why",
+              "body": "Programme for §II: give Einstein's action integral a wave meaning — resonance of the phase wave on the orbit."
+            },
+            {
+              "type": "context",
+              "body": "Einstein, *Zum Quantensatz von Sommerfeld und Epstein*, Verh. Dtsch. Phys. Ges. 19 (1917). De Broglie cites it explicitly."
+            }
+          ]
+        },
+        {
+          "id": "ch3-3",
+          "label": "§II ¶1–2",
+          "left": [
+            "The notion of phase wave will allow us to furnish an explanation of Einstein's condition. It results from the considerations of Chapter II that the trajectory of the mobile is one of the rays of its phase wave; the latter must run along the trajectory with a constant frequency (since the total energy is constant) and a variable speed whose value we have learned to calculate. The propagation is therefore analogous to that of a liquid wave in a canal closed on itself and of variable depth. It is physically evident that, to have a stable regime, the length of the canal must be in resonance with the wave; in other words, the portions of wave that follow one another at a distance equal to an integer multiple of the length $\\ell$ of the canal, and that consequently find themselves at the same point of it, must be in phase. The resonance condition is $\\ell=n\\lambda$ if the wavelength is constant, and $$\\oint\\frac{dl}{\\lambda}=n\\qquad(n\\text{ integer})$$ in the general case.",
+            "The integral that intervenes here is that of Fermat's principle; now we have shown that one must regard it as equal to the Maupertuis action integral divided by $h$. The resonance condition is therefore identical with the stability condition required by the quantum theory."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Standing / closed phase waves",
+              "body": "Along a ray, $\\lambda=h/p$ (local), so $$\\oint\\frac{dl}{\\lambda}=\\frac{1}{h}\\oint p\\,dl=n.$$ For a circular Bohr orbit of constant $p=m_0v$: $$\\frac{2\\pi R}{\\lambda}=n\\quad\\Rightarrow\\quad\\lambda=\\frac{2\\pi R}{n}=\\frac{h}{m_0v},$$ recovering $m_0vR=n\\hbar$."
+            },
+            {
+              "type": "why",
+              "title": "Why only some orbits?",
+              "body": "Non-resonant closed paths would self-interfere destructively in phase — \"physically evident\" stability of the wave regime on a looped canal. This is the picture textbooks still use for Bohr quantisation."
+            },
+            {
+              "type": "forward",
+              "body": "Schrödinger replaces the ray picture by an eigenvalue problem for a wave *function* on configuration space; bound states are standing waves in a deeper sense. The Bohr–Sommerfeld rule survives as the WKB/EBK quantisation condition."
+            }
+          ]
+        },
+        {
+          "id": "ch3-4",
+          "label": "§II ¶3–4",
+          "left": [
+            "This beautiful result, whose demonstration is so immediate once one has admitted the ideas of the preceding chapter, is the best justification we can give of our manner of attacking the quantum problem.",
+            "In the particular case of circular trajectories in Bohr's atom, one obtains $$\\oint m_0 v\\,dl=2\\pi R\\, m_0 v=nh,$$ or, since one has $v=\\omega R$ if $\\omega$ is the angular speed, $$m_0\\omega R^2=n\\frac{h}{2\\pi}.$$ That is indeed the simple form originally envisaged by Bohr.",
+            "We therefore see clearly why certain orbits are stable, but we still do not know how the passage from one stable orbit to another takes place. The disturbed regime that accompanies that passage can be studied only with the help of a suitably modified electromagnetic theory, and we do not yet possess it."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "From $m_0vR=n\\hbar$ and centripetal balance $m_0v^2/R=ke^2/R^2$ (Gaussian units as in Bohr), derive $R_n\\propto n^2$ and $E_n\\propto-1/n^2$."
+            },
+            {
+              "type": "context",
+              "body": "Honest gap: orbital transitions (\"quantum jumps\") still lack a wave-electromagnetic account in 1924. Dirac's radiation theory and QED come later."
+            },
+            {
+              "type": "forward",
+              "body": "\"Best justification\" of the phase-wave idea historically convinced Langevin, Einstein (cautiously), and — via Einstein — Schrödinger, who read the thesis and built wave mechanics."
+            }
+          ]
+        },
+        {
+          "id": "ch3-5",
+          "label": "§III ¶1–2",
+          "left": [
+            "I propose to demonstrate that if the stability condition for a closed orbit is $\\oint\\sum p_i\\,dq_i=nh$, then the stability conditions for quasi-periodic motions are necessarily $\\oint p_i\\,dq_i=n_i h$ ($n_i$ integer, $i=1,2,3$). Sommerfeld's multiple conditions will thus themselves be reduced to resonance of the phase wave.",
+            "We must first remark that the electron having finite dimensions, if — as we admit — the stability conditions depend on the reactions exerted on it by its own phase wave, there must be phase agreement among all portions of the wave passing at a distance from the electron's centre less than a determined small but finite value, of the order for example of its radius ($10^{-13}\\,\\mathrm{cm}$). Not to admit this proposition would amount to saying: the electron is a geometrical point without dimensions and the ray of its phase wave is a line of zero thickness. That is not physically admissible."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Finite \"interaction radius\" with the phase wave lets de Broglie apply resonance not only to exact periods but to *approximate* returns into a small ball — the key for incommensurable quasi-periodic motion."
+            },
+            {
+              "type": "context",
+              "body": "Classical electron radius is $\\sim10^{-13}\\,\\mathrm{cm}$ in the electromagnetic models of the day; the argument only needs *some* finite microscopic scale."
+            }
+          ]
+        },
+        {
+          "id": "ch3-6",
+          "label": "§III ¶3–5",
+          "left": [
+            "Recall now a known property of quasi-periodic trajectories. If $M$ is the position of the mobile's centre at a given instant on the trajectory and if one draws with $M$ as centre a sphere of radius $R$ chosen arbitrarily, small but finite, it is possible to find an infinity of time intervals such that at the end of each of them the mobile has returned into the sphere of radius $R$. Moreover each of these time intervals or \"approximate periods\" $\\tau$ can satisfy the relations $$\\tau=n_1 T_1+\\varepsilon_1=n_2 T_2+\\varepsilon_2=n_3 T_3+\\varepsilon_3,$$ where $T_1$, $T_2$, and $T_3$ are the periods of variation (libration) of the coordinates $q_1$, $q_2$, and $q_3$. The quantities $\\varepsilon_i$ can always be made smaller than a certain quantity fixed in advance, small but finite.",
+            "Suppose the radius $R$ is chosen equal to the maximum distance of action of the phase wave on the electron, defined above. Then one may apply to each approximate period $\\tau$ the phase-agreement condition in the form $$\\int_0^\\tau\\sum_{i=1}^{3}p_i\\dot q_i\\,dt=nh.$$ Writing $\\tau$ in terms of the $T_i$ and neglecting residual terms in $\\varepsilon_i$ within a physical resonance margin, one obtains an infinity of linear relations among the three action integrals $\\oint p_i\\,dq_i$. To satisfy them all it is necessary and sufficient that each integral $\\oint p_i\\,dq_i$ equal an integer multiple of $h$. These are indeed Sommerfeld's conditions.",
+            "The principle of the demonstration developed above was borrowed from Léon Brillouin, who wrote in his thesis: \"For the Maupertuis integral taken over all the approximate periods $\\tau$ to be an integer multiple of $h$, it is necessary that each of the integrals relative to each variable and taken over the corresponding period be equal to an integer number of quanta; it is indeed in this way that Sommerfeld writes his quantum conditions.\""
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "On a near-period $\\tau\\approx n_1 T_1\\approx n_2 T_2\\approx n_3 T_3$, $$\\sum_i n_i\\oint p_i\\,dq_i\\approx nh.$$ An infinite family of integer triples $(n_1,n_2,n_3)$ forces each $\\oint p_i\\,dq_i=n_i'h$ separately."
+            },
+            {
+              "type": "context",
+              "body": "De Broglie credits Brillouin's thesis for the logical skeleton. Timescales: atomic libration periods $\\sim10^{-15}$–$10^{-20}\\,\\mathrm{s}$; shortest approximate periods still $\\ll$ laboratory times, so \"non-resonant\" orbits look absent."
+            },
+            {
+              "type": "forward",
+              "body": "EBK (Einstein–Brillouin–Keller) quantisation in modern semiclassical mechanics is the direct descendant of this closed-orbit / torus resonance picture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omitted-later",
+      "heading": "Chapters IV–VII (omitted from this selection)",
+      "intro": "Later chapters apply the phase-wave idea to two-centre hydrogen, to Einstein light quanta and optics, to X-ray / γ scattering, and to statistical mechanics of a gas of light quanta. Not translated here.",
+      "blocks": [
+        {
+          "id": "omit-later",
+          "label": "Editorial note",
+          "left": [
+            "*[Chapters IV–VII are omitted from this selected reading.]*",
+            "- **Ch. IV** — Quantisation of the simultaneous motions of two electric centres (nucleus + electron about the barycentre); difficulties of the \"isolated piece of energy\" concept when charges interact.\n- **Ch. V** — The light atom / Einstein quantum: concordances between corpuscular and wave optics; interference and coherence.\n- **Ch. VI** — Scattering of X- and γ-rays (Thomson, Compton, …) as a proving ground for a dual description.\n- **Ch. VII** — Phase waves in statistical mechanics; quanta in gas theory; black-body laws as a gas of light quanta.",
+            "Open the full thesis on Archive.org or TEL (links in the license) for those chapters. The selected material above is the part that most directly introduces matter waves and the standing-wave reading of Bohr orbits."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Experimental confirmation of matter waves: Davisson–Germer (1927), Thomson (1927). Theoretical sequel: Schrödinger's wave equation (1926), Born's probability interpretation, Dirac's transformation theory."
+            },
+            {
+              "type": "context",
+              "body": "de Broglie received the 1929 Nobel Prize \"for his discovery of the wave nature of electrons,\" citing this line of work."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -2,7 +2,460 @@
   "id": "born-1926-collisions",
   "title": "Quantum Mechanics of Collision Processes",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Born's short 1926 preliminary communication in *Zeitschrift für Physik* 37, 863–867 (US public domain German), written for this project from the German text (scan/OCR of the Z. Phys. pages; also [fisicafundamental PDF](http://fisicafundamental.net/relicario/doc/Born-1926.pdf), DOI [10.1007/BF01397477](https://doi.org/10.1007/BF01397477)). It is not copied from Wheeler–Zurek, Ludwig, or other modern English collections. Display mathematics use modern KaTeX equivalent to Born's formulae; stacked indices such as $\\Phi_{nm\\tau}$ stand for his double-subscript $\\Phi$ with $nm$ over $\\tau$. This page covers the short *Vorläufige Mitteilung* in full; the longer Z. Phys. 38 follow-up is only pointed to where Born announces it.",
+  "sections": [
+    {
+      "id": "head",
+      "heading": "Zur Quantenmechanik der Stoßvorgänge [Preliminary communication]",
+      "intro": "Five-page note received 25 June 1926. The programme sentence is already in the bold lead: Schrödinger's $\\psi$ is to describe quantum jumps in collisions, not only stationary states.",
+      "blocks": [
+        {
+          "id": "head-1",
+          "label": "lead",
+          "left": [
+            "Through an investigation of collision processes the view is developed that quantum mechanics in Schrödinger's form permits one to describe not only the stationary states but also the quantum jumps."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "What the note claims",
+              "body": "One sentence, full programme: wave mechanics is not confined to eigenvalues and stationary $\\psi_n$. Collision outcomes — the old \"quantum jumps\" — are to be read off the same Schrödinger equation."
+            },
+            {
+              "type": "context",
+              "body": "Heisenberg–Born–Jordan matrix mechanics (1925) and Schrödinger's wave equation (early 1926) were still rivals in emphasis. Born will argue that only the wave form makes asymptotic scattering tractable."
+            },
+            {
+              "type": "forward",
+              "body": "This lead foreshadows the statistical interpretation: jumps become probable outcomes of a continuous wave problem, not a separate dynamical law beside quantum mechanics."
+            }
+          ]
+        },
+        {
+          "id": "head-2",
+          "label": "n.1",
+          "left": [
+            "1) This communication was originally intended for *Die Naturwissenschaften*, but could not be accepted there for lack of space. I hope that its publication in this place will not appear superfluous."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The short note went to *Z. Phys.* instead. A longer development followed in *Z. Phys.* 38 (1926), 803–827 — the paper that elaborates the perturbation/scattering calculation only sketched here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "programme",
+      "heading": "Transitions, collisions, and the completeness of quantum mechanics",
+      "blocks": [
+        {
+          "id": "prog-1",
+          "label": "¶1",
+          "left": [
+            "The quantum mechanics founded by Heisenberg has so far been applied exclusively to the calculation of the stationary states and of the oscillation amplitudes associated with the transitions (I deliberately avoid the word \"transition probabilities\"). In this the formalism, which has in the meantime been greatly developed, appears to prove itself well.",
+            "But that question concerns only one side of the quantum-theoretical problems; alongside it there arises, as equally important, the question of the nature of the \"transitions\" themselves. On this point opinion seems to be divided; many assume that the problem of the transitions is not grasped by quantum mechanics in its present form, and that new conceptual formations will be needed here. I myself, under the impression of the closed logical structure of quantum mechanics, came to the conjecture that this theory must be complete and must contain the transition problem as well. I believe that I have now succeeded in demonstrating this."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Matrix elements ≠ probabilities yet",
+              "body": "In 1925–26 the matrix \"amplitudes\" for radiative transitions were computed and compared with intensities, but Born refuses to call them transition *probabilities* until a collision argument supplies a clear probability meaning."
+            },
+            {
+              "type": "why",
+              "body": "The foil is the view that quantum mechanics only lists levels and amplitudes, while jumps need a separate theory. Born's bet: the existing theory already contains the jump problem if one asks the right asymptotic question."
+            },
+            {
+              "type": "check",
+              "body": "Why might someone in 1926 think matrix mechanics \"does not grasp\" transitions? What does Born think is missing — a new postulate, or only a new *application*?"
+            }
+          ]
+        },
+        {
+          "id": "prog-2",
+          "label": "¶2",
+          "left": [
+            "Already Bohr has directed attention to the fact that all the principled difficulties of the quantum ideas that confront us in the emission and absorption of light by atoms also appear in the interaction of atoms at short distance — that is, in collision processes. In the latter one has to do, instead of with the still very obscure wave field, exclusively with systems of material particles that fall under the formalism of quantum mechanics. I have therefore taken up the problem of investigating more closely the interaction of a free particle ($\\alpha$-ray or electron) and an arbitrary atom, and of ascertaining whether within the framework of the present theory a description of the collision process is not possible."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Why collisions before light",
+              "body": "Bohr had stressed that the same quantum puzzles show up in particle encounters as in radiation. Born prefers collisions because the partners are material systems already covered by the new mechanics, whereas the electromagnetic field was still \"very obscure\" quantum-mechanically in mid-1926."
+            },
+            {
+              "type": "why",
+              "body": "Strategic move: solve inelastic electron–atom scattering first; treat radiation later as an analogous boundary-value problem (promised at the end of the note)."
+            },
+            {
+              "type": "forward",
+              "body": "Experimentally this is the Franck–Hertz / electron-impact world: discrete energy losses, elastic vs inelastic yields — exactly the $\\Phi_{nm}$ \"Ausbeute\" functions Born will name below."
+            }
+          ]
+        },
+        {
+          "id": "prog-3",
+          "label": "¶3",
+          "left": [
+            "Of the various forms of the theory, only Schrödinger's has proved suitable for this purpose, and I should like for that very reason to regard it as the deepest formulation of the quantum laws."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Wave vs matrix for scattering",
+              "body": "Discrete spectra and matrix elements fit matrix mechanics; continuous spectra and \"electron comes from infinity and returns to infinity\" need wave functions with asymptotic plane-wave boundary conditions. Born states he could not cast that asymptotics in matrix form."
+            },
+            {
+              "type": "forward",
+              "body": "Historically this is an early public preference for Schrödinger's form as a *representational* tool for collisions — even while Born's probability reading will later sit awkwardly with Schrödinger's own preference for a continuous charge interpretation of $\\psi$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asymptotics",
+      "heading": "Asymptotic states and the diffraction picture",
+      "blocks": [
+        {
+          "id": "asym-1",
+          "label": "¶4",
+          "left": [
+            "The line of thought of my consideration is now the following. If one wishes to calculate quantum-mechanically the interaction of two systems, one cannot, as is well known, proceed as in classical mechanics by picking out a state of the one system and ascertaining how this is influenced by a state of the other system; rather, all states of both systems couple in a complicated way. That holds also for an aperiodic process such as a collision, where a particle — say an electron — comes from infinity and again disappears to infinity.",
+            "But here the presumption forces itself upon one that nevertheless both before and after the collision, when the electron is far enough away and the coupling is small, a definite state of the atom and a definite, rectilinear uniform motion of the electron must be definable. The task is to grasp this asymptotic behaviour of the coupled particles mathematically. With the matrix form of quantum mechanics I did not succeed in this, but with Schrödinger's formulation I did."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern language: the full Hamiltonian $H_\\mathrm{atom}+H_\\mathrm{e}+V$ mixes channels. Asymptotically ($r\\to\\infty$) the interaction $V\\to 0$, so product states $\\psi_n(\\mathrm{atom})\\otimes$ (plane wave of the electron) become meaningful *in* and *out* labels — scattering channels."
+            },
+            {
+              "type": "why",
+              "body": "Born refuses a classical picture of \"one atomic orbit disturbed by one trajectory.\" Quantum coupling is global; only the far-zone factorisation restores definite atomic levels plus definite electron directions."
+            },
+            {
+              "type": "check",
+              "body": "If $V$ never became negligible at large separation, why would \"before\" and \"after\" collision states fail to be well-defined?"
+            }
+          ]
+        },
+        {
+          "id": "asym-2",
+          "label": "¶5",
+          "left": [
+            "According to Schrödinger the atom in the $n$-th quantum state is an oscillatory process of a state quantity throughout space with constant frequency $\\frac{1}{h}W_n^0$. A rectilinearly moving electron is specifically such an oscillatory process corresponding to a plane wave. When the two interact, a complicated oscillation arises. But one sees at once that one can fix this by its asymptotic behaviour at infinity. One has, after all, nothing but a \"diffraction problem,\" in which an incident plane wave is diffracted or scattered by the atom; in place of the boundary conditions that one uses in optics to describe screens, one has here the potential energy of the interaction of atom and electron."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Stationary Schrödinger picture: atomic eigenfunction of energy $W_n^0$ oscillates as $e^{-(2\\pi i/h)W_n^0 t}$ (Born writes frequency $W_n^0/h$). Free electron of de Broglie wavelength $\\lambda$: plane wave $\\sin\\frac{2\\pi}{\\lambda}(\\alpha x+\\beta y+\\gamma z+\\delta)$ (or complex $e^{ik\\cdot r}$ in modern notes)."
+            },
+            {
+              "type": "why",
+              "title": "Optics as template",
+              "body": "Casting the collision as diffraction lets Born import a familiar asymptotic vocabulary — incident wave, scattered wave at infinity — without needing a classical trajectory through the interaction region."
+            },
+            {
+              "type": "forward",
+              "body": "This is the conceptual seed of potential scattering / the Born approximation: replace hard screens by a potential $V$, expand the scattered wave in perturbation theory."
+            }
+          ]
+        },
+        {
+          "id": "asym-3",
+          "label": "¶6",
+          "left": [
+            "The task is therefore: one is to solve the Schrödinger wave equation for the combination atom–electron under the boundary condition that the solution, in a definite direction of the electron-space, passes asymptotically over into a plane wave of just that direction of propagation (the incoming electron). Of the solution thus characterised we are again interested mainly in the behaviour of the \"scattered\" wave at infinity; for this describes the behaviour of the system after the collision."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Boundary-value programme",
+              "body": "1. Write the time-independent Schrödinger equation for coordinates $(x,y,z;q_k)$ of electron plus atom.\n2. Impose: as the electron coordinate $\\to\\infty$ along the incoming ray, $\\Psi\\to$ (atomic $\\psi_n^0$) $\\times$ (incoming plane wave).\n3. Read off the outgoing spherical / plane-wave content at infinity — that is the post-collision channel decomposition."
+            },
+            {
+              "type": "notation",
+              "body": "Today: scattering state $|\\Psi^{(+)}\\rangle$ with incoming plane-wave (+ outgoing scattered) asymptotics; S-matrix or T-matrix elements between channels $n\\to m$ and directions $\\hat{k}\\to\\hat{k}'$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calculation",
+      "heading": "Eigenfunctions, perturbation, and the scattered wave",
+      "blocks": [
+        {
+          "id": "calc-1",
+          "label": "¶7",
+          "left": [
+            "We carry this out somewhat more closely. Let $\\psi_n^0(q_k),\\,\\psi_m^0(q_k),\\ldots$ be the eigenfunctions of the undisturbed atom (we assume there is only a discrete sequence); to the undisturbed (rectilinearly) moving electron correspond the eigenfunctions $$\\sin\\frac{2\\pi}{\\lambda}(\\alpha x+\\beta y+\\gamma z+\\delta),$$ which form a continuous manifold of plane waves whose wavelength is connected (after de Broglie) with the energy $\\tau$ of the translational motion by the relation $$\\tau=\\frac{h^2}{2\\mu\\lambda^2}.$$",
+            "The eigenfunction of the undisturbed state in which the electron comes from the $+z$-direction is therefore $$\\psi_{n\\tau}^0(q_k,z)=\\psi_n^0(q_k)\\,\\sin\\frac{2\\pi}{\\lambda}z.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Here $\\mu$ is the electron mass (Born's symbol), $\\tau$ the kinetic energy of the free electron, and $(\\alpha,\\beta,\\gamma)$ direction cosines of the wave normal. In modern units $$E=\\frac{\\hbar^2 k^2}{2m},\\qquad k=\\frac{2\\pi}{\\lambda}.$$ Born's real sine waves are a standing-wave presentation of the same continuous spectrum; complex exponentials are equivalent for asymptotics."
+            },
+            {
+              "type": "context",
+              "body": "de Broglie's 1924 relation $p=h/\\lambda$ is taken as linking free-particle energy to wavelength inside Schrödinger's framework — the continuous \"translation quantum number\" $\\tau$."
+            },
+            {
+              "type": "check",
+              "body": "From $\\tau=h^2/(2\\mu\\lambda^2)$ recover $p=h/\\lambda$. What changes if the atom has a continuum (ionisation) as well as discrete $\\psi_n^0$?"
+            }
+          ]
+        },
+        {
+          "id": "calc-2",
+          "label": "¶8",
+          "left": [
+            "Now let $V(x,y,z;q_k)$ be the potential energy of the interaction of atom and electron. One can then show with the help of simple perturbation calculations that there exists a uniquely determined solution of Schrödinger's differential equation, taking account of the interaction $V$, which for $z\\to+\\infty$ passes asymptotically over into the above function.",
+            "What matters now is how this solution function behaves \"after the collision.\""
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Born approximation (in embryo)",
+              "body": "The \"simple perturbation calculations\" are the first sketch of what textbooks call the *Born approximation*: treat $V$ as a perturbation on free atom + free electron waves, and compute the outgoing amplitudes to first order in $V$. The long Z. Phys. 38 paper fills in the integrals."
+            },
+            {
+              "type": "derivation",
+              "body": "Symbolically: unperturbed $H_0=H_\\mathrm{atom}+H_\\mathrm{e}$ with product eigenfunctions $\\psi_n^0\\sin(\\cdots)$; interact via $V$; seek $\\Psi=\\Psi^{(0)}+\\Psi^{(1)}+\\cdots$ matching the incoming channel $(n,\\tau)$ at $z\\to+\\infty$ (Born's sign convention for the incident side)."
+            },
+            {
+              "type": "why",
+              "body": "Uniqueness under the incoming-wave condition is what turns the differential equation into a definite scattering experiment: one prepared atomic state and one incident beam."
+            }
+          ]
+        },
+        {
+          "id": "calc-3",
+          "label": "¶9",
+          "left": [
+            "Now the calculation yields: the scattered wave generated by the perturbation has at infinity the asymptotic expression $$\\sum_m\\iint_{\\alpha x+\\beta y+\\gamma z>0}\\!d\\omega\\;\\Phi_{nm\\tau}(\\alpha,\\beta,\\gamma)\\,\\sin\\!\\left[\\frac{2\\pi}{\\lambda_{nm\\tau}}(\\alpha x+\\beta y+\\gamma z+\\delta)\\right]\\psi_m^0(q_k).$$",
+            "That means: at infinity the perturbation can be construed as a superposition of solutions of the undisturbed problem. If one computes the energy belonging to the wavelength $\\lambda_{nm\\tau}$ according to the de Broglie formula given above, one finds $$W_{nm\\tau}=h\\nu_{nm}^0+\\tau,$$ where $\\nu_{nm}^0$ are the frequencies of the undisturbed atom."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Channel decomposition at infinity: for each final atomic state $m$ and each outgoing direction $(\\alpha,\\beta,\\gamma)$ there is an amplitude $\\Phi_{nm\\tau}(\\alpha,\\beta,\\gamma)$. The solid-angle element is $d\\omega$. Energy conservation appears as a shift of the electron's kinetic energy by the atomic Bohr frequency quantum $h\\nu_{nm}^0$."
+            },
+            {
+              "type": "derivation",
+              "body": "If the atom goes $n\\to m$, the electron's outgoing kinetic energy is $\\tau'=\\tau+h\\nu_{nm}^0$ (sign of $\\nu_{nm}^0$ fixed by whether the atom is excited or de-excited). Elastic scattering is the diagonal $m=n$ piece with unchanged $\\tau$."
+            },
+            {
+              "type": "why",
+              "body": "The wave picture yields a *superposition* of possible after-states. The corpuscular reading of that superposition is the next paragraph — and the footnote that made history."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "probability",
+      "heading": "Corpuscular reading: probability and the square of $\\Phi$",
+      "blocks": [
+        {
+          "id": "prob-1",
+          "label": "¶10",
+          "left": [
+            "If one now wishes to reinterpret this result corpuscularly, only one interpretation is possible: $\\Phi_{nm\\tau}(\\alpha,\\beta,\\gamma)$ determines the probability$^{1)}$ that the electron coming from the $z$-direction is thrown into the direction determined by $\\alpha,\\beta,\\gamma$ (and with a phase change $\\delta$), whereby its energy $\\tau$ has changed by a quantum $h\\nu_{nm}^0$ at the expense of the atomic energy (collisions of the first kind for $W_n^0 \\lt W_m^0$, $h\\nu_{nm}^0 \\gt 0$; collisions of the second kind for $W_n^0 \\gt W_m^0$, $h\\nu_{nm}^0 \\lt 0$).",
+            "1) *Note added in proof:* More careful consideration shows that the probability is proportional to the *square* of the quantity $\\Phi_{nm\\tau}$."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "The Born rule (collision form)",
+              "body": "This is the famous correction footnote: the body text first tied probability to the amplitude $\\Phi$; the proof note replaces that by $|\\Phi|^2$ (Born: probability $\\propto$ the *square* of $\\Phi$). In modern language, transition / scattering probabilities go as $|\\langle f|T|i\\rangle|^2$, and configuration probabilities as $|\\psi|^2$ — the statistical interpretation of the wave function."
+            },
+            {
+              "type": "context",
+              "body": "\"First kind\" / \"second kind\" is Klein–Rosseland language: first kind = projectile loses energy while the atom is excited; second kind = projectile gains energy from a de-exciting atom. Born's signed $h\\nu_{nm}^0$ encodes both in one formula."
+            },
+            {
+              "type": "notation",
+              "body": "Modern differential cross section for $n\\to m$ into solid angle $d\\Omega$: $$\\frac{d\\sigma_{n\\to m}}{d\\Omega}\\propto |f_{nm}(\\theta,\\phi)|^2,$$ with $f$ the scattering amplitude — the descendant of Born's $\\Phi_{nm\\tau}$."
+            },
+            {
+              "type": "check",
+              "body": "Why must probability track $|\\Phi|^2$ rather than $\\Phi$ itself if intensities add for coherent superpositions and probabilities must be non-negative and normalisable?"
+            }
+          ]
+        },
+        {
+          "id": "prob-2",
+          "label": "¶11",
+          "left": [
+            "Schrödinger's quantum mechanics thus gives a perfectly definite answer to the question of the effect of a collision; but it is not a causal relation. One obtains no answer to the question, \"what is the state after the collision,\" but only to the question, \"how probable is a prescribed effect of the collision\" (the quantum-mechanical energy theorem being of course preserved)."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Probability replaces \"the\" after-state",
+              "body": "The wave equation is deterministic for $\\Psi$, yet the corpuscular catalogue of outcomes is not: only a distribution over channels $(m;\\alpha,\\beta,\\gamma)$ is fixed. That split — definite $\\psi$, indefinite single-shot jump — is the core of the statistical interpretation."
+            },
+            {
+              "type": "context",
+              "body": "Energy conservation still holds *per realised channel* via $W_{nm\\tau}=\\tau+h\\nu_{nm}^0$. What fails is a causal law picking which channel occurs in one trial."
+            },
+            {
+              "type": "forward",
+              "body": "Later Copenhagen language: the wave function yields probabilities for measurement results; a single collision registers one outcome. Born states the collision version here without yet a full measurement theory."
+            }
+          ]
+        },
+        {
+          "id": "prob-3",
+          "label": "¶12",
+          "left": [
+            "Here the whole problematique of determinism arises. From the standpoint of our quantum mechanics there is no quantity that causally fixes the effect of a collision in the individual case; but neither in experience have we so far any indication that there are inner properties of the atoms that condition a definite collision outcome. Are we to hope later to discover such properties (say phases of the inner atomic motions) and to determine them in the individual case? Or are we to believe that the agreement of theory and experience in the inability to state conditions for the causal course is a pre-established harmony resting on the non-existence of such conditions? I myself am inclined to give up determinism in the atomic world. But that is a philosophical question for which physical arguments alone are not decisive."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Hidden phases?",
+              "body": "Born floats — and leans against — the idea that unknown internal phases might restore single-collision causality. Experiment then gave no handle on such variables; he treats their absence as possibly fundamental."
+            },
+            {
+              "type": "why",
+              "body": "He carefully separates the *physical* claim (present theory + present data give only probabilities) from the *philosophical* option to abandon atomic determinism — which he personally favours."
+            },
+            {
+              "type": "forward",
+              "body": "The hidden-variable debate (von Neumann, Bohm, Bell) is the long afterlife of this paragraph. Born's 1954 Nobel citation emphasised the statistical interpretation introduced in this line of work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yield",
+      "heading": "The yield function $\\Phi$ and collision channels",
+      "blocks": [
+        {
+          "id": "yield-1",
+          "label": "¶13",
+          "left": [
+            "Practically, at any rate, indeterminism obtains for both the experimental and the theoretical physicist. The \"yield function\" $\\Phi$ much investigated by experimenters is now also rigorously graspable theoretically. One can find it from the potential energy of interaction $V(x,y,z;q_k)$; yet the computational processes required for this are too involved to be communicated at this place. I will only elucidate the meaning of the function $\\Phi_{nm\\tau}$ in a few words."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Ausbeutefunktion $\\Phi$: experimentalists' excitation / scattering yield as a function of energy and angle. Born identifies it with (the square of) his scattering amplitude computed from $V$ — theory meets the Franck–Hertz-type yield curves."
+            },
+            {
+              "type": "why",
+              "body": "Even if one withholds metaphysics, the working physicist already uses statistical yields. Quantum mechanics now *computes* those yields from $V$ instead of fitting them by hand."
+            },
+            {
+              "type": "context",
+              "body": "The explicit Green-function / integral formulae appear in the longer 1926 paper; this note only asserts that the map $V\\mapsto\\Phi$ exists."
+            }
+          ]
+        },
+        {
+          "id": "yield-2",
+          "label": "¶14",
+          "left": [
+            "If, for example, the atom before the collision is in the normal state $n=1$, then from $$\\tau+h\\nu_{1m}^0=\\tau-h\\nu_{m1}^0=W_{1m\\tau}>0$$ it follows that for an electron with energy smaller than the smallest excitation step of the atom one must necessarily also have $m=1$, hence $W_{11\\tau}=\\tau$; there occurs therefore \"elastic reflection\" of the electron with the yield function $\\Phi_{11\\tau}$. If $\\tau$ exceeds the first excitation step, then besides reflection there is also excitation with the yield $\\Phi_{12\\tau}$, and so on.",
+            "If the struck atom is in the excited state $n=2$ and $\\tau \\lt h\\nu_{21}^0$, there is reflection with the yield $\\Phi_{22\\tau}$ and collisions of the second kind with the yield $\\Phi_{21\\tau}$. If $\\tau \\gt h\\nu_{21}^0$, further excitation appears in addition, and so on."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Energy thresholds from $W_{1m\\tau}>0$:\n- $\\tau < h\\nu_{21}^0$: only $m=1$ open $\\Rightarrow$ elastic channel $\\Phi_{11}$.\n- $\\tau > h\\nu_{21}^0$: inelastic $1\\to 2$ opens ($\\Phi_{12}$), etc.\n- Atom starting in $n=2$ with $\\tau < h\\nu_{21}^0$: elastic $\\Phi_{22}$ plus de-excitation $2\\to 1$ ($\\Phi_{21}$, second kind).\n- Larger $\\tau$: upward excitation from $n=2$ as well."
+            },
+            {
+              "type": "notation",
+              "body": "Born uses $\\nu_{1m}^0=-\\nu_{m1}^0$ so that $\\tau+h\\nu_{1m}^0$ is the outgoing electron energy after $1\\to m$. Elastic means $m=n$ and unchanged kinetic energy $\\tau$."
+            },
+            {
+              "type": "check",
+              "body": "Sketch the open channels for a three-level atom with the electron energy between the first and second excitation thresholds."
+            }
+          ]
+        },
+        {
+          "id": "yield-3",
+          "label": "¶15",
+          "left": [
+            "The formulae thus reproduce completely the qualitative behaviour in collisions. The quantitative exploitation of the formulae for special cases must be reserved for a detailed investigation."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "That \"detailed investigation\" is Born, *Z. Phys.* **38**, 803–827 (1926), which works out the perturbation integrals and cross-section formulae — the technical home of the Born approximation for atomic collisions."
+            },
+            {
+              "type": "why",
+              "body": "This preliminary note's job is conceptual: probability reading + channel structure. Numbers for concrete $V$ can wait."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outlook",
+      "heading": "Outlook: statistics, radiation, and the longer paper",
+      "blocks": [
+        {
+          "id": "out-1",
+          "label": "¶16",
+          "left": [
+            "It does not seem to me excluded that the close linking of mechanics and statistics, as it comes to light here, will require a revision of the thermodynamic-statistical fundamental concepts."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "If microscopic mechanics already speaks only in probabilities, the relation between mechanical microstates and thermodynamic probability may need rethinking — a hint toward later quantum statistical mechanics, not a finished theory."
+            },
+            {
+              "type": "context",
+              "body": "1926 still sat between classical statistical mechanics and a fully quantum ensemble theory (von Neumann, Dirac). Born registers the tension without resolving it."
+            }
+          ]
+        },
+        {
+          "id": "out-2",
+          "label": "¶17",
+          "left": [
+            "I believe further that the problem of the emission and absorption of light must be treated in quite an analogous way as a \"boundary-value problem\" of the wave equation, and will lead to a rational theory of damping and line breadth in harmony with the light-quantum conception."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Programme for radiation: same asymptotic / probability logic, now with the electromagnetic field (still \"obscure\" on p. 863). Linewidth and damping become boundary-value outputs compatible with light quanta — a path toward quantum electrodynamics' early heuristic forms."
+            },
+            {
+              "type": "context",
+              "body": "Einstein's 1916–17 A/B coefficients already gave statistical emission/absorption; Born wants them to emerge from a wave boundary-value problem of the new mechanics."
+            }
+          ]
+        },
+        {
+          "id": "out-3",
+          "label": "¶18",
+          "left": [
+            "A detailed presentation will appear shortly in this journal."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Fulfilled as Max Born, \"Quantenmechanik der Stoßvorgänge,\" *Zeitschrift für Physik* **38** (1926), 803–827 — the expanded calculation behind this note's $\\Phi$ amplitudes and perturbation argument."
+            },
+            {
+              "type": "forward",
+              "body": "Together the 37 and 38 papers are the founding documents of the statistical interpretation and of Born scattering theory. This short communication is where the probability postulate and the anti-determinist credo are stated most sharply."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

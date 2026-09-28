@@ -2,7 +2,275 @@
   "id": "noether-1918-invariants",
   "title": "Invariant Variational Problems",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Selected working translation of Emmy Noether's 1918 Göttingen Nachrichten paper (US public domain). Left column is an original English rendering for this project from the German, prepared from the Internet Archive OCR of Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Math.-Phys. Klasse (1918). It is not copied from Tavel's translation or other modern copyrighted translations. OCR of formulae is often illegible; theorem statements and the proof sketch follow the readable German prose and standard modern exposition of the same argument. Omitted: most of §§2–5 technical development, the full inversion theorems, and detailed calculations with arbitrary functions of higher order.",
+  "missing": "Omitted from this selection: detailed Lie-theoretic development in §§2–5 (full expansion of divergence identities, relative invariance under specialization of the group, and most examples beyond Weierstrass parameter invariance and the GR sketch); the complete proof of the inversion of Theorems I–II; and extended calculations with higher derivatives of the arbitrary functions. The left column covers the introduction, the formulation of Theorems I and II, a proof sketch of the finite-group (Theorem I) identity, Theorem II's meaning, and the concluding remarks on Hilbert's claim about energy in general relativity—plus an editorial worked example (time translation → energy).",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "The subject is variational problems that admit a continuous group (in Lie's sense); the consequences for the associated differential equations find their most general expression in the theorems formulated in §1 and proved in the following sections. About differential equations that arise from variational problems one can make much more precise statements than about arbitrary differential equations admitting a group, which form the subject of Lie's investigations. What follows therefore rests on a combination of the methods of the formal calculus of variations with those of Lie's group theory."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Noether's novelty is not 'symmetry ⇒ something' in the abstract Lie sense, but *variational* symmetry: invariance of the action integral yields identities tying the Euler–Lagrange expressions to divergences."
+            },
+            {
+              "type": "context",
+              "body": "Dedicated to Felix Klein's fiftieth doctoral jubilee; presented by Klein 26 July 1918 (final MS late September). The Hilbert–Klein Göttingen circle was then debating energy conservation in general relativity."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "For special groups and variational problems this combination of methods is not new; I mention Hamel and Herglotz for special finite groups, and Lorentz and his pupils (e.g. Fokker), Weyl and Klein for special infinite groups. In particular, Klein's second note and the present exposition have mutually influenced each other; I may refer to the concluding remarks of Klein's note."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Immediate precursors: engineering/mechanics conservation laws (Hamel, Herglotz); relativistic and gauge-like identities (Lorentz, Fokker, Weyl, Klein 1918). Noether supplies the *general* finite- and infinite-group theorems."
+            },
+            {
+              "type": "forward",
+              "body": "Today 'Noether's theorem' usually means Theorem I (global continuous symmetries → conserved currents). Theorem II is the ancestor of Bianchi identities / gauge constraints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. Preliminaries and Formulation of the Theorems",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1",
+          "left": [
+            "All functions occurring below are assumed analytic, or at least continuous and finitely often continuously differentiable, and single-valued in the region considered.",
+            "By a \"transformation group\" one means, as usual, a system of transformations such that each transformation has an inverse in the system and the composition of any two again belongs to the system. The group is called a *finite continuous* $G_\\rho$ when its transformations are contained in a most general one depending analytically on $\\rho$ essential parameters $\\varepsilon$. Correspondingly, an *infinite continuous* $G_{\\infty\\rho}$ is a group whose most general transformations depend on $\\rho$ essential arbitrary functions $p(x)$ and their derivatives. Between the two stands the group depending on infinitely many parameters but not on arbitrary functions. Finally a *mixed* group depends on both arbitrary functions and parameters."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Finite $G_\\rho$: e.g. time translations ($\\rho=1$), spatial rotations ($\\rho=3$), Poincaré transformations. Infinite $G_{\\infty\\rho}$: e.g. diffeomorphisms of spacetime ($\\rho=4$ coordinate functions), or $U(1)$ gauge transformations ($\\rho=1$ arbitrary function)."
+            },
+            {
+              "type": "check",
+              "body": "Is the group of Galilei boosts finite or infinite? What about electrodynamics' gauge group $A_\\mu\\mapsto A_\\mu+\\partial_\\mu\\lambda(x)$?"
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶2",
+          "left": [
+            "Let $x_1,\\ldots,x_n$ be independent variables and $u_1(x),\\ldots,u_\\mu(x)$ dependent functions. Subjecting the $x$ and $u$ to transformations of a group, the assumed invertibility determines the transformed $u$ as functions of the new independent variables. Let $$I=\\int\\cdots\\int f\\big(x,u,\\partial u/\\partial x,\\partial^2 u/\\partial x^2,\\ldots\\big)\\,dx$$ be an integral invariant under the group—invariance of the integral (up to possible divergence terms / boundary contributions in the sense made precise below), not merely of the integrand."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Action $I[u]=\\int L\\,d^n x$ with Lagrangian density $f$ depending on fields $u$ and derivatives. Invariance means $I$ is unchanged (or changes by a pure divergence) under the group's transformations of $(x,u)$."
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "Theorem I",
+          "left": [
+            "**Theorem I.** If the integral $I$ is invariant under a finite continuous group $G_\\rho$ with $\\rho$ parameters, then there are $\\rho$ linearly independent combinations of the Lagrangian expressions that become divergences—linear combinations with coefficients that are functions of $x$, the $u$, and the derivatives of the $u$. In the one-dimensional case—where divergence becomes an ordinary total derivative—this yields $\\rho$ first integrals (among which nonlinear dependencies may occur); in the multidimensional case one obtains the divergence equations recently often called \"conservation laws.\""
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Write Euler–Lagrange expressions $\\psi_i=\\delta f/\\delta u_i$. Theorem I: there exist $B^{(\\sigma)}$ ($\\sigma=1\\ldots\\rho$) with $$\\sum_i \\psi_i\\,\\delta u_i^{(\\sigma)}=\\mathrm{Div}\\,B^{(\\sigma)}.$$ On-shell ($\\psi_i=0$), $\\mathrm{Div}\\,B^{(\\sigma)}=0$—local conservation of the Noether current."
+            },
+            {
+              "type": "why",
+              "body": "Finite-dimensional symmetry ⇒ as many conserved currents as parameters. This is the theorem used daily in classical/quantum field theory for energy, momentum, angular momentum, charge, …"
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "Theorem II",
+          "left": [
+            "**Theorem II.** If the integral $I$ is invariant under an infinite continuous group $G_{\\infty\\rho}$ depending on $\\rho$ arbitrary functions and their derivatives up to order $\\sigma$, then there are $\\rho$ identity relations among the Lagrangian expressions and their derivatives up to order $\\sigma$. Conversely, the existence of such identities implies invariance under an infinite group as described (under stated regularity assumptions).",
+            "Theorem II asserts that $\\rho$ of the Lagrangian equations are consequences of the remaining ones."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Schematically: $$\\sum_i \\mathcal{D}^{(\\alpha)}\\psi_i \\equiv 0$$ identically (off-shell)—dependencies, not on-shell conservation laws. Gauge/diffeomorphism invariance produces constraints rather than ordinary conserved charges from those symmetries alone."
+            },
+            {
+              "type": "context",
+              "body": "Noether's examples: Weierstrass parametric invariance (reparametrization of the independent variable) ⇒ a linear relation among EL expressions; general relativity (invariance under arbitrary coordinate transformations of the $x$'s, with $g_{\\mu\\nu}$ transforming as a tensor) ⇒ the contracted Bianchi identities linking Einstein-tensor divergences."
+            },
+            {
+              "type": "forward",
+              "body": "In modern language: first-class constraints / Ward identities / Bianchi identities. The 'energy problem' in GR is intimately tied to Theorem II (see below)."
+            }
+          ]
+        },
+        {
+          "id": "s1-5",
+          "label": "¶ closing of §1",
+          "left": [
+            "With the additional remarks of later sections, Theorem I contains all the familiar theorems of mechanics etc. on first integrals, while Theorem II may be called the greatest possible group-theoretic generalization of the \"general theory of relativity.\" Theorem II also yields, in group-theoretic form, a proof of a related claim of Hilbert concerning the failure of proper energy theorems in \"general relativity.\""
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Noether positions the two theorems as completing the classical conservation-law story (I) and explaining why GR's diffeomorphism invariance does not yield an ordinary energy–momentum conservation law of the Theorem I type (II)."
+            },
+            {
+              "type": "check",
+              "body": "In special relativity, time-translation symmetry is a *finite* $G_1$. In GR, 'time translation' is absorbed into the infinite diffeomorphism group. Which theorem applies in each case?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "heading": "Worked example (editorial): Time translation → energy conservation",
+      "intro": "Not in Noether's text as a standalone calculation; included here to make Theorem I concrete for $L(q,\\dot q)$.",
+      "blocks": [
+        {
+          "id": "ex-1",
+          "label": "ex.",
+          "left": [
+            "[Editorial example.] Consider a one-dimensional variational problem $$I[q]=\\int_{t_1}^{t_2} L(q,\\dot q)\\,dt$$ whose Lagrangian does *not* depend explicitly on $t$. The finite continuous group of time translations $t\\mapsto t+\\varepsilon$, $q(t)\\mapsto q(t-\\varepsilon)$ (to first order $\\delta q=-\\varepsilon\\dot q$) leaves $I$ invariant. Theorem I then guarantees a first integral."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Euler–Lagrange: $\\psi=\\partial L/\\partial q-\\frac{d}{dt}(\\partial L/\\partial\\dot q)$. For $\\delta q=-\\dot q\\,\\delta t$ with $\\delta t=\\varepsilon$ constant, the Noether identity reduces to $$\\psi\\,(-\\dot q)=\\frac{d}{dt}\\left(L-\\dot q\\frac{\\partial L}{\\partial\\dot q}\\right)$$ when $L$ has no explicit $t$. On-shell ($\\psi=0$), $$E=\\dot q\\frac{\\partial L}{\\partial\\dot q}-L$$ is constant—the Jacobi energy integral / Hamiltonian."
+            },
+            {
+              "type": "notation",
+              "body": "For $L=T-V=\\tfrac12 m\\dot q^2-V(q)$, one finds $E=T+V$. Time-translation invariance ↔ energy conservation is Theorem I with $\\rho=1$."
+            },
+            {
+              "type": "check",
+              "body": "If $L=L(q,\\dot q,t)$ depends explicitly on $t$, show $dE/dt=-\\partial L/\\partial t$ along solutions. Which symmetry was broken?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proof-sketch-i",
+      "heading": "Proof sketch of Theorem I (after §2)",
+      "intro": "Compressed from Noether's §2 divergence relations for a finite continuous group. Full inversion and infinite-group expansions omitted.",
+      "blocks": [
+        {
+          "id": "proof-1",
+          "label": "¶1",
+          "left": [
+            "Let $G$ be a finite or infinite continuous group; one may always arrange that the identity transformation corresponds to vanishing parameters $\\varepsilon$ (or vanishing arbitrary functions $p(x)$). The most general infinitesimal transformation then has the form $$x\\mapsto x+\\Delta x,\\qquad u\\mapsto u+\\Delta u,$$ with $\\Delta x$, $\\Delta u$ linear in the $\\varepsilon$ (or in the $p$ and their derivatives)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Lie algebra element: infinitesimal generator acting on independent and dependent variables. Linearity in parameters is no loss of generality (Noether shows)."
+            }
+          ]
+        },
+        {
+          "id": "proof-2",
+          "label": "¶2",
+          "left": [
+            "If $I$ is invariant under $G$, it is in particular invariant under the infinitesimal transformation. Converting the transformed integral back to the original domain and introducing the simultaneous variation of dependent and independent variables yields the identity $$\\delta f + \\mathrm{Div}(f\\,\\Delta x)=0$$ for the integrand (Lie's differential equations of invariance in divergence form).",
+            "Expressing the variation $\\delta f$ through the Lagrangian expressions $\\psi_i$ produces $$\\sum_i \\psi_i\\,\\delta u_i = \\mathrm{Div}\\, B$$ identically in all arguments—the sought form of the invariance identities."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Standard first-variation formula with $x$-dependence: the change of $f$ under $(\\Delta x,\\Delta u)$ equals $\\psi_i\\delta u_i$ plus a pure divergence. Invariance forces that combination to cancel the $\\mathrm{Div}(f\\Delta x)$ term, leaving $\\psi_i\\delta u_i=\\mathrm{Div} B$."
+            },
+            {
+              "type": "why",
+              "body": "This single identity is the engine of both theorems: specialize to finite parameters (I) or arbitrary functions (II)."
+            }
+          ]
+        },
+        {
+          "id": "proof-3",
+          "label": "¶3",
+          "left": [
+            "Now take $G=G_\\rho$ finite. Since $\\Delta u$ and $\\Delta x$ are linear in the parameters $\\varepsilon_\\sigma$, the same holds for $\\delta u$ and for $B$. Writing $$\\sum_i \\psi_i\\,\\delta u_i = \\sum_{\\sigma=1}^{\\rho}\\varepsilon_\\sigma\\,\\mathrm{Div}\\, B^{(\\sigma)}$$ and comparing coefficients of the independent $\\varepsilon_\\sigma$ yields $\\rho$ linearly independent divergence relations $$\\sum_i \\psi_i\\,(\\delta u_i)^{(\\sigma)} = \\mathrm{Div}\\, B^{(\\sigma)}.$$ That is Theorem I."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Each parameter → one current $B^{(\\sigma)}$. Linear independence follows because a relation among the infinitesimal transformations would reduce the number of essential parameters."
+            },
+            {
+              "type": "check",
+              "body": "For spatial translation invariance of a field theory, identify $B$ with the momentum density / stress tensor component. What is $\\delta u$ for a scalar field under $x\\mapsto x+\\varepsilon$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theorem-ii-remarks",
+      "heading": "Theorem II, general relativity, and energy",
+      "blocks": [
+        {
+          "id": "tii-1",
+          "label": "¶1",
+          "left": [
+            "The simplest example of Theorem II—without the converse—is Weierstrass's parametric representation: when the integrand is homogeneous of the first order, the integral is invariant under replacing the independent variable $x$ by an arbitrary function of $x$, leaving the $u$ unchanged. A single arbitrary function appears, without derivatives of that function; correspondingly there is a known linear homogeneous relation among the Lagrangian expressions themselves.",
+            "A further example is the physicists' \"general theory of relativity\": the group of all transformations of the $x$'s, $y_i=p_i(x)$, while the $u$ (denoted $g_{\\mu\\nu}$ and matter fields) undergo the transformations induced as coefficients of a quadratic and a linear differential form—transformations containing first derivatives of the arbitrary functions $p(x)$. To these correspond the familiar $n$ dependencies among the Lagrangian expressions and their first derivatives."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Reparametrization invariance ⇒ primary constraint (vanishing Hamiltonian in parametrized mechanics). Diff-invariance of the Einstein–Hilbert action ⇒ $$\\nabla_\\mu G^{\\mu\\nu}\\equiv 0$$ (Bianchi), so the Einstein equation $G^{\\mu\\nu}=\\kappa T^{\\mu\\nu}$ automatically conserves $T^{\\mu\\nu}$ when matter equations hold."
+            },
+            {
+              "type": "context",
+              "body": "Noether cites Klein's exposition; the $n$ dependencies are the contracted Bianchi identities in the gravitational sector."
+            }
+          ]
+        },
+        {
+          "id": "tii-2",
+          "label": "¶2",
+          "left": [
+            "Specializing the group so that no derivatives of the $u$ enter the transformations, and so that the transformed independent variables depend only on the $x$ (not on the $u$), one obtains from invariance of $I$ the relative invariance of $\\sum \\psi_i\\delta u_i$ and of the divergences appearing in Theorem I. For Theorem II one likewise obtains relative invariance of the left-hand sides of the dependencies assembled by means of the arbitrary functions; and as a consequence a quantity whose divergence vanishes identically and which admits the group—the quantity that, in the physicists' relativity theory, mediates the connection between the dependencies and the energy theorem.",
+            "Theorem II finally supplies, in group-theoretic formulation, the proof of a related assertion of Hilbert on the failure of proper energy theorems under \"general relativity.\""
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Hilbert (1917/18) had argued that in generally covariant theories one cannot expect an energy–momentum conservation law of the ordinary (Theorem I) type. Noether's Theorem II explains why: diffeomorphism invariance produces *identities*, and the associated 'energy' expressions are strongly constrained / vanish or reduce to divergences in a way that is not a ordinary material conservation law from a finite-dimensional time-translation symmetry."
+            },
+            {
+              "type": "forward",
+              "body": "Modern GR still lacks a unique local gravitational energy density; one uses pseudotensors, quasilocal constructs, or asymptotic charges at infinity—echoes of this 1918 diagnosis. Uncertainty: exact wording of Hilbert's claim and Noether's reconstruction of it is partly obscured in the OCR; the historical consensus matches the paraphrase above."
+            },
+            {
+              "type": "why",
+              "body": "Punchline of the selection: Theorem I = familiar conservation laws; Theorem II = why GR's covariance is different in kind from Poincaré invariance."
+            },
+            {
+              "type": "check",
+              "body": "In asymptotically flat GR, ADM energy is conserved. Is that an instance of Theorem I for an asymptotic time translation, or something else?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
