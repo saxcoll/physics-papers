@@ -101,7 +101,7 @@
       "citation": "Annalen der Physik 18 (1905), 639–641",
       "language": "de",
       "tier": 1,
-      "status": "stub",
+      "status": "complete",
       "overview": "The three-page sequel to electrodynamics of moving bodies. By considering emission of light from a body and applying the energy and momentum transformation laws already obtained, Einstein shows that if a body gives off energy L in the form of radiation, its mass diminishes by L/c² — the origin of E = mc².",
       "prerequisites": [
         "einstein-1905-electrodynamics"
@@ -120,14 +120,15 @@
         "hostedText": "public-domain-translation",
         "translator": "W. Perrett and G. B. Jeffery (1923)",
         "source": {
-          "name": "The Principle of Relativity (Methuen, 1923)",
-          "url": "https://en.wikisource.org/wiki/Does_the_Inertia_of_a_Body_Depend_Upon_Its_Energy-Content%3F",
+          "name": "The Principle of Relativity (Methuen, 1923) — Fourmilab",
+          "url": "https://www.fourmilab.ch/etexts/einstein/E_mc2/www/",
           "edition": "Perrett & Jeffery translation"
         },
         "attribution": "English text: W. Perrett & G. B. Jeffery, The Principle of Relativity (Methuen, 1923). US public domain.",
         "notes": "Full text of the 1923 Methuen Perrett–Jeffery translation of Einstein's short 1905 inertia–energy paper. US public domain.",
         "scope": "full"
-      }
+      },
+      "blockCount": 10
     },
     {
       "id": "planck-1901-distribution",

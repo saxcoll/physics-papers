@@ -17,7 +17,7 @@ const ANNOTATION_KINDS = {
 };
 
 const TEXT_MODE_LABEL = {
-  hosted: "Original text",
+  hosted: "Hosted text",
   "working-translation": "Working translation",
   paraphrase: "Paraphrase",
 };
