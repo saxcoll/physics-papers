@@ -30,8 +30,18 @@ const themeColorMeta = document.getElementById("meta-theme-color");
 const navEls = {
   home: document.getElementById("nav-home"),
   papers: document.getElementById("nav-papers"),
+  timeline: document.getElementById("nav-timeline"),
   about: document.getElementById("nav-about"),
 };
+
+const PATH_PALETTE = [
+  { bg: "var(--accent-soft)", fg: "var(--accent)", solid: "var(--accent)" },
+  { bg: "var(--violet-soft)", fg: "var(--violet)", solid: "var(--violet)" },
+  { bg: "var(--teal-soft)", fg: "var(--teal)", solid: "var(--teal)" },
+  { bg: "var(--amber-soft)", fg: "var(--amber)", solid: "var(--amber)" },
+  { bg: "var(--rose-soft)", fg: "var(--rose)", solid: "var(--rose)" },
+  { bg: "var(--green-soft)", fg: "var(--green)", solid: "var(--green)" },
+];
 
 let index = null; // parsed papers.json
 let paperById = new Map();
@@ -471,10 +481,15 @@ function overallPercent() {
   let done = 0;
   for (const meta of index.papers) {
     const n = blockCountFor(meta);
+    if (!n) continue;
     total += n;
     done += Math.min(n, understoodCount(meta.id));
   }
-  return total ? Math.round((done / total) * 100) : 0;
+  if (total) return Math.round((done / total) * 100);
+  const n = index.papers.length;
+  if (!n) return 0;
+  const started = index.papers.filter((m) => progress.opened[m.id] || understoodCount(m.id) > 0).length;
+  return Math.round((started / n) * 100);
 }
 
 function highlightFor(paperId, blockId) {
@@ -583,17 +598,60 @@ async function runExport(kind) {
 
 /* ---------------- routing ---------------- */
 
+function decodePart(p) {
+  try {
+    return decodeURIComponent(p);
+  } catch {
+    return p;
+  }
+}
+
+function parseQuery(queryPart) {
+  const params = new URLSearchParams(queryPart || "");
+  const get = (key) => {
+    const v = params.get(key);
+    return v == null ? "" : v.trim();
+  };
+  return {
+    q: get("q"),
+    decade: get("decade"),
+    path: get("path"),
+    tag: get("tag"),
+    status: get("status"),
+    mode: get("mode"),
+    difficulty: get("difficulty"),
+    sort: get("sort") || "year",
+  };
+}
+
+function catalogQueryString(filters) {
+  const params = new URLSearchParams();
+  const f = filters || {};
+  if (f.q) params.set("q", f.q);
+  if (f.decade) params.set("decade", f.decade);
+  if (f.path) params.set("path", f.path);
+  if (f.tag) params.set("tag", f.tag);
+  if (f.status) params.set("status", f.status);
+  if (f.mode) params.set("mode", f.mode);
+  if (f.difficulty) params.set("difficulty", f.difficulty);
+  if (f.sort && f.sort !== "year") params.set("sort", f.sort);
+  const s = params.toString();
+  return s ? `?${s}` : "";
+}
+
+function papersHref(filters) {
+  return `#/papers${catalogQueryString(filters)}`;
+}
+
 function parseRoute() {
-  const hash = location.hash.replace(/^#/, "") || "/";
-  const parts = hash.split("/").filter(Boolean).map((p) => {
-    try {
-      return decodeURIComponent(p);
-    } catch {
-      return p;
-    }
-  });
+  const raw = location.hash.replace(/^#/, "") || "/";
+  const qIndex = raw.indexOf("?");
+  const pathPart = qIndex >= 0 ? raw.slice(0, qIndex) : raw;
+  const queryPart = qIndex >= 0 ? raw.slice(qIndex + 1) : "";
+  const parts = pathPart.split("/").filter(Boolean).map(decodePart);
   if (parts.length === 0) return { name: "home" };
-  if (parts[0] === "papers") return { name: "papers" };
+  if (parts[0] === "papers") return { name: "papers", filters: parseQuery(queryPart) };
+  if (parts[0] === "timeline") return { name: "timeline" };
   if (parts[0] === "about") return { name: "about" };
   if (parts[0] === "path" && parts[1]) return { name: "path", id: parts[1] };
   if (parts[0] === "paper" && parts[1]) return { name: "paper", id: parts[1], blockId: parts[2] || null };
@@ -607,6 +665,65 @@ function setNav(name) {
     if (active) el.setAttribute("aria-current", "page");
     else el.removeAttribute("aria-current");
   }
+}
+
+function pathColor(pathId) {
+  const paths = index?.paths || [];
+  const i = Math.max(0, paths.findIndex((p) => p.id === pathId));
+  return PATH_PALETTE[i % PATH_PALETTE.length];
+}
+
+function pathsForPaper(paperId) {
+  if (!index) return [];
+  return index.paths.filter((p) => listOf(p.paperIds).includes(paperId));
+}
+
+function decadeOf(year) {
+  const y = Number(year);
+  if (!Number.isFinite(y)) return null;
+  return Math.floor(y / 10) * 10;
+}
+
+function paperSearchBlob(meta) {
+  return [
+    str(meta.title),
+    str(meta.originalTitle),
+    listOf(meta.authors).join(" "),
+    listOf(meta.tags).join(" "),
+    str(meta.overview),
+  ]
+    .join(" ")
+    .toLowerCase();
+}
+
+function filterCatalog(filters) {
+  const f = filters || {};
+  const q = str(f.q).toLowerCase().trim();
+  let list = index.papers.slice();
+  if (q) list = list.filter((m) => paperSearchBlob(m).includes(q));
+  if (f.decade) {
+    const d = Number(f.decade);
+    list = list.filter((m) => decadeOf(m.year) === d);
+  }
+  if (f.path) {
+    const path = index.paths.find((p) => p.id === f.path);
+    const ids = new Set(listOf(path?.paperIds));
+    list = list.filter((m) => ids.has(m.id));
+  }
+  if (f.tag) list = list.filter((m) => listOf(m.tags).includes(f.tag));
+  if (f.status) list = list.filter((m) => str(m.status) === f.status);
+  if (f.mode) list = list.filter((m) => str(m.textMode) === f.mode);
+  if (f.difficulty) list = list.filter((m) => String(m.difficulty) === String(f.difficulty));
+  if (f.sort === "title") {
+    list.sort((a, b) => str(a.title).localeCompare(str(b.title)) || Number(a.year) - Number(b.year));
+  } else {
+    list.sort((a, b) => Number(a.year) - Number(b.year) || str(a.title).localeCompare(str(b.title)));
+  }
+  return list;
+}
+
+function catalogOption(value, label, selected) {
+  return `<option value="${escapeHtml(value)}"${selected ? " selected" : ""}>${escapeHtml(label)}</option>`;
 }
 
 function updateProgressChrome() {
@@ -662,27 +779,6 @@ function firstSentence(textValue) {
   return s.length > 220 ? `${s.slice(0, 217)}…` : s;
 }
 
-function pathCardHtml(path) {
-  const ids = listOf(path.paperIds).filter((id) => paperById.has(id));
-  const total = ids.reduce((sum, id) => sum + blockCountFor(paperById.get(id)), 0);
-  const done = ids.reduce((sum, id) => sum + Math.min(blockCountFor(paperById.get(id)), understoodCount(id)), 0);
-  const pct = total ? Math.round((done / total) * 100) : 0;
-  const preview = ids
-    .slice(0, 8)
-    .map((id) => `<li>${escapeHtml(shortName(paperById.get(id)))}</li>`)
-    .join("");
-  return `<article class="card path-card">
-    <p class="eyebrow">Reading path · ${ids.length} papers</p>
-    <h3 class="card-title"><a href="#/path/${encodeURIComponent(path.id)}" data-nav>${escapeHtml(str(path.title))}</a></h3>
-    <p class="card-sub">${escapeHtml(str(path.subtitle))}</p>
-    <ol class="path-preview">${preview}${ids.length > 8 ? `<li>…</li>` : ""}</ol>
-    <div class="card-foot">
-      <div class="mini-bar" role="progressbar" aria-label="Path progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><span style="width:${pct}%"></span></div>
-      <span class="card-pct">${pct}%</span>
-    </div>
-  </article>`;
-}
-
 function shortName(meta) {
   if (!meta) return "";
   const surnames = listOf(meta.authors)
@@ -696,83 +792,391 @@ function shortName(meta) {
 function continueCardHtml() {
   const lastId = progress.lastPaperId;
   const meta = lastId ? paperById.get(lastId) : null;
-  if (!meta) {
-    const first = index.paths[0] ? paperById.get(index.paths[0].paperIds?.[0]) : index.papers[0];
-    if (!first) return "";
-    return `<section class="continue-box">
-      <p class="eyebrow">Start here</p>
-      <h2><a href="${paperHref(first)}" data-nav>${escapeHtml(str(first.title))}</a></h2>
-      <p>${escapeHtml(listOf(first.authors).join(", "))}, ${escapeHtml(str(first.year))} · ${escapeHtml(minutesLabel(first.estimatedMinutes))}</p>
-    </section>`;
-  }
+  if (!meta) return "";
   const pos = positionFor(meta.id);
   const pct = paperPercent(meta);
   return `<section class="continue-box">
-    <p class="eyebrow">Continue where you left off</p>
+    <p class="eyebrow">Continue reading</p>
     <h2><a href="${paperHref(meta, pos?.blockId)}" data-nav>${escapeHtml(str(meta.title))}</a></h2>
-    <p>${escapeHtml(listOf(meta.authors).join(", "))}, ${escapeHtml(str(meta.year))}${pos ? ` · at block <code>${escapeHtml(pos.blockId)}</code>` : ""} · ${pct}% understood</p>
-    <a class="btn" href="${paperHref(meta, pos?.blockId)}" data-nav>Resume reading</a>
+    <p>${escapeHtml(listOf(meta.authors).join(", "))}, ${escapeHtml(str(meta.year))}${pos ? ` · at <code>${escapeHtml(pos.blockId)}</code>` : ""} · ${pct}%</p>
+    <a class="btn" href="${paperHref(meta, pos?.blockId)}" data-nav>Resume</a>
   </section>`;
+}
+
+function startHereHtml() {
+  if (progress.lastPaperId && paperById.has(progress.lastPaperId)) return "";
+  // Prefer first complete paper on the first path; fall back to first path paper or first complete.
+  let pick = null;
+  for (const path of index.paths) {
+    for (const id of listOf(path.paperIds)) {
+      const m = paperById.get(id);
+      if (m && m.status === "complete") {
+        pick = m;
+        break;
+      }
+    }
+    if (pick) break;
+  }
+  if (!pick) {
+    for (const path of index.paths) {
+      for (const id of listOf(path.paperIds)) {
+        if (paperById.has(id)) {
+          pick = paperById.get(id);
+          break;
+        }
+      }
+      if (pick) break;
+    }
+  }
+  if (!pick) pick = index.papers.find((p) => p.status === "complete") || index.papers[0];
+  if (!pick) return "";
+  return `<section class="continue-box start-here-box">
+    <p class="eyebrow">Start here</p>
+    <h2><a href="${paperHref(pick)}" data-nav>${escapeHtml(str(pick.title))}</a></h2>
+    <p>${escapeHtml(listOf(pick.authors).join(", "))}, ${escapeHtml(str(pick.year))} · ${escapeHtml(minutesLabel(pick.estimatedMinutes) || difficultyLabel(pick.difficulty))}</p>
+    <a class="btn" href="${paperHref(pick)}" data-nav>Begin reading</a>
+  </section>`;
+}
+
+function compendiumCountsHtml() {
+  const counts = { complete: 0, partial: 0, stub: 0 };
+  for (const p of index.papers) {
+    const s = str(p.status, "stub");
+    if (s in counts) counts[s] += 1;
+    else counts.stub += 1;
+  }
+  return `<div class="stat-row compendium-counts">
+    <div class="stat"><span class="stat-num">${index.papers.length}</span><span class="stat-label">in catalog</span></div>
+    <div class="stat"><span class="stat-num">${counts.complete}</span><span class="stat-label">complete</span></div>
+    <div class="stat"><span class="stat-num">${counts.partial}</span><span class="stat-label">partial</span></div>
+    <div class="stat"><span class="stat-num">${counts.stub}</span><span class="stat-label">stub</span></div>
+  </div>`;
+}
+
+function pathProgressStats(path) {
+  const ids = listOf(path.paperIds).filter((id) => paperById.has(id));
+  let total = 0;
+  let done = 0;
+  let known = false;
+  for (const id of ids) {
+    const meta = paperById.get(id);
+    const n = blockCountFor(meta);
+    if (n) {
+      known = true;
+      total += n;
+      done += Math.min(n, understoodCount(id));
+    }
+  }
+  if (known && total) return { pct: Math.round((done / total) * 100), label: `${done}/${total} blocks`, papers: ids.length, started: ids.filter((id) => progress.opened[id] || understoodCount(id)).length };
+  const started = ids.filter((id) => progress.opened[id] || understoodCount(id)).length;
+  const pct = ids.length ? Math.round((started / ids.length) * 100) : 0;
+  return { pct, label: `${started}/${ids.length} started`, papers: ids.length, started };
+}
+
+function pathCardHtml(path) {
+  const ids = listOf(path.paperIds).filter((id) => paperById.has(id));
+  const stats = pathProgressStats(path);
+  const color = pathColor(path.id);
+  const preview = ids
+    .slice(0, 6)
+    .map((id) => `<li>${escapeHtml(shortName(paperById.get(id)))}</li>`)
+    .join("");
+  return `<article class="card path-card" style="border-top: 3px solid ${color.solid}">
+    <p class="eyebrow">Reading path · ${ids.length} papers</p>
+    <h3 class="card-title"><a href="#/path/${encodeURIComponent(path.id)}" data-nav>${escapeHtml(str(path.title))}</a></h3>
+    <p class="card-sub">${escapeHtml(str(path.subtitle))}</p>
+    <ol class="path-preview">${preview}${ids.length > 6 ? `<li>…</li>` : ""}</ol>
+    <div class="card-foot">
+      <div class="mini-bar" role="progressbar" aria-label="Path progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${stats.pct}"><span style="width:${stats.pct}%"></span></div>
+      <span class="card-pct" title="${escapeHtml(stats.label)}">${stats.pct}%</span>
+    </div>
+  </article>`;
 }
 
 function renderHome() {
   const c = index.collection;
-  const pct = overallPercent();
-  const completeCount = index.papers.filter((p) => p.status === "complete").length;
-  const understoodTotal = index.papers.reduce((s, p) => s + understoodCount(p.id), 0);
   appEl.innerHTML = `
     <section class="hero">
       <p class="eyebrow">${escapeHtml(str(c.subtitle, "1865–1945"))}</p>
       <h1>${escapeHtml(str(c.title, "Physics Papers"))}</h1>
       <p class="lede">${escapeHtml(str(c.description))}</p>
-      <div class="stat-row">
-        <div class="stat"><span class="stat-num">${index.papers.length}</span><span class="stat-label">papers</span></div>
-        <div class="stat"><span class="stat-num">${completeCount}</span><span class="stat-label">fully annotated</span></div>
-        <div class="stat"><span class="stat-num">${understoodTotal}</span><span class="stat-label">blocks understood</span></div>
-        <div class="stat"><span class="stat-num">${pct}%</span><span class="stat-label">overall</span></div>
-      </div>
+      ${compendiumCountsHtml()}
     </section>
     ${continueCardHtml()}
+    ${startHereHtml()}
     <section class="section">
-      <h2 class="section-title">Reading paths</h2>
+      <div class="section-head">
+        <h2 class="section-title">Reading paths</h2>
+        <a class="section-link" href="#/papers" data-nav>Browse all papers</a>
+      </div>
       <div class="card-grid">${index.paths.map(pathCardHtml).join("")}</div>
     </section>
     <section class="section">
-      <div class="section-head"><h2 class="section-title">How to read</h2></div>
+      <h2 class="section-title">How to read</h2>
       <div class="prose">
-        <p>Each paper is laid out in two columns. The left column is the paper itself, paragraph by paragraph, in the original English or a public-domain translation (or, where no free translation exists, a working translation made for this site). The right column stays level with it and restates each move in modern notation, fills in the derivations the author skipped, and says why the move matters, what was assumed, and what it later became.</p>
-        <p>Try reading a passage cold first: press <kbd>n</kbd> to hide the annotations, work through the original, then reveal. Use <kbd>j</kbd>/<kbd>k</kbd> to move between blocks and <kbd>b</kbd> to drop a bookmark. Tick “understood” on each block to track progress.</p>
+        <p>Left column: the paper (hosted public-domain text, a working translation, or a paraphrase). Right column: modern notation, filled-in steps, and commentary. Press <kbd>n</kbd> to hide annotations; <kbd>j</kbd>/<kbd>k</kbd> move between blocks; <kbd>b</kbd> bookmarks.</p>
       </div>
     </section>`;
 }
 
 function renderPapers() {
-  const byTier = new Map();
-  for (const meta of index.papers) {
-    const tier = Number(meta.tier) || 3;
-    if (!byTier.has(tier)) byTier.set(tier, []);
-    byTier.get(tier).push(meta);
-  }
-  const tiers = [...byTier.keys()].sort();
-  const tierTitles = {
-    1: "Tier 1 — core papers, full side-by-side treatment",
-    2: "Tier 2 — the wider canon",
-    3: "Tier 3 — 1930s papers (paraphrased; likely still in US copyright)",
-  };
+  const filters = parseRoute().filters || parseQuery("");
+  const results = filterCatalog(filters);
+  const decades = [...new Set(index.papers.map((m) => decadeOf(m.year)).filter((d) => d != null))].sort((a, b) => a - b);
+  const tags = [...new Set(index.papers.flatMap((m) => listOf(m.tags).map(str).filter(Boolean)))].sort((a, b) => a.localeCompare(b));
+  const activeCount = ["q", "decade", "path", "tag", "status", "mode", "difficulty"].filter((k) => filters[k]).length;
+
+  const rows = results.map(catalogRowHtml).join("");
+
   appEl.innerHTML = `
     <section class="page-head">
-      <h1>All papers</h1>
-      <p class="lede">${index.papers.length} papers, in chronological order within each tier.</p>
+      <h1>Papers</h1>
+      <p class="lede">Search and filter the full catalog. Results use the index only — paper files load when you open one.</p>
     </section>
-    ${tiers
-      .map((tier) => {
-        const list = byTier.get(tier).slice().sort((a, b) => Number(a.year) - Number(b.year) || str(a.title).localeCompare(str(b.title)));
-        return `<section class="section">
-          <h2 class="section-title">${escapeHtml(tierTitles[tier] || `Tier ${tier}`)}</h2>
-          <div class="card-grid">${list.map((m) => paperCardHtml(m)).join("")}</div>
-        </section>`;
-      })
-      .join("")}`;
+    <form class="catalog-filters" id="catalog-filters" role="search">
+      <div class="catalog-search-row">
+        <label class="sr-only" for="catalog-q">Search papers</label>
+        <input type="search" id="catalog-q" name="q" value="${escapeHtml(filters.q)}" placeholder="Search title, authors, tags, overview…" autocomplete="off" />
+        <button type="submit" class="btn btn-small">Search</button>
+        ${activeCount || filters.q ? `<a class="btn btn-small btn-ghost" href="#/papers" data-nav>Clear</a>` : ""}
+      </div>
+      <div class="catalog-filter-row">
+        <label>Decade
+          <select name="decade" id="catalog-decade">
+            ${catalogOption("", "Any", !filters.decade)}
+            ${decades.map((d) => catalogOption(String(d), `${d}s`, String(filters.decade) === String(d))).join("")}
+          </select>
+        </label>
+        <label>Path
+          <select name="path" id="catalog-path">
+            ${catalogOption("", "Any", !filters.path)}
+            ${index.paths.map((p) => catalogOption(p.id, str(p.title), filters.path === p.id)).join("")}
+          </select>
+        </label>
+        <label>Tag
+          <select name="tag" id="catalog-tag">
+            ${catalogOption("", "Any", !filters.tag)}
+            ${tags.map((t) => catalogOption(t, t, filters.tag === t)).join("")}
+          </select>
+        </label>
+        <label>Status
+          <select name="status" id="catalog-status">
+            ${catalogOption("", "Any", !filters.status)}
+            ${["complete", "partial", "stub"].map((s) => catalogOption(s, statusLabel(s), filters.status === s)).join("")}
+          </select>
+        </label>
+        <label>Text mode
+          <select name="mode" id="catalog-mode">
+            ${catalogOption("", "Any", !filters.mode)}
+            ${["hosted", "working-translation", "paraphrase"].map((m) => catalogOption(m, TEXT_MODE_LABEL[m] || m, filters.mode === m)).join("")}
+          </select>
+        </label>
+        <label>Difficulty
+          <select name="difficulty" id="catalog-difficulty">
+            ${catalogOption("", "Any", !filters.difficulty)}
+            ${[1, 2, 3].map((d) => catalogOption(String(d), difficultyLabel(d), String(filters.difficulty) === String(d))).join("")}
+          </select>
+        </label>
+        <label>Sort
+          <select name="sort" id="catalog-sort">
+            ${catalogOption("year", "Year", filters.sort !== "title")}
+            ${catalogOption("title", "Title", filters.sort === "title")}
+          </select>
+        </label>
+      </div>
+      <p class="catalog-count" id="catalog-count" aria-live="polite">${results.length} of ${index.papers.length} paper${index.papers.length === 1 ? "" : "s"}</p>
+    </form>
+    <div class="catalog-list" id="catalog-list">
+      ${rows || `<p class="empty-state">No papers match these filters.</p>`}
+    </div>`;
+
+  wireCatalogFilters();
+}
+
+function readCatalogFiltersFromForm(form) {
+  const data = new FormData(form);
+  return {
+    q: str(data.get("q")).trim(),
+    decade: str(data.get("decade")),
+    path: str(data.get("path")),
+    tag: str(data.get("tag")),
+    status: str(data.get("status")),
+    mode: str(data.get("mode")),
+    difficulty: str(data.get("difficulty")),
+    sort: str(data.get("sort"), "year") || "year",
+  };
+}
+
+function setCatalogHash(filters, replace) {
+  const href = papersHref(filters);
+  const next = href.startsWith("#") ? href : `#${href}`;
+  if (replace) {
+    if (location.hash !== next) history.replaceState(null, "", next);
+  } else if (location.hash !== next) {
+    location.hash = next.slice(1);
+  }
+}
+
+function catalogRowHtml(meta) {
+  const pos = positionFor(meta.id);
+  const pct = paperPercent(meta);
+  const status = str(meta.status, "stub");
+  const bits = [
+    `${escapeHtml(listOf(meta.authors).join(", "))}, ${escapeHtml(str(meta.year))}`,
+    minutesLabel(meta.estimatedMinutes),
+    difficultyLabel(meta.difficulty),
+  ].filter(Boolean);
+  const pathMarks = pathsForPaper(meta.id)
+    .map((p) => {
+      const c = pathColor(p.id);
+      return `<span class="path-chip" style="--chip-bg:${c.bg};--chip-fg:${c.fg}" title="${escapeHtml(str(p.title))}">${escapeHtml(str(p.title))}</span>`;
+    })
+    .join("");
+  return `<article class="catalog-row catalog-${escapeHtml(status)}">
+    <div class="catalog-main">
+      <div class="catalog-badges">${statusBadge(meta)} ${modeBadge(meta)}</div>
+      <h3 class="catalog-title"><a href="${paperHref(meta, pos?.blockId)}" data-nav>${escapeHtml(str(meta.title))}</a></h3>
+      ${str(meta.originalTitle) && meta.originalTitle !== meta.title ? `<p class="catalog-original" lang="${escapeHtml(str(meta.language, ""))}">${escapeHtml(str(meta.originalTitle))}</p>` : ""}
+      <p class="catalog-meta">${bits.join(" · ")}</p>
+      <p class="catalog-overview">${escapeHtml(firstSentence(meta.overview))}</p>
+      <div class="catalog-paths">${pathMarks}</div>
+    </div>
+    <div class="catalog-side">
+      <div class="mini-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><span style="width:${pct}%"></span></div>
+      <span class="card-pct">${status === "stub" && !pct ? "Stub" : `${pct}%`}</span>
+    </div>
+  </article>`;
+}
+
+function refreshCatalogResults(filters) {
+  const results = filterCatalog(filters);
+  const list = document.getElementById("catalog-list");
+  const count = document.getElementById("catalog-count");
+  if (list) {
+    list.innerHTML = results.map(catalogRowHtml).join("") || `<p class="empty-state">No papers match these filters.</p>`;
+  }
+  if (count) count.textContent = `${results.length} of ${index.papers.length} paper${index.papers.length === 1 ? "" : "s"}`;
+}
+
+function wireCatalogFilters() {
+  const form = document.getElementById("catalog-filters");
+  if (!form) return;
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const filters = readCatalogFiltersFromForm(form);
+    setCatalogHash(filters, false);
+  });
+  let searchTimer = null;
+  form.querySelector("#catalog-q")?.addEventListener("input", () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => {
+      const filters = readCatalogFiltersFromForm(form);
+      setCatalogHash(filters, true);
+      refreshCatalogResults(filters);
+    }, 220);
+  });
+  for (const sel of form.querySelectorAll("select")) {
+    sel.addEventListener("change", () => {
+      const filters = readCatalogFiltersFromForm(form);
+      setCatalogHash(filters, false);
+    });
+  }
+}
+
+function renderTimeline() {
+  const YEAR_MIN = 1865;
+  const YEAR_MAX = 1945;
+  const span = YEAR_MAX - YEAR_MIN;
+  const papers = index.papers
+    .slice()
+    .filter((m) => Number.isFinite(Number(m.year)))
+    .sort((a, b) => Number(a.year) - Number(b.year) || str(a.title).localeCompare(str(b.title)));
+
+  const decades = [];
+  for (let d = Math.floor(YEAR_MIN / 10) * 10; d <= YEAR_MAX; d += 10) decades.push(d);
+
+  const legend = index.paths
+    .map((p) => {
+      const c = pathColor(p.id);
+      return `<li><span class="tl-swatch" style="background:${c.solid}"></span>${escapeHtml(str(p.title))}</li>`;
+    })
+    .join("");
+
+  // Lane clustering: stack papers that share a year
+  const byYear = new Map();
+  for (const meta of papers) {
+    const y = Number(meta.year);
+    if (!byYear.has(y)) byYear.set(y, []);
+    byYear.get(y).push(meta);
+  }
+
+  const markers = [];
+  for (const [year, group] of [...byYear.entries()].sort((a, b) => a[0] - b[0])) {
+    group.forEach((meta, lane) => {
+      const paths = pathsForPaper(meta.id);
+      const primary = paths[0];
+      const color = primary ? pathColor(primary.id) : PATH_PALETTE[0];
+      const leftPct = Math.max(0, Math.min(100, ((year - YEAR_MIN) / span) * 100));
+      const dots = (paths.length ? paths : [null])
+        .map((p, i) => {
+          const c = p ? pathColor(p.id) : color;
+          return `<span class="tl-dot" style="background:${c.solid}" title="${escapeHtml(p ? str(p.title) : "Unassigned")}"></span>`;
+        })
+        .join("");
+      markers.push(`<a class="tl-item" href="${paperHref(meta)}" data-nav style="--tl-left:${leftPct}%;--tl-lane:${lane}" title="${escapeHtml(str(meta.title))} (${year})">
+        <span class="tl-dots">${dots}</span>
+        <span class="tl-label"><span class="tl-year">${year}</span> ${escapeHtml(shortName(meta))}</span>
+        <span class="tl-status badge badge-status badge-${escapeHtml(str(meta.status, "stub"))}">${escapeHtml(statusLabel(str(meta.status, "stub")))}</span>
+      </a>`);
+    });
+  }
+
+  const decadeMarks = decades
+    .map((d) => {
+      const leftPct = Math.max(0, Math.min(100, ((d - YEAR_MIN) / span) * 100));
+      return `<div class="tl-decade" style="--tl-left:${leftPct}%"><span>${d}</span></div>`;
+    })
+    .join("");
+
+  // Vertical list for narrow / also as accessible fallback content
+  const vertical = papers
+    .map((meta) => {
+      const paths = pathsForPaper(meta.id);
+      const chips = paths
+        .map((p) => {
+          const c = pathColor(p.id);
+          return `<span class="path-chip" style="--chip-bg:${c.bg};--chip-fg:${c.fg}">${escapeHtml(str(p.title))}</span>`;
+        })
+        .join("");
+      return `<li class="tl-v-item">
+        <a href="${paperHref(meta)}" data-nav>
+          <span class="tl-v-year">${escapeHtml(str(meta.year))}</span>
+          <span class="tl-v-body">
+            <span class="tl-v-title">${escapeHtml(str(meta.title))}</span>
+            <span class="tl-v-meta">${escapeHtml(listOf(meta.authors).join(", "))} · ${statusBadge(meta)}</span>
+            <span class="catalog-paths">${chips}</span>
+          </span>
+        </a>
+      </li>`;
+    })
+    .join("");
+
+  appEl.innerHTML = `
+    <section class="page-head">
+      <h1>Timeline</h1>
+      <p class="lede">Landmark papers from ${YEAR_MIN} to ${YEAR_MAX}. Color marks reading-path membership; a paper on several paths shows multiple dots.</p>
+      <ul class="tl-legend">${legend}</ul>
+    </section>
+    <section class="timeline-wide" aria-label="Chronological timeline">
+      <div class="tl-axis">
+        ${decadeMarks}
+        <div class="tl-track"></div>
+        <div class="tl-items">${markers.join("")}</div>
+      </div>
+    </section>
+    <section class="timeline-narrow" aria-label="Chronological list">
+      <ol class="tl-v-list">${vertical}</ol>
+    </section>`;
 }
 
 function renderPath(id) {
@@ -871,20 +1275,28 @@ function licenseBlockHtml(meta) {
 }
 
 function paperNavHtml(meta) {
-  // find the paths this paper appears on and the prev/next along the first one
-  const path = index.paths.find((p) => listOf(p.paperIds).includes(meta.id));
-  if (!path) return "";
-  const ids = listOf(path.paperIds);
-  const i = ids.indexOf(meta.id);
-  const prev = i > 0 ? paperById.get(ids[i - 1]) : null;
-  const next = i < ids.length - 1 ? paperById.get(ids[i + 1]) : null;
-  return `<nav class="paper-nav" aria-label="Reading path">
-    <span class="paper-nav-path">On <a href="#/path/${encodeURIComponent(path.id)}" data-nav>${escapeHtml(str(path.title))}</a> (${i + 1}/${ids.length})</span>
-    <span class="paper-nav-links">
-      ${prev ? `<a href="${paperHref(prev)}" data-nav>← ${escapeHtml(shortName(prev))}</a>` : ""}
-      ${next ? `<a href="${paperHref(next)}" data-nav>${escapeHtml(shortName(next))} →</a>` : ""}
-    </span>
-  </nav>`;
+  const membership = pathsForPaper(meta.id);
+  if (!membership.length) return "";
+  const rows = membership
+    .map((path) => {
+      const ids = listOf(path.paperIds).filter((id) => paperById.has(id));
+      const i = ids.indexOf(meta.id);
+      if (i < 0) return "";
+      const prev = i > 0 ? paperById.get(ids[i - 1]) : null;
+      const next = i < ids.length - 1 ? paperById.get(ids[i + 1]) : null;
+      const c = pathColor(path.id);
+      return `<div class="paper-nav-row">
+        <span class="paper-nav-path"><span class="tl-swatch" style="background:${c.solid}"></span>On <a href="#/path/${encodeURIComponent(path.id)}" data-nav>${escapeHtml(str(path.title))}</a> (${i + 1}/${ids.length})</span>
+        <span class="paper-nav-links">
+          ${prev ? `<a href="${paperHref(prev)}" data-nav>← ${escapeHtml(shortName(prev))}</a>` : `<span class="muted">← start</span>`}
+          ${next ? `<a href="${paperHref(next)}" data-nav>${escapeHtml(shortName(next))} →</a>` : `<span class="muted">end →</span>`}
+        </span>
+      </div>`;
+    })
+    .filter(Boolean)
+    .join("");
+  if (!rows) return "";
+  return `<nav class="paper-nav" aria-label="Reading paths">${rows}</nav>`;
 }
 
 function annotationHtml(item, paperId) {
@@ -1330,6 +1742,7 @@ async function render() {
   try {
     if (route.name === "home") renderHome();
     else if (route.name === "papers") renderPapers();
+    else if (route.name === "timeline") renderTimeline();
     else if (route.name === "about") renderAbout();
     else if (route.name === "path") renderPath(route.id);
     else if (route.name === "paper") await renderPaper(route.id, route.blockId);
@@ -1362,13 +1775,8 @@ async function boot() {
     appEl.innerHTML = `<section class="page-head"><h1>Could not load the paper index</h1><p class="lede">${escapeHtml(String(err?.message || err))}. Serve this folder over HTTP (for example <code>python3 -m http.server</code>) rather than opening the file directly.</p></section>`;
     return;
   }
-  // Warm the block counts for progress display (cheap: small JSON files).
+  // Catalog and home build from papers.json only — paper files load on demand.
   render();
-  Promise.allSettled(index.papers.map((m) => (paperCache.has(m.id) || Number(m.blockCount) ? null : loadPaperDoc(m).catch(() => null)))).then(() => {
-    updateProgressChrome();
-    const route = parseRoute();
-    if (route.name === "home" || route.name === "papers" || route.name === "path") render();
-  });
 }
 
 boot();
