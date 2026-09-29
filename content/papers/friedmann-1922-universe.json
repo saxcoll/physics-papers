@@ -98,8 +98,8 @@
           "label": "eq. (D)–(D₂)",
           "left": [
             "In consequence of assumptions I and II, $ds^{2}$ can be brought to the form $$ds^{2}=R^{2}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+M^{2}\\,dx_4^{2},\\tag{D}$$ where $R$ is a function of $x_4$ and $M$ depends in the general case on all four world coordinates.",
-            "Einstein's universe is obtained if in (D) one replaces $R^{2}$ by $R^{2}/c^{2}$ and moreover sets $M=1$, where $R$ denotes the constant (independent of $x_4$) radius of curvature of space: $$ds^{2}=\\frac{R^{2}}{c^{2}}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+dx_4^{2}.\\tag{D_{1}}$$",
-            "De Sitter's universe is obtained if in (D) one replaces $R^{2}$ by $R^{2}/c^{2}$ and $M$ by $\\cos x_1$: $$ds^{2}=\\frac{R^{2}}{c^{2}}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+\\cos^{2}x_1\\,dx_4^{2}.\\tag{D_{2}}$$"
+            "Einstein's universe is obtained if in (D) one replaces $R^{2}$ by $R^{2}/c^{2}$ and moreover sets $M=1$, where $R$ denotes the constant (independent of $x_4$) radius of curvature of space: $$ds^{2}=\\frac{R^{2}}{c^{2}}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+dx_4^{2}.\\tag{D\\_1}$$",
+            "De Sitter's universe is obtained if in (D) one replaces $R^{2}$ by $R^{2}/c^{2}$ and $M$ by $\\cos x_1$: $$ds^{2}=\\frac{R^{2}}{c^{2}}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+\\cos^{2}x_1\\,dx_4^{2}.\\tag{D\\_2}$$"
           ],
           "right": [
             {
@@ -172,7 +172,7 @@
           "id": "nonstat-metric",
           "label": "eq. (D₃)",
           "left": [
-            "We now consider the non-stationary world. $M$ is now a function of $x_4$; by a suitable choice of $x_4$ one can arrange (without loss of generality) that $M=1$. To connect with our ordinary notions we give $ds^{2}$ a form analogous to $(\\mathrm{D}_{1})$ and $(\\mathrm{D}_{2})$: $$ds^{2}=\\frac{R^{2}(x_4)}{c^{2}}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+dx_4^{2}.\\tag{D_{3}}$$",
+            "We now consider the non-stationary world. $M$ is now a function of $x_4$; by a suitable choice of $x_4$ one can arrange (without loss of generality) that $M=1$. To connect with our ordinary notions we give $ds^{2}$ a form analogous to $(\\mathrm{D}_{1})$ and $(\\mathrm{D}_{2})$: $$ds^{2}=\\frac{R^{2}(x_4)}{c^{2}}\\bigl(dx_1^{2}+\\sin^{2}x_1\\,dx_2^{2}+\\sin^{2}x_1\\sin^{2}x_2\\,dx_3^{2}\\bigr)+dx_4^{2}.\\tag{D\\_3}$$",
             "Our task is now the determination of $R$ and $\\varrho$ from equations (A). Equations (A) with unequal indices yield nothing; those with $i=k=1,2,3$ give one relation, and $i=k=4$ another."
           ],
           "right": [
