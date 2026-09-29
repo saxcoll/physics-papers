@@ -446,6 +446,7 @@
           "id": "s5-1",
           "label": "¶1",
           "left": [
+            "*[§5 intermediate Christoffel / $\\log\\sqrt{-g}$ display omitted as unrecoverable from the Methuen OCR; equations restored through the end result (14).]*",
             "Since all points of our continuum are on an equal footing, it is sufficient to carry through the calculation for one point, e.g. for one of the two points with the co-ordinates\n\n$$x_1=x_2=x_3=0.$$\n\nThen for the $g_{\\mu\\nu}$ in (13a) we have to insert the values\n\n$$\\begin{pmatrix}-1&0&0&0\\\\0&-1&0&0\\\\0&0&-1&0\\\\0&0&0&1\\end{pmatrix}$$\n\nwherever they appear differentiated only once or not at all. From this we readily discover, taking (7), (8), and (13) into account, that all equations (13a) are satisfied if the two relations\n\n$$\\lambda=\\frac{\\kappa\\rho}{2}=\\frac{1}{R^2} \\qquad\\qquad (14)$$\n\nare fulfilled."
           ],
           "right": [

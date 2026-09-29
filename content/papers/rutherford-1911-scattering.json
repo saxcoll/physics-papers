@@ -144,7 +144,7 @@
           "id": "s2-3",
           "label": "¶3–4",
           "left": [
-            "In order to form some idea of the forces required to deflect an α particle through a large angle, consider an atom containing a positive charge $Ne$ at its centre, and surrounded by a distribution of negative electricity $Ne$ uniformly distributed within a sphere of radius $R$. The electric force $X$ and the potential $V$ at a distance $r$ from the centre of an atom for a point inside the atom are given by\n\n$$X = Ne\\left(\\frac{1}{r^2}-\\frac{r}{R^3}\\right),\\qquad V = Ne\\left(\\frac{1}{r}-\\frac{3}{2R}+\\frac{r^2}{2R^3}\\right).$$",
+            "*[Display equations in this block restored in KaTeX from damaged Phil. Mag. OCR; wording follows the English original.]*\n\nIn order to form some idea of the forces required to deflect an α particle through a large angle, consider an atom containing a positive charge $Ne$ at its centre, and surrounded by a distribution of negative electricity $Ne$ uniformly distributed within a sphere of radius $R$. The electric force $X$ and the potential $V$ at a distance $r$ from the centre of an atom for a point inside the atom are given by\n\n$$X = Ne\\left(\\frac{1}{r^2}-\\frac{r}{R^3}\\right),\\qquad V = Ne\\left(\\frac{1}{r}-\\frac{3}{2R}+\\frac{r^2}{2R^3}\\right).$$",
             "Suppose an α particle of mass $m$, velocity $u$ and charge $E$ shot directly towards the centre of the atom. It will be brought to rest at a distance $b$ from the centre given by\n\n$$\\tfrac12 m u^2 = Ne\\,E\\left(\\frac{1}{b}-\\frac{3}{2R}+\\frac{b^2}{2R^3}\\right).$$"
           ],
           "right": [
@@ -183,7 +183,7 @@
           "id": "s2-5",
           "label": "¶6–7",
           "left": [
-            "Consider the passage of a positive electrified particle close to the centre of an atom. Supposing that the velocity of the particle is not appreciably changed by its passage through the atom, the path of the particle under the influence of a repulsive force varying inversely as the square of the distance will be an hyperbola with the centre of the atom $S$ as the external focus. Suppose the particle enters in the direction PO and escapes along OP$'$. OP and OP$'$ make equal angles with the line SA, where A is the apse of the hyperbola. Let $p=SN$ be the perpendicular distance from the centre on the direction of initial motion of the particle (the impact parameter).",
+            "*[Hyperbola / impact-parameter formulae restored in KaTeX from damaged OCR.]*\n\nConsider the passage of a positive electrified particle close to the centre of an atom. Supposing that the velocity of the particle is not appreciably changed by its passage through the atom, the path of the particle under the influence of a repulsive force varying inversely as the square of the distance will be an hyperbola with the centre of the atom $S$ as the external focus. Suppose the particle enters in the direction PO and escapes along OP$'$. OP and OP$'$ make equal angles with the line SA, where A is the apse of the hyperbola. Let $p=SN$ be the perpendicular distance from the centre on the direction of initial motion of the particle (the impact parameter).",
             "Let angle POA $=\\theta$. Let $V$ be the velocity of the particle on entering the atom and $v$ its velocity at A. From angular momentum, $p V = (\\mathrm{SA})\\, v$. From conservation of energy,\n\n$$\\tfrac12 m V^2 = \\tfrac12 m v^2 + \\frac{NeE}{\\mathrm{SA}},$$\n\nhence $v^2 = V^2\\bigl(1 - b/\\mathrm{SA}\\bigr)$. Since the eccentricity is $\\sec\\theta$,\n\n$$\\mathrm{SA} = p\\,\\csc\\theta\\,(1+\\cos\\theta) = p\\cot(\\theta/2).$$\n\nThen $p^2 = \\mathrm{SA}(\\mathrm{SA}-b)$ yields $$b = 2p\\cot\\theta.$$ The angle of deviation $\\phi$ of the particle is $\\pi-2\\theta$, and\n\n$$\\cot\\frac{\\phi}{2} = \\frac{2p}{b}. \\qquad(1)$$"
           ],
           "right": [
@@ -245,7 +245,7 @@
           "id": "s3-2",
           "label": "¶4–5",
           "left": [
-            "The fraction of particles deflected through an angle greater than $\\phi$ is $$P = \\frac{\\pi}{4} n t b^2 \\cot^2\\frac{\\phi}{2}.\\qquad(3)$$ Between $\\phi_1$ and $\\phi_2$, $$P = \\frac{\\pi}{4} n t b^2\\Bigl(\\cot^2\\frac{\\phi_1}{2}-\\cot^2\\frac{\\phi_2}{2}\\Bigr).\\qquad(4)$$",
+            "*[Probability formulae (3)–(4) and the scintillation count relation restored in KaTeX from damaged OCR.]*\n\nThe fraction of particles deflected through an angle greater than $\\phi$ is $$P = \\frac{\\pi}{4} n t b^2 \\cot^2\\frac{\\phi}{2}.\\qquad(3)$$ Between $\\phi_1$ and $\\phi_2$, $$P = \\frac{\\pi}{4} n t b^2\\Bigl(\\cot^2\\frac{\\phi_1}{2}-\\cot^2\\frac{\\phi_2}{2}\\Bigr).\\qquad(4)$$",
             "For comparison with scintillation counts on a screen of constant area at distance $r$, if $Q$ is the total number of incident particles, the number $y$ per unit area deflected through angle $\\phi$ is $$y = \\frac{Q\\,\\mathrm{d}m}{2\\pi r^2\\sin\\phi\\,\\mathrm{d}\\phi} = \\frac{n t b^2 Q}{16 r^2}\\csc^4\\frac{\\phi}{2}.\\qquad(5)$$"
           ],
           "right": [
@@ -306,7 +306,7 @@
           "id": "s4-1",
           "label": "¶1–3",
           "left": [
-            "It has so far been assumed that an α or β particle does not suffer an appreciable change of velocity as the result of a single atomic encounter resulting in a large deflexion of the particle. The effect of such an encounter in altering the velocity of the particle can be calculated on certain assumptions. It is supposed that only two systems are involved, viz. the swiftly moving particle and the atom which it traverses supposed initially at rest. It is supposed that the principle of conservation of momentum and of energy applies, and that there is no appreciable loss of energy or momentum by radiation.",
+            "*[Velocity-change formulae restored in KaTeX from damaged OCR.]*\n\nIt has so far been assumed that an α or β particle does not suffer an appreciable change of velocity as the result of a single atomic encounter resulting in a large deflexion of the particle. The effect of such an encounter in altering the velocity of the particle can be calculated on certain assumptions. It is supposed that only two systems are involved, viz. the swiftly moving particle and the atom which it traverses supposed initially at rest. It is supposed that the principle of conservation of momentum and of energy applies, and that there is no appreciable loss of energy or momentum by radiation.",
             "Let $m$ be the mass of the particle, $\\nu_1$ its velocity of approach, $\\nu_2$ its velocity of recession, $M$ the mass of the atom, and $V$ the recoil velocity of the atom. With $\\phi$ the laboratory scattering angle, momentum and energy give $$(MV)^2 = (m\\nu_1)^2+(m\\nu_2)^2-2m^2\\nu_1\\nu_2\\cos\\phi,\\qquad MV^2 = m\\nu_1^2 - m\\nu_2^2.$$ Writing $K=M/m$ and $\\nu_2=\\rho\\nu_1$ ($\\rho<1$), these determine $\\rho(\\phi,K)$."
           ],
           "right": [
