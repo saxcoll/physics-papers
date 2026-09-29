@@ -3,7 +3,7 @@
   "title": "Electromagnetic Phenomena in a System Moving with any Velocity Less than that of Light",
   "textMode": "hosted",
   "status": "complete",
-  "readerNote": "Left column follows Lorentz's own English text from the Amsterdam Proceedings (1904), as hosted on Wikisource and reprinted (not retranslated) in Methuen's *The Principle of Relativity* (1923). Display mathematics uses modern LaTeX equivalent to Lorentz's equations. A few long algebraic middle steps in §7 and the full Kaufmann numerical tables in §13 are condensed; the governing equations and Lorentz's conclusions are stated in full.",
+  "readerNote": "Left column follows Lorentz's own English text from the Amsterdam Proceedings (1904), as hosted on Wikisource and reprinted (not retranslated) in Methuen's *The Principle of Relativity* (1923). Display mathematics uses modern LaTeX equivalent to Lorentz's equations. A few long algebraic middle steps in §7 and the full Kaufmann numerical tables in §13 are condensed and marked with editorial notes in the left column; the governing equations and Lorentz's conclusions are stated in full. The left column otherwise follows Lorentz's own English from the Amsterdam Proceedings (not a retranslation).",
   "sections": [
     {
       "id": "section-1",
@@ -315,7 +315,7 @@
           "id": "s7-1",
           "label": "summary",
           "left": [
-            "Our second special case is that of a particle having an electric moment, i.e. a small region with total charge $\\int\\varrho\\,dS=0$ but non-vanishing $$p_x=\\int\\varrho x\\,dS,\\quad p_y=\\int\\varrho y\\,dS,\\quad p_z=\\int\\varrho z\\,dS.\\qquad(23)$$ After a careful expansion of the retarded integrals (17)–(18) in local time, Lorentz introduces a rescaled moment $$p'_x=kl\\,p_x,\\qquad p'_y=l\\,p_y,\\qquad p'_z=l\\,p_z\\qquad(26)$$ and obtains the dipole field in primed variables, culminating in $$\\mathbf{d}'=-\\frac{1}{4\\pi c^2}\\frac{\\partial^2}{\\partial t'^2}\\frac{[\\mathbf{p}']}{r'}+\\frac{1}{4\\pi}\\mathrm{grad}'\\Bigl\\{\\partial_{x'}\\frac{[p'_x]}{r'}+\\partial_{y'}\\frac{[p'_y]}{r'}+\\partial_{z'}\\frac{[p'_z]}{r'}\\Bigr\\},\\qquad(27)$$ with $\\mathbf{h}'=\\mathrm{rot}'\\mathbf{a}'$. For $w=0$ ($k=l=1$) this reduces to the ordinary dipole field of a system at rest in the ether."
+            "*[§7 condensed: long retarded-integral expansions omitted; governing moment definitions and the primed dipole field are kept.]*\n\nOur second special case is that of a particle having an electric moment, i.e. a small region with total charge $\\int\\varrho\\,dS=0$ but non-vanishing $$p_x=\\int\\varrho x\\,dS,\\quad p_y=\\int\\varrho y\\,dS,\\quad p_z=\\int\\varrho z\\,dS.\\qquad(23)$$ *[Editorial bridge after Lorentz's moment definitions:]* After expanding the retarded integrals (17)–(18) in local time, he introduces a rescaled moment $$p'_x=kl\\,p_x,\\qquad p'_y=l\\,p_y,\\qquad p'_z=l\\,p_z\\qquad(26)$$ and obtains the dipole field in primed variables, culminating in $$\\mathbf{d}'=-\\frac{1}{4\\pi c^2}\\frac{\\partial^2}{\\partial t'^2}\\frac{[\\mathbf{p}']}{r'}+\\frac{1}{4\\pi}\\mathrm{grad}'\\Bigl\\{\\partial_{x'}\\frac{[p'_x]}{r'}+\\partial_{y'}\\frac{[p'_y]}{r'}+\\partial_{z'}\\frac{[p'_z]}{r'}\\Bigr\\},\\qquad(27)$$ with $\\mathbf{h}'=\\mathrm{rot}'\\mathbf{a}'$. For $w=0$ ($k=l=1$) this reduces to the ordinary dipole field of a system at rest in the ether."
           ],
           "right": [
             {
@@ -572,7 +572,7 @@
           "id": "s13-2",
           "label": "¶2–tables",
           "left": [
-            "Lorentz reanalyses Kaufmann's series by allowing a rescaling of the velocity inference and testing constancy of a reduced coefficient $k'_2$ built from $(1-\\beta'^2)^{-1/2}$. In the published tables the constancy of $k'_2$ \"is seen to come out no less satisfactory than that of\" Kaufmann's Abraham-based $k_2$. He also fits later plates with a least-squares form $\\eta^2=a\\zeta^2+b\\zeta^4$ implied by his equations and finds residuals comparable to Runge's Abraham fit. (Full numerical tables omitted here; see the Amsterdam memoir or the Methuen reprint.)"
+            "*[Editorial summary of §13 numerical tables and fits—not Lorentz's continuous prose; full tables omitted.]*\n\nLorentz reanalyses Kaufmann's series by allowing a rescaling of the velocity inference and testing constancy of a reduced coefficient $k'_2$ built from $(1-\\beta'^2)^{-1/2}$. In the published tables the constancy of $k'_2$ \"is seen to come out no less satisfactory than that of\" Kaufmann's Abraham-based $k_2$. He also fits later plates with a least-squares form $\\eta^2=a\\zeta^2+b\\zeta^4$ implied by his equations and finds residuals comparable to Runge's Abraham fit. (Full numerical tables omitted here; see the Amsterdam memoir or the Methuen reprint.)"
           ],
           "right": [
             {

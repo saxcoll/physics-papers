@@ -514,8 +514,8 @@
           "edition": "Lorentz's English text; also reprinted (not retranslated) in Methuen, The Principle of Relativity (1923)"
         },
         "attribution": "English text: H. A. Lorentz, Amsterdam Proceedings 6 (1904), 809–831. US public domain. Wikisource transcription.",
-        "notes": "Lorentz published this memoir in English. Left column follows the Amsterdam Proceedings English (Wikisource). Methuen 1923 reprints that English text in The Principle of Relativity; it is not a Perrett–Jeffery translation of a foreign original. Hosted as public-domain-original.",
-        "scope": "full"
+        "notes": "Lorentz published this memoir in English. Left column follows the Amsterdam Proceedings English (Wikisource). Methuen 1923 reprints that English text in The Principle of Relativity; it is not a Perrett–Jeffery translation of a foreign original. Hosted as public-domain-original. Scope: selected—§7 retarded-integral expansions and §13 Kaufmann numerical tables are condensed with editorial marks; governing equations and conclusions follow Lorentz's Amsterdam English in full.",
+        "scope": "selected"
       },
       "blockCount": 28
     },

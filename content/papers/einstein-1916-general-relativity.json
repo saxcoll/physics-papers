@@ -363,7 +363,7 @@
           "id": "s8-selected",
           "label": "§8 selected (√−g)",
           "left": [
-            "From the end of Part B's fundamental-tensor discussion (Methuen ~pp. 129–131), Einstein notes that if $-g$ is always finite and positive, it is natural to settle the choice of co-ordinates *a posteriori* so that $\\sqrt{-g}=1$. By such a restriction of the choice of co-ordinates it is possible to achieve an important simplification of the laws of nature. With this choice, only substitutions for which the determinant is unity are permissible.",
+            "But if $-g$ is always finite and positive, it is natural to settle the choice of co-ordinates *a posteriori* in such a way that this quantity is always equal to unity. We shall see later that by such a restriction of the choice of co-ordinates it is possible to achieve an important simplification of the laws of nature. In place of (18), we then have simply $$d\\tau=dx_1\\,dx_2\\,dx_3\\,dx_4,$$ from which, in view of Jacobi's theorem, it follows that only substitutions for which the determinant is unity are permissible.",
             "But it would be erroneous to believe that this step indicates a partial abandonment of the general postulate of relativity. We do not ask: \"What are the laws of nature which are co-variant in face of all substitutions for which the determinant is unity?\" but our question is: \"What are the generally co-variant laws of nature?\" It is not until we have formulated these that we simplify their expression by a particular choice of the system of reference."
           ],
           "right": [
@@ -619,9 +619,9 @@
           "id": "s15-1",
           "label": "§15 selected",
           "left": [
-            "To show that the field equations correspond to the laws of momentum and energy, it is most convenient to write them in the following Hamiltonian form:— $$\\delta\\int H\\,d\\tau=0,$$ with $H$ built from the $g^{\\mu\\nu}$ and Christoffel symbols (Einstein's (47a); $\\sqrt{-g}=1$), the variations vanishing on the boundary of a finite four-dimensional region.",
+            "To show that the field equations correspond to the laws of momentum and energy, it is most convenient to write them in the following Hamiltonian form:— $$\\delta\\int H\\,d\\tau=0,\\qquad(47\\mathrm{a})$$ where, on the boundary of the finite four-dimensional region of integration which we have in view, the variations vanish. (Einstein's $H$ is built from the $g^{\\mu\\nu}$ and Christoffel symbols under the coordinate condition $\\sqrt{-g}=1$.)",
             "*[Detailed variation algebra equating (47a) to the vacuum equations (47), and constructing the gravitational energy \"complex\" $t^\\sigma_\\mu$, is omitted here—see Methuen pp. ~145–148.]*",
-            "The resulting conservation law in coordinates with $\\sqrt{-g}=1$ reads schematically $$\\frac{\\partial}{\\partial x_\\sigma}\\bigl(t^\\sigma_\\mu\\bigr)=0,$$ where $t^\\sigma_\\mu$ are Einstein's \"energy components\" of the gravitational field—**not** a true tensor. Integration over a 3-volume yields the usual flux form of energy–momentum balance for the field alone."
+            "*[Editorial summary of the conservation statement that closes §15:]* In coordinates with $\\sqrt{-g}=1$, the resulting conservation law takes the usual divergence form $$\\frac{\\partial}{\\partial x_\\sigma}\\bigl(t^\\sigma_\\mu\\bigr)=0,$$ where the $t^\\sigma_\\mu$ are what Einstein calls the \"energy components\" of the gravitational field—**not** a true tensor. Integration over a 3-volume yields the flux form of energy–momentum balance for the field alone."
           ],
           "right": [
             {
