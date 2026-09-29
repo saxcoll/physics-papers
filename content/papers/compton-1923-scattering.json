@@ -2,7 +2,392 @@
   "id": "compton-1923-scattering",
   "title": "A Quantum Theory of the Scattering of X-rays by Light Elements",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original from Physical Review 21 (1923), 483–502 (US public domain). Text cleaned from the Internet Archive OCR of the May 1923 issue; display equations restored in KaTeX where the scan mangled fractions and Greek. Footnotes folded into the commentary. Selected: classical failure and quantum hypothesis, the Δλ derivation, Thomson contrast / absorption coefficients, and the key graphite and γ-ray tests. Omitted: the full moving-radiator intensity kinematics (Eqs. 9–27 in detail) and most of the soft-X-ray ionization discussion.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "intro": "Classical Thomson scattering fails for hard X-rays and γ-rays: too little scattered energy, forward concentration, and — fatally — a wavelength shift that forced oscillators cannot produce.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "J. J. Thomson's classical theory of the scattering of X-rays, though supported by the early experiments of Barkla and others, has been found incapable of explaining many of the more recent experiments. This theory, based upon the usual electrodynamics, leads to the result that the energy scattered by an electron traversed by an X-ray beam of unit intensity is the same whatever may be the wave-length of the incident rays. Moreover, when the X-rays traverse a thin layer of matter, the intensity of the scattered radiation on the two sides of the layer should be the same. Experiments on the scattering of X-rays by light elements have shown that these predictions are correct when X-rays of moderate hardness are employed; but when very hard X-rays or γ-rays are employed, the scattered energy is found to be decidedly less than Thomson's theoretical value, and to be strongly concentrated on the emergent side of the scattering plate."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Thomson's free-electron scatterer (Conduction of Electricity through Gases) gives a wavelength-independent cross section $\\sigma_0 = (8\\pi/3)(e^2/mc^2)^2$ per electron and a $(1+\\cos^2\\theta)$ angular factor — fore–aft symmetric for unpolarized light. Soft X-rays on light elements roughly match that picture; hard radiation does not."
+            },
+            {
+              "type": "why",
+              "body": "Two classical predictions already fail for hard rays: absolute scattered energy too high, and no forward peaking. Compton will add a third failure that no tweak of electron size can fix."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "Several years ago the writer suggested that this reduced scattering of the very short wave-length X-rays might be the result of interference between the rays scattered by different parts of the electron, if the electron's diameter is comparable with the wave-length of the radiation. By assuming the proper radius for the electron, this hypothesis supplied a quantitative explanation of the scattering for any particular wave-length. But recent experiments have shown that the size of the electron which must thus be assumed increases with the wave-length of the X-rays employed, and the conception of an electron whose size varies with the wave-length of the incident rays is difficult to defend."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Compton's 1921–22 \"large electron\" model tried to save classical electrodynamics by destructive interference across an extended charge distribution (Bull. Nat. Research Council No. 20, 1922). The fitted radius tracked $\\lambda$ — an absurdity he now abandons.",
+              "title": "Large electron"
+            },
+            {
+              "type": "why",
+              "body": "Killing the large-electron patch clears the board for a quantum collision picture that needs no new electron size and no new constants."
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "¶3–4",
+          "left": [
+            "Recently an even more serious difficulty with the classical theory of X-ray scattering has appeared. It has long been known that secondary γ-rays are softer than the primary rays which excite them, and recent experiments have shown that this is also true of X-rays. By a spectroscopic examination of the secondary X-rays from graphite, I have, indeed, been able to show that only a small part, if any, of the secondary X-radiation is of the same wave-length as the primary. While the energy of the secondary X-radiation is so nearly equal to that calculated from Thomson's classical theory that it is difficult to attribute it to anything other than true scattering, these results show that if there is any scattering comparable in magnitude with that predicted by Thomson, it is of a greater wave-length than the primary X-rays.",
+            "Such a change in wave-length is directly counter to Thomson's theory of scattering, for this demands that the scattering electrons, radiating as they do because of their forced vibrations when traversed by a primary X-ray, shall give rise to radiation of exactly the same frequency as that of the radiation falling upon them. Nor does any modification of the theory such as the hypothesis of a large electron suggest a way out of the difficulty. This failure makes it appear improbable that a satisfactory explanation of the scattering of X-rays can be reached on the basis of the classical electrodynamics."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Forced oscillators radiate at the driving frequency. A spectroscopic redshift of the scattered line is incompatible with classical coherent scattering — and with any large-electron interference fix."
+            },
+            {
+              "type": "context",
+              "body": "Compton had earlier attributed softening to fluorescent admixture (Phil. Mag. 41, 1921). Gray and Florance had argued for true scattering with softening as a side effect; this paper vindicates that reading."
+            },
+            {
+              "type": "forward",
+              "body": "The unmodified (\"Rayleigh\") line and the Compton-shifted line both appear in modern spectra; binding and coherent scattering restore an unshifted component Compton undercounts for graphite."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantum-hypothesis",
+      "heading": "The quantum hypothesis of scattering",
+      "intro": "One quantum, one electron: directed momentum transfer, recoil kinetic energy, and a longer scattered wavelength.",
+      "blocks": [
+        {
+          "id": "qh-1",
+          "label": "¶1",
+          "left": [
+            "According to the classical theory, each X-ray affects every electron in the matter traversed, and the scattering observed is that due to the combined effects of all the electrons. From the point of view of the quantum theory, we may suppose that any particular quantum of X-rays is not scattered by all the electrons in the radiator, but spends all of its energy upon some particular electron. This electron will in turn scatter the ray in some definite direction, at an angle with the incident beam. This bending of the path of the quantum of radiation results in a change in its momentum. As a consequence, the scattering electron will recoil with a momentum equal to the change in momentum of the X-ray. The energy in the scattered ray will be equal to that in the incident ray minus the kinetic energy of the recoil of the scattering electron; and since the scattered ray must be a complete quantum, the frequency will be reduced in the same ratio as is the energy. Thus on the quantum theory we should expect the wave-length of the scattered X-rays to be greater than that of the incident rays."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Replace continuum forcing of every electron by a discrete collision: energy and momentum conserved between one quantum and one free electron. Softening is then kinematic, not fluorescent."
+            },
+            {
+              "type": "notation",
+              "body": "Incident quantum: energy $E_0=h\\nu_0$, momentum $p_0=h\\nu_0/c$. Scattered: $E=h\\nu$, $\\mathbf{p}=(h\\nu/c)\\hat{\\mathbf{n}}$. Electron recoil: relativistic energy–momentum $(E_e,\\mathbf{p}_e)$ with $E_e^2-p_e^2 c^2=m^2 c^4$."
+            },
+            {
+              "type": "forward",
+              "body": "This is the photon as a particle with directed momentum — Einstein's 1905 light quantum plus $p=E/c$, now tested in scattering kinematics rather than the photoelectric effect."
+            }
+          ]
+        },
+        {
+          "id": "qh-2",
+          "label": "¶2",
+          "left": [
+            "The effect of the momentum of the X-ray quantum is to set the scattering electron in motion at an angle of less than $90°$ with the primary beam. But it is well known that the energy radiated by a moving body is greater in the direction of its motion. We should therefore expect, as is experimentally observed, that the intensity of the scattered radiation should be greater in the general direction of the primary X-rays than in the reverse direction."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Recoil is always forward of $90°$ in the lab for a free electron at rest; Compton uses that motion (via an \"effective velocity\" trick later) to motivate forward-peaked intensity — the hard-ray asymmetry Thomson cannot give."
+            },
+            {
+              "type": "check",
+              "body": "From momentum conservation alone, why can the recoil electron never go backward relative to the incident beam when the target electron starts at rest?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wavelength-shift",
+      "heading": "The change in wave-length due to scattering",
+      "intro": "Relativistic two-body kinematics: momentum triangle, energy balance, and the Compton formula $\\Delta\\lambda=(h/mc)(1-\\cos\\theta)$.",
+      "blocks": [
+        {
+          "id": "wl-1",
+          "label": "eq. (1)",
+          "left": [
+            "Imagine, as in Fig. 1A, that an X-ray quantum of frequency $\\nu_0$ is scattered by an electron of mass $m$. The momentum of the incident ray will be $h\\nu_0/c$, where $c$ is the velocity of light and $h$ is Planck's constant, and that of the scattered ray is $h\\nu_\\theta/c$ at an angle $\\theta$ with the initial momentum. The principle of the conservation of momentum accordingly demands that the momentum of recoil of the scattering electron shall equal the vector difference between the momenta of these two rays, as in Fig. 1B. The momentum of the electron, $m\\beta c/\\sqrt{1-\\beta^2}$, is thus given by the relation\n\n$$\\left(\\frac{m\\beta c}{\\sqrt{1-\\beta^2}}\\right)^2 = \\left(\\frac{h\\nu_0}{c}\\right)^2 + \\left(\\frac{h\\nu_\\theta}{c}\\right)^2 - 2\\frac{h\\nu_0}{c}\\frac{h\\nu_\\theta}{c}\\cos\\theta.\\tag{1}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "$\\beta=v/c$ for the recoil electron; $\\theta$ is the photon scattering angle. Eq. (1) is just $|\\mathbf{p}_e|^2=|\\mathbf{p}_0-\\mathbf{p}|^2$ with each photon momentum $h\\nu/c$."
+            },
+            {
+              "type": "derivation",
+              "body": "Expand the right-hand side: $(h/c)^2(\\nu_0^2+\\nu_\\theta^2-2\\nu_0\\nu_\\theta\\cos\\theta)$. The left-hand side is the squared relativistic three-momentum $p_e^2=(\\gamma m v)^2=m^2 c^2(\\gamma^2-1)$."
+            }
+          ]
+        },
+        {
+          "id": "wl-2",
+          "label": "eq. (2)",
+          "left": [
+            "But the energy $h\\nu_\\theta$ in the scattered quantum is equal to that of the incident quantum $h\\nu_0$ less the kinetic energy of recoil of the scattering electron, i.e.,\n\n$$h\\nu_\\theta = h\\nu_0 - mc^2\\left(\\frac{1}{\\sqrt{1-\\beta^2}}-1\\right).\\tag{2}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Rest energy $mc^2$; kinetic energy $K=(\\gamma-1)mc^2$ with $\\gamma=1/\\sqrt{1-\\beta^2}$. So $h\\nu_\\theta=h\\nu_0-K$."
+            },
+            {
+              "type": "why",
+              "body": "Energy conservation closes the system: two equations, two unknowns $(\\beta,\\nu_\\theta)$. No new constants beyond $h$, $m$, $c$."
+            },
+            {
+              "type": "check",
+              "body": "In the nonrelativistic limit $\\beta\\ll 1$, show $K\\approx\\tfrac12 m(\\beta c)^2$. For soft X-rays, is that limit usually safe?"
+            }
+          ]
+        },
+        {
+          "id": "wl-3",
+          "label": "eqs. (3)–(5)",
+          "left": [
+            "We thus have two independent equations containing the two unknown quantities $\\beta$ and $\\nu_\\theta$. On solving the equations we find\n\n$$\\nu_\\theta = \\frac{\\nu_0}{1 + 2\\alpha\\sin^2(\\theta/2)},\\tag{3}$$\n\nwhere\n\n$$\\alpha = \\frac{h\\nu_0}{mc^2} = \\frac{h}{mc\\lambda_0}.\\tag{4}$$\n\nOr in terms of wave-length instead of frequency,\n\n$$\\lambda_\\theta = \\lambda_0 + \\frac{2h}{mc}\\sin^2\\frac{\\theta}{2}.\\tag{5}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Modern Compton formula.** Using $1-\\cos\\theta=2\\sin^2(\\theta/2)$,\n\n$$\\Delta\\lambda = \\lambda'-\\lambda = \\frac{h}{mc}(1-\\cos\\theta) = \\lambda_C(1-\\cos\\theta),$$\n\nwith Compton wavelength $\\lambda_C=h/(mc)\\approx 0.0243\\,\\mathrm{\\AA}$. Compton's factor $2h/mc\\approx 0.0486\\,\\mathrm{\\AA}$ is exactly $2\\lambda_C$."
+            },
+            {
+              "type": "derivation",
+              "body": "Four-momentum shortcut: $(p_\\mu^{(\\gamma)}+p_\\mu^{(e)})^2$ conserved. With the electron initially at rest, $p\\cdot p'= (mc)(E-E')/c$ yields $1/\\nu'-1/\\nu=(h/mc^2)(1-\\cos\\theta)$, i.e. Eq. (5)."
+            },
+            {
+              "type": "why",
+              "body": "The shift $\\Delta\\lambda$ is *independent of* $\\lambda_0$ — a sharp, testable claim. Soft X-rays show a tiny fractional shift; γ-rays can more than double $\\lambda$."
+            },
+            {
+              "type": "check",
+              "body": "At $\\theta=90°$, $\\Delta\\lambda=h/mc$. Evaluate numerically in ångströms and compare with Compton's $0.024\\,\\mathrm{\\AA}$ in Eq. (31)."
+            }
+          ]
+        },
+        {
+          "id": "wl-4",
+          "label": "¶ after (5)–(6)",
+          "left": [
+            "Eq. (5) indicates an increase in wave-length due to the scattering process which varies from a few per cent in the case of ordinary X-rays to more than 200 per cent in the case of γ-rays scattered backward. At the same time the velocity of the recoil of the scattering electron, as calculated from Eq. (6), varies from zero when the ray is scattered directly forward to about 80 per cent of the speed of light when a γ-ray is scattered at a large angle."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Compton's recoil-speed formula (his Eq. 6) is\n\n$$\\beta = \\frac{2\\alpha\\sin(\\theta/2)\\sqrt{1+(2\\alpha+\\alpha^2)\\sin^2(\\theta/2)}}{1+2(\\alpha+\\alpha^2)\\sin^2(\\theta/2)}.$$\n\nAt $\\theta=0$, $\\beta=0$; for hard γ-rays and $\\theta\\to 180°$, $\\beta$ can approach $\\sim 0.8$."
+            },
+            {
+              "type": "forward",
+              "body": "Those recoils are Compton electrons — observed later in cloud chambers and used today in γ calorimetry and medical imaging."
+            }
+          ]
+        },
+        {
+          "id": "wl-5",
+          "label": "eqs. (7)–(8)",
+          "left": [
+            "It is of interest to notice that according to the classical theory, if an X-ray were scattered by an electron moving in the direction of propagation at a velocity $\\beta'c$, the frequency of the ray scattered at an angle $\\theta$ is given by the Doppler principle as\n\n$$\\nu_\\theta = \\frac{\\nu_0}{1 + \\dfrac{2\\beta'}{1-\\beta'}\\sin^2(\\theta/2)}.\\tag{7}$$\n\nIt will be seen that this is of exactly the same form as Eq. (3), derived on the hypothesis of the recoil of the scattering electron. Indeed, if $\\alpha=\\beta'/(1-\\beta')$ or $\\beta'=\\alpha/(1+\\alpha)$, the two expressions become identical. It is clear, therefore, that so far as the effect on the wave-length is concerned, we may replace the recoiling electron by a scattering electron moving in the direction of the incident beam at a velocity such that\n\n$$\\beta = \\frac{\\alpha}{1+\\alpha}.\\tag{8}$$\n\nWe shall call $\\beta c$ the \"effective velocity\" of the scattering electrons."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "A calculation trick, not a physical claim that the electron was already moving. Matching the Doppler formula lets Compton import classical intensity formulae for a moving radiator — he is frank that the intensity step is \"not quite rigid.\""
+            },
+            {
+              "type": "context",
+              "body": "Modern QED computes the Klein–Nishina cross section directly; the effective-velocity bridge is historical scaffolding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thomson-contrast",
+      "heading": "Scattering and absorption vs Thomson",
+      "intro": "Selected: how the quantum kinematics revise the classical scattering coefficient without walking through the full angular-intensity derivation.",
+      "blocks": [
+        {
+          "id": "tc-1",
+          "label": "eqs. (28)–(30)",
+          "left": [
+            "If we define the scattering absorption coefficient as the fraction of the energy of the primary beam removed by the scattering process per unit length of path through the medium, it has the value\n\n$$\\sigma = \\frac{\\sigma_0}{1+2\\alpha},\\tag{28}$$\n\nwhere $N$ is the number of scattering electrons per unit volume, and $\\sigma_0$ is the scattering coefficient calculated on the basis of the classical theory.\n\nThe true scattering coefficient is thus\n\n$$\\sigma_s = \\sigma_0\\frac{1+\\alpha}{(1+2\\alpha)^2}.\\tag{29}$$\n\nThe difference between the total energy removed from the primary beam and that which reappears as scattered radiation is the energy of recoil of the scattering electrons. This difference represents, therefore, a type of true absorption resulting from the scattering process. The corresponding coefficient of true absorption due to scattering is\n\n$$\\sigma_a = \\sigma_0\\frac{\\alpha}{(1+2\\alpha)^2}.\\tag{30}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Classical Thomson coefficient $\\sigma_0=(8\\pi/3)N(e^2/mc^2)^2$. Compton splits the energy removed from the beam: $\\sigma=\\sigma_s+\\sigma_a$, with recoil kinetic energy counted as true absorption $\\sigma_a$."
+            },
+            {
+              "type": "why",
+              "body": "**Thomson contrast.** Soft limit $\\alpha\\to 0$: $\\sigma\\to\\sigma_0$, $\\sigma_s\\to\\sigma_0$, $\\sigma_a\\to 0$ — classical scattering recovered. Hard limit $\\alpha\\gg 1$: $\\sigma\\ll\\sigma_0$, matching the observed deficit for γ-rays."
+            },
+            {
+              "type": "check",
+              "body": "Show $\\sigma_s/\\sigma=(1+\\alpha)/(1+2\\alpha)$ and $\\sigma_a/\\sigma=\\alpha/(1+2\\alpha)$. What fraction of removed energy goes to recoil when $\\alpha=1$?"
+            },
+            {
+              "type": "forward",
+              "body": "Klein–Nishina (1929) replaces these approximate integrated coefficients with the full QED differential cross section; the qualitative $\\alpha$-suppression remains."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experimental-test",
+      "heading": "Experimental test",
+      "intro": "Graphite Mo-K spectrum, γ-ray wavelength vs angle, and recoil electrons — the quantitative heart of the paper.",
+      "blocks": [
+        {
+          "id": "exp-1",
+          "label": "eq. (31)",
+          "left": [
+            "If in Eq. (5) we substitute the accepted values of $h$, $m$, and $c$, we obtain\n\n$$\\lambda_\\theta = \\lambda_0 + 0.0484\\sin^2\\tfrac{\\theta}{2},\\tag{31}$$\n\nif $\\lambda$ is expressed in Ångström units. It is perhaps surprising that the increase should be the same for all wave-lengths. Yet, as a result of an extensive experimental study of the change in wave-length on scattering, the writer has concluded that \"over the range of primary rays from $0.7$ to $0.025\\,\\mathrm{\\AA}$, the wave-length of the secondary X-rays at $90°$ with the incident beam is roughly $0.03\\,\\mathrm{\\AA}$ greater than that of the primary beam which excites it.\" Thus the experiments support the theory in showing a wave-length increase which seems independent of the incident wave-length, and which also is of the proper order of magnitude."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "At $90°$, $\\sin^2(\\theta/2)=1/2$, so $\\Delta\\lambda=0.0242\\,\\mathrm{\\AA}$ — Compton's \"roughly $0.03\\,\\mathrm{\\AA}$\" from the earlier survey is the right order."
+            },
+            {
+              "type": "why",
+              "body": "Wavelength-independent $\\Delta\\lambda$ is the smoking gun distinguishing Compton kinematics from any Doppler or fluorescence story tied to the primary $\\lambda$."
+            }
+          ]
+        },
+        {
+          "id": "exp-2",
+          "label": "graphite Mo-K",
+          "left": [
+            "A quantitative test of the accuracy of Eq. (31) is possible in the case of the characteristic K-rays from molybdenum when scattered by graphite. In Fig. 4 is shown a spectrum of the X-rays scattered by graphite at right angles with the primary beam, when the graphite is traversed by X-rays from a molybdenum target. The solid line represents the spectrum of these scattered rays, and is to be compared with the broken line, which represents the spectrum of the primary rays, using the same slits and crystal, and the same potential on the tube.",
+            "It will be seen that the wave-length of the scattered rays is unquestionably greater than that of the primary rays which excite them. Thus the $K\\alpha$ line from molybdenum has a wave-length $0.708\\,\\mathrm{\\AA}$. The wave-length of this line in the scattered beam is found in these experiments, however, to be $0.730\\,\\mathrm{\\AA}$. That is,\n\n$$\\lambda_\\theta - \\lambda_0 = 0.022\\,\\mathrm{\\AA}\\quad(\\text{experiment}).$$\n\nBut according to the present theory (Eq. 5),\n\n$$\\lambda_\\theta - \\lambda_0 = 0.0484\\sin^2 45° = 0.024\\,\\mathrm{\\AA}\\quad(\\text{theory}),$$\n\nwhich is a very satisfactory agreement."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Crystal spectrometer (calcite Bragg angles), Mo $K\\alpha$ primary vs graphite scatterer at $\\theta=90°$. Fig. 4's detailed apparatus description was still \"hoped to publish soon\" in 1923 — the spectrum itself is the evidence.",
+              "title": "Mo Kα on graphite"
+            },
+            {
+              "type": "check",
+              "body": "Verify $0.0484\\times\\sin^2 45°=0.0484\\times\\tfrac12=0.0242\\,\\mathrm{\\AA}$. The $0.002\\,\\mathrm{\\AA}$ experiment–theory gap is within early spectrometer precision."
+            },
+            {
+              "type": "forward",
+              "body": "This graphite–molybdenum shift is the iconic Compton-effect demonstration; it helped win Compton the 1927 Nobel Prize (shared with Wilson)."
+            }
+          ]
+        },
+        {
+          "id": "exp-3",
+          "label": "Table I",
+          "left": [
+            "The variation in wave-length of the scattered beam with the angle is illustrated in the case of γ-rays. The writer has measured the mass absorption coefficient in lead of the rays scattered at different angles when various substances are traversed by the hard γ-rays from RaC. Taking $\\lambda_0=0.022\\,\\mathrm{\\AA}$, the wave-lengths at the other angles may be calculated from Eq. (31). Mean results (Table I) for iron, aluminium, and paraffin:",
+            "- Primary ($\\theta=0°$): $\\lambda_{\\mathrm{obs}}=0.022\\,\\mathrm{\\AA}$ (taken as $\\lambda_0$).\n- Scattered at $45°$: $\\lambda_{\\mathrm{obs}}=0.030\\,\\mathrm{\\AA}$, $\\lambda_{\\mathrm{calc}}=0.029\\,\\mathrm{\\AA}$.\n- Scattered at $90°$: $\\lambda_{\\mathrm{obs}}=0.043\\,\\mathrm{\\AA}$, $\\lambda_{\\mathrm{calc}}=0.047\\,\\mathrm{\\AA}$.\n- Scattered at $135°$: $\\lambda_{\\mathrm{obs}}=0.068\\,\\mathrm{\\AA}$, $\\lambda_{\\mathrm{calc}}=0.063\\,\\mathrm{\\AA}$.",
+            "There is thus good reason for believing that Eq. (5) represents accurately the wave-length of the X-rays and γ-rays scattered by light elements."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Wavelengths inferred from Pb absorption coefficients (Hull–Rice calibration, $\\tau/\\rho\\propto\\lambda^3$ fluorescent part), not from a crystal spectrometer — coarser than the Mo-K test, but it maps $\\Delta\\lambda(\\theta)$."
+            },
+            {
+              "type": "check",
+              "body": "From Eq. (31) with $\\lambda_0=0.022$: at $135°$, $\\sin^2(67.5°)\\approx 0.853$, so $\\Delta\\lambda\\approx 0.041$ and $\\lambda\\approx 0.063$. Matches the table."
+            },
+            {
+              "type": "why",
+              "body": "Angular dependence — not just a single $90°$ shift — seals the kinematic interpretation against a fixed fluorescent offset."
+            }
+          ]
+        },
+        {
+          "id": "exp-4",
+          "label": "recoil electrons",
+          "left": [
+            "The electrons which recoil in the process of the scattering of ordinary X-rays have not been observed. This is probably because their number and velocity is usually small compared with the number and velocity of the photoelectrons ejected as a result of the characteristic fluorescent absorption. I have pointed out elsewhere, however, that there is good reason for believing that most of the secondary β-rays excited in light elements by the action of γ-rays are such recoil electrons. According to Eq. (6), the velocity of these electrons should vary from $0$, when the γ-ray is scattered forward, to $\\beta_{\\max}\\approx 0.82$ when the γ-ray quantum is scattered backward. If for the hard γ-rays from radium C, $\\alpha=1.09$, corresponding to $\\lambda=0.022\\,\\mathrm{\\AA}$, we thus obtain $\\beta_{\\max}=0.82$. The effective velocity of the scattering electrons is, therefore (Eq. 8), $\\beta=0.52$. These results are in accord with the fact that the average velocity of the β-rays excited by the γ-rays from radium is somewhat greater than half that of light."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "For soft X-rays, photoelectrons swamp Compton recoils. For MeV-scale γ-rays on light atoms, Compton scattering dominates and the recoils are the observed secondary β-rays."
+            },
+            {
+              "type": "notation",
+              "body": "$\\alpha=h/(mc\\lambda_0)\\approx 0.0243/0.022\\approx 1.1$ for RaC γ-rays — deeply relativistic kinematics, where classical Thomson is hopeless."
+            },
+            {
+              "type": "forward",
+              "body": "Bothe–Geiger (1924) and Compton–Simon coincidence experiments later confirmed quantum–electron correlations event by event."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "heading": "Discussion",
+      "intro": "Scattering is a quantum phenomenon; radiation quanta carry directed momentum; the free-electron restriction limits the theory to light elements.",
+      "blocks": [
+        {
+          "id": "disc-1",
+          "label": "¶1–2",
+          "left": [
+            "This remarkable agreement between our formulas and the experiments can leave but little doubt that the scattering of X-rays is a quantum phenomenon. The hypothesis of a large electron to explain these effects is accordingly superfluous, for all the experiments on X-ray scattering to which this hypothesis has been applied are now seen to be explicable from the point of view of the quantum theory without introducing any new hypotheses or constants. In addition, the present theory accounts satisfactorily for the change in wave-length due to scattering, which was left unaccounted for on the hypothesis of the large electron. From the standpoint of the scattering of X-rays and γ-rays, therefore, there is no longer any support for the hypothesis of an electron whose diameter is comparable with the wave-length of hard X-rays.",
+            "The present theory depends essentially upon the assumption that each electron which is effective in the scattering scatters a complete quantum. It involves also the hypothesis that the quanta of radiation are received from definite directions and are scattered in definite directions. The experimental support of the theory indicates very convincingly that a radiation quantum carries with it directed momentum as well as energy."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Closing argument: one hypothesis (photon–electron collision) explains intensity deficit, forward peaking, *and* $\\Delta\\lambda(\\theta)$ — with only $h$, $m$, $c$."
+            },
+            {
+              "type": "forward",
+              "body": "Directed momentum of light quanta becomes textbook photon kinematics. Wave–particle duality for light is no longer optional for hard X-ray scattering."
+            }
+          ]
+        },
+        {
+          "id": "disc-2",
+          "label": "¶3–4",
+          "left": [
+            "Emphasis has been laid upon the fact that in its present form the quantum theory of scattering applies only to light elements. The reason for this restriction is that we have tacitly assumed that there are no forces of constraint acting upon the scattering electrons. This assumption is probably legitimate in the case of the very light elements, but cannot be true for the heavy elements. For if the kinetic energy of recoil of an electron is less than the energy required to remove the electron from the atom, there is no chance for the electron to recoil in the manner we have supposed. The conditions of scattering in such a case remain to be investigated.",
+            "The manner in which interference occurs, as for example in the cases of excess scattering and X-ray reflection, is not yet clear. Perhaps if an electron is bound in the atom too firmly to recoil, the incident quantum of radiation may spread itself over a large number of electrons, distributing its energy and momentum among them, thus making interference possible. In any case, the problem of scattering is so closely allied with those of reflection and interference that a study of the problem may very possibly shed some light upon the difficult question of the relation between interference and the quantum theory.",
+            "Washington University, St. Louis, December 13, 1922."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Free-electron assumption fails when $K_{\\mathrm{recoil}}\\lt$ binding energy — then coherent / Rayleigh scattering and bound-Compton profiles appear. Compton's light-element restriction is physically honest."
+            },
+            {
+              "type": "forward",
+              "body": "Impulse approximation and $S(q,\\omega)$ Compton profiles treat bound electrons; Bragg diffraction remains a many-electron / crystal coherence problem — still active in 1923 as Compton notes."
+            },
+            {
+              "type": "check",
+              "body": "For Mo $K\\alpha$ ($\\sim 17\\,\\mathrm{keV}$) at $90°$, estimate $K$ from $\\Delta E=hc(1/\\lambda-1/\\lambda')$. Compare with carbon $K$-shell binding ($\\sim 280\\,\\mathrm{eV}$). Is the free-electron picture reasonable for graphite?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

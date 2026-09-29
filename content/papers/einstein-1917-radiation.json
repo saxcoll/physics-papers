@@ -2,7 +2,464 @@
   "id": "einstein-1917-radiation",
   "title": "On the Quantum Theory of Radiation",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Einstein's 1917 Physikalische Zeitschrift paper (US public domain German), written for this project from the public-domain German text as transcribed by J. Ebel from Phys. Z. 18 (1917), 121–128 (http://www.ing-buero-ebel.de/strahlung/Original/Einstein.pdf). It is not copied from the Collected Papers of Albert Einstein English translation, ter Haar, or any other modern copyrighted English version. Ebel's blue commentary interpolations are omitted; only Einstein's black text is translated. Display mathematics use modern KaTeX with Einstein's index convention $A_m^n$, $B_n^m$, $B_m^n$ (lower index = initial state). Scope is selected: Vorbemerkung–§3 in full, condensed §4–§6, and §7.",
+  "missing": "Announced selection is complete. Omitted from this side-by-side: the full Doppler/aberration algebra, solid-angle integrations, and intermediate expansions of §5 as printed in Phys. Z.; §6 is given only through its final $\\overline{\\Delta^2}/\\tau$ formula. A short editorial marker notes where that algebra falls.",
+  "sections": [
+    {
+      "id": "vorbemerkung",
+      "heading": "Introductory remarks",
+      "intro": "Einstein opens from Wien's displacement law and the classical failure of radiation theory, then states the programme: A/B hypotheses for energy exchange, and a momentum test that forces directed quanta.",
+      "blocks": [
+        {
+          "id": "vb-1",
+          "label": "¶1",
+          "left": [
+            "The formal similarity between the chromatic distribution curve of thermal radiation and Maxwell's velocity-distribution law is too striking to have remained long unnoticed. Indeed W. Wien, in the important theoretical paper in which he derived his displacement law $$\\rho = \\nu^3 f\\!\\left(\\frac{\\nu}{T}\\right),\\tag{1}$$ was already led by that similarity to a further determination of the radiation formula. He obtained the well-known expression $$\\rho = \\alpha\\nu^3 e^{-h\\nu/kT},\\tag{2}$$ which is still recognized today as a limiting law for large values of $\\nu/T$ (Wien's radiation formula).",
+            "Today we know that no consideration founded on classical mechanics and electrodynamics can yield a usable radiation formula; classical theory leads necessarily to Rayleigh's formula $$\\rho = \\frac{k\\alpha}{h}\\nu^2 T.\\tag{3}$$ When Planck, in his fundamental investigation, based his radiation formula $$\\rho = \\alpha\\nu^3\\frac{1}{e^{h\\nu/kT}-1}\\tag{4}$$ on the assumption of discrete energy elements — from which quantum theory then developed in rapid succession — Wien's argument that had led to (2) naturally fell into oblivion again."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Wien, Rayleigh, Planck",
+              "body": "Wien (1896) guessed an exponential spectrum by analogy with Maxwell's speed law. Rayleigh–Jeans (classical mode counting) gives $\\rho\\propto\\nu^2 T$ and the high-frequency divergence later called the ultraviolet catastrophe. Planck (1900/01) interpolated with discrete resonator energies $\\varepsilon=h\\nu$, producing (4)."
+            },
+            {
+              "type": "notation",
+              "body": "Here $\\rho=\\rho(\\nu,T)$ is spectral energy density (energy per unit volume per unit frequency). Modern SI often writes $u(\\nu,T)$ or $B_\\nu(T)$ for radiance; Einstein's $\\alpha$ absorbs geometrical factors later fixed by the Rayleigh–Jeans limit ($\\alpha\\to 8\\pi h/c^3$ in the usual frequency convention)."
+            },
+            {
+              "type": "forward",
+              "body": "This paper restores a Wien-like statistical argument *inside* quantum theory: Boltzmann occupation of molecular levels plus radiation-induced transitions $\\Rightarrow$ Planck's denominator."
+            }
+          ]
+        },
+        {
+          "id": "vb-2",
+          "label": "¶2",
+          "left": [
+            "Recently I found a derivation of Planck's radiation formula, related to Wien's original consideration and resting on the fundamental assumption of quantum theory, in which the connection between Maxwell's curve and the chromatic distribution curve comes into its own. This derivation deserves attention not only for its simplicity, but especially because it seems to bring some clarity to the still so obscure process of emission and absorption of radiation by matter.",
+            "By laying down certain hypotheses about the radiative emission and absorption of molecules that are natural from the standpoint of quantum theory, I showed that molecules whose states are distributed, in the sense of quantum theory, according to temperature equilibrium stand in dynamical equilibrium with Planck radiation; Planck's formula (4) emerged in this way in a surprisingly simple and general manner. It followed from the condition that the distribution of the molecules' internal energy required by quantum theory must be able to establish itself through absorption and emission of radiation alone."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Einstein had published a shorter version in 1916 (*Verh. Dtsch. Phys. Ges.* 18, 318–323). The 1917 *Phys. Z.* paper repeats that energy argument and adds the momentum analysis."
+            },
+            {
+              "type": "why",
+              "body": "Programme part I: postulate elementary transition rates (soon $A$ and $B$), demand detailed balance with the canonical level populations, and *derive* $\\rho(\\nu,T)$ rather than assume Planck's law."
+            },
+            {
+              "type": "check",
+              "body": "If only spontaneous emission and absorption existed (no stimulated emission), what spectral law would detailed balance give? (Hint: Wien's exponential.)"
+            }
+          ]
+        },
+        {
+          "id": "vb-3",
+          "label": "¶3–4",
+          "left": [
+            "If the hypotheses introduced about the interaction of radiation and matter hit the mark, they must deliver still more than the correct statistical distribution of the molecules' internal energy. In absorption and emission of radiation a transfer of *momentum* to the molecules also takes place; that leads to a definite velocity distribution of the molecules arising from the mere interaction of radiation and molecules. This must evidently be the same as the velocity distribution the molecules would assume under mutual collisions alone — that is, it must agree with Maxwell's distribution. One must require that the mean kinetic energy which a molecule (per degree of freedom) takes up in a Planck radiation field of temperature $T$ equal $kT/2$; this must hold independently of the nature of the molecules considered and of the frequencies they absorb and emit. In this memoir we shall show that this far-reaching demand is in fact satisfied quite generally; thereby our simple hypotheses about the elementary processes of emission and absorption receive a new support.",
+            "For the named result to emerge, however, a certain extension of the hypotheses previously adopted — which referred only to the exchange of energy — is needed. The question arises: does the molecule receive a kick when it absorbs or emits energy? From the standpoint of classical electrodynamics, consider for example emission. If a body radiates energy $\\varepsilon$, it receives a recoil (momentum) $\\varepsilon/c$ if the whole radiation amount $\\varepsilon$ is emitted in the *same* direction. But if the emission proceeds by a spatially symmetrical process — e.g. spherical waves — then *no* recoil arises at all. This alternative also plays a role in the quantum theory of radiation. If a molecule, in passing from one quantum-theoretically possible state to another, takes up or gives off energy $\\varepsilon$ in the form of radiation, such an elementary process can be conceived as partly or wholly spatially directed, or else as symmetrical (undirected). It turns out that we arrive at a consistent theory only if we regard those elementary processes as *completely directed* processes; herein lies the chief result of the following considerations."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Energy is not enough",
+              "body": "Thermal equilibrium constrains *momentum* transfer as well as energy. If radiation heats internal degrees of freedom correctly but fails to maintain $\\tfrac12 kT$ per translational degree of freedom, the hypotheses are incomplete or wrong."
+            },
+            {
+              "type": "notation",
+              "body": "Classical alternatives for emission of energy $\\varepsilon$: directed beam $\\Rightarrow$ recoil $p=\\varepsilon/c$; isotropic spherical wave $\\Rightarrow$ net recoil $0$. Einstein will prove the quantum case must be the directed one, with $p=h\\nu/c$."
+            },
+            {
+              "type": "forward",
+              "body": "Directed quanta with momentum $h\\nu/c$ anticipate the photon (Compton 1923) and underwrite stimulated emission as a directed process (lasers). The \"chance\" timing of spontaneous emission foreshadows Born's probabilistic reading of quantum jumps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-1",
+      "heading": "§ 1. Fundamental hypothesis of quantum theory. Canonical state distribution",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "§1",
+          "left": [
+            "According to quantum theory a molecule of a definite kind can, apart from its orientation and translational motion, assume only a discrete series of states $Z_1,Z_2,\\ldots,Z_n,\\ldots$ whose (internal) energies are $\\varepsilon_1,\\varepsilon_2,\\ldots,\\varepsilon_n,\\ldots$. If molecules of this kind belong to a gas of temperature $T$, the relative frequency $W_n$ of these states $Z_n$ is given by the formula corresponding to the canonical state distribution of statistical mechanics $$W_n = p_n e^{-\\varepsilon_n/kT}.\\tag{5}$$ In this formula $k=R/N$ is the well-known Boltzmann constant, and $p_n$ is a number characteristic of the molecule and of its $n$-th quantum state, independent of $T$, which may be called the statistical \"weight\" of that state. Formula (5) can be derived from Boltzmann's principle or by a purely thermodynamic route. Equation (5) is the expression of the most far-reaching generalization of Maxwell's velocity-distribution law.",
+            "The latest principled advances of quantum theory concern the theoretical determination of the quantum-theoretically possible states $Z_n$ and their weights $p_n$. For the present principled investigation a closer determination of the quantum states is not required."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Canonical occupation: $$W_n \\propto p_n e^{-\\varepsilon_n/kT},$$ with $p_n$ the degeneracy (statistical weight) of level $n$. Modern partition function $Z=\\sum_n p_n e^{-\\varepsilon_n/kT}$; relative population $N_n/N=p_n e^{-\\varepsilon_n/kT}/Z$."
+            },
+            {
+              "type": "context",
+              "body": "In 1917 Bohr–Sommerfeld quantization was supplying candidate levels $Z_n$ and weights $p_n$ for atoms; Einstein deliberately keeps the argument *species-independent* — only the existence of discrete levels and weights matters."
+            },
+            {
+              "type": "why",
+              "body": "The radiation field must *sustain* (5). That is the equilibrium constraint from which $\\rho(\\nu,T)$ will be read off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. Hypotheses concerning energy exchange by radiation",
+      "intro": "Two levels, three processes: spontaneous emission ($A$), absorption ($B$), and stimulated emission ($B$). Then momentum transfer for each.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "§2 setup",
+          "left": [
+            "Let $Z_n$ and $Z_m$ be two states of the gas molecule possible in the sense of quantum theory, whose energies $\\varepsilon_n$ and $\\varepsilon_m$ satisfy $\\varepsilon_m \\gt \\varepsilon_n$. The molecule is to be capable of passing from $Z_n$ to $Z_m$ with uptake of radiation energy $\\varepsilon_m-\\varepsilon_n$; likewise a transition from $Z_m$ to $Z_n$ with release of that radiation energy is to be possible. The radiation taken up or given off by the molecule in the process is to have the frequency $\\nu$ characteristic of the index combination $(m,n)$.",
+            "Concerning the laws that govern this transition we introduce some hypotheses gained by transferring to the still unknown quantum case the circumstances known from classical theory for a Planck resonator."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Two-level shorthand: upper level $m$, lower level $n$, gap $\\varepsilon_m-\\varepsilon_n$. Frequency $\\nu$ of the line will later be fixed by Bohr's rule $\\varepsilon_m-\\varepsilon_n=h\\nu$."
+            },
+            {
+              "type": "why",
+              "body": "Correspondence strategy: copy the *structure* of classical resonator exchange (always-on damping; work done by the driving field of either sign), then rewrite it as probabilistic quantum jumps."
+            },
+            {
+              "type": "context",
+              "body": "Planck's resonators exchange energy continuously with the field. Einstein replaces that continuum by discrete jumps with rates linear in $\\rho$ (induced) or independent of $\\rho$ (spontaneous)."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "§2a",
+          "left": [
+            "**a) Emission (Ausstrahlung).** A Planck resonator in oscillation radiates energy, according to Hertz, in the familiar way, independently of whether it is excited by an external field or not. Correspondingly, a molecule in state $Z_m$ is to be able to pass into state $Z_n$ with emission of radiation energy $\\varepsilon_m-\\varepsilon_n$ of frequency $\\nu$ *without* excitation by external causes. The probability $dW$ that this actually occurs in the time element $dt$ is $$dW = A_m^n\\,dt,\\tag{A}$$ where $A_m^n$ is a constant characteristic of the index combination considered.",
+            "The assumed statistical law corresponds to that of a radioactive reaction; the presupposed elementary process corresponds to such a reaction in which only $\\gamma$-rays are emitted. It need not be assumed that the process takes no time; that time need only be negligible compared with the times the molecule spends in the states $Z_1$, etc."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Einstein $A$ coefficient",
+              "body": "Spontaneous emission rate $A_m^n$ (lower index = initial state $m$). Mean lifetime in $m$ against this channel: $\\tau=1/A_m^n$ if only one decay path. Modern spectroscopic notation often writes $A_{mn}$ or $A_{21}$ for the same quantity."
+            },
+            {
+              "type": "why",
+              "body": "Classical resonators radiate even without a driving field (Hertzian damping). The quantum analogue is a jump that occurs \"by itself\" — spontaneous emission — with a clocklike exponential waiting-time law like radioactive decay."
+            },
+            {
+              "type": "forward",
+              "body": "The $A$ coefficient is the Einstein spontaneous-emission rate that enters laser threshold conditions, Einstein relations $A/B=8\\pi h\\nu^3/c^3$, and quantum-optical master equations."
+            },
+            {
+              "type": "check",
+              "body": "If $N_m(0)$ molecules start in $m$ and only spontaneous emission to $n$ operates, show $N_m(t)=N_m(0)e^{-A_m^n t}$."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "§2b",
+          "left": [
+            "**b) Irradiation (Einstrahlung).** If a Planck resonator finds itself in a radiation field, its energy changes because the electromagnetic field of the radiation does work on the resonator; that work can be positive or negative according to the phases of the resonator and of the oscillating field. Correspondingly we introduce the following quantum-theoretical hypothesis. Under the action of the radiation density $\\rho$ of frequency $\\nu$, a molecule can pass from $Z_n$ to $Z_m$, taking up radiation energy $\\varepsilon_m-\\varepsilon_n$, according to the probability law $$dW = B_n^m\\,\\rho\\,dt.\\tag{B}$$ Likewise a transition $Z_m\\to Z_n$ under the influence of the radiation is to be possible, whereby the radiation energy $\\varepsilon_m-\\varepsilon_n$ is liberated, according to $$dW = B_m^n\\,\\rho\\,dt.\\tag{B'}$$ $B_n^m$ and $B_m^n$ are constants. We call both processes \"changes of state by irradiation\" — today: absorption and stimulated (induced) emission."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Einstein $B$ coefficients",
+              "body": "Absorption: rate $B_n^m\\rho$ for $n\\to m$. Stimulated emission: rate $B_m^n\\rho$ for $m\\to n$. Both linear in spectral density $\\rho$ at the line frequency. (Einstein's $\\rho$ is energy density per unit frequency; modern treatments sometimes use energy density per unit angular frequency or intensity $I_\\nu$, which rescales $B$.)"
+            },
+            {
+              "type": "why",
+              "body": "Classical work on a driven oscillator can increase *or* decrease its energy depending on relative phase. Quantum theory keeps both signs as two jump channels: absorption and stimulated emission — the latter being Einstein's conceptual novelty here."
+            },
+            {
+              "type": "forward",
+              "body": "Stimulated emission is the microscopic process behind lasers and masers: an existing field of frequency $\\nu$ *copies* itself by forcing $m\\to n$ decays into the same mode."
+            },
+            {
+              "type": "context",
+              "body": "Einstein does not yet write mode structure or photon number states; \"stimulated\" means: rate proportional to the ambient $\\rho(\\nu)$."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "§2 momentum",
+          "left": [
+            "What momentum is transferred to the molecule in these changes of state? Begin with the processes of irradiation. If a directed beam of rays does work on a Planck resonator, the corresponding energy is withdrawn from the beam. By the momentum theorem that energy transfer also implies a momentum transfer from the beam to the resonator: the latter experiences a force in the direction of the beam. If the transferred energy is negative, the force on the resonator is opposite. In the quantum case this means: if, under irradiation by a beam, the process $Z_n\\to Z_m$ occurs, momentum $(\\varepsilon_m-\\varepsilon_n)/c$ is transferred to the molecule in the propagation direction of the beam. In the irradiation process $Z_m\\to Z_n$ the transferred momentum has the same magnitude but the opposite direction. If the molecule is exposed to several beams at once, we assume that the whole energy $\\varepsilon_m-\\varepsilon_n$ of an elementary process is taken from or added to *one* of those beams, so that again momentum $(\\varepsilon_m-\\varepsilon_n)/c$ is transferred to the molecule.",
+            "In energy loss by emission, no net momentum is transferred to a Planck resonator on the classical theory, because emission occurs in a spherical wave. But we have already remarked that a consistent quantum theory is reached only by presupposing that the emission process too is a *directed* process. Then in every elementary emission process ($Z_m\\to Z_n$) a momentum of magnitude $(\\varepsilon_m-\\varepsilon_n)/c$ is transferred to the molecule. If the molecule is isotropic, we must take all emission directions as equally probable. If it is not isotropic, we reach the same statement when the orientation changes at random in the course of time. An analogous isotropy (or pseudo-isotropy by time averaging) must also be assumed for the statistical laws (B) and (B'), else the constants $B_n^m$ and $B_m^n$ would depend on direction."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With Bohr's rule $\\varepsilon_m-\\varepsilon_n=h\\nu$ (derived in §3), each elementary exchange carries momentum $$p = \\frac{h\\nu}{c}$$ along a definite ray direction — absorbed with the beam, emitted against it (recoil), or spontaneously in a random direction."
+            },
+            {
+              "type": "why",
+              "body": "This is the hypothesis §7 will elevate to a theorem: spherical-wave emission is incompatible with thermal equilibrium of molecular kinetic energy. Radiation acts like a directed corpuscular transfer even while Maxwell's equations still describe interference elsewhere."
+            },
+            {
+              "type": "forward",
+              "body": "Photon momentum $p=h\\nu/c=h/\\lambda$ is confirmed by Compton scattering (1923) and by radiation-pressure / recoil experiments; it is built into QED vertex rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Derivation of Planck's radiation law",
+      "intro": "Detailed balance among $A$ and $B$ processes fixes $\\rho(T)$; Wien's displacement law then supplies $\\alpha\\nu^3$ and $\\varepsilon_m-\\varepsilon_n=h\\nu$.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "eq. balance",
+          "left": [
+            "We now ask for the radiation density that must prevail if the energy exchange between radiation and molecules, by the statistical laws (A), (B), and (B'), is not to disturb the state distribution of the molecules according to (5). For that it is necessary and sufficient that, per unit time, on average as many elementary processes of type (B) occur as of types (A) and (B') together. That condition yields, by (5), (A), (B), and (B'), for the elementary processes belonging to the index combination $(m,n)$, $$p_n e^{-\\varepsilon_n/kT} B_n^m\\,\\rho = p_m e^{-\\varepsilon_m/kT}\\bigl(B_m^n\\,\\rho + A_m^n\\bigr).$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Detailed balance",
+              "body": "Rate of absorptions $\\propto$ (population of $n$) $\\times B_n^m\\rho$. Rate of emissions $\\propto$ (population of $m$) $\\times (A_m^n + B_m^n\\rho)$. Set them equal and insert $W\\propto p\\,e^{-\\varepsilon/kT}$: $$p_n e^{-\\varepsilon_n/kT} B_n^m\\rho = p_m e^{-\\varepsilon_m/kT}(A_m^n + B_m^n\\rho).$$"
+            },
+            {
+              "type": "why",
+              "body": "Equilibrium is enforced *channel by channel* (each pair $m,n$), not merely globally — the strong form of detailed balance."
+            },
+            {
+              "type": "check",
+              "body": "Rearrange to solve for $\\rho$. Where does the famous $-1$ in Planck's denominator come from?"
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "eq. (9)",
+          "left": [
+            "If furthermore $\\rho$ is to grow to infinity with $T$ — which we wish to assume — then between the constants $B_n^m$ and $B_m^n$ the relation $$p_n B_n^m = p_m B_m^n\\tag{9}$$ must hold. We then obtain as the condition of dynamical equilibrium $$\\rho = \\frac{A_m^n}{B_m^n}\\,\\frac{1}{e^{(\\varepsilon_m-\\varepsilon_n)/kT}-1}.\\tag{10}$$ This is the temperature dependence of the radiation density according to Planck's law."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Rewrite the balance as $$\\bigl(p_n B_n^m e^{-\\varepsilon_n/kT} - p_m B_m^n e^{-\\varepsilon_m/kT}\\bigr)\\rho = p_m e^{-\\varepsilon_m/kT} A_m^n.$$ As $T\\to\\infty$, the exponentials $\\to 1$. If $\\rho\\to\\infty$ as well, the coefficient of $\\rho$ must vanish: $p_n B_n^m = p_m B_m^n$. Substituting (9) and dividing through by $p_m B_m^n e^{-\\varepsilon_m/kT}$ yields $$\\rho = \\frac{A_m^n}{B_m^n}\\cdot\\frac{1}{e^{(\\varepsilon_m-\\varepsilon_n)/kT}-1}.$$ Without stimulated emission ($B_m^n=0$) the $-1$ disappears and Wien's law returns."
+            },
+            {
+              "type": "notation",
+              "body": "For nondegenerate levels ($p_n=p_m=1$), (9) says $B_{\\mathrm{abs}}=B_{\\mathrm{stim}}$. Degeneracy ratios $p_m/p_n$ rescale the $B$'s in the usual Einstein relations."
+            },
+            {
+              "type": "forward",
+              "body": "Equation (10) is Planck's spectral shape. The ratio $A/B$ still needs a frequency factor — supplied next by Wien's displacement law."
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "eq. (11)–(12)",
+          "left": [
+            "From Wien's displacement law (1) it follows at once that $$\\frac{A_m^n}{B_m^n} = \\alpha\\nu^3\\tag{11}$$ and $$\\varepsilon_m - \\varepsilon_n = h\\nu\\tag{12}$$ must hold, where $\\alpha$ and $h$ are universal constants. To obtain the numerical value of $\\alpha$ one would need an exact theory of the electrodynamic and mechanical processes; for the present one remains dependent on treating the Rayleigh limiting case of high temperatures, for which classical theory holds in the limit.",
+            "Equation (12) is known to be the second principal rule in Bohr's theory of spectra, of which, after Sommerfeld's and Epstein's completion, one may already assert that it belongs to the secured stock of our science. It also contains implicitly the photochemical equivalence law, as I have shown."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Wien's law requires $\\rho=\\nu^3 f(\\nu/T)$. Comparing with (10) forces (i) the gap $\\varepsilon_m-\\varepsilon_n$ proportional to $\\nu$, written $h\\nu$, and (ii) $A_m^n/B_m^n\\propto\\nu^3$. Matching Rayleigh–Jeans at small $h\\nu/kT$ fixes $\\alpha$ (modern result $\\alpha=8\\pi h/c^3$ for this convention of $\\rho$)."
+            },
+            {
+              "type": "context",
+              "body": "Bohr's frequency condition (1913) and Einstein's 1905 photochemical / photoelectric quantum $h\\nu$ are here *derived* as consistency conditions on radiative detailed balance plus Wien scaling — not merely assumed."
+            },
+            {
+              "type": "forward",
+              "body": "Bose (1924) later obtains the full Planck law — including $8\\pi\\nu^2/c^3$ — by counting light-quantum cells, removing the classical Rayleigh crutch Einstein still needs for $\\alpha$."
+            },
+            {
+              "type": "check",
+              "body": "Expand (10)–(11) for $h\\nu\\ll kT$ and recover $\\rho\\approx (\\alpha kT/h)\\nu^2$. Compare with (3)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. Method for calculating the motion of molecules in the radiation field",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "§4",
+          "left": [
+            "We now turn to the motions our molecules execute under the influence of the radiation. We use a method well known from the theory of Brownian motion and already employed by me repeatedly for the computational investigation of motions in a radiation space. To simplify the calculation we carry it through only for the case that motions occur solely in one direction — the $X$-direction of the coordinate system. We further content ourselves with calculating the mean value of the kinetic energy of the progressive motion, and forgo the proof that these velocities $v$ are distributed according to Maxwell's law. The mass $M$ of the molecule is to be large enough that higher powers of $v/c$ may be neglected against lower ones; we may then apply ordinary mechanics to the molecule. Without real loss of generality we may also reckon as if the states with indices $m$ and $n$ were the only ones the molecule can assume.",
+            "The momentum $Mv$ of a molecule experiences, in a short time $\\tau$, two kinds of change. Although the radiation is equally constituted in all directions, the molecule, owing to its motion, will experience a force arising from the radiation and opposing the motion. Let this be equal to $-Rv$, where $R$ is a constant to be calculated later. This force would bring the molecule to rest were it not that the irregularity of the radiation's action has the consequence that in time $\\tau$ an impulse $\\Delta$ of changing sign and magnitude is transferred to the molecule; this unsystematic influence maintains a certain motion of the molecule against the former. At the end of the short time $\\tau$ the molecule's momentum has the value $Mv - Rv\\tau + \\Delta$. Since the velocity distribution is to remain constant in time, the mean squares must agree: $$\\overline{(Mv - Rv\\tau + \\Delta)^2} = \\overline{(Mv)^2}.$$ Neglecting $\\tau^2$ and the cross term $\\overline{v\\Delta}$ (the systematic drag having already been separated out), one finds $$\\frac{\\overline{\\Delta^2}}{\\tau} = 2RM\\overline{v^2}.\\tag{13}$$ The mean $\\overline{v^2}$ which radiation of temperature $T$ produces in our molecules by interaction with them must equal the gas-kinetic value at the same $T$, else the molecules would disturb thermal equilibrium between temperature radiation and an arbitrary gas of that temperature. Thus $$\\tfrac12 M\\overline{v^2} = \\tfrac12 kT,\\qquad M\\overline{v^2}=kT,\\tag{14}$$ and (13) becomes $$\\frac{\\overline{\\Delta^2}}{\\tau} = 2RkT.\\tag{15}$$ Given the radiation $\\rho(\\nu)$, both $\\overline{\\Delta^2}$ and $R$ will be computable from our interaction hypotheses; substituting into (15) must then satisfy that equation identically when $\\rho$ is expressed by Planck's formula (4)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Brownian balance for one degree of freedom: systematic drag $-Rv$ versus random kicks of mean-square $\\overline{\\Delta^2}$. Equilibrium at temperature $T$ demands the Einstein relation $$\\frac{\\overline{\\Delta^2}}{\\tau}=2RkT$$ — the same structure as the classical fluctuation–dissipation relation for a Brownian particle."
+            },
+            {
+              "type": "why",
+              "body": "This is the *test* of the momentum hypotheses. Energy detailed balance already gave Planck's $\\rho$; momentum detailed balance must still hold with that same $\\rho$."
+            },
+            {
+              "type": "context",
+              "body": "Einstein's 1905 Brownian-motion paper and his earlier radiation-pressure studies supply the method. Here the \"bath\" is the Planck field itself."
+            },
+            {
+              "type": "forward",
+              "body": "Modern quantum optics computes the same drag and diffusion for atoms in laser light (Doppler cooling, recoil heating) — direct descendants of $R$ and $\\overline{\\Delta^2}$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5-6",
+      "heading": "§§ 5–6. Calculation of $R$ and $\\overline{\\Delta^2}$ (selected)",
+      "intro": "Full Doppler/aberration algebra of §5 is omitted; we state Einstein's results for the drag coefficient $R$ and the momentum diffusion $\\overline{\\Delta^2}/\\tau$.",
+      "blocks": [
+        {
+          "id": "s5-omit",
+          "label": "§5 omitted algebra",
+          "left": [
+            "*[Selected omission.]* Einstein transforms the isotropic Planck field into the rest frame $K'$ of a molecule moving at velocity $v$ along $X$, using the Doppler effect, aberration, and the transformation of spectral density to first order in $v/c$ (citing Mosengeil's dissertation). He then counts absorption and stimulated-emission events from each solid-angle element, weighted by the Boltzmann sojourn times in $Z_n$ and $Z_m$, and integrates the $X$-component of the transferred momentum $(\\varepsilon_m-\\varepsilon_n)/c$. Spontaneous emission averages to zero net drag in $K'$ by isotropy."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The omitted pages are classical-looking special-relativistic radiation kinematics. Einstein argues that Doppler and aberration survive whichever electromagnetic theory ultimately replaces Maxwell, so the drag calculation is not hostage to the wave theory."
+            },
+            {
+              "type": "why",
+              "body": "Motion through an isotropic field makes the molecule \"see\" a blue-shifted forward hemisphere and red-shifted rear — hence a net drag $-Rv$ even though the lab field is isotropic."
+            }
+          ]
+        },
+        {
+          "id": "s5-1",
+          "label": "eq. (26)",
+          "left": [
+            "The end result for the drag coefficient is $$R = \\frac{h\\nu}{c^2 S}\\left(\\rho - \\frac13\\nu\\frac{\\partial\\rho}{\\partial\\nu}\\right) p_n B_n^m e^{-\\varepsilon_n/kT}\\left(1 - e^{-h\\nu/kT}\\right),\\tag{26}$$ where $$S = p_n e^{-\\varepsilon_n/kT} + p_m e^{-\\varepsilon_m/kT}$$ normalizes the sojourn fractions in the two levels, and (9) together with (12) have been used."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "The combination $\\rho-\\tfrac13\\nu\\partial_\\nu\\rho$ is the first-order anisotropy of the Doppler-shifted spectrum as seen by the moving molecule. For Planck's $\\rho$, one finds $$\\left(\\rho-\\tfrac13\\nu\\partial_\\nu\\rho\\right)\\bigl(1-e^{-h\\nu/kT}\\bigr)=\\frac{\\rho\\, h\\nu}{3kT},$$ which is the identity needed in §7."
+            },
+            {
+              "type": "derivation",
+              "body": "Each induced event transfers momentum $\\pm h\\nu/c$ along a ray. Boosting $\\rho\\to\\rho'(\\nu',\\varphi')$ mixes frequencies and angles; the odd-in-$\\cos\\varphi'$ piece linear in $v$ survives angular integration and yields a force $-Rv$."
+            }
+          ]
+        },
+        {
+          "id": "s6-1",
+          "label": "§6 / eq. (31)",
+          "left": [
+            "Much simpler is the calculation of the effect of the irregularity of the elementary processes on the molecule's mechanical behaviour; to the order of approximation adopted from the start one may base it on a molecule at rest. Each elementary process of irradiation or emission transfers an $X$-impulse $\\lambda=(h\\nu/c)\\cos\\varphi$ with $\\varphi$ a random direction, so $$\\overline{\\lambda^2}=\\frac13\\left(\\frac{h\\nu}{c}\\right)^2.$$ If $l$ independent events occur in time $\\tau$, then $\\overline{\\Delta^2}=l\\,\\overline{\\lambda^2}$. The number of events is twice the number of absorptions $Z_n\\to Z_m$ in $\\tau$ (each absorption matched, in equilibrium, by an emission), giving $$\\frac{\\overline{\\Delta^2}}{\\tau} = \\frac{2}{3S}\\left(\\frac{h\\nu}{c}\\right)^2 p_n B_n^m e^{-\\varepsilon_n/kT}\\,\\rho.\\tag{31}$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Isotropic average: $\\overline{\\cos^2\\varphi}=1/3$. Random walk of $l$ kicks: $\\overline{\\Delta^2}=l\\overline{\\lambda^2}$. Detailed balance makes total events per unit time $=2\\times$(absorption rate), hence the factor $2\\rho B\\cdots$ in (31)."
+            },
+            {
+              "type": "check",
+              "body": "Dimensionally, $\\overline{\\Delta^2}/\\tau$ has units (momentum)$^2$/time. Confirm that $(h\\nu/c)^2\\times$(rate) matches, and that dividing by $2RkT$ from (15) and (26) will cancel to an identity when $\\rho$ is Planck's."
+            },
+            {
+              "type": "why",
+              "body": "Diffusion of momentum comes from the *discreteness and directionality* of the exchanges. Continuous spherical-wave emission would not produce the same $\\overline{\\Delta^2}$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-7",
+      "heading": "§ 7. Result",
+      "blocks": [
+        {
+          "id": "s7-1",
+          "label": "§7 identity",
+          "left": [
+            "To show that the impulses exerted by the radiation on the molecules according to our fundamental hypotheses never disturb thermodynamic equilibrium, we need only substitute the values of $\\overline{\\Delta^2}/\\tau$ and $R$ from (31) and (26), after replacing in (26) the quantity $$\\left(\\rho - \\tfrac13\\nu\\frac{\\partial\\rho}{\\partial\\nu}\\right)\\bigl(1-e^{-h\\nu/kT}\\bigr)$$ according to Planck's formula (4) by $\\rho\\, h\\nu/(3kT)$. It then appears at once that our fundamental equation (15) is identically satisfied.",
+            "The considerations now completed furnish strong support for the hypotheses of §2 concerning the interaction between matter and radiation by processes of absorption and emission, or by irradiation and emission. I was led to these hypotheses by the endeavour to postulate, in the simplest possible way, a quantum-theoretical behaviour of molecules analogous to that of a Planck resonator of classical theory. From the general quantum assumption for matter there emerged without constraint Bohr's second rule (12), as well as Planck's radiation formula."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Insert Planck's $\\rho$ into (26) so that $R\\propto (h\\nu/c^2)(\\rho h\\nu/(3kT))\\times\\cdots$. Then $2RkT\\propto (2/3)(h\\nu/c)^2\\rho\\times\\cdots$, which matches (31) exactly — the fluctuation–dissipation identity (15)."
+            },
+            {
+              "type": "why",
+              "body": "Energy balance $\\Rightarrow$ Planck; momentum balance $\\Rightarrow$ consistency check that *forces directed quanta*. Both succeed with the same $A$, $B$, and $p=h\\nu/c$."
+            },
+            {
+              "type": "forward",
+              "body": "This closed loop — rates fixed by spectra, recoils fixed by $h\\nu/c$, Brownian equilibrium automatic — is a prototype of how quantum optics and statistical mechanics constrain each other."
+            }
+          ]
+        },
+        {
+          "id": "s7-2",
+          "label": "§7 momentum",
+          "left": [
+            "Most important, however, appears to me the result concerning the momenta transferred to the molecule in irradiation and emission. If one of our assumptions about the latter were altered, a violation of (15) would result; it seems scarcely possible to remain in accord with that relation demanded by the heat theory on any basis other than our assumptions. We may therefore regard the following as fairly securely established.",
+            "If a bundle of rays causes a molecule struck by it to take up or give off the energy amount $h\\nu$ in the form of radiation by an elementary process (irradiation), then momentum $h\\nu/c$ is always transferred to the molecule — in the propagation direction of the bundle upon energy uptake, and in the opposite direction upon energy release. If the molecule is under the action of several directed bundles, only *one* of them participates in an elementary process of irradiation; that bundle alone then determines the direction of the momentum transferred to the molecule.",
+            "If the molecule suffers, without external excitation, an energy loss of magnitude $h\\nu$ by giving off this energy as radiation (emission), then this process too is a directed one. Emission in spherical waves does not occur. In the elementary process of emission the molecule suffers a recoil of magnitude $h\\nu/c$ in a direction determined, at the present stage of the theory, only by \"chance\"."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Photon momentum bookkeeping: $$\\mathbf{p}_{\\mathrm{rad}} = \\frac{h\\nu}{c}\\,\\hat{\\mathbf{n}}.$$ Absorption: molecule gains $+\\mathbf{p}_{\\mathrm{rad}}$. Stimulated emission into the beam: molecule gains $-\\mathbf{p}_{\\mathrm{rad}}$. Spontaneous emission: $\\hat{\\mathbf{n}}$ random, recoil $-\\mathbf{p}_{\\mathrm{rad}}$."
+            },
+            {
+              "type": "why",
+              "body": "The heat-theory identity (15) is used as a *theoremhood* criterion: undirected spontaneous emission would underproduce momentum diffusion relative to drag (or vice versa) and spoil $\\tfrac12 kT$."
+            },
+            {
+              "type": "forward",
+              "body": "\"Chance\" direction and timing of spontaneous emission is an early sharp statement of irreducible randomness in elementary processes — later formalized in quantum measurement and decay theory."
+            },
+            {
+              "type": "check",
+              "body": "A molecule emits a $500\\,\\mathrm{nm}$ photon spontaneously. Estimate the recoil speed if $M$ equals one $^{23}\\mathrm{Na}$ mass. Is it small compared with thermal speed at $300\\,\\mathrm{K}$?"
+            }
+          ]
+        },
+        {
+          "id": "s7-3",
+          "label": "§7 close",
+          "left": [
+            "These properties of the elementary processes, demanded by (15), make the setting up of a truly quantum theory of radiation seem almost unavoidable. The weakness of the theory lies, on the one hand, in that it does not bring us closer to a connection with the undulatory theory, and on the other in that it leaves the time and direction of the elementary processes to \"chance\"; nevertheless I place full confidence in the reliability of the path taken.",
+            "One further general remark may find a place here. Almost all theories of temperature radiation rest on considering the interactions between radiation and molecules. But in general one contents oneself with considering the energy exchange, without taking account of the momentum exchange. One easily feels entitled to do so because the smallness of the momenta transferred by radiation brings it about that the latter almost always take second place, in reality, to other motion-producing causes. But for the theoretical consideration those small effects are to be regarded as entirely equivalent beside the conspicuous ones of energy transfer by radiation, since energy and momentum are most closely linked; a theory can therefore be regarded as justified only when it has been shown that the momenta transferred according to it from radiation to matter lead to such motions as the heat theory demands.",
+            "(Received 3 March 1917.)"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Einstein states the open problem of 1917 with unusual candour: corpuscular directed quanta versus the wave theory that still explains interference. Resolution comes only with quantum electrodynamics (Dirac 1927 and after), which keeps both."
+            },
+            {
+              "type": "why",
+              "body": "Methodological moral: any radiation–matter theory must pass *both* the energy test (Planck spectrum / level populations) and the momentum test (Maxwellian kinetics). Passing one is not enough."
+            },
+            {
+              "type": "forward",
+              "body": "The $A$ and $B$ coefficients remain standard tools in spectroscopy, astrophysics, and laser physics; the momentum $h\\nu/c$ is textbook photon mechanics."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -2,7 +2,373 @@
   "id": "davisson-germer-1927",
   "title": "Diffraction of Electrons by a Crystal of Nickel",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original from Physical Review 30 (1927), 705–740 (US public domain). Hosted text cleaned from the Internet Archive OCR of that issue (sim_physical-review_1927-12_30_6); Greek letters and Bragg / $\\lambda=h/mv$ formulae restored carefully where OCR was noisy. This is a *selected* reading of the essentials—electron Bragg diffraction from Ni {111}, the de Broglie check, and the main consistency tests—not the full apparatus and gas-film monograph.",
+  "missing": "Announced selection is complete. Omitted from this side-by-side (present in the full Phys. Rev. paper): detailed vacuum-tube / collector geometry and pumping; full microphotograph and etching discussion; complete speed-distribution curves for scattered electrons; most intensity–voltage development curves beyond the 54 V and grazing beams; gas-film structure (Fig. 20) and the heavily coated \"anomalous\" beams; temperature-effect section; resolving-power / extinction-coefficient calculations; third-order {111} vs {100} intensity discrepancies in Table III; acknowledgments. Short editorial markers note major cuts.",
+  "sections": [
+    {
+      "id": "abstract",
+      "heading": "Abstract",
+      "intro": "Davisson and Germer summarize the experiment: monoenergetic electrons at normal incidence on a Ni crystal cut parallel to {111}, selective diffraction beams, and wavelengths matching $h/mv$.",
+      "blocks": [
+        {
+          "id": "abs-1",
+          "label": "Abstract ¶1–2",
+          "left": [
+            "The intensity of scattering of a homogeneous beam of electrons of adjustable speed incident upon a single crystal of nickel has been measured as a function of direction. The crystal is cut parallel to a set of its {111}-planes and bombardment is at normal incidence. The distribution in latitude and azimuth has been determined for such scattered electrons as have lost little or none of their incident energy.",
+            "Electrons of the above class are scattered in all directions at all speeds of bombardment, but at and near critical speeds sets of three or of six sharply defined beams of electrons issue from the crystal in its principal azimuths. Thirty such sets of beams have been observed for bombarding potentials below 370 volts. Six of these sets are due to scattering by adsorbed gas; they are not found when the crystal is thoroughly degassed. Of the twenty-four sets due to scattering by the gas-free crystal, twenty are associated with twenty sets of Laue beams that would issue from the crystal within the range of observation if the incident beam were a beam of heterogeneous x-rays, three that occur near grazing are accounted for as diffraction beams due to scattering from a single {111}-layer of nickel atoms, and one set of low intensity has not been accounted for. Missing beams number eight. These are beams whose occurrence is required by the correlations mentioned above, but which have not been found. The intensities expected for these beams are all low."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Programme",
+              "body": "Single-crystal electron scattering at selected speeds yields *sharp* beams—not the smooth polycrystalline pattern of earlier work. Most beams map onto Laue (3D) positions; a few are surface (2D grating) beams near grazing."
+            },
+            {
+              "type": "notation",
+              "body": "Collector \"colatitude\" $\\theta$ is the angle from the surface normal (incident beam direction) to the scattered beam; $\\theta=0$ is back along the normal, $\\theta\\to 90°$ is grazing emergence. Azimuths are labeled by Miller families ({111}, {100}, {110}) as defined in [[crystal-1]]."
+            },
+            {
+              "type": "forward",
+              "body": "Prerequisite: `de-broglie-1924-waves` for $\\lambda=h/p$. This experiment is the first clear single-crystal confirmation; G. P. Thomson's polycrystalline foil rings (1927–28) arrive independently."
+            }
+          ]
+        },
+        {
+          "id": "abs-2",
+          "label": "Abstract ¶3–4",
+          "left": [
+            "The electron beams associated with Laue beams do not coincide with these beams in position, but occur as if the crystal were contracted normally to its surface. The spacing factor describing this contraction varies from 0.7 for electrons of lowest speed to 0.9 for electrons whose speed corresponds to a potential difference of 370 volts.",
+            "Equivalent wave-lengths of the electron beams may be calculated from the diffraction data in the usual way. These turn out to be in acceptable agreement with the values of $h/mv$ of the undulatory mechanics."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Spacing factor $\\beta$: electron Laue analogues sit where x-ray Laue spots would if interlayer spacing were $\\beta$ times the x-ray value ($\\beta\\sim 0.7$–$0.9$). Later read as an *inner potential* / refractive index for the de Broglie wave inside the metal (Eckart 1927)."
+            },
+            {
+              "type": "why",
+              "title": "The claim",
+              "body": "Wavelengths from Bragg/Laue geometry match $\\lambda=h/mv$. That is the experimental core of matter waves."
+            },
+            {
+              "type": "check",
+              "body": "For nonrelativistic electrons accelerated through $V$ volts, $\\tfrac12 mv^2=eV$ so $\\lambda=h/\\sqrt{2m e V}$. Numerically $\\lambda(\\text{Å})\\approx\\sqrt{150/V}$. Verify that 54 V gives $\\lambda\\approx 1.67$ Å as in their Table I."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "heading": "Origin of the investigation",
+      "intro": "An April 1925 laboratory accident recrystallized their polycrystalline Ni target; the altered scattering pattern pushed them toward a single-crystal experiment—and toward a wave interpretation they had not expected.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "p. 705–706",
+          "left": [
+            "The investigation reported in this paper was begun as the result of an accident which occurred in this laboratory in April 1925. At that time we were continuing an investigation, first reported in 1921, of the distribution-in-angle of electrons scattered by a target of ordinary (polycrystalline) nickel. During the course of this work a liquid-air bottle exploded at a time when the target was at a high temperature; the experimental tube was broken, and the target heavily oxidized by the inrushing air. The oxide was eventually reduced and a layer of the target removed by vaporization, but only after prolonged heating at various high temperatures in hydrogen and in vacuum.",
+            "When the experiments were continued it was found that the distribution-in-angle of the scattered electrons had been completely changed. … This marked alteration in the scattering pattern was traced to a re-crystallization of the target that occurred during the prolonged heating. Before the accident and in previous experiments we had been bombarding many small crystals, but in the tests subsequent to the accident we were bombarding only a few large ones. The actual number was of the order of ten."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Davisson–Kunsman 1921",
+              "body": "Earlier Bell Labs work on angular distributions from polycrystalline Ni (and Pt) showed broad maxima unrelated to crystal axes. Elsasser (1925) had hoped those curves already showed de Broglie interference; Davisson and Germer reject that reading for polycrystalline peaks."
+            },
+            {
+              "type": "why",
+              "body": "Recrystallization → few large grains → azimuth-dependent scattering. That empirical surprise motivates cutting a *single* crystal."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "p. 706–707",
+          "left": [
+            "It seemed probable from these results that the intensity of scattering from a single crystal would exhibit a marked dependence on crystal direction, and we set about at once preparing experiments for an investigation of this dependence. We must admit that the results obtained in these experiments have proved to be quite at variance with our expectations. It seemed to us likely that strong beams would be found issuing from the crystal along what may be termed its transparent directions—the directions in which the atoms in the lattice are arranged along the smallest number of lines per unit area. Strong beams are indeed found issuing from the crystal, but only when the speed of bombardment lies near one or another of a series of critical values, and then in directions quite unrelated to crystal transparency.",
+            "The most striking characteristic of these beams is a one to one correspondence, presently to be described, which the strongest of them bear to the Laue beams that would be found issuing from the same crystal if the incident beam were a beam of x-rays. Certain others appear to be analogues, not of Laue beams, but of optical diffraction beams from plane reflection gratings—the lines of these gratings being lines or rows of atoms in the surface of the crystal. Because of these similarities … a description of the occurrence and behavior of the electron diffraction beams in terms of the scattering of an equivalent wave radiation by the atoms of the crystal, and its subsequent interference, is not only possible, but most simple and natural. This involves the association of a wave-length with the incident electron beam, and this wave-length turns out to be in acceptable agreement with the value $h/mv$ of the undulatory mechanics, Planck's action constant divided by the momentum of the electron."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Expectation was geometric \"transparency\" channels; observation is *critical-voltage* beams at Laue/grating angles—the signature of interference, not classical channeling."
+            },
+            {
+              "type": "context",
+              "body": "Laue (1912) and Bragg (1913) had established crystal diffraction for x-rays. Mapping electron beams onto those constructions is the bridge to $\\lambda=h/mv$."
+            },
+            {
+              "type": "forward",
+              "body": "Preliminary announcement: *Nature* **119**, 558 (16 April 1927). This Phys. Rev. article is the full account (received / dated August 1927)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crystal",
+      "heading": "The nickel crystal and azimuths",
+      "intro": "Face-centered cubic Ni cut parallel to {111}; principal azimuths defined from the surface lattice.",
+      "blocks": [
+        {
+          "id": "crystal-1",
+          "label": "p. 711–713",
+          "left": [
+            "It is important to have a clear picture of the arrangement of atoms presented to the incident beam by the crystal. The nickel crystal is of the face-centered cubic type. The {111}-plane is the plane of densest packing, and in this plane the atoms have a triangular arrangement. Looking directly downward onto a crystal cut to this plane one sees the atoms of the second plane below the centers of alternate triangles of the first plane, and the atoms of the third plane below the centers of the remaining triangles. The atoms of the fourth plane are below those of the first.",
+            "The lines joining any second-layer atom with the three nearest first-layer atoms are {110}-directions in the crystal, and the lines joining it with the three next-nearest surface atoms are the orthogonal {100}-directions. It will be convenient to refer to the azimuths of these latter directions as {100}-azimuths. The azimuths of the {110}-directions are also those of the three lateral {111}-directions, already referred to, and we shall designate these as {111}-azimuths. We need also a designation for the azimuths that bisect the dihedral angles between adjacent members of the two sets already specified. There are six such azimuths and they will be referred to as {110}-azimuths.",
+            "It follows from the trigonal symmetry of the crystal that if the intensity of scattering exhibits a dependence on azimuth as we pass from a {100}-azimuth to a next adjacent {111}-azimuth ($60°$), the same dependence must be exhibited in the reverse order as we continue on through $60°$ to the next following {100}-azimuth. Dependence upon azimuth must be an even function of period $2\\pi/3$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "FCC Ni, surface = (111). ABC stacking of close-packed planes. Their azimuth names are *not* Miller indices of the surface normal: {111}-azimuths point toward lateral {111} facet normals; {100}- and {110}-azimuths likewise. Trigonal period $120°$ ($2\\pi/3$)."
+            },
+            {
+              "type": "context",
+              "body": "Target cut from a strained-and-annealed bar; face polished/etched approximately parallel to {111}. Etching develops {111} facets that dominate the optical micrograph."
+            },
+            {
+              "type": "check",
+              "body": "Why must azimuthal intensity be even under $60°$ steps between {100} and {111}? Sketch the three-fold axis of (111) FCC."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "observations",
+      "heading": "Selective diffraction beams",
+      "intro": "At critical bombarding voltages, sharp beams appear in the principal azimuths—the famous \"54-volt beam\" in a {111}-azimuth is the prototype.",
+      "blocks": [
+        {
+          "id": "obs-1",
+          "label": "p. 721–722 / Table I",
+          "left": [
+            "We have found altogether thirty sets of beams, including those due to gas. Most of these are analogues of Laue beams, and the data for beams of this class are listed in Table I. …",
+            "Beam Azi. — Bombarding potential $V$ — Equivalent wave-length $\\lambda=(150/V)^{1/2}$ — Colatitude $\\theta$ — (arbitrary intensity).",
+            "Selected entries: {111}-azimuth, 54 V, $\\lambda=1.67$ Å, $\\theta=50°$; 106 V, $1.19$ Å, $28°$; 174 V, $0.928$ Å, $22°$. {100}-azimuth, 65 V, $1.52$ Å, $44°$; 126 V, $1.09$ Å, $28°$; 160 V, $0.968$ Å, $60°$. {110}-azimuth, 143 V, $1.024$ Å, $56°$; 188 V, $0.893$ Å, $43°$.",
+            "It would be possible to follow, with the beams listed in Table I, the procedure employed in our note in *Nature* (to point out a correspondence between the electron beams and the Laue beams …); then … to compute these wave-lengths and show that they are in accord with the requirements of the undulatory mechanics. It is preferable, however, to start at once with the idea that a stream of electrons of speed $v$ is in some way equivalent to a beam of radiation of wave-length $h/mv$, and to show to what extent the observations can be accounted for on this hypothesis. We assume that this radiation is scattered and absorbed by the atoms of the crystal and that, just as in the case of x-rays, strong diffraction beams result from coincidence in phase of all of the radiation scattered in some particular direction."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Table I's $\\lambda=(150/V)^{1/2}$ (Å, $V$ in volts) *is* the de Broglie length from $\\lambda=h/\\sqrt{2m e V}$, not an independent fit. Diffraction angles then test whether that $\\lambda$ satisfies the crystal grating conditions."
+            },
+            {
+              "type": "why",
+              "body": "They invert the rhetorical order of the *Nature* letter: assume $\\lambda=h/mv$ first, then show Bragg/Laue geometry accounts for the beams."
+            },
+            {
+              "type": "context",
+              "body": "Collector retarding potential selects electrons that have lost little energy—elastic (or nearly elastic) channel, analogous to coherent x-ray scattering."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plane-grating",
+      "heading": "Plane-grating beams from a {111} layer",
+      "intro": "Treat the crystal as stacked {111} planes; near grazing, strong extinction makes the top layer dominate—optical line-grating diffraction with $n\\lambda=d\\sin\\theta$.",
+      "blocks": [
+        {
+          "id": "grating-1",
+          "label": "p. 722–723",
+          "left": [
+            "In considering the conditions under which such beams will occur it will be convenient to regard the crystal as built up of {111}-planes of atoms parallel to the principal facets, and to picture the radiation scattered by the crystal as made up of the contributions from all such planes. This viewpoint has a distinct advantage, in the present case, over regarding diffraction beams as built up of contributions regularly reflected from the Bragg atom-planes.",
+            "If a beam of plane waves is incident upon any one of these atom planes … the radiation scattered by the individual atoms will be in phase along directions that, for normal incidence, reduce to the ordinary plane grating formula $$n\\lambda = d\\sin\\theta.$$ All of the atoms in the plane may be regarded as arranged on lines parallel to the line joining any two of them, and every such set of lines functions as a line grating. Diffraction beams due to each such grating occur in the plane normal to its lines.",
+            "The grating constant $d$ has its greatest value for the three plane gratings the lines of which are parallel to the sides of the elementary triangle. For these $d=d_1=(\\sqrt{3}/2)s$, and $$n\\lambda = (\\sqrt{3}\\, s/2)\\sin\\theta.$$ The beams due to these gratings occur symmetrically in the {111} and {100}-azimuths."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Surface grating, normal incidence",
+              "body": "For a 2D triangular lattice with nearest-neighbor spacing $s$, the widest row spacing is the altitude of the equilateral triangle, $d_1=(\\sqrt{3}/2)s$. Path difference between adjacent rows for emergence at colatitude $\\theta$ from the normal is $d_1\\sin\\theta$, hence $n\\lambda=d_1\\sin\\theta$. (OCR in the raw scan garbles $\\sqrt{3}$; restored here.)"
+            },
+            {
+              "type": "notation",
+              "body": "Modern LEED language: this is diffraction from a 2D reciprocal lattice of the (111) surface; \"Bragg peaks\" of the 3D crystal are the subset where interlayer interference also constructs."
+            },
+            {
+              "type": "why",
+              "body": "Preferring stacked {111} planes over classical Bragg-plane reflection makes surface (\"plane grating\") beams and bulk (Laue) beams two limits of one picture."
+            }
+          ]
+        },
+        {
+          "id": "grating-2",
+          "label": "p. 723–724",
+          "left": [
+            "The longest wave-length that can give rise to a diffraction beam is found by setting $n=1$ and $\\sin\\theta=1$ in the grating formula in which $d$ has its greatest value, i.e., it is the wave-length $(\\sqrt{3}/2)s$. When waves of this length are incident normally on the plane of atoms first order diffraction beams should appear at grazing emergence in the {111} and {100}-azimuths—six beams in all. When the wave-length is decreased these beams should … move upward toward the incident beam.",
+            "These are the diffraction beams to be expected from a single layer of atoms. … There are two conditions … under which the amplitude of a given set of beams may be as great as, or greater than, that due to a single layer. One … is the well known case of the Laue beams …; the other is the case in which the reduction in intensity of the radiation on passing through a single layer of atoms … is so great that no appreciable radiation emerges from the interior … This condition will be most closely approached near grazing. … We shall begin our discussion of the data with an examination of these \"plane grating\" beams."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Low-energy electrons are strongly absorbed in Ni, so near grazing the top {111} sheet can act almost alone—unlike x-rays, which penetrate many planes and rarely show pure surface-grating beams."
+            },
+            {
+              "type": "forward",
+              "body": "Surface sensitivity of LEED and modern low-energy electron diffraction rests on the same strong inelastic mean free path."
+            }
+          ]
+        },
+        {
+          "id": "grating-3",
+          "label": "p. 724–725 / Table II",
+          "left": [
+            "The value of the spacing $s$ for nickel is $2.48$ Å, so that $d_1=(\\sqrt{3}/2)s=2.15$ Å, and first order beams should appear at grazing emergence in the {111} and {100}-azimuths when $\\lambda\\,(=h/mv)$ has this value. Rewriting de Broglie's formula for $\\lambda$ in terms of the kinetic energy $V$ of the electrons expressed in equivalent volts, we have $$\\lambda\\text{ (in Å)} = (150/V)^{1/2}.$$ From this we calculate that the electron wave-length will have its critical value when $V=32.5$ volts.",
+            "The new beams in the {100} and {111}-azimuths … appear at grazing ($\\theta=90°$) at or very near the calculated voltage, and then move upward toward the incident beam as the voltage is increased. … Over this range we expect wave-length and angular position of the beam to be related through the plane grating formula $\\lambda=d_1\\sin\\theta$, or voltage and position through the equivalent relation $$V^{1/2}\\sin\\theta = (32.5)^{1/2}=5.70.$$ That the observations are in accord with this requirement is shown by the values calculated from Figs. 14 and 15 and recorded in Table II.",
+            "Table II (excerpt): for {100}-azimuth, $\\theta=85°$–$60°$, $V^{1/2}\\sin\\theta$ stays near $5.64$–$5.72$; for {111}-azimuth similarly near $5.68$–$5.75$ (one outlier $5.37$ at $65°$). For {110}-azimuth, first-order beams from the next-widest grating ($d=s/2$) appear near $V=97.5$ V with $V^{1/2}\\sin\\theta\\approx 9.8$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Critical grazing voltage",
+              "body": "Set $\\lambda=d_1=2.15$ Å at $\\sin\\theta=1$: $$V = 150/\\lambda^2 = 150/(2.15)^2 \\approx 32.5\\text{ V}.$$ Then $\\lambda=d_1\\sin\\theta$ with $\\lambda=\\sqrt{150/V}$ rearranges to $V^{1/2}\\sin\\theta=\\sqrt{150}/d_1=\\sqrt{32.5}$. For $d_2=s/2=1.24$ Å, $V_\\mathrm{grazing}=3\\times 32.5=97.5$ V."
+            },
+            {
+              "type": "check",
+              "body": "Pick Table II's {100}, $\\theta=80°$, $V=33$ V. Is $V^{1/2}\\sin\\theta$ within $\\sim 1\\%$ of $5.70$?"
+            },
+            {
+              "type": "context",
+              "body": "OCR often prints $(150/V)^{1/2}$ as garbled exponents; the Å–volt constant $150$ is the standard nonrelativistic conversion used throughout the paper (and still taught today as $\\approx 12.25/\\sqrt{V}$ nm $\\equiv \\sqrt{150/V}$ Å)."
+            }
+          ]
+        },
+        {
+          "id": "grating-4",
+          "label": "p. 725–727",
+          "left": [
+            "It was expected that second order beams corresponding to the ones just described would be found at grazing for $V=4\\times 32.5=130$ volts. These appear, however, to be entirely missing. We cannot account for this.",
+            "On the other hand the anticipated first order beams in the {110}-azimuths resulting from the atomic line gratings of second widest spacing are duly found. … The grating constant is $s/2$, or $1/\\sqrt{3}$ as great as that of the former gratings, so that the beam should appear at grazing for $V=3\\times 32.5=97.5$ volts. The beam appears quite accurately at this voltage. It also conforms … to its appropriate grating formula, $\\lambda=d_2\\sin\\theta$, or $V^{1/2}\\sin\\theta=(97.5)^{1/2}=9.88$.",
+            "These beams … are extremely sensitive to the presence of gas on the surface of the target. They fall off in intensity as the gas collects, and disappear when the amount of gas on the surface is insufficient to affect more than slightly the intensity of beams occurring at higher voltages and smaller colatitude angles. This behavior is consistent with the view … that near grazing the intensity of scattering is determined almost entirely by the atoms in the topmost layer."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Gas sensitivity of grazing beams is strong evidence they are *surface* diffraction: adsorbed atoms replace the ordered Ni top layer."
+            },
+            {
+              "type": "context",
+              "body": "Honest negative result: second-order grazing beams at 130 V are missing. They list this among the eight \"missing beams\" in the summary."
+            },
+            {
+              "type": "check",
+              "body": "Why is $V_\\mathrm{grazing}\\propto 1/d^2$? From $\\lambda=d$ and $\\lambda\\propto V^{-1/2}$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "space-lattice",
+      "heading": "Space-lattice (Laue) beams and the spacing factor",
+      "intro": "Bulk beams lie on the same plane-grating lines but peak when interlayer phases construct; electron spots sit as if the crystal were contracted along the normal.",
+      "blocks": [
+        {
+          "id": "laue-1",
+          "label": "p. 727–730",
+          "left": [
+            "The diffraction pattern for radiation of a given wave-length scattered by a single atom layer is made up … of the plane grating beams … This relation is represented graphically by the straight lines in Fig. 17, in which wave-length $\\lambda$ is plotted against $\\sin\\theta$, for beams occurring in the principal azimuths.",
+            "… As far … as the positions of the beams are concerned the diffraction of waves by a pile of parallel and similarly oriented atom layers is the same as by a single layer. There is, however, a great difference in the intensities … When … the beams from the individual layers emerge from the crystal in phase the intensity of the resultant beam passes through a strong maximum. … The intense space lattice beams are always also plane grating beams.",
+            "If the incident beam in the present experiments were a beam of heterogeneous x-rays an array of Laue diffraction beams would issue from the crystal. … In this same figure we have indicated by dots the wave-lengths and positions of all sets of electron beams listed in Table I. … [The dots] fall generally along the basic plane grating lines … [and] occur along these lines at about the same intervals as the [x-ray Laue] crossed circles, and further that in the {111} and {100}-azimuths they exhibit the alternate occurrence characteristic of the crossed circles."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Interlayer interference modulates intensity along each surface-grating locus $\\lambda\\propto\\sin\\theta$ without moving those loci—hence \"space-lattice beams $\\subset$ plane-grating beams.\" Laue conditions pick discrete $(\\lambda,\\theta)$ points on those lines."
+            },
+            {
+              "type": "why",
+              "body": "One-to-one association of Table I dots with Laue circles is the 3D diffraction identification."
+            },
+            {
+              "type": "notation",
+              "body": "Small systematic offsets of dots from the grating lines (up to $\\sim 4°$) are ascribed, provisionally, to apparatus alignment; they shift dots onto the lines before computing the spacing factor."
+            }
+          ]
+        },
+        {
+          "id": "laue-2",
+          "label": "p. 730–732",
+          "left": [
+            "As the dots occur at about the same intervals along the lines as the crossed circles it is possible to associate each set of electron beams … with a particular set of x-ray beams, and consequently with a particular set of Bragg atom planes in the crystal.",
+            "… Merely as a matter of description, therefore, we may say that a given [electron] dot when shifted occupies the position that its associated crossed circle would occupy if the separations between atom planes were decreased by a certain factor. This factor $\\beta$ may be calculated from the formula $$\\beta = \\frac{\\tan(\\theta'/2)}{\\tan(\\theta_x/2)},$$ where $\\theta_x$ represents the colatitude angle of the Laue x-ray beam and $\\theta'$ that of the associated electron beam after having been corrected to make the beam satisfy the grating formula exactly.",
+            "This factor $\\beta$ is found to be neither constant nor very regular in its behavior, but to increase generally with the speed of the electrons. … There is a vague suggestion here that $\\beta$ approaches unity as a limiting value. … It has been suggested by Eckart that this $\\beta$ factor may be interpreted as an index of refraction of the nickel crystal for the equivalent radiation. … For … normal incidence, and emergence from the same surface, the quantity appearing in the measurements as \"spacing\" factor $\\beta$ is [related to an index $\\mu$]; values of $\\mu$ … [show] no greater regularity … than … $\\beta$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Spacing factor $\\beta\\sim 0.7$ (slow $e^-$) → $\\sim 0.9$ (near 370 V), abstract's range. Equivalent modern language: inner potential $U_0$ shifts the wave vector inside the crystal, $$\\lambda_\\mathrm{in}=h/\\sqrt{2m(eV+U_0)},$$ so Bragg angles differ from vacuum x-ray Laue positions."
+            },
+            {
+              "type": "context",
+              "title": "Eckart 1927",
+              "body": "Carl Eckart, *Proc. Nat. Acad. Sci.* **13**, 460 (1927), proposes reading $\\beta$ via a refractive index for the electron waves—anticipating the standard LEED inner-potential correction."
+            },
+            {
+              "type": "why",
+              "body": "They keep the association of Fig. 17 as working hypothesis while noting an alternate pairing (shifting associations one Laue order) that would give $\\mu\\gt 1$ correlated with the metal work function—left open for better data."
+            }
+          ]
+        },
+        {
+          "id": "laue-3",
+          "label": "p. 731 example",
+          "left": [
+            "This approach of the electron beam to the associated x-ray beam with increasing voltage is shown very clearly by the series of three dots (Fig. 17) representing the first three orders of the beam whose first order is the 54 volt beam in the {111}-azimuth ($\\lambda=1.67$ Å). The first, second and third order beams occur at $\\theta=50°$, $55°$ and $62°$ respectively, while the corresponding x-ray beam occurs in each case at $\\theta=70°$ ($\\sin\\theta=0.94$)."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "As order rises, electron $\\theta$ moves toward the fixed x-ray Laue angle $70°$—consistent with $\\beta\\to 1$ at shorter $\\lambda$. Sketch $\\beta=\\tan(\\theta'/2)/\\tan(35°)$ for $\\theta'=50°$, $55°$, $62°$."
+            },
+            {
+              "type": "forward",
+              "body": "The 54 V / 1.67 Å beam is the textbook icon of the experiment; higher orders of the same family tighten the de Broglie + refraction story."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "heading": "Summary of electron beams",
+      "intro": "Accounting for thirty observed sets; eight predicted beams missing; wavelengths acceptably equal to $h/mv$.",
+      "blocks": [
+        {
+          "id": "sum-1",
+          "label": "p. 732–733, 740",
+          "left": [
+            "When electron and x-ray beams are associated as in Fig. 17 there is only one x-ray beam in the three principal azimuths for which an electron beam analogue predicted within the range of our observations has not been found. … The total number of x-ray beams for which electron beam companions are expected … is twenty-four, and for twenty of these the electron beam companions have been found. The four sets of missing electron beams are all beams whose intensities we should expect to be low.",
+            "Thirty sets of electron beams in all have been observed for bombarding potentials below 370 volts. … Twenty of the sets have been associated with twenty sets of Laue beams … Three sets are accounted for as \"plane grating\" beams which result from a preponderance of top layer scattering at angles near grazing emergence. Six sets are attributed to scattering by adsorbed gas … Some explanation has thus been given for twenty-nine of the thirty sets of beams. … The explanations used in accounting for the observed beams require the occurrence of still other beams that have not been observed. The total of these missing beams is at least eight …",
+            "Equivalent wave-lengths of the electron beams may be calculated from the diffraction data in the usual way. These turn out to be in acceptable agreement with the values of $h/mv$ of the undulatory mechanics."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Verdict",
+              "body": "Single-crystal electron diffraction works like x-ray diffraction once $\\lambda=h/mv$ is assigned—with a mild refraction/spacing correction and a few missing weak beams. Matter waves are no longer only a thesis hypothesis."
+            },
+            {
+              "type": "context",
+              "body": "Gas beams (omitted in detail here) include a doubled-scale adsorbed layer that produces \"half-order\" grazing features; they vanish on thorough degassing."
+            },
+            {
+              "type": "forward",
+              "body": "Nobel Prize in Physics 1937 shared by C. J. Davisson and G. P. Thomson for electron diffraction. Modern LEED and electron crystallography descend from this geometry."
+            },
+            {
+              "type": "check",
+              "body": "List the three classes of observed beams (Laue analogues, surface grating, gas). Which class most cleanly tests $\\lambda=h/mv$ without interlayer refraction?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

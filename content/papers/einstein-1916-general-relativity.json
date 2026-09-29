@@ -2,7 +2,938 @@
   "id": "einstein-1916-general-relativity",
   "title": "The Foundation of the General Theory of Relativity",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column follows the 1923 Methuen translation by W. Perrett and G. B. Jeffery (US public domain), from *The Principle of Relativity*, as scanned at the Internet Archive (Dover reprint of Methuen). OCR is lightly cleaned (garbled headings and obvious character errors) without inventing wording. Display mathematics use KaTeX equivalents of Einstein's numbered equations. Coverage is selected: Part A almost in full; key passages of Part B (geodesic, Christoffel symbols, Riemann tensor) with editorial summaries of the pure tensor-algebra middle; Parts C and D for the field equations and classical tests. Einstein's 1916 signature is mostly-minus ($ds^2=-dX_1^2-dX_2^2-dX_3^2+dX_4^2$); modern texts often use mostly-plus—see right-column notation notes.",
+  "missing": "Omitted or only editorial-summarized from this selection: detailed tensor algebra of §§6–8 (products, symmetry, fundamental tensor identities and $\\sqrt{-g}$); most of §§10–11 (covariant differentiation machinery beyond the geodesic motivation); algebraic middle of §15 (Hamiltonian variation details); §§18–20 (matter conservation as consequence of the field equations; the 'dust' energy-tensor; Maxwell in curved spacetime); intermediate algebra of light bending in §22. Open Methuen/Dover pp. ~111–164 for the full translation.",
+  "sections": [
+    {
+      "id": "part-a-section-1",
+      "heading": "A. Fundamental Considerations on the Postulate of Relativity — § 1. Observations on the Special Theory of Relativity",
+      "intro": "Einstein recalls special relativity, then flags what GR must abandon: rigid rods and clocks with length and rate independent of place and orientation.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "§1 ¶1–2",
+          "left": [
+            "The special theory of relativity is based on the following postulate, which is also satisfied by the mechanics of Galileo and Newton.",
+            "If a system of co-ordinates $K$ is chosen so that, in relation to it, physical laws hold good in their simplest form, the same laws also hold good in relation to any other system of co-ordinates $K'$ moving in uniform translation relatively to $K$. This postulate we call the \"special principle of relativity.\" The word \"special\" is meant to intimate that the principle is restricted to the case when $K'$ has a motion of uniform translation relatively to $K$, but that the equivalence of $K'$ and $K$ does not extend to the case of non-uniform motion of $K'$ relatively to $K$.",
+            "Thus the special theory of relativity does not depart from classical mechanics through the postulate of relativity, but through the postulate of the constancy of the velocity of light *in vacuo*, from which, in combination with the special principle of relativity, there follow, in the well-known way, the relativity of simultaneity, the Lorentzian transformation, and the related laws for the behaviour of moving bodies and clocks."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Special relativity:** inertial frames related by Lorentz transformations; $c$ invariant. The *special* principle is restricted to uniform relative translation—accelerated frames are not yet equivalent."
+            },
+            {
+              "type": "context",
+              "body": "This 1916 memoir (*Ann. Phys.* **49**, 769–822) is Einstein's definitive presentation after the November 1915 field equations. Methuen reprint: Perrett & Jeffery 1923."
+            },
+            {
+              "type": "forward",
+              "body": "General relativity will extend equivalence to *arbitrary* coordinate systems (including accelerated ones), with gravity as spacetime geometry."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "§1 ¶3",
+          "left": [
+            "The modification to which the special theory of relativity has subjected the theory of space and time is indeed far-reaching, but one important point has remained unaffected. For the laws of geometry, even according to the special theory of relativity, are to be interpreted directly as laws relating to the possible relative positions of solid bodies at rest; and, in a more general way, the laws of kinematics are to be interpreted as laws which describe the relations of measuring bodies and clocks. To two selected material points of a stationary rigid body there always corresponds a distance of quite definite length, which is independent of the locality and orientation of the body, and is also independent of the time. To two selected positions of the hands of a clock at rest relatively to the privileged system of reference there always corresponds an interval of time of a definite length, which is independent of place and time. We shall soon see that the general theory of relativity cannot adhere to this simple physical interpretation of space and time."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Programme warning: in SR, rods and clocks still give direct meaning to $\\Delta x$ and $\\Delta t$ in an inertial frame. GR will make those meanings *local* and field-dependent—geometry itself becomes dynamical."
+            },
+            {
+              "type": "check",
+              "body": "In Minkowski spacetime with inertial coordinates, is the proper length of a rod at rest independent of where you place it? What about a clock's proper-time rate?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-a-section-2",
+      "heading": "§ 2. The Need for an Extension of the Postulate of Relativity",
+      "intro": "Mach's critique of absolute rotation, then the elevator/equivalence argument: a uniform gravitational field is locally indistinguishable from accelerated coordinates.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "§2 ¶1 Mach",
+          "left": [
+            "In classical mechanics, and no less in the special theory of relativity, there is an inherent epistemological defect which was, perhaps for the first time, clearly pointed out by Ernst Mach. We will elucidate it by the following example:— Two fluid bodies of the same size and nature hover freely in space at so great a distance from each other and from all other masses that only those gravitational forces need be taken into account which arise from the interaction of different parts of the same body. Let the distance between the two bodies be invariable, and in neither of the bodies let there be any relative movements of the parts with respect to one another. But let either mass, as judged by an observer at rest relatively to the other mass, rotate with constant angular velocity about the line joining the masses. This is a verifiable relative motion of the two bodies. Now let us imagine that each of the bodies has been surveyed by means of measuring instruments at rest relatively to itself, and let the surface of $S_1$ prove to be a sphere, and that of $S_2$ an ellipsoid of revolution. Thereupon we put the question—What is the reason for this difference in the two bodies? No answer can be admitted as epistemologically satisfactory, unless the reason given is an observable fact of experience. The law of causality has not the significance of a statement as to the world of experience, except when observable facts ultimately appear as causes and effects."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Newton's bucket / absolute space: one body is \"really rotating\" relative to absolute space, so it bulges. Mach objected that the cause should be relative to the distant stars (\"Mach's principle\" as later slogan)."
+            },
+            {
+              "type": "why",
+              "body": "If two bodies differ observably (sphere vs ellipsoid) but the *only* relative motion is mutual, blaming a non-observable \"absolute space\" $E_1$ is causally empty."
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "label": "§2 ¶2–3",
+          "left": [
+            "Newtonian mechanics does not give a satisfactory answer to this question. It pronounces as follows:— The laws of mechanics apply to the space $E_1$, in respect to which the body $S_1$ is at rest, but not to the space $E_2$, in respect to which the body $S_2$ is at rest. But the privileged space $E_1$ of Galileo, thus introduced, is a merely factitious cause, and not a thing that can be observed. It is therefore clear that Newton's mechanics does not really satisfy the requirement of causality in the case under consideration, but only apparently does so, since it makes the factitious cause $E_1$ responsible for the observable difference in the bodies $S_1$ and $S_2$.",
+            "The only satisfactory answer must be that the physical system consisting of $S_1$ and $S_2$ reveals within itself no imaginable cause to which the differing behaviour of $S_1$ and $S_2$ can be referred. The cause must therefore lie outside this system. We have to take it that the general laws of motion, which in particular determine the shapes of $S_1$ and $S_2$, must be such that the mechanical behaviour of $S_1$ and $S_2$ is partly conditioned, in quite essential respects, by distant masses which we have not included in the system under consideration. These distant masses and their motions relative to $S_1$ and $S_2$ must then be regarded as the seat of the causes (which must be susceptible to observation) of the different behaviour of our two bodies $S_1$ and $S_2$. They take over the rôle of the factitious cause $E_1$. Of all imaginable spaces $E_1$, $E_2$, etc., in any kind of motion relatively to one another, there is none which we may look upon as privileged *a priori* without reviving the above-mentioned epistemological objection. The laws of physics must be of such a nature that they apply to systems of reference in any kind of motion. Along this road we arrive at an extension of the postulate of relativity."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Conclusion Einstein wants: no *a priori* privileged frames—laws must hold for reference systems in *any* motion. That is the general principle of relativity (as a methodological demand)."
+            },
+            {
+              "type": "forward",
+              "body": "How much of \"Mach's principle\" GR actually satisfies remains debated; the operational core that survives is general covariance plus dynamical spacetime."
+            },
+            {
+              "type": "context",
+              "body": "Methuen footnote: an answer may be epistemologically tidy yet physically wrong if it conflicts with other experience."
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "§2 ¶4–5 equivalence",
+          "left": [
+            "In addition to this weighty argument from the theory of knowledge, there is a well-known physical fact which favours an extension of the theory of relativity. Let $K$ be a Galilean system of reference, i.e. a system relatively to which (at least in the four-dimensional region under consideration) a mass, sufficiently distant from other masses, is moving with uniform motion in a straight line. Let $K'$ be a second system of reference which is moving relatively to $K$ in uniformly accelerated translation. Then, relatively to $K'$, a mass sufficiently distant from other masses would have an accelerated motion such that its acceleration and direction of acceleration are independent of the material composition and physical state of the mass.",
+            "Does this permit an observer at rest relatively to $K'$ to infer that he is on a \"really\" accelerated system of reference? The answer is in the negative; for the above-mentioned relation of freely movable masses to $K'$ may be interpreted equally well in the following way. The system of reference $K'$ is unaccelerated, but the space-time territory in question is under the sway of a gravitational field, which generates the accelerated motion of the bodies relatively to $K'$.",
+            "This view is made possible for us by the teaching of experience as to the existence of a field of force, namely, the gravitational field, which possesses the remarkable property of imparting the same acceleration to all bodies. The mechanical behaviour of bodies relatively to $K'$ is the same as presents itself to experience in the case of systems which we are wont to regard as \"stationary\" or as \"privileged.\" Therefore, from the physical standpoint, the assumption readily suggests itself that the systems $K$ and $K'$ may both with equal right be looked upon as \"stationary,\" that is to say, they have an equal title as systems of reference for the physical description of phenomena."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Equivalence principle",
+              "body": "**Weak EP:** inertial mass $=$ gravitational mass $\\Rightarrow$ free-fall acceleration independent of composition (Eötvös). **Einstein EP:** locally, a uniform gravitational field is indistinguishable from uniform acceleration of the lab—physics in a freely falling cabin is special-relativistic (no gravity)."
+            },
+            {
+              "type": "why",
+              "body": "This is the *physical* reason to generalize relativity: gravity can be \"produced\" by a change of coordinates, so gravity and inertia are aspects of one structure."
+            },
+            {
+              "type": "check",
+              "body": "In $K'$, every free mass accelerates at the same $\\mathbf{a}$. How does that mimic a uniform $\\mathbf{g}=-\\mathbf{a}$ gravitational field?"
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "§2 ¶6 light",
+          "left": [
+            "It will be seen from these reflexions that in pursuing the general theory of relativity we shall be led to a theory of gravitation, since we are able to \"produce\" a gravitational field merely by changing the system of co-ordinates. It will also be obvious that the principle of the constancy of the velocity of light *in vacuo* must be modified, since we easily recognize that the path of a ray of light with respect to $K'$ must in general be curvilinear, if with respect to $K$ light is propagated in a straight line with a definite constant velocity."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Light bending in an accelerated frame (and hence in gravity) is foreshadowed here; §22 computes $1.7''$ at the Sun—modern value $\\approx 1.75''$."
+            },
+            {
+              "type": "notation",
+              "body": "Locally, $c$ is still the invariant speed; globally, coordinate speed and ray paths need not be \"straight at constant $c$\" in non-inertial / curved coordinates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-a-section-3",
+      "heading": "§ 3. The Space-Time Continuum. Requirement of General Co-Variance",
+      "intro": "Rotating-disk thought experiment: Euclidean geometry and universal time fail in $K'$. Conclusion: laws must be generally covariant.",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "§3 ¶1–2",
+          "left": [
+            "In classical mechanics, as well as in the special theory of relativity, the co-ordinates of space and time have a direct physical meaning. To say that a point-event has the $x_1$ co-ordinate $x_1$ means that the projection of the point-event on the axis of $x_1$, determined by rigid rods and in accordance with the rules of Euclidean geometry, is obtained by measuring off a given rod (the unit of length) $x_1$ times from the origin of co-ordinates along the axis of $X_1$. To say that a point-event has the $x_4$ co-ordinate $x_4=t$, means that a standard clock, made to measure time in a definite unit period, and which is stationary relatively to the system of co-ordinates and practically coincident in space with the point-event, will have measured off $x_4=t$ periods at the occurrence of the event.",
+            "This view of space and time has always been in the minds of physicists, even if, as a rule, they have been unconscious of it. This is clear from the part which these concepts play in physical measurements; it must also have underlain the reader's reflexions on the preceding paragraph (§ 2) for him to connect any meaning with what he there read. But we shall now show that we must put it aside and replace it by a more general view, in order to be able to carry through the postulate of general relativity, if the special theory of relativity applies to the special case of the absence of a gravitational field."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Direct rod/clock reading of coordinates works in inertial SR. Accelerated / gravitational situations break that operational story—coordinates become labels, and the metric carries the measurable geometry."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "§3 ¶3 rotating disk",
+          "left": [
+            "In a space which is free of gravitational fields we introduce a Galilean system of reference $K(x,y,z,t)$, and also a system of co-ordinates $K'(x',y',z',t')$ in uniform rotation relatively to $K$. Let the origins of both systems, as well as their axes of $Z$, permanently coincide. We shall show that for a space-time measurement in the system $K'$ the above definition of the physical meaning of lengths and times cannot be maintained. For reasons of symmetry it is clear that a circle around the origin in the $X$, $Y$ plane of $K$ may at the same time be regarded as a circle in the $X'$, $Y'$ plane of $K'$. We suppose that the circumference and diameter of this circle have been measured with a unit measure infinitely small compared with the radius, and that we have the quotient of the two results. If this experiment were performed with a measuring-rod at rest relatively to the Galilean system $K$, the quotient would be $\\pi$. With a measuring-rod at rest relatively to $K'$, the quotient would be greater than $\\pi$. This is readily understood if we envisage the whole process of measuring from the stationary system $K$, and take into consideration that the measuring-rod applied to the periphery undergoes a Lorentzian contraction, while the one applied along the radius does not. Hence Euclidean geometry does not apply to $K'$. The notion of co-ordinates defined above, which presupposes the validity of Euclidean geometry, therefore breaks down in relation to the system $K'$. So, too, we are unable to introduce a time corresponding to physical requirements in $K'$, indicated by clocks at rest relatively to $K'$. To convince ourselves of this impossibility, let us imagine two clocks of identical constitution placed, one at the origin of co-ordinates, and the other at the circumference of the circle, and both envisaged from the stationary system $K$. By a familiar result of the special theory of relativity, the clock at the circumference—judged from $K$—goes more slowly than the other, because the former is in motion and the latter at rest. An observer at the common origin of co-ordinates, capable of observing the clock at the circumference by means of light, would therefore see it lagging behind the clock beside him. As he will not make up his mind to let the velocity of light along the path in question depend explicitly on the time, he will interpret his observations as showing that the clock at the circumference \"really\" goes more slowly than the clock at the origin. So he will be obliged to define time in such a way that the rate of a clock depends upon where the clock may be."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Rotating disk (sketch)",
+              "body": "From $K$: tangential rods are length-contracted, radial rods are not $\\Rightarrow$ measured $C/D>\\pi$ in $K'$. Circumferential clocks move at $v=\\omega r$ $\\Rightarrow$ they run slow relative to the centre. So neither global Euclidean geometry nor a single synchronized time works in rotating coordinates."
+            },
+            {
+              "type": "context",
+              "body": "The \"Ehrenfest paradox\" / rotating-disk discussion was a live issue 1909–1916; Einstein uses it to motivate dropping rigid global coordinates."
+            },
+            {
+              "type": "check",
+              "body": "Why does Lorentz contraction affect the circumference measurement but not the radius measurement, as judged from $K$?"
+            }
+          ]
+        },
+        {
+          "id": "s3-3",
+          "label": "§3 ¶4–6 covariance",
+          "left": [
+            "We therefore reach this result: In the general theory of relativity, space and time cannot be defined in such a way that differences of the spatial co-ordinates can be directly measured by the unit measuring-rod, or differences in the time co-ordinate by a standard clock.",
+            "The method hitherto employed for laying co-ordinates into the space-time continuum in a definite manner thus breaks down, and there seems to be no other way which would allow us to adapt systems of co-ordinates to the four-dimensional universe so that we might expect from their application a particularly simple formulation of the laws of nature. So there is nothing for it but to regard all imaginable systems of co-ordinates, on principle, as equally suitable for the description of nature. This comes to requiring that:—",
+            "The general laws of nature are to be expressed by equations which hold good for all systems of co-ordinates, that is, are co-variant with respect to any substitutions whatever (generally co-variant).",
+            "It is clear that a physical theory which satisfies this postulate will also be suitable for the general postulate of relativity. For the sum of all substitutions in any case includes those which correspond to all relative motions of three-dimensional systems of co-ordinates. That this requirement of general co-variance, which takes away from space and time the last remnant of physical objectivity, is a natural one, will be seen from the following reflexion. All our space-time verifications invariably amount to a determination of space-time coincidences. If, for example, events consisted merely in the motion of material points, then ultimately nothing would be observable but the meetings of two or more of these points. Moreover, the results of our measurings are nothing but verifications of such meetings of the material points of our measuring instruments with other material points, coincidences between the hands of a clock and points on the clock dial, and observed point-events happening at the same place at the same time."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**General covariance:** if $x^\\mu\\mapsto x'^\\mu(x)$, the field equations keep the same form. Observables are coincidence invariants (and scalar/tensor contractions), not raw coordinate values."
+            },
+            {
+              "type": "why",
+              "body": "Why covariance? Because only spacetime *coincidences* are directly observable; coordinates are a bookkeeping device. Preferring one chart *a priori* would reintroduce a factitious absolute structure."
+            },
+            {
+              "type": "context",
+              "body": "Kretschmann (1917) later argued that *any* theory can be rewritten in generally covariant form; the physical content is that gravity is the metric/connection, not covariance alone. Einstein's own emphasis evolved, but the 1916 rhetoric is as here."
+            }
+          ]
+        },
+        {
+          "id": "s3-4",
+          "label": "§3 ¶7",
+          "left": [
+            "The introduction of a system of reference serves no other purpose than to facilitate the description of the totality of such coincidences. We allot to the universe four space-time variables $x_1$, $x_2$, $x_3$, $x_4$, in such a way that for every point-event there is a corresponding system of values of the variables $x_1\\ldots x_4$. To two coincident point-events there corresponds one system of values of the variables $x_1\\ldots x_4$, i.e. coincidence is characterized by the identity of the co-ordinates. If, in place of the variables $x_1\\ldots x_4$, we introduce functions of them, $x'_1$, $x'_2$, $x'_3$, $x'_4$, as a new system of co-ordinates, so that the systems of values are made to correspond to one another without ambiguity, the equality of all four co-ordinates in the new system will also serve as an expression for the space-time coincidence of the two point-events. As all our physical experience can be ultimately reduced to such coincidences, there is no immediate reason for preferring certain systems of co-ordinates to others, that is to say, we arrive at the requirement of general co-variance."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Modern differential geometry: spacetime is a manifold; charts are local coordinates; physics is written in tensor (or spinor, etc.) language so it is chart-independent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-a-section-4",
+      "heading": "§ 4. The Relation of the Four Co-ordinates to Measurement in Space and Time",
+      "intro": "Local inertial frames, the line element $ds^2$, and $g_{\\mu\\nu}$ as the gravitational potentials.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "§4 ¶1–2 local SR",
+          "left": [
+            "It is not my purpose in this discussion to represent the general theory of relativity as a system that is as simple and logical as possible, and with the minimum number of axioms; but my main object is to develop this theory in such a way that the reader will feel that the path we have entered upon is psychologically the natural one, and that the underlying assumptions will seem to have the highest possible degree of security. With this aim in view let it now be granted that:—",
+            "For infinitely small four-dimensional regions the theory of relativity in the restricted sense is appropriate, if the co-ordinates are suitably chosen.",
+            "For this purpose we must choose the acceleration of the infinitely small (\"local\") system of co-ordinates so that no gravitational field occurs; this is possible for an infinitely small region. Let $X_1$, $X_2$, $X_3$, be the co-ordinates of space, and $X_4$ the appertaining co-ordinate of time measured in the appropriate unit. If a rigid rod is imagined to be given as the unit measure, the co-ordinates, with a given orientation of the system of co-ordinates, have a direct physical meaning in the sense of the special theory of relativity. By the special theory of relativity the expression $$ds^2=-dX_1^2-dX_2^2-dX_3^2+dX_4^2\\qquad(1)$$ then has a value which is independent of the orientation of the local system of co-ordinates, and is ascertainable by measurements of space and time. The magnitude of the linear element pertaining to points of the four-dimensional continuum in infinite proximity, we call $ds$. If the $ds$ belonging to the element $dX_1\\ldots dX_4$ is positive, we follow Minkowski in calling it time-like; if it is negative, we call it space-like."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Signature warning",
+              "body": "Einstein (1916) uses **mostly-minus** with $c=1$: $$\\eta_{\\mu\\nu}=\\mathrm{diag}(-1,-1,-1,+1),$$ time-like $ds^2>0$. Many modern GR texts use **mostly-plus** $\\mathrm{diag}(-1,+1,+1,+1)$ (or the reverse overall sign) and call time-like intervals negative. Magnitudes and physics agree; index gymnastics and the sign of $R_{\\mu\\nu}$ conventions can differ—always check the book's signature."
+            },
+            {
+              "type": "why",
+              "body": "Locally freely falling frames recover SR: that is the Einstein equivalence principle in geometric form."
+            },
+            {
+              "type": "context",
+              "body": "Methuen footnote: choose the time unit so local light speed equals unity."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "§4 ¶3–4 metric",
+          "left": [
+            "To the \"linear element\" in question, or to the two infinitely proximate point-events, there will also correspond definite differentials $dx_1\\ldots dx_4$ of the four-dimensional co-ordinates of any chosen system of reference. If this system, as well as the \"local\" system, is given for the region under consideration, the $dX_\\nu$ will allow themselves to be represented here by definite linear homogeneous expressions of the $dx_\\sigma$:— $$dX_\\nu=\\sum_\\sigma \\alpha_{\\nu\\sigma}\\,dx_\\sigma.\\qquad(2)$$ Inserting these expressions in (1), we obtain $$ds^2=\\sum_{\\tau\\sigma}g_{\\sigma\\tau}\\,dx_\\sigma\\,dx_\\tau.\\qquad(3)$$ where the $g_{\\sigma\\tau}$ will be functions of the $x_\\sigma$. These can no longer be dependent on the orientation and the state of motion of the \"local\" system of co-ordinates, for $ds^2$ is a quantity ascertainable by rod-clock measurement of point-events infinitely proximate in space-time, and defined independently of any particular choice of co-ordinates. The $g_{\\sigma\\tau}$ are to be chosen here so that $g_{\\sigma\\tau}=g_{\\tau\\sigma}$; the summation is to extend over all values of $\\sigma$ and $\\tau$, so that the sum consists of $4\\times 4$ terms, of which twelve are equal in pairs."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern: $$ds^2=g_{\\mu\\nu}(x)\\,dx^\\mu dx^\\nu,$$ with $g_{\\mu\\nu}=g_{\\nu\\mu}$ (10 independent components). Einstein still writes explicit $\\sum$; from §5 he adopts the Einstein summation convention."
+            },
+            {
+              "type": "derivation",
+              "body": "Local orthonormal coframe $dX^a=e^a_{\\ \\mu}dx^\\mu$ pulls Minkowski $\\eta_{ab}$ back to $g_{\\mu\\nu}=\\eta_{ab}e^a_{\\ \\mu}e^b_{\\ \\nu}$."
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "§4 ¶5–7 gravity as g",
+          "left": [
+            "The case of the ordinary theory of relativity arises out of the case here considered, if it is possible, by reason of the particular relations of the $g_{\\mu\\nu}$ in a finite region, to choose the system of reference in the finite region in such a way that the $g_{\\mu\\nu}$ assume the constant values $$\\begin{pmatrix}-1&0&0&0\\\\0&-1&0&0\\\\0&0&-1&0\\\\0&0&0&+1\\end{pmatrix}.\\qquad(4)$$ We shall find hereafter that the choice of such co-ordinates is, in general, not possible for a finite region.",
+            "From the considerations of § 2 and § 3 it follows that the quantities $g_{\\mu\\nu}$ are to be regarded from the physical standpoint as the quantities which describe the gravitational field in relation to the chosen system of reference. For, if we now assume the special theory of relativity to apply to a certain four-dimensional region with the co-ordinates properly chosen, then the $g_{\\mu\\nu}$ have the values given in (4). A free material point then moves, relatively to this system, with uniform motion in a straight line. Then if we introduce new space-time co-ordinates $x_1,x_2,x_3,x_4$ by means of any substitution we choose, the $g_{\\mu\\nu}$ in this new system will no longer be constants, but functions of space and time. At the same time the motion of the free material point will present itself in the new co-ordinates as a curvilinear non-uniform motion, and the law of this motion will be independent of the nature of the moving particle. We shall therefore interpret this motion as a motion under the influence of a gravitational field. We thus find the occurrence of a gravitational field connected with a space-time variability of the $g_{\\mu\\nu}$. So, too, in the general case, when we are no longer able by a suitable choice of co-ordinates to apply the special theory of relativity to a finite region, we shall hold fast to the view that the $g_{\\mu\\nu}$ describe the gravitational field.",
+            "Thus, according to the general theory of relativity, gravitation occupies an exceptional position with regard to other forces, particularly the electromagnetic forces, since the ten functions representing the gravitational field at the same time define the metrical properties of the space measured."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Gravity = metric:** $g_{\\mu\\nu}$ are both potentials for gravity and the spacetime metric. Flat spacetime $\\Leftrightarrow$ coordinates exist with $g_{\\mu\\nu}=\\eta_{\\mu\\nu}$ throughout a finite region (vanishing Riemann tensor—§12)."
+            },
+            {
+              "type": "why",
+              "body": "Changing coordinates can \"create\" Christoffel symbols and apparent gravitational forces—consistent with equivalence. True curvature cannot be transformed away globally."
+            },
+            {
+              "type": "forward",
+              "body": "This is why GR geometrizes gravity uniquely among classical forces: the same $g_{\\mu\\nu}$ that set clocks and rods also govern free fall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-b-intro-section-5",
+      "heading": "B. Mathematical Aids — § 5. Contravariant and Covariant Four-vectors",
+      "intro": "Tensor calculus programme: tensors transform linearly and homogeneously, so \"$T^{\\ldots}=0$\" is generally covariant. §5 introduces vectors and the summation convention.",
+      "blocks": [
+        {
+          "id": "b-intro",
+          "label": "B ¶ programme",
+          "left": [
+            "Having seen in the foregoing that the general postulate of relativity leads to the requirement that the equations of physics shall be covariant in the face of any substitution of the co-ordinates $x_1\\ldots x_4$, we have to consider how such generally covariant equations can be found. We now turn to this purely mathematical task, and we shall find that in its solution a fundamental rôle is played by the invariant $ds$ given in equation (3), which, borrowing from Gauss's theory of surfaces, we have called the \"linear element.\"",
+            "The fundamental idea of this general theory of covariants is the following:— Let certain things (\"tensors\") be defined with respect to any system of co-ordinates by a number of functions of the co-ordinates, called the \"components\" of the tensor. There are then certain rules by which these components can be calculated for a new system of co-ordinates, if they are known for the original system of co-ordinates, and if the transformation connecting the two systems is known. The things hereafter called tensors are further characterized by the fact that the equations of transformation for their components are linear and homogeneous. Accordingly, all the components in the new system vanish, if they all vanish in the original system. If, therefore, a law of nature is expressed by equating all the components of a tensor to zero, it is generally covariant. By examining the laws of the formation of tensors, we acquire the means of formulating generally covariant laws."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Strategy: build generally covariant laws by writing tensor equations. Vanishing of all components is chart-independent precisely because the transformation law is linear and homogeneous."
+            },
+            {
+              "type": "context",
+              "body": "Einstein credits the absolute differential calculus of Ricci and Levi-Civita (and Grossmann's earlier collaboration)."
+            }
+          ]
+        },
+        {
+          "id": "s5-1",
+          "label": "§5 vectors",
+          "left": [
+            "Contravariant Four-vectors.—The linear element is defined by the four \"components\" $dx_\\nu$, for which the law of transformation is expressed by the equation $$dx'^\\sigma=\\sum_\\nu\\frac{\\partial x'^\\sigma}{\\partial x_\\nu}\\,dx_\\nu.\\qquad(5)$$ The $dx'_\\sigma$ are expressed as linear and homogeneous functions of the $dx_\\nu$. Hence we may look upon these co-ordinate differentials as the components of a \"tensor\" of the particular kind which we call a contravariant four-vector. Any thing which is defined relatively to the system of co-ordinates by four quantities $A^\\nu$, and which is transformed by the same law $$A'^\\sigma=\\sum_\\nu\\frac{\\partial x'^\\sigma}{\\partial x_\\nu}A^\\nu,\\qquad(5\\mathrm{a})$$ we also call a contravariant four-vector.",
+            "Covariant Four-vectors.—We call four quantities $A_\\nu$ the components of a covariant four-vector, if for any arbitrary choice of the contravariant four-vector $B^\\nu$ $$\\sum_\\nu A_\\nu B^\\nu=\\text{Invariant}.\\qquad(6)$$ The law of transformation is $$A'_\\sigma=\\sum_\\nu\\frac{\\partial x_\\nu}{\\partial x'^\\sigma}A_\\nu.\\qquad(7)$$",
+            "Note on a Simplified Way of Writing the Expressions.—A glance at the equations of this paragraph shows that there is always a summation with respect to the indices which occur twice under a sign of summation (e.g. the index $\\nu$ in (5)), and only with respect to indices which occur twice. It is therefore possible, without loss of clearness, to omit the sign of summation. In its place we introduce the convention:— If an index occurs twice in one term of an expression, it is always to be summed unless the contrary is expressly stated.",
+            "Following Ricci and Levi-Civita, we denote the contravariant character by placing the index above, the covariant by placing it below."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Contravariant $A^\\mu$; covariant $A_\\mu=g_{\\mu\\nu}A^\\nu$. Duality: $A_\\mu B^\\mu$ is a scalar. Einstein summation: repeated index $\\Rightarrow$ sum over $0\\ldots 3$ (or $1\\ldots 4$ in Einstein's numbering)."
+            },
+            {
+              "type": "check",
+              "body": "From (6) and (5a), derive the covariant transformation law (7)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-b-omit-6-8",
+      "heading": "§§ 6–8 (editorial summary)",
+      "intro": "These sections develop the standard tensor algebra Einstein needs later. Hosted here only as an honest bridge—not as Einstein's continuous wording.",
+      "blocks": [
+        {
+          "id": "omit-6-8",
+          "label": "Editorial note",
+          "left": [
+            "*[§§6–8 omitted in continuous verbatim form: tensor algebra for outer products and contraction; symmetrical and antisymmetrical tensors; multiplication rules; the fundamental tensor $g_{\\mu\\nu}$, its determinant $g$, the reciprocal $g^{\\mu\\nu}$, volume element $\\sqrt{-g}\\,d^4x$, and formation of new tensors by raising/lowering indices — see Methuen/Dover *Principle of Relativity*, roughly pp. 123–131.]*",
+            "Editorial bridge (not Einstein's prose): Einstein defines rank-$n$ tensors by multilinear transformation laws, proves symmetry/antisymmetry are invariant, introduces outer multiplication and contraction, then treats $g_{\\mu\\nu}$ as a symmetric covariant tensor with inverse $g^{\\mu\\nu}$ satisfying $g_{\\mu\\alpha}g^{\\alpha\\nu}=\\delta^\\nu_\\mu$. He discusses $\\sqrt{-g}$ and briefly restricts coordinates so that $\\sqrt{-g}=1$ to simplify later formulae—while insisting that the *laws* are first written in generally covariant form, then specialized."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Standard toolkit: $$g^{\\mu\\alpha}g_{\\alpha\\nu}=\\delta^\\mu_\\nu,\\quad \\sqrt{-g}\\,d^4x\\ \\text{invariant volume}.$$ Raising/lowering: $A^\\mu=g^{\\mu\\nu}A_\\nu$. Gauge $\\sqrt{-g}=1$ is a coordinate condition (unimodular), not a physical restriction."
+            },
+            {
+              "type": "context",
+              "body": "Full algebraic development is in the Methuen volume; skipping it here keeps the reading path on the physically decisive equations (geodesic, curvature, field equations)."
+            }
+          ]
+        },
+        {
+          "id": "s8-selected",
+          "label": "§8 selected (√−g)",
+          "left": [
+            "From the end of Part B's fundamental-tensor discussion (Methuen ~pp. 129–131), Einstein notes that if $-g$ is always finite and positive, it is natural to settle the choice of co-ordinates *a posteriori* so that $\\sqrt{-g}=1$. By such a restriction of the choice of co-ordinates it is possible to achieve an important simplification of the laws of nature. With this choice, only substitutions for which the determinant is unity are permissible.",
+            "But it would be erroneous to believe that this step indicates a partial abandonment of the general postulate of relativity. We do not ask: \"What are the laws of nature which are co-variant in face of all substitutions for which the determinant is unity?\" but our question is: \"What are the generally co-variant laws of nature?\" It is not until we have formulated these that we simplify their expression by a particular choice of the system of reference."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Crucial methodological point: write generally covariant equations first; *then* pick convenient coordinates ($\\sqrt{-g}=1$). Do not confuse a gauge choice with a restriction of the physical principle."
+            },
+            {
+              "type": "notation",
+              "body": "Modern parallel: harmonic/de Donder gauge $\\partial_\\mu(\\sqrt{-g}g^{\\mu\\nu})=0$ is likewise a coordinate condition imposed after the covariant theory is stated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-b-section-9",
+      "heading": "§ 9. The Equation of the Geodetic Line. The Motion of a Particle",
+      "intro": "Free motion = geodesic of $ds$. Christoffel symbols appear as the connection coefficients in the geodesic equation.",
+      "blocks": [
+        {
+          "id": "s9-1",
+          "label": "§9 ¶1–2",
+          "left": [
+            "As the linear element $ds$ is defined independently of the system of co-ordinates, the line drawn between two points $P$ and $P'$ of the four-dimensional continuum in such a way that $\\int ds$ is stationary—a geodetic line—has a meaning which also is independent of the choice of co-ordinates. Its equation is $$\\delta\\int ds=0.\\qquad(20)$$",
+            "Carrying out the variation in the usual way, we obtain from this equation four differential equations which define the geodetic line. If $ds$ does not vanish along the geodetic line we may choose the length of the \"arc\" $s$, measured along the geodetic line, for the parameter. Then one obtains $$\\frac{d^2x_\\mu}{ds^2}+\\Gamma^\\mu_{\\alpha\\beta}\\frac{dx_\\alpha}{ds}\\frac{dx_\\beta}{ds}=0,$$ or, in Einstein's Christoffel notation of 1916, $$\\frac{d^2x_\\tau}{ds^2}+\\{{\\mu\\nu\\atop\\tau}\\}\\frac{dx_\\mu}{ds}\\frac{dx_\\nu}{ds}=0.\\qquad(22)$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern geodesic equation (affine parameter $\\lambda$, often proper time $\\tau$ for massive particles): $$\\frac{d^2x^\\mu}{d\\lambda^2}+\\Gamma^\\mu_{\\alpha\\beta}\\frac{dx^\\alpha}{d\\lambda}\\frac{dx^\\beta}{d\\lambda}=0.$$ Einstein's $\\{{\\mu\\nu\\atop\\tau}\\}$ is the Christoffel symbol of the second kind, today $\\Gamma^\\tau_{\\mu\\nu}$."
+            },
+            {
+              "type": "why",
+              "body": "Equivalence + local SR $\\Rightarrow$ free particles follow locally straight worldlines; the covariant statement is that they follow geodesics of $g_{\\mu\\nu}$."
+            }
+          ]
+        },
+        {
+          "id": "s9-2",
+          "label": "§9 eq. (23) Christoffel",
+          "left": [
+            "where, following Christoffel, we have set $$\\{{\\mu\\nu\\atop\\tau}\\}=g^{\\tau\\alpha}[\\mu\\nu,\\alpha],\\qquad(23)$$ and the Christoffel symbol of the first kind is $$[\\mu\\nu,\\alpha]=\\tfrac{1}{2}\\Bigl(\\frac{\\partial g_{\\mu\\alpha}}{\\partial x_\\nu}+\\frac{\\partial g_{\\nu\\alpha}}{\\partial x_\\mu}-\\frac{\\partial g_{\\mu\\nu}}{\\partial x_\\alpha}\\Bigr).\\qquad(21)$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern: $$\\Gamma^\\sigma_{\\mu\\nu}=\\tfrac{1}{2}g^{\\sigma\\rho}\\bigl(\\partial_\\mu g_{\\nu\\rho}+\\partial_\\nu g_{\\mu\\rho}-\\partial_\\rho g_{\\mu\\nu}\\bigr).$$ Torsion-free, metric-compatible Levi-Civita connection of $g_{\\mu\\nu}$."
+            },
+            {
+              "type": "derivation",
+              "body": "Vary $\\int\\sqrt{g_{\\alpha\\beta}\\dot x^\\alpha\\dot x^\\beta}\\,d\\lambda$ (or $\\int g_{\\alpha\\beta}\\dot x^\\alpha\\dot x^\\beta\\,d\\lambda$ with constraint) to recover (22)–(23)."
+            },
+            {
+              "type": "check",
+              "body": "Show $\\Gamma^\\sigma_{\\mu\\nu}=\\Gamma^\\sigma_{\\nu\\mu}$. How many independent components does $\\Gamma$ have in 4D before using the metric?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-b-omit-10-11",
+      "heading": "§§ 10–11 (editorial summary)",
+      "blocks": [
+        {
+          "id": "omit-10-11",
+          "label": "Editorial note",
+          "left": [
+            "*[§§10–11 omitted in continuous verbatim form: formation of tensors by differentiation (\"extension\" = covariant derivative), divergence and curl identities, and special formulae for the fundamental tensor — see Methuen pp. ~131–140.]*",
+            "Editorial bridge: Using the geodesic equation, Einstein shows that ordinary $\\partial_\\mu$ of a tensor is not a tensor, but the combination with Christoffel symbols—the covariant derivative $\\nabla_\\mu$—is. He constructs divergences of vectors and antisymmetric tensors and records identities for $\\partial g$ in terms of $\\Gamma$ that feed §12 and the field equations."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Covariant derivative on a covector: $$\\nabla_\\nu A_\\mu=\\partial_\\nu A_\\mu-\\Gamma^\\alpha_{\\mu\\nu}A_\\alpha.$$ On the metric, $\\nabla_\\rho g_{\\mu\\nu}=0$ (metric compatibility)."
+            },
+            {
+              "type": "forward",
+              "body": "This is the differential toolkit needed to write generally covariant Maxwell and fluid equations, and to define curvature next."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-b-section-12",
+      "heading": "§ 12. The Riemann–Christoffel Tensor",
+      "intro": "The curvature tensor built from $g_{\\mu\\nu}$ alone; its contraction is the Ricci tensor that enters the vacuum field equations.",
+      "blocks": [
+        {
+          "id": "s12-1",
+          "label": "§12 ¶1–2",
+          "left": [
+            "We now seek the tensor which can be obtained from the fundamental tensor alone, by differentiation. At first sight the solution seems obvious. We place the fundamental tensor $g_{\\mu\\nu}$ in the extension formula instead of any given tensor and thus have a new tensor, namely, the extension of the fundamental tensor. But we easily convince ourselves that this extension vanishes identically. We reach our goal, however, by forming the difference of second covariant derivatives of an arbitrary vector $A_\\mu$: $$A_{\\mu\\sigma\\tau}-A_{\\mu\\tau\\sigma}=R^\\rho_{\\ \\mu\\sigma\\tau}A_\\rho,\\qquad(42)$$ where the Riemann–Christoffel tensor is $$R^\\rho_{\\ \\mu\\sigma\\tau}=\\partial_\\sigma\\Gamma^\\rho_{\\mu\\tau}-\\partial_\\tau\\Gamma^\\rho_{\\mu\\sigma}+\\Gamma^\\rho_{\\alpha\\sigma}\\Gamma^\\alpha_{\\mu\\tau}-\\Gamma^\\rho_{\\alpha\\tau}\\Gamma^\\alpha_{\\mu\\sigma}\\qquad(43)$$ (indices as in modern form; Einstein's 1916 placement of indices matches this content)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Riemann tensor measures non-commutativity of $\\nabla_\\sigma\\nabla_\\tau$ on vectors—i.e. tidal geodesic deviation. Sign conventions for $R^\\rho_{\\ \\mu\\sigma\\tau}$ vary; Einstein's contraction below must stay consistent with his field equations."
+            },
+            {
+              "type": "why",
+              "body": "You cannot build a nontrivial tensor from $g$ and first derivatives alone in a way that vanishes in inertial coordinates; curvature needs second derivatives (Riemann)."
+            }
+          ]
+        },
+        {
+          "id": "s12-2",
+          "label": "§12 ¶3–4 Ricci",
+          "left": [
+            "The essential feature of the result is that on the right side of (42) the $A_\\rho$ occur alone, without their derivatives. From the tensor character of $A_{\\mu\\sigma\\tau}-A_{\\mu\\tau\\sigma}$ in conjunction with the fact that $A_\\rho$ is an arbitrary vector, it follows that $R^\\rho_{\\ \\mu\\sigma\\tau}$ is a tensor (the Riemann–Christoffel tensor).",
+            "The mathematical importance of this tensor is as follows: If the continuum is of such a nature that there is a co-ordinate system with reference to which the $g_{\\mu\\nu}$ are constants, then all the $R^\\rho_{\\ \\mu\\sigma\\tau}$ vanish. If we choose any new system of co-ordinates in place of the original ones, the $g_{\\mu\\nu}$ referred thereto will not be constants, but in consequence of its tensor nature, the transformed components of $R^\\rho_{\\ \\mu\\sigma\\tau}$ will still vanish in the new system. Thus the vanishing of the Riemann tensor is a necessary condition that, by an appropriate choice of the system of reference, the $g_{\\mu\\nu}$ may be constants. In our problem this corresponds to the case in which, with a suitable choice of the system of reference, the special theory of relativity holds good for a finite region of the continuum.",
+            "Contracting (43) with respect to the indices $\\tau$ and $\\rho$ we obtain the covariant tensor of second rank $$R_{\\mu\\nu}=R^\\alpha_{\\ \\mu\\nu\\alpha}=-\\partial_\\alpha\\Gamma^\\alpha_{\\mu\\nu}+\\partial_\\nu\\Gamma^\\alpha_{\\mu\\alpha}+\\Gamma^\\alpha_{\\mu\\beta}\\Gamma^\\beta_{\\nu\\alpha}-\\Gamma^\\alpha_{\\mu\\nu}\\Gamma^\\beta_{\\alpha\\beta}\\qquad(44)$$ (schematic modern transcription of Einstein's $G_{\\mu\\nu}$ / $R_{\\mu\\nu}$ split in the paper)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Ricci tensor** $R_{\\mu\\nu}=R^\\alpha_{\\ \\mu\\nu\\alpha}$ (index order conventions vary). **Ricci scalar** $R=g^{\\mu\\nu}R_{\\mu\\nu}$. Flat spacetime $\\Leftrightarrow$ $R^\\rho_{\\ \\mu\\sigma\\tau}=0$ (locally Minkowski in finite regions)."
+            },
+            {
+              "type": "forward",
+              "body": "Vacuum field equations will set a contraction of Riemann (Ricci) to zero—not the full Riemann, which would forbid genuine gravitational fields."
+            },
+            {
+              "type": "context",
+              "body": "Einstein notes he will often use $\\sqrt{-g}=1$ so some terms drop, simplifying $R_{\\mu\\nu}$ for later calculations."
+            }
+          ]
+        },
+        {
+          "id": "s12-3",
+          "label": "§12 coordinate note",
+          "left": [
+            "Note on the Choice of Co-ordinates.—It has already been observed in § 8 that the choice of co-ordinates may with advantage be made so that $\\sqrt{-g}=1$. A glance at the equations obtained in the last two sections shows that by such a choice the laws of formation of tensors undergo an important simplification. This applies particularly to the Riemann tensor, which plays a fundamental part in the theory to be set forth. For this specialization of the choice of co-ordinates brings about the vanishing of certain terms, so that the contracted curvature tensor reduces to a simpler expression.",
+            "On this account I shall hereafter give all relations in the simplified form which this specialization of the choice of co-ordinates brings with it. It will then be an easy matter to revert to the generally covariant equations, if this seems desirable in a special case."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Unimodular gauge $\\sqrt{-g}=1$ (often written $\\det(g_{\\mu\\nu})=-1$) is a coordinate condition. Modern treatments usually keep $\\sqrt{-g}$ explicit and restore full covariance at every step; the physics is unchanged."
+            },
+            {
+              "type": "why",
+              "body": "Einstein simplifies bookkeeping for §§13–17; he emphasizes this is *not* abandoning general covariance—only specializing charts after writing covariant laws."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-c-section-13",
+      "heading": "C. Theory of the Gravitational Field — § 13. Equations of Motion. Field Components of Gravitation",
+      "intro": "Free fall is geodesic motion; the Christoffel symbols are identified as the gravitational field strength.",
+      "blocks": [
+        {
+          "id": "s13-1",
+          "label": "§13",
+          "left": [
+            "A freely movable body not subjected to external forces moves, according to the special theory of relativity, in a straight line and uniformly. This is also the case, according to the general theory of relativity, for a part of four-dimensional space in which the system of co-ordinates $K_0$ may be, and is, so chosen that they have the special constant values given in (4).",
+            "If we consider precisely this movement from any chosen system of co-ordinates $K_1$, the body, observed from $K_1$, moves, according to the considerations in § 2, in a gravitational field. The law of motion with respect to $K_1$ results without difficulty from the following consideration. With respect to $K_0$, the law of motion corresponds to a four-dimensional straight line, i.e. to a geodetic line. Now since the geodetic line is defined independently of the system of reference, its equations will also be the equation of motion of the material point with respect to $K_1$. If we set $$\\Gamma^\\tau_{\\mu\\nu}=-\\{{\\mu\\nu\\atop\\tau}\\}\\qquad(45)$$ the equation of the motion of the point with respect to $K_1$ becomes $$\\frac{d^2x_\\tau}{ds^2}=\\Gamma^\\tau_{\\mu\\nu}\\frac{dx_\\mu}{ds}\\frac{dx_\\nu}{ds}.\\qquad(46)$$",
+            "We now make the assumption, which readily suggests itself, that this covariant system of equations also defines the motion of the point in the gravitational field in the case when there is no system of reference $K_0$ with respect to which the special theory of relativity holds good in a finite region.",
+            "If the $\\Gamma^\\tau_{\\mu\\nu}$ vanish, then the point moves uniformly in a straight line. These quantities therefore condition the deviation of the motion from uniformity. They are the components of the gravitational field."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Caution: Einstein's $\\Gamma$ in (45) is defined as *minus* his Christoffel $\\{{\\mu\\nu\\atop\\tau}\\}$, so (46) looks like $\\ddot x=\\Gamma\\dot x\\dot x$ with that sign convention. Modern texts usually write $$\\frac{D^2x^\\mu}{d\\tau^2}=0\\quad\\Leftrightarrow\\quad \\ddot x^\\mu+\\Gamma^\\mu_{\\alpha\\beta}\\dot x^\\alpha\\dot x^\\beta=0$$ with $\\Gamma=$ Christoffel (second kind)."
+            },
+            {
+              "type": "why",
+              "body": "Identifying $\\Gamma$ as \"gravitational field strength\" makes the equivalence principle precise: field $\\Leftrightarrow$ connection; true gravity waves/tides live in Riemann."
+            },
+            {
+              "type": "check",
+              "body": "In Newtonian language, $\\mathbf{g}=-\\nabla\\Phi$ is analogous to $\\Gamma$. What is the analogue of tidal matrix $\\partial_i\\partial_j\\Phi$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-c-section-14",
+      "heading": "§ 14. The Field Equations of Gravitation in the Absence of Matter",
+      "blocks": [
+        {
+          "id": "s14-1",
+          "label": "§14 ¶1–3",
+          "left": [
+            "We make a distinction hereafter between \"gravitational field\" and \"matter\" in this way, that we denote everything but the gravitational field as \"matter.\" Our use of the word therefore includes not only matter in the ordinary sense, but the electromagnetic field as well.",
+            "Our next task is to find the field equations of gravitation in the absence of matter. Here we again apply the method employed in the preceding paragraph in formulating the equations of motion of the material point. A special case in which the required equations must in any case be satisfied is that of the special theory of relativity, in which the $g_{\\mu\\nu}$ have certain constant values. Relatively to this system all the components of the Riemann tensor defined in (43) vanish. For the space under consideration they then vanish also in any other system of co-ordinates.",
+            "Thus the required equations of the matter-free gravitational field must in any case be satisfied if all $R^\\rho_{\\ \\mu\\sigma\\tau}$ vanish. But this condition goes too far. For it is clear that, e.g., the gravitational field generated by a material point in its environment certainly cannot be \"transformed away\" by any choice of the system of co-ordinates, i.e. it cannot be transformed to the case of constant $g_{\\mu\\nu}$.",
+            "This prompts us to require for the matter-free gravitational field that the symmetrical tensor $R_{\\mu\\nu}$ derived from the tensor $R^\\rho_{\\ \\mu\\sigma\\tau}$ shall vanish. Thus we obtain ten equations for the ten quantities $g_{\\mu\\nu}$, which are satisfied in the special case of the vanishing of all $R^\\rho_{\\ \\mu\\sigma\\tau}$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Vacuum Einstein equations** (modern, no cosmological constant): $$R_{\\mu\\nu}=0\\quad\\Leftrightarrow\\quad G_{\\mu\\nu}=0,$$ where $G_{\\mu\\nu}=R_{\\mu\\nu}-\\tfrac12 R g_{\\mu\\nu}$. Full Riemann $=0$ would be flat spacetime; Ricci $=0$ still allows gravitational waves and Schwarzschild exterior."
+            },
+            {
+              "type": "why",
+              "body": "Requiring $R_{\\mu\\nu\\rho\\sigma}=0$ forbids real gravity outside matter. Contracting to Ricci leaves the right number of equations for $g_{\\mu\\nu}$ (modulo diffeomorphisms)."
+            }
+          ]
+        },
+        {
+          "id": "s14-1b",
+          "label": "§14 vacuum eqs",
+          "left": [
+            "With the choice which we have made of a system of co-ordinates, and taking (44) into consideration, the equations for the matter-free field are $$R_{\\mu\\nu}=\\partial_\\alpha\\Gamma^\\alpha_{\\mu\\nu}-\\partial_\\nu\\Gamma^\\alpha_{\\mu\\alpha}+\\Gamma^\\alpha_{\\mu\\beta}\\Gamma^\\beta_{\\nu\\alpha}-\\Gamma^\\alpha_{\\mu\\nu}\\Gamma^\\beta_{\\alpha\\beta}=0$$ (Einstein's (47) in modern Christoffel notation, $\\sqrt{-g}=1$)."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Vacuum: $R_{\\mu\\nu}=0$. Outside a spherical star this is solved by Schwarzschild; in linearized theory it yields gravitational waves on a flat background (with residual gauge freedom)."
+            },
+            {
+              "type": "context",
+              "body": "Einstein's November 1915 papers reached these vacuum equations just before the present memoir's systematic exposition."
+            }
+          ]
+        },
+        {
+          "id": "s14-2",
+          "label": "§14 ¶4–5",
+          "left": [
+            "It must be pointed out that there is only a minimum of arbitrariness in the choice of these equations. For besides $R_{\\mu\\nu}$, there is no tensor of second rank which is formed from the $g_{\\mu\\nu}$ and its derivatives, contains no derivations higher than second, and is linear in these derivatives.",
+            "These equations, which proceed, by the method of pure mathematics, from the requirement of the general theory of relativity, give us, in combination with the equations of motion (46), to a first approximation Newton's law of attraction, and to a second approximation the explanation of the motion of the perihelion of the planet Mercury discovered by Leverrier (as it remains after corrections for perturbation have been made). These facts must, in my opinion, be taken as a convincing proof of the correctness of the theory."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Footnote in the paper: one could also set $R_{\\mu\\nu}-\\lambda g_{\\mu\\nu}=0$; that $\\lambda$ is the cosmological-constant option. Setting the tensor to zero returns $R_{\\mu\\nu}=0$ in vacuum."
+            },
+            {
+              "type": "forward",
+              "body": "Mercury's $43''$/century residual and light deflection (§22) are the classic early tests; modern tests add Shapiro delay, frame dragging, gravitational waves, cosmology."
+            },
+            {
+              "type": "check",
+              "body": "Why \"ten equations for ten $g_{\\mu\\nu}$\" is subtle: diffeomorphism invariance removes 4 degrees of freedom; the Bianchi identities $\\nabla^\\mu G_{\\mu\\nu}=0$ are the consistency conditions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-c-section-15",
+      "heading": "§ 15. Hamiltonian Form; Momentum and Energy (selected)",
+      "intro": "Einstein rewrites the vacuum equations in variational / conservation form. Algebraic middle steps are condensed.",
+      "blocks": [
+        {
+          "id": "s15-1",
+          "label": "§15 selected",
+          "left": [
+            "To show that the field equations correspond to the laws of momentum and energy, it is most convenient to write them in the following Hamiltonian form:— $$\\delta\\int H\\,d\\tau=0,$$ with $H$ built from the $g^{\\mu\\nu}$ and Christoffel symbols (Einstein's (47a); $\\sqrt{-g}=1$), the variations vanishing on the boundary of a finite four-dimensional region.",
+            "*[Detailed variation algebra equating (47a) to the vacuum equations (47), and constructing the gravitational energy \"complex\" $t^\\sigma_\\mu$, is omitted here—see Methuen pp. ~145–148.]*",
+            "The resulting conservation law in coordinates with $\\sqrt{-g}=1$ reads schematically $$\\frac{\\partial}{\\partial x_\\sigma}\\bigl(t^\\sigma_\\mu\\bigr)=0,$$ where $t^\\sigma_\\mu$ are Einstein's \"energy components\" of the gravitational field—**not** a true tensor. Integration over a 3-volume yields the usual flux form of energy–momentum balance for the field alone."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern: Einstein–Hilbert vacuum action $$S[g]=\\frac{c^3}{16\\pi G}\\int R\\sqrt{-g}\\,d^4x$$ yields $G_{\\mu\\nu}=0$. Pseudotensors $t_{\\mu\\nu}$ for gravitational energy are chart-dependent; localizable gravitational energy is subtle (ADM mass, Bondi flux, etc.)."
+            },
+            {
+              "type": "why",
+              "body": "Einstein wants to show vacuum gravity still carries energy–momentum that can gravitate when matter is restored in §16."
+            }
+          ]
+        },
+        {
+          "id": "s15-2",
+          "label": "§15 mixed form",
+          "left": [
+            "Einstein also rewrites the vacuum equations in mixed form by multiplying by $g^{\\sigma\\alpha}$, obtaining an expression schematically equivalent to $$\\frac{\\partial}{\\partial x_\\alpha}\\bigl(\\sqrt{-g}\\,g^{\\sigma\\beta}\\Gamma^\\alpha_{\\mu\\beta}\\bigr)+\\cdots=-\\kappa\\bigl(t^\\sigma_\\mu-\\tfrac12\\delta^\\sigma_\\mu t\\bigr)$$ in the $\\sqrt{-g}=1$ gauge (his (51)). This mixed form is the template into which matter $T^\\sigma_\\mu$ is inserted in § 16."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Think of (51) as a chart-specialized writing of $G^\\sigma_\\mu=0$ (vacuum), ready to become $G^\\sigma_\\mu=\\kappa T^\\sigma_\\mu$ once matter is included—up to Einstein's trace-reversal conventions of 1916."
+            },
+            {
+              "type": "forward",
+              "body": "[[s16-2]] inserts $t+T$ as the source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-c-section-16",
+      "heading": "§ 16. The General Form of the Field Equations of Gravitation",
+      "blocks": [
+        {
+          "id": "s16-1",
+          "label": "§16 ¶1–3",
+          "left": [
+            "The field equations for matter-free space formulated in § 15 are to be compared with the field equation $\\nabla^2\\phi=0$ of Newton's theory. We require the equation corresponding to Poisson's equation $$\\nabla^2\\phi=4\\pi K\\rho,$$ where $\\rho$ denotes the density of matter.",
+            "The special theory of relativity has led to the conclusion that inert mass is nothing more or less than energy, which finds its complete mathematical expression in a symmetrical tensor of second rank, the energy-tensor. Thus in the general theory of relativity we must introduce a corresponding energy-tensor of matter $T^\\sigma_\\mu$, which, like the energy-components of the gravitational field, will have mixed character, but will pertain to a symmetrical covariant tensor.",
+            "The system of equations shows how this energy-tensor (corresponding to the density $\\rho$ in Poisson's equation) is to be introduced into the field equations of gravitation. For if we consider a complete system (e.g. the solar system), the total mass of the system, and therefore its total gravitating action as well, will depend on the total energy of the system, and therefore on the ponderable energy together with the gravitational energy. This will allow itself to be expressed by introducing, in place of the energy-components of the gravitational field alone, the sums $t^\\sigma_\\mu+T^\\sigma_\\mu$ of the energy-components of matter and of gravitational field."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Matter stress–energy $T_{\\mu\\nu}$ (symmetric). Poisson: $\\nabla^2\\Phi=4\\pi G\\rho$ (restore $G$ and conventional $\\Phi$ sign). Relativistic upgrade replaces $\\rho$ by $T_{\\mu\\nu}$."
+            },
+            {
+              "type": "why",
+              "body": "Include gravitational field energy as a source—otherwise the Sun's gravity would not respond to the field's own energy. That demand, plus conservation, selects the Einstein tensor coupling."
+            }
+          ]
+        },
+        {
+          "id": "s16-2",
+          "label": "§16 eqs (52)–(53)",
+          "left": [
+            "Thus one obtains the required general field equations of gravitation. In mixed form (Einstein's (52)), schematically $$G^\\sigma_\\mu=-\\kappa\\bigl(T^\\sigma_\\mu-\\tfrac12\\delta^\\sigma_\\mu T\\bigr)$$ with $T=T^\\alpha_\\alpha$, or equivalently the covariant statement that the Ricci side equals a trace-adjusted multiple of $T_{\\mu\\nu}$. Working back, Einstein writes the form corresponding to his (53): $$R_{\\mu\\nu}=-\\kappa\\bigl(T_{\\mu\\nu}-\\tfrac12 g_{\\mu\\nu}T\\bigr).$$",
+            "It must be admitted that this introduction of the energy-tensor of matter is not justified by the relativity postulate alone. For this reason we have here deduced it from the requirement that the energy of the gravitational field shall act gravitatively in the same way as any other kind of energy. But the strongest reason for the choice of these equations lies in their consequence, that the equations of conservation of momentum and energy hold good for the components of the total energy. This will be shown in § 17."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Modern Einstein equation",
+              "body": "Today one almost always writes $$G_{\\mu\\nu}=R_{\\mu\\nu}-\\tfrac12 R g_{\\mu\\nu}=\\frac{8\\pi G}{c^4}T_{\\mu\\nu}$$ (mostly-plus or mostly-minus: keep $T_{00}\\ge 0$ consistent). Einstein's $\\kappa$ is fixed by the Newtonian limit (§21); with $c=1$, $\\kappa=8\\pi G$ in many modern conventions matching $G_{\\mu\\nu}=\\kappa T_{\\mu\\nu}$. His intermediate mixed form with $T-\\tfrac12\\delta T$ is equivalent after tracing."
+            },
+            {
+              "type": "derivation",
+              "body": "Trace of $R_{\\mu\\nu}=-\\kappa(T_{\\mu\\nu}-\\tfrac12 g_{\\mu\\nu}T)$ gives $R=\\kappa T$ (signature-dependent details aside), hence $G_{\\mu\\nu}=\\kappa T_{\\mu\\nu}$ up to conventional overall factors of $\\kappa$."
+            },
+            {
+              "type": "forward",
+              "body": "Cosmological constant: $G_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=\\kappa T_{\\mu\\nu}$ (Einstein 1917)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-c-section-17",
+      "heading": "§ 17. The Laws of Conservation in the General Case",
+      "blocks": [
+        {
+          "id": "s17-1",
+          "label": "§17",
+          "left": [
+            "Equation (52) may readily be transformed so that the second term on the right-hand side vanishes, yielding a form in which the divergence of the total energy complex of matter plus gravitation vanishes: $$\\frac{\\partial}{\\partial x_\\sigma}\\bigl(T^\\sigma_\\mu+t^\\sigma_\\mu\\bigr)=0.$$",
+            "Thus it results from our field equations of gravitation that the laws of conservation of momentum and energy are satisfied. This may be seen most easily from the consideration which leads to the vacuum identity; except that here, instead of the energy components $t$ of the gravitational field, we have to introduce the totality of the energy components of matter and gravitational field."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern covariant conservation: $$\\nabla_\\mu T^{\\mu\\nu}=0,$$ which follows from $\\nabla_\\mu G^{\\mu\\nu}=0$ (Bianchi) once $G_{\\mu\\nu}=\\kappa T_{\\mu\\nu}$. Einstein's coordinate divergence of $T+t$ is the $\\sqrt{-g}=1$ chart expression of that content plus gravitational pseudotensor bookkeeping."
+            },
+            {
+              "type": "why",
+              "body": "Automatic conservation is the selection principle that picks Einstein's coupling over other second-order candidates."
+            },
+            {
+              "type": "check",
+              "body": "In flat space with Cartesian coordinates, $\\nabla_\\mu T^{\\mu\\nu}=0$ reduces to $\\partial_\\mu T^{\\mu\\nu}=0$. What extra terms appear in curvilinear coordinates?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omit-18-20",
+      "heading": "§§ 18–20 (omitted from this selection)",
+      "blocks": [
+        {
+          "id": "omit-18-20-block",
+          "label": "Editorial note",
+          "left": [
+            "*[§§18–20 omitted: laws of momentum and energy for matter as a consequence of the field equations; the energy-tensor of \"dust\" / incoherent matter; Maxwell's electromagnetic field equations in the presence of gravitation — see Methuen pp. ~149–157.]*",
+            "These sections complete the matter model and show that $\\nabla_\\mu T^{\\mu\\nu}=0$ constrains material motion (for dust: geodesic motion), then write curved-spacetime Maxwell equations compatible with the metric. The classical tests in §§21–22 do not require that electromagnetic detail."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Dust $T^{\\mu\\nu}=\\rho u^\\mu u^\\nu$ plus $\\nabla_\\mu T^{\\mu\\nu}=0$ $\\Rightarrow$ geodesic equation for $u^\\mu$—consistent with §13."
+            },
+            {
+              "type": "context",
+              "body": "Full electromagnetic coupling is in the Methuen reprint; this selected reading jumps to the Newtonian limit and light/perihelion tests."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-d-section-21",
+      "heading": "§ 21. Newton's Theory as a First Approximation",
+      "intro": "Weak-field, slow-motion limit: $g_{44}$ plays the role of the Newtonian potential $\\Phi$, and the field equations reduce to Poisson's equation.",
+      "blocks": [
+        {
+          "id": "s21-1",
+          "label": "§21 ¶1–3",
+          "left": [
+            "As has already been mentioned more than once, the special theory of relativity as a special case of the general theory is characterized by the $g_{\\mu\\nu}$ having the constant values (4). From what has already been said, this means complete neglect of the effects of gravitation. We arrive at a closer approximation to reality by considering the case where the $g_{\\mu\\nu}$ differ from the values of (4) by quantities which are small compared with 1, and neglecting small quantities of second and higher order. (First point of view of approximation.)",
+            "It is further to be assumed that in the space-time territory under consideration the $g_{\\mu\\nu}$, at spatial infinity, with a suitable choice of co-ordinates, tend toward the values (4); i.e. we are considering gravitational fields which may be regarded as generated exclusively by matter in the finite region.",
+            "It might be thought that these approximations must lead us to Newton's theory. But to that end we still need to approximate the fundamental equations from a second point of view. We give our attention to the motion of a material point. If we restrict ourselves to the case which almost exclusively offers itself to our experience, of $v$ being small as compared with the velocity of light, the components $dx_1/ds$, $dx_2/ds$, $dx_3/ds$ are to be treated as small quantities, while $dx_4/ds$, to the second order of small quantities, is equal to one. (Second point of view of approximation.)"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Weak field:** $g_{\\mu\\nu}=\\eta_{\\mu\\nu}+h_{\\mu\\nu}$, $|h|\\ll 1$. **Slow motion:** $v\\ll c$, so $dx^i/ds\\ll 1$, $dx^4/ds\\approx 1$ in Einstein's units."
+            },
+            {
+              "type": "why",
+              "body": "Two expansions are needed: linearize gravity *and* take the non-relativistic particle limit—otherwise you keep post-Newtonian clutter."
+            }
+          ]
+        },
+        {
+          "id": "s21-2",
+          "label": "§21 ¶4–6 Newtonian motion",
+          "left": [
+            "Now we remark that from the first point of view of approximation the magnitudes $\\Gamma$ are all small magnitudes of at least the first order. A glance at (46) thus shows that in this equation, from the second point of view of approximation, we have to consider only terms for which $\\mu=\\nu=4$. Restricting ourselves to terms of lowest order we obtain, with $ds=dx_4=dt$, and for a quasi-static field (matter moving slowly compared with light), $$\\frac{d^2x_\\tau}{dt^2}=-\\tfrac12\\frac{\\partial g_{44}}{\\partial x_\\tau}\\qquad(\\tau=1,2,3).\\qquad(67)$$",
+            "This is the equation of motion of the material point according to Newton's theory, in which $-\\tfrac12 g_{44}$ plays the part of the gravitational potential. What is remarkable in this result is that the component $g_{44}$ of the fundamental tensor alone defines, to a first approximation, the motion of the material point."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern mostly-plus weak-field static metric often written $$ds^2=-(1+2\\Phi/c^2)c^2dt^2+(1-2\\Phi/c^2)d\\mathbf{x}^2,$$ so $g_{00}\\approx-(1+2\\Phi/c^2)$ and $\\ddot{\\mathbf{x}}\\approx-\\nabla\\Phi$. Einstein's mostly-minus $g_{44}\\approx 1+2\\Phi$ (with his units/sign) makes $-\\tfrac12 g_{44}$ play the role of $\\Phi$ in (67)."
+            },
+            {
+              "type": "check",
+              "body": "From $\\Gamma^i_{00}\\approx -\\tfrac12\\partial_i g_{00}$ (modern mostly-plus), recover $\\ddot x^i=-\\partial^i\\Phi$ when $g_{00}=-(1+2\\Phi)$."
+            }
+          ]
+        },
+        {
+          "id": "s21-3",
+          "label": "§21 ¶7–9 Poisson",
+          "left": [
+            "We now turn to the field equations. Here we have to take into consideration that the energy-tensor of \"matter\" is almost exclusively defined by the density of matter in the narrower sense. If we form the approximation in question, all the components vanish with the one exception of $T_{44}=\\rho=T$. The field equations then yield $$\\nabla^2 g_{44}=\\kappa\\rho.\\qquad(68)$$ The equations (67) and (68) together are equivalent to Newton's law of gravitation.",
+            "By (67) and (68) the expression for the gravitational potential becomes $$\\tfrac12 g_{44}=-\\frac{\\kappa}{8\\pi}\\int\\frac{\\rho\\,dV}{r},\\qquad(68\\mathrm{a})$$ while Newton's theory, with the unit of time which we have chosen, gives $\\Phi=-K\\int\\rho\\,dV/r$, in which $K$ denotes the constant $6.7\\times 10^{-8}$, usually called the constant of gravitation. By comparison we obtain $$\\kappa=8\\pi K=1.87\\times 10^{-27}.\\qquad(69)$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Matching Poisson $\\nabla^2\\Phi=4\\pi G\\rho$ fixes $\\kappa$. In modern SI/cgs-aware form, $$G_{\\mu\\nu}=\\frac{8\\pi G}{c^4}T_{\\mu\\nu}$$ is the clean statement; Einstein's numerical $\\kappa$ uses his units ($c=1$) and 1916 values of $G$."
+            },
+            {
+              "type": "derivation",
+              "body": "Linearized $G_{00}\\sim -\\tfrac12\\nabla^2 h_{00}$ (gauge-dependent details) sourced by $T_{00}\\sim\\rho$ recovers Poisson once $\\kappa$ is chosen as here."
+            },
+            {
+              "type": "forward",
+              "body": "Post-Newtonian corrections to this limit give perihelion advance and (with null geodesics) light deflection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-d-section-22",
+      "heading": "§ 22. Rods and Clocks; Bending of Light-rays; Perihelion Motion",
+      "intro": "Static point-mass field to first order; gravitational redshift; light deflection $\\approx 1.7''$ at the Sun; Mercury $43''$ per century.",
+      "blocks": [
+        {
+          "id": "s22-1",
+          "label": "§22 ¶1–2 metric",
+          "left": [
+            "To arrive at Newton's theory as a first approximation we had to calculate only one component, $g_{44}$, of the ten of the gravitational field, since this component alone enters into the first approximation, (67), of the equation for the motion of the material point. From this, however, it is already apparent that other components of the $g_{\\mu\\nu}$ must differ from the values given in (4) by small quantities of the first order. This is required by the condition $\\sqrt{-g}=1$.",
+            "For a field-producing point mass at the origin of co-ordinates, we obtain, to the first approximation, the radially symmetrical solution $$g_{\\rho\\sigma}=\\delta_{\\rho\\sigma}\\Bigl(-1-\\frac{\\alpha}{r}\\Bigr),\\quad g_{\\rho 4}=g_{4\\rho}=0,\\quad g_{44}=1-\\frac{\\alpha}{r}\\qquad(\\rho,\\sigma=1,2,3),\\qquad(70)$$ where $$\\alpha=\\frac{\\kappa M}{4\\pi},\\qquad(70\\mathrm{a})$$ if $M$ denotes the field-producing mass. It is easy to verify that the field equations (outside the mass) are satisfied to the first order of small quantities."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "This is the linearized Schwarzschild field in Einstein's coordinates/signature. Modern Schwarzschild: $$ds^2=-\\bigl(1-\\tfrac{2GM}{c^2r}\\bigr)c^2dt^2+\\bigl(1-\\tfrac{2GM}{c^2r}\\bigr)^{-1}dr^2+r^2d\\Omega^2.$$ Weak-field isotropic forms match (70) to $O(GM/c^2r)$."
+            },
+            {
+              "type": "context",
+              "body": "Schwarzschild's exact vacuum solution (1916) appeared the same year; Einstein cites it for the perihelion calculation."
+            }
+          ]
+        },
+        {
+          "id": "s22-2",
+          "label": "§22 ¶3–5 rods & clocks",
+          "left": [
+            "We now examine the influence exerted by the field of the mass $M$ upon the metrical properties of space. For a unit-measure of length laid \"parallel\" to the axis of $x$, one finds that the unit measuring-rod appears a little shortened in relation to the system of co-ordinates by the presence of the gravitational field, if the rod is laid along a radius. With the tangential position, the gravitational field of the point of mass has no influence on the length of a rod to this order.",
+            "Thus Euclidean geometry does not hold even to a first approximation in the gravitational field, if we wish to take one and the same rod, independently of its place and orientation, as a realization of the same interval; although the deviations to be expected are much too slight to be noticeable in measurements of the earth's surface.",
+            "Further, let us examine the rate of a unit clock, which is arranged to be at rest in a static gravitational field. One finds that the clock goes more slowly if set up in the neighbourhood of ponderable masses. From this it follows that the spectral lines of light reaching us from the surface of large stars must appear displaced towards the red end of the spectrum."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Gravitational redshift** (static): $$\\frac{\\nu_\\mathrm{em}}{\\nu_\\mathrm{obs}}=\\sqrt{\\frac{g_{00}(\\mathrm{obs})}{g_{00}(\\mathrm{em})}}\\approx 1+\\frac{\\Phi_\\mathrm{em}-\\Phi_\\mathrm{obs}}{c^2}.$$ Pound–Rebka (1960) confirmed this in the lab; GPS must correct for it."
+            },
+            {
+              "type": "why",
+              "body": "Clocks deeper in a potential well tick slower as judged from afar—equivalence applied to accelerating frames already suggests this."
+            },
+            {
+              "type": "check",
+              "body": "Estimate $\\Delta\\nu/\\nu\\approx GM_\\odot/(c^2 R_\\odot)$ for sunlight. Is it larger or smaller than Mercury's perihelion fraction $v^2/c^2$?"
+            }
+          ]
+        },
+        {
+          "id": "s22-3",
+          "label": "§22 ¶6–7 light",
+          "left": [
+            "We now examine the course of light-rays in the static gravitational field. By the special theory of relativity the velocity of light is given by $ds^2=0$, and therefore by the general theory of relativity by the equation $$ds^2=g_{\\mu\\nu}dx_\\mu dx_\\nu=0.\\qquad(73)$$ If the $g_{\\mu\\nu}$ are not constant, the course of the light-rays must be bent with regard to the system of co-ordinates. If we examine the curvature undergone by a ray of light passing by a mass $M$ at the distance $\\Delta$, the total bending of the ray (calculated positively if concave towards the origin) is, in sufficient approximation, $$\\hat\\alpha=\\frac{2\\alpha}{\\Delta}.$$ According to this, a ray of light going past the sun undergoes a deflexion of $1.7''$; and a ray going past the planet Jupiter a deflexion of about $0.02''$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern GR light deflection for a grazing solar ray: $$\\delta\\approx\\frac{4GM_\\odot}{c^2 R_\\odot}\\approx 1.75''.$$ Einstein's $1.7''$ is this result at 1916 precision. (A pure Newtonian corpuscular $2GM/(c^2R)$ gives only half—$\\approx 0.87''$.)"
+            },
+            {
+              "type": "context",
+              "body": "Eddington's 1919 eclipse expeditions famously reported a deflection consistent with GR rather than the \"half\" value—cementing public acceptance (with later, cleaner radio/VLBI confirmations)."
+            },
+            {
+              "type": "derivation",
+              "body": "Null geodesic in Schwarzschild, impact parameter $b\\approx R_\\odot$: integrate the transverse gradient of the index $n\\approx 1-2\\Phi/c^2$ (or use the exact orbit equation) to get $4GM/(c^2b)$."
+            },
+            {
+              "type": "check",
+              "body": "Why does the full GR result double the naïve $2GM/(c^2R)$? (Spatial curvature contributes as well as $g_{00}$.)"
+            }
+          ]
+        },
+        {
+          "id": "s22-3b",
+          "label": "§22 light algebra (editorial)",
+          "left": [
+            "*[Intermediate algebra of the light-ray curvature integral in §22 is summarized: Einstein integrates $-\\partial \\gamma/\\partial n$ along a straight baseline at impact parameter $\\Delta$ using Huygens's construction and the first-order $g_{\\mu\\nu}$ of (70), obtaining $\\hat\\alpha=2\\alpha/\\Delta$.]*"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "With $\\alpha=2GM/c^2$ in modern units (matching Einstein's $\\alpha=\\kappa M/(4\\pi)$ after $\\kappa$ calibration), $\\hat\\alpha=2\\alpha/\\Delta=4GM/(c^2\\Delta)$ for $\\Delta=R_\\odot$."
+            },
+            {
+              "type": "check",
+              "body": "Compute $4GM_\\odot/(c^2 R_\\odot)$ in arcseconds ($1\\,\\mathrm{rad}=206265''$)."
+            }
+          ]
+        },
+        {
+          "id": "s22-4",
+          "label": "§22 ¶8 perihelion",
+          "left": [
+            "If we calculate the gravitational field to a higher degree of approximation, and likewise with corresponding accuracy the orbital motion of a material point of relatively infinitely small mass, we find a deviation of the following kind from the Kepler–Newton laws of planetary motion. The orbital ellipse of a planet undergoes a slow rotation, in the direction of motion, of amount $$\\varepsilon=24\\pi^3\\frac{a^2}{T^2 c^2(1-e^2)}\\qquad(75)$$ per revolution. In this formula $a$ denotes the major semi-axis, $c$ the velocity of light in the usual measurement, $e$ the eccentricity, $T$ the time of revolution in seconds.",
+            "Calculation gives for the planet Mercury a rotation of the orbit of $43''$ per century, corresponding exactly to astronomical observation (Leverrier); for the astronomers have discovered in the motion of the perihelion of this planet, after allowing for disturbances by other planets, an inexplicable remainder of this magnitude."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Standard GR perihelion advance per revolution: $$\\Delta\\omega=\\frac{6\\pi GM}{c^2 a(1-e^2)}=\\frac{24\\pi^3 a^2}{T^2 c^2(1-e^2)}$$ (using Kepler $T^2\\propto a^3$). For Mercury: $\\approx 42.98''$/century."
+            },
+            {
+              "type": "context",
+              "body": "Le Verrier's residual (~$43''$/century) was a nineteenth-century anomaly (sometimes blamed on a planet \"Vulcan\"). GR accounted for it without new matter—Einstein's decisive theoretical win before the 1919 eclipse."
+            },
+            {
+              "type": "forward",
+              "body": "Binary pulsars and gravitational-wave phasing are modern, high-precision descendants of the same post-Newtonian logic."
+            },
+            {
+              "type": "check",
+              "body": "Show that $6\\pi GM/(c^2 a(1-e^2))$ equals Einstein's (75) when Newton's law $GM=4\\pi^2 a^3/T^2$ is used."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

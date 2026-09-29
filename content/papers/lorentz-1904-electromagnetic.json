@@ -2,7 +2,617 @@
   "id": "lorentz-1904-electromagnetic",
   "title": "Electromagnetic Phenomena in a System Moving with any Velocity Less than that of Light",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column follows Lorentz's own English text from the Amsterdam Proceedings (1904), as hosted on Wikisource and reprinted (not retranslated) in Methuen's *The Principle of Relativity* (1923). Display mathematics uses modern LaTeX equivalent to Lorentz's equations. A few long algebraic middle steps in §7 and the full Kaufmann numerical tables in §13 are condensed; the governing equations and Lorentz's conclusions are stated in full.",
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "§ 1. Second-order experiments",
+      "intro": "Lorentz opens with ether-drift null results that push beyond first-order (v/c) optics: Michelson–Morley, Rayleigh–Brace, and Trouton–Noble.",
+      "blocks": [
+        {
+          "id": "s1-1",
+          "label": "¶1",
+          "left": [
+            "The problem of determining the influence exerted on electric and optical phenomena by a translation, such as all systems have in virtue of the Earth's annual motion, admits of a comparatively simple solution, so long as only those terms need be taken into account, which are proportional to the first power of the ratio between the velocity of translation $w$ and the velocity of light $c$. Cases in which quantities of the second order, i.e. of the order $w^2/c^2$, may be perceptible, present more difficulties. The first example of this kind is Michelson's well known interference-experiment, the negative result of which has led FitzGerald and myself to the conclusion that the dimensions of solid bodies are slightly altered by their motion through the aether."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Michelson–Morley (1887) found no fringe shift of order $(v/c)^2$. FitzGerald (1889) and Lorentz (1892/1895) proposed contraction of lengths parallel to the ether wind — a *hypothesis about matter*, not yet a kinematic symmetry."
+            },
+            {
+              "type": "why",
+              "body": "Programme: extend electron theory so second-order null results follow from a few fundamental assumptions, without inventing a new patch for each experiment."
+            },
+            {
+              "type": "forward",
+              "body": "Einstein (1905) will treat the same null results as evidence for a *relativity postulate*, dropping the ether. Minkowski (1908) geometrizes the resulting kinematics."
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "label": "¶2",
+          "left": [
+            "Some new experiments in which a second order effect was sought for have recently been published. Rayleigh and Brace have examined the question whether the Earth's motion may cause a body to become doubly refracting; at first sight this might be expected, if the just mentioned change of dimensions is admitted. Both physicists have however come to a negative result."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "If matter contracts anisotropically while the optical medium (or molecular forces) does not transform the same way, one expects birefringence. Rayleigh (1902) and Brace (1904) saw none — another constraint on how contraction can work."
+            },
+            {
+              "type": "check",
+              "body": "Why would naive length contraction suggest double refraction? What must a successful theory do to the optical response as well as the geometry?"
+            }
+          ]
+        },
+        {
+          "id": "s1-3",
+          "label": "¶3–4",
+          "left": [
+            "In the second place Trouton and Noble have endeavoured to detect a turning couple acting on a charged condenser, whose plates make a certain angle with the direction of translation. The theory of electrons, unless it be modified by some new hypothesis, would undoubtedly require the existence of such a couple. In order to see this, it will suffice to consider a condenser with aether as dielectricum. It may be shown that in every electrostatic system, moving with a velocity $\\mathfrak{w}$, there is a certain amount of electromagnetic momentum. If we represent this, in direction and magnitude, by a vector $\\mathfrak{G}$, the couple in question will be determined by the vector product $$[\\mathfrak{G}\\cdot\\mathfrak{w}].\\qquad(1)$$",
+            "Now, if the axis of $z$ is chosen perpendicular to the condenser plates, the velocity $w$ having any direction we like, and if $U$ is the energy of the condenser, calculated in the ordinary way, the components of $\\mathfrak{G}$ are given by the following formulae, which are exact up to the first order: $$\\mathfrak{G}_x=\\frac{2U}{c^2}\\mathfrak{w}_x,\\qquad \\mathfrak{G}_y=\\frac{2U}{c^2}\\mathfrak{w}_y,\\qquad \\mathfrak{G}_z=0.$$ Substituting these values in (1), we get for the components of the couple, up to terms of the second order, $$\\frac{2U}{c^2}\\mathfrak{w}_y\\mathfrak{w}_z,\\quad -\\frac{2U}{c^2}\\mathfrak{w}_x\\mathfrak{w}_z,\\quad 0.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Electromagnetic momentum $\\mathbf{G}\\propto U\\mathbf{w}/c^2$ for a charged condenser moving through the ether. Torque $\\boldsymbol{\\tau}=\\mathbf{G}\\times\\mathbf{w}$ (Lorentz's $[\\mathfrak{G}\\cdot\\mathfrak{w}]$ is the cross product). With plates $\\perp z$, energy $U$, angle $\\alpha$ between $\\mathbf{w}$ and the plate normal: $$\\tau = \\frac{U w^2}{c^2}\\sin 2\\alpha.$$"
+            },
+            {
+              "type": "context",
+              "body": "Trouton–Noble (1903): a charged capacitor hung on a torsion balance should feel a $v^2/c^2$ torque aligning plates with the ether wind — unless new hypotheses cancel it."
+            },
+            {
+              "type": "why",
+              "body": "Sets up a purely electromagnetic second-order effect (no optics). Lorentz will cancel it later via the same contraction/local-time package that kills Michelson–Morley."
+            }
+          ]
+        },
+        {
+          "id": "s1-4",
+          "label": "¶5",
+          "left": [
+            "These expressions show that the axis of the couple lies in the plane of the plates, perpendicular to the translation. If $\\alpha$ is the angle between the velocity and the normal to the plates, the moment of the couple will be $(U/c^2)w^2\\sin 2\\alpha$; it tends to turn the condenser into such a position that the plates are parallel to the Earth's motion. In the apparatus of Trouton and Noble the condenser was fixed to the beam of a torsion-balance, sufficiently delicate to be deflected by a couple of the above order of magnitude. No effect could however be observed."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "For $U\\sim$ joules and $w\\sim 30\\,\\mathrm{km/s}$ orbital speed, estimate $\\tau/(U)$ and see why the balance must be extraordinarily sensitive."
+            },
+            {
+              "type": "forward",
+              "body": "§11 will explain the null: contraction of the whole apparatus produces no observable turning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. Poincaré's objection and the programme",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "¶1",
+          "left": [
+            "The experiments of which I have spoken are not the only reason for which a new examination of the problems connected with the motion of the Earth is desirable. Poincaré has objected to the existing theory of electric and optical phenomena in moving bodies that, in order to explain Michelson's negative result, the introduction of a new hypothesis has been required, and that the same necessity may occur each time new facts will be brought to light. Surely, this course of inventing special hypotheses for each new experimental result is somewhat artificial. It would be more satisfactory, if it were possible to show, by means of certain fundamental assumptions, and without neglecting terms of one order of magnitude or another, that many electromagnetic actions are entirely independent of the motion of the system. Some years ago, I have already sought to frame a theory of this kind. I believe now to be able to treat the subject with a better result. The only restriction as regards the velocity will be that it be smaller than that of light."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Poincaré (Paris 1900 congress) criticized ad hoc patches after Michelson. Lorentz's 1899 attempt neglected higher orders; 1904 aims at *all* orders with $w<c$."
+            },
+            {
+              "type": "why",
+              "body": "Still an *ether* programme: absolute rest exists, but electromagnetic observables in a uniformly moving lab should not reveal $w$. Contrast Einstein 1905: elevate that empirical pattern to a postulate and discard absolute rest."
+            },
+            {
+              "type": "forward",
+              "body": "Poincaré (1905–06) will push further toward group structure and relativistic dynamics; Einstein (1905) reframes the kinematics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "heading": "§ 3. Fundamental equations of the electron theory",
+      "blocks": [
+        {
+          "id": "s3-1",
+          "label": "¶1–eq.(2)",
+          "left": [
+            "I shall start from the fundamental equations of the theory of electrons. Let $\\mathbf{d}$ be the dielectric displacement in the aether, $\\mathbf{h}$ the magnetic force, $\\varrho$ the volume-density of the charge of an electron, $\\mathbf{v}$ the velocity of a point of such a particle, and $\\mathbf{f}$ the electric force, i.e. the force, reckoned per unit charge, which is exerted by the aether on a volume-element of an electron. Then, if we use a fixed system of coordinates, $$\\mathrm{div}\\,\\mathbf{d}=\\varrho,\\qquad \\mathrm{div}\\,\\mathbf{h}=0,$$ $$\\mathrm{rot}\\,\\mathbf{h}=\\frac{1}{c}\\bigl(\\dot{\\mathbf{d}}+\\varrho\\mathbf{v}\\bigr),\\qquad \\mathrm{rot}\\,\\mathbf{d}=-\\frac{1}{c}\\dot{\\mathbf{h}},$$ $$\\mathbf{f}=\\mathbf{d}+\\frac{1}{c}[\\mathbf{v}\\cdot\\mathbf{h}].\\qquad(2)$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Maxwell–Lorentz in Gaussian-like units with ether fields $(\\mathbf{d},\\mathbf{h})$. Modern SI/Gaussian: $\\mathbf{d}\\leftrightarrow\\mathbf{E}$, $\\mathbf{h}\\leftrightarrow\\mathbf{B}$ (up to units), and $$\\mathbf{f}=\\mathbf{E}+\\frac{1}{c}\\mathbf{v}\\times\\mathbf{B}$$ is the Lorentz force per unit charge. \"Fixed\" coordinates = ether rest frame."
+            },
+            {
+              "type": "context",
+              "body": "The aether is still ontologically present: fields live in it; absolute rest is meaningful. Einstein 1905 will call that superfluous."
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "label": "¶2",
+          "left": [
+            "I shall now suppose that the system as a whole moves in the direction of $x$ with a constant velocity $w$, and I shall denote by $\\mathbf{u}$ any velocity a point of an electron may have in addition to this, so that $$v_x=w+u_x,\\qquad v_y=u_y,\\qquad v_z=u_z.$$ If the equations (2) are at the same time referred to axes moving with the system, they become $$\\mathrm{div}\\,\\mathbf{d}=\\varrho,\\qquad \\mathrm{div}\\,\\mathbf{h}=0,$$ with the time derivatives replaced by the convective combination $\\partial/\\partial t - w\\,\\partial/\\partial x$, plus convection-current terms of order $w$, and force components $$f_x=d_x+\\frac{1}{c}(u_y h_z-u_z h_y),$$ $$f_y=d_y-\\frac{1}{c}w h_z+\\frac{1}{c}(u_z h_x-u_x h_z),$$ $$f_z=d_z+\\frac{1}{c}w h_y+\\frac{1}{c}(u_x h_y-u_y h_x).$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Co-moving Cartesian axes: spatial origin rides with velocity $w\\hat{\\mathbf{x}}$ through the ether. Field equations pick up Galilean-looking transport terms $\\partial_t\\to\\partial_t-w\\partial_x$ and magnetic contributions $\\propto w\\times\\mathbf{h}$ in the force — *before* the Lorentz transformation of §4 restores a near-rest form."
+            },
+            {
+              "type": "why",
+              "body": "Shows the problem: written in moving axes with ordinary time $t$, Maxwell's equations look messy. The cure will be new variables $(x',y',z',t')$ and rescaled fields — auxiliaries, not a relativity postulate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "heading": "§ 4. Change of variables: the Lorentz transformation and local time",
+      "intro": "The heart of the memoir: introduce $k$, scale factor $l$, primed fields, and local time $t'$.",
+      "blocks": [
+        {
+          "id": "s4-1",
+          "label": "eq.(3)–(5)",
+          "left": [
+            "We shall further transform these formulae by a change of variables. Putting $$\\frac{c^2}{c^2-w^2}=k^2,\\qquad(3)$$ and understanding by $l$ another numerical quantity, to be determined further on, I take as new independent variables $$x'=klx,\\qquad y'=ly,\\qquad z'=lz,\\qquad(4)$$ $$t'=lkt-kl\\frac{w}{c^2}x.\\qquad(5)$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Lorentz's $k$ vs modern $\\beta,\\gamma$",
+              "body": "Here $$k=\\frac{1}{\\sqrt{1-w^2/c^2}}=\\gamma.$$ Boost speed parameter: modern $\\beta=w/c$. *Caution:* Einstein (1905) writes $\\beta$ for today's $\\gamma$. Older Lorentz papers sometimes wrote $\\beta=\\sqrt{1-v^2/c^2}=1/k$. In this 1904 memoir the gamma-factor is $k$, not $\\beta$."
+            },
+            {
+              "type": "notation",
+              "body": "With $l=1$ (fixed in §10): $$x'=kx,\\quad y'=y,\\quad z'=z,\\quad t'=k\\Bigl(t-\\frac{w}{c^2}x\\Bigr).$$ Coordinates $(x,y,z,t)$ are already on axes *moving with the system*; primes are auxiliary \"restored\" variables that make the field equations look like the ether-rest form."
+            },
+            {
+              "type": "check",
+              "body": "Show $k^2=c^2/(c^2-w^2)$ iff $k=1/\\sqrt{1-w^2/c^2}$. For $w/c=0.6$, compute $k$."
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "label": "eq.(6) fields",
+          "left": [
+            "And I define two new vectors $\\mathbf{d}'$ and $\\mathbf{h}'$ by the formulae $$d'_x=\\frac{1}{l^2}d_x,\\quad d'_y=\\frac{k}{l^2}\\Bigl(d_y-\\frac{w}{c}h_z\\Bigr),\\quad d'_z=\\frac{k}{l^2}\\Bigl(d_z+\\frac{w}{c}h_y\\Bigr),$$ $$h'_x=\\frac{1}{l^2}h_x,\\quad h'_y=\\frac{k}{l^2}\\Bigl(h_y+\\frac{w}{c}d_z\\Bigr),\\quad h'_z=\\frac{k}{l^2}\\Bigl(h_z-\\frac{w}{c}d_y\\Bigr),$$ for which, on account of (3), we may also write the inverse $$d_x=l^2 d'_x,\\quad d_y=kl^2\\Bigl(d'_y+\\frac{w}{c}h'_z\\Bigr),\\quad d_z=kl^2\\Bigl(d'_z-\\frac{w}{c}h'_y\\Bigr),$$ and likewise for $\\mathbf{h}$. As to the coefficient $l$, it is to be considered as a function of $w$, whose value is 1 for $w=0$, and which, for small values of $w$, differs from unity no more than by an amount of the second order."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Field mixing is the familiar boost of $(\\mathbf{E},\\mathbf{B})$. With $l=1$ and identification $\\mathbf{d}\\leftrightarrow\\mathbf{E}$, $\\mathbf{h}\\leftrightarrow\\mathbf{B}$: $$E'_\\parallel=E_\\parallel,\\quad \\mathbf{E}'_\\perp=\\gamma\\bigl(\\mathbf{E}+\\tfrac{\\mathbf{w}}{c}\\times\\mathbf{B}\\bigr)_\\perp$$ (and cyclic for $\\mathbf{B}'$) — same structure Einstein obtains in 1905 §6 from the relativity postulate."
+            },
+            {
+              "type": "why",
+              "body": "For Lorentz these are *definitions of auxiliary fields* that simplify the ether equations. For Einstein the same algebra is the transformation law between inertial frames on equal footing."
+            }
+          ]
+        },
+        {
+          "id": "s4-3",
+          "label": "local time",
+          "left": [
+            "The variable $t'$ may be called the *local time*; indeed, for $k=1$, $l=1$ it becomes identical with what I have formerly understood by this name."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Local time: $$t'=lk\\,t - kl\\frac{w}{c^2}x.$$ First-order ($k\\approx 1$, $l=1$): $t'\\approx t-(w/c^2)x$ — Lorentz's older \"Ortszeit,\" enough for first-order optics."
+            },
+            {
+              "type": "context",
+              "body": "In 1895 Lorentz introduced local time as a calculational trick. Here it is upgraded with the full factor $k$ so second-order terms work. Still not Einstein synchronisation: $t$ remains \"true\" ether time; $t'$ is auxiliary."
+            },
+            {
+              "type": "forward",
+              "body": "Einstein (1905) §1 makes an operational simultaneity convention that *is* $t'$ (up to notation), and drops any preferred $t$. Minkowski reads $(ct,x,y,z)$ as spacetime coordinates related by Lorentz transformations."
+            },
+            {
+              "type": "check",
+              "body": "At fixed $x$, $dt'/dt=lk$. With $l=1$, clocks of local time run slow by $1/k=\\sqrt{1-w^2/c^2}$ relative to ether time — but Lorentz does not yet elevate that to a reciprocity between frames."
+            }
+          ]
+        },
+        {
+          "id": "s4-4",
+          "label": "eq.(7)–(10)",
+          "left": [
+            "If, finally, we put $$\\varrho'=\\frac{1}{kl^3}\\varrho,\\qquad(7)$$ $$u'_x=k^2 u_x,\\qquad u'_y=k u_y,\\qquad u'_z=k u_z,\\qquad(8)$$ these latter quantities being considered as the components of a new vector $\\mathbf{u}'$, the equations take the following form: $$\\mathrm{div}'\\,\\mathbf{d}'=\\Bigl(1-\\frac{w u'_x}{c^2}\\Bigr)\\varrho',\\qquad \\mathrm{div}'\\,\\mathbf{h}'=0,$$ $$\\mathrm{rot}'\\,\\mathbf{h}'=\\frac{1}{c}\\Bigl(\\frac{\\partial\\mathbf{d}'}{\\partial t'}+\\varrho'\\mathbf{u}'\\Bigr),\\qquad \\mathrm{rot}'\\,\\mathbf{d}'=-\\frac{1}{c}\\frac{\\partial\\mathbf{h}'}{\\partial t'},\\qquad(9)$$ together with transformed force formulae (10) expressing $\\mathbf{f}$ in terms of $\\mathbf{d}'$, $\\mathbf{h}'$, and $\\mathbf{u}'$. The symbols $\\mathrm{div}'$ and $\\mathrm{rot}'$ differentiate with respect to $x',y',z'$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Almost Maxwell form in primed variables — the technical victory of the paper. Residual factors $(1-wu'_x/c^2)$ and the force map (10) still show this is a rewriting *relative to the ether*, not frame democracy."
+            },
+            {
+              "type": "derivation",
+              "body": "Charge density scales as $\\varrho'=\\varrho/(kl^3)$ so that charge of a volume element is preserved under the $(kl,l,l)$ stretch of coordinates when $l$ and $k$ rescale axes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "heading": "§ 5. Potentials in the primed variables",
+      "blocks": [
+        {
+          "id": "s5-1",
+          "label": "¶1–eq.(14)",
+          "left": [
+            "The equations (9) lead to the conclusion that the vectors $\\mathbf{d}'$ and $\\mathbf{h}'$ may be represented by means of a scalar potential $\\varphi'$ and a vector potential $\\mathbf{a}'$. These potentials satisfy $$\\triangle'\\varphi'-\\frac{1}{c^2}\\frac{\\partial^2\\varphi'}{\\partial t'^2}=-\\varrho',\\qquad(11)$$ $$\\triangle'\\mathbf{a}'-\\frac{1}{c^2}\\frac{\\partial^2\\mathbf{a}'}{\\partial t'^2}=-\\frac{1}{c}\\varrho'\\mathbf{u}',\\qquad(12)$$ and $$\\mathbf{d}'=-\\frac{1}{c}\\frac{\\partial\\mathbf{a}'}{\\partial t'}-\\mathrm{grad}'\\varphi'+\\frac{w}{c}\\,\\mathrm{grad}' a'_x,\\qquad(13)$$ $$\\mathbf{h}'=\\mathrm{rot}'\\mathbf{a}'.\\qquad(14)$$ Retarded solutions in the auxiliary space $S'$ then give $\\varphi'$ and $\\mathbf{a}'$ as integrals over charge and current evaluated at local time $t'-r'/c$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Wave equations for potentials in $(x',t')$ with source $(\\varrho',\\mathbf{u}')$. The extra $(w/c)\\mathrm{grad}'a'_x$ term in (13) is an artifact of Lorentz's gauge/variable choices; modern treatments absorb boost structure into four-potentials."
+            },
+            {
+              "type": "why",
+              "body": "Sets up §§6–7: electrostatics and oscillating dipoles can be solved in the primed picture, then mapped back to forces in the moving system."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "heading": "§ 6. Electrostatic systems",
+      "blocks": [
+        {
+          "id": "s6-1",
+          "label": "¶1–eq.(21)",
+          "left": [
+            "It will suffice for our purpose to consider two special cases. The first is that of an electrostatic system, i.e. a system having no other motion but the translation with the velocity $w$. In this case $\\mathbf{u}'=0$, and therefore $\\mathbf{a}'=0$. Also, $\\varphi'$ is independent of $t'$, so that $$\\triangle'\\varphi'=-\\varrho',\\qquad \\mathbf{d}'=-\\mathrm{grad}'\\varphi',\\qquad \\mathbf{h}'=0.\\qquad(19)$$ For electrons belonging to the system the force formulae become $$f_x=l^2 d'_x,\\qquad f_y=\\frac{l^2}{k}\\, d'_y,\\qquad f_z=\\frac{l^2}{k}\\, d'_z.\\qquad(20)$$ Compare the moving system $\\Sigma$ to another electrostatic system $\\Sigma'$ at rest, obtained by stretching dimensions of $\\Sigma$ by factors $(kl,\\,l,\\,l)$. Giving $\\Sigma'$ density $\\varrho'$ so charges of corresponding elements agree, the forces are related by $$\\mathfrak{F}(\\Sigma)=(l^2,\\,l^2/k,\\,l^2/k)\\,\\mathfrak{F}(\\Sigma').\\qquad(21)$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Map: stretch the moving charge distribution into a rest distribution $\\Sigma'$, solve ordinary electrostatics there, then rescale force components by $(l^2,\\,l^2/k,\\,l^2/k)$ as in (20)–(21)."
+            },
+            {
+              "type": "why",
+              "body": "This correspondence theorem is the workhorse for contraction arguments: equilibrium configurations in $\\Sigma'$ pull back to equilibrium in $\\Sigma$ under the inverse deformation."
+            }
+          ]
+        },
+        {
+          "id": "s6-2",
+          "label": "eq.(22)",
+          "left": [
+            "After having found $\\mathbf{d}'$ by (19), we can calculate the electromagnetic momentum in the moving system. From $$\\mathfrak{G}=\\frac{1}{c}\\int[\\mathbf{d}\\cdot\\mathbf{h}]\\,dS$$ one finds, using (6) and $\\mathbf{h}'=0$, $$\\mathfrak{G}_x=\\frac{kl w}{c^2}\\int(d_y'^2+d_z'^2)\\,dS'.\\qquad(22)$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Field momentum $\\mathbf{G}=(1/c)\\int\\mathbf{d}\\times\\mathbf{h}\\,dV$ (cross product). For a purely electrostatic configuration in primed variables, $\\mathbf{G}$ is parallel to the boost and $\\propto w$."
+            },
+            {
+              "type": "forward",
+              "body": "§9 will evaluate (22) for a single electron and read $d\\mathbf{G}/dt$ as inertial mass of electromagnetic origin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-7",
+      "heading": "§ 7. A particle with electric moment",
+      "blocks": [
+        {
+          "id": "s7-1",
+          "label": "summary",
+          "left": [
+            "Our second special case is that of a particle having an electric moment, i.e. a small region with total charge $\\int\\varrho\\,dS=0$ but non-vanishing $$p_x=\\int\\varrho x\\,dS,\\quad p_y=\\int\\varrho y\\,dS,\\quad p_z=\\int\\varrho z\\,dS.\\qquad(23)$$ After a careful expansion of the retarded integrals (17)–(18) in local time, Lorentz introduces a rescaled moment $$p'_x=kl\\,p_x,\\qquad p'_y=l\\,p_y,\\qquad p'_z=l\\,p_z\\qquad(26)$$ and obtains the dipole field in primed variables, culminating in $$\\mathbf{d}'=-\\frac{1}{4\\pi c^2}\\frac{\\partial^2}{\\partial t'^2}\\frac{[\\mathbf{p}']}{r'}+\\frac{1}{4\\pi}\\mathrm{grad}'\\Bigl\\{\\partial_{x'}\\frac{[p'_x]}{r'}+\\partial_{y'}\\frac{[p'_y]}{r'}+\\partial_{z'}\\frac{[p'_z]}{r'}\\Bigr\\},\\qquad(27)$$ with $\\mathbf{h}'=\\mathrm{rot}'\\mathbf{a}'$. For $w=0$ ($k=l=1$) this reduces to the ordinary dipole field of a system at rest in the ether."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Needed for optics (§10): molecular polarisation $\\mathbf{p}$ is what carries light through transparent matter. Showing dipole fields transform cleanly under (4)–(5) lets Lorentz compare a rest optical state with a moving one."
+            },
+            {
+              "type": "notation",
+              "body": "Bracket $[\\,]$ means evaluation at retarded local time $t'-r'/c$. Modern relativistic dipole radiation has the same structure in the instantaneous rest frame; Lorentz reaches it via ether + local time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-8",
+      "heading": "§ 8. Deformation of electrons and molecular forces",
+      "intro": "Length contraction is postulated as a physical deformation of matter in the ether — the sharpest contrast with Einstein 1905.",
+      "blocks": [
+        {
+          "id": "s8-1",
+          "label": "¶1–2",
+          "left": [
+            "Thus far we have only used the fundamental equations without any new assumptions. I shall now suppose that the electrons, which I take to be spheres of radius $R$ in the state of rest, have their dimensions changed by the effect of a translation, the dimensions in the direction of motion becoming $kl$ times and those in perpendicular direction $l$ times smaller. In this deformation, which may be represented by $(1/(kl),\\,1/l,\\,1/l)$, each element of volume is understood to preserve its charge. Our assumption amounts to saying that in an electrostatic system $\\Sigma$, moving with a velocity $w$, all electrons are flattened ellipsoids with their smaller axes in the direction of motion. If now, in order to apply the theorem of §6, we subject the system to the deformation $(kl,\\,l,\\,l)$, we shall have again spherical electrons of radius $R$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Contraction is a *hypothesis about the constitution of matter* (and electrons) moving through the ether — not a geometric consequence of synchronized rods and clocks. Einstein 1905 derives the same length change from the two postulates without deforming \"true\" shapes in an absolute frame."
+            },
+            {
+              "type": "notation",
+              "body": "Rest sphere $\\to$ moving ellipsoid contracted by $kl$ along $\\hat{\\mathbf{x}}$ and by $l$ transversely. With final $l=1$: only longitudinal contraction by factor $k=\\gamma$."
+            },
+            {
+              "type": "check",
+              "body": "If a rest electron is a sphere of radius $R$, what is its axis ratio when moving at $w$ with $l=1$?"
+            }
+          ]
+        },
+        {
+          "id": "s8-2",
+          "label": "¶3–5",
+          "left": [
+            "In the second place I shall suppose that the forces between uncharged particles, as well as those between such particles and electrons, are influenced by a translation in quite the same way as the electric forces in an electrostatic system. In other terms, whatever be the nature of the particles composing a ponderable body, so long as they do not move relatively to each other, we shall have between the forces acting in a system $(\\Sigma')$ without, and the same system $(\\Sigma)$ with a translation, the relation specified in (21), if, as regards the relative position of the particles, $\\Sigma'$ is got from $\\Sigma$ by the deformation $(kl,\\,l,\\,l)$. We see by this that, as soon as the resulting force is 0 for a particle in $\\Sigma'$, the same must be true for the corresponding particle in $\\Sigma$. Consequently, if, neglecting the effects of molecular motion, we suppose each particle of a solid body to be in equilibrium under the action of the attractions and repulsions exerted by its neighbours, and if we take for granted that there is but one configuration of equilibrium, we may draw the conclusion that the system $\\Sigma'$, if the velocity $w$ is imparted to it, will of itself change into the system $\\Sigma$. In other terms, the translation will produce the deformation $(1/(kl),\\,1/l,\\,1/l)$."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Assume molecular forces transform like electrostatic forces under (21). Unique equilibrium $\\Rightarrow$ imparting $w$ automatically produces the FitzGerald–Lorentz contraction of the whole solid."
+            },
+            {
+              "type": "context",
+              "body": "This is the physical story behind Michelson–Morley in Lorentz's framework: interferometer arms *really shorten* along the ether wind because intermolecular forces do."
+            }
+          ]
+        },
+        {
+          "id": "s8-3",
+          "label": "¶6",
+          "left": [
+            "It will easily be seen that the hypothesis that has formerly been made in connexion with Michelson's experiment, is implied in what has now been said. However, the present hypothesis is more general because the only limitation imposed on the motion is that its velocity be smaller than that of light."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Valid to all orders in $w/c$ (with $w<c$). Einstein's kinematics will reproduce the same contraction factor $\\sqrt{1-w^2/c^2}$ without an ether wind to contract \"against.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-9",
+      "heading": "§ 9. Electromagnetic mass of the electron",
+      "blocks": [
+        {
+          "id": "s9-1",
+          "label": "eq.(28)–(30)",
+          "left": [
+            "We are now in a position to calculate the electromagnetic momentum of a single electron. For simplicity's sake I shall suppose the charge $e$ to be uniformly distributed over the surface, so long as the electron remains at rest. Then $$\\mathfrak{G}=\\frac{e^2}{6\\pi c^2 R}\\,kl\\,\\mathfrak{w}.\\qquad(28)$$ Every change in the motion requires a force $$\\mathfrak{F}=\\frac{d\\mathfrak{G}}{dt}.\\qquad(29)$$ For quasi-stationary motion (Abraham), with longitudinal acceleration $\\mathfrak{j}_1$ and transverse $\\mathfrak{j}_2$, $$\\mathfrak{F}_1=m_1\\mathfrak{j}_1,\\qquad \\mathfrak{F}_2=m_2\\mathfrak{j}_2,$$ where $$m_1=\\frac{e^2}{6\\pi c^2 R}\\frac{d(klw)}{dw},\\qquad m_2=\\frac{e^2}{6\\pi c^2 R}\\,kl.\\qquad(30)$$ Hence $m_1$ and $m_2$ may be called the longitudinal and transverse electromagnetic masses. I shall suppose that there is no other, no \"true\" or \"material\" mass."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With $l=1$: $$m_\\parallel=m_0\\frac{d(kw)}{dw}=m_0 k^3,\\qquad m_\\perp=m_0 k,$$ where $m_0=e^2/(6\\pi c^2 R)$ and $k=\\gamma$. Same $\\gamma^3$ / $\\gamma$ split Einstein finds in 1905 §10 from transforming $m\\mathbf{a}=e\\mathbf{E}$."
+            },
+            {
+              "type": "context",
+              "body": "Abraham kept a rigid spherical electron ($l$ and shape fixed differently) and got another $m_\\perp(w)$. Kaufmann's data (§13) were the arena for discriminating models."
+            },
+            {
+              "type": "why",
+              "body": "Inertia is electromagnetic self-energy/momentum in the ether — a late classical programme. Relativity keeps velocity-dependent inertia but drops the need for a purely electromagnetic electron."
+            },
+            {
+              "type": "check",
+              "body": "From $k=(1-w^2/c^2)^{-1/2}$, verify $d(kw)/dw=k^3$."
+            }
+          ]
+        },
+        {
+          "id": "s9-2",
+          "label": "eq.(31)",
+          "left": [
+            "Since $k$ and $l$ differ from unity by quantities of the order $w^2/c^2$, we find for very small velocities $m_1=m_2=e^2/(6\\pi c^2 R)$. For oscillations in a body already translating at velocity $w$, one must use $m_1$ for vibrations parallel to the boost and $m_2$ for transverse ones: $$m(\\Sigma)=\\Bigl(\\frac{d(klw)}{dw},\\,kl,\\,kl\\Bigr)m(\\Sigma').\\qquad(31)$$"
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "§10 will demand consistency between these masses and the transformed accelerations — that is what forces $l=\\mathrm{const}=1$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-10",
+      "heading": "§ 10. Corresponding states; fixing $l=1$",
+      "blocks": [
+        {
+          "id": "s10-1",
+          "label": "¶1–correspondence",
+          "left": [
+            "We can now proceed to examine the influence of the Earth's motion on optical phenomena in a system of transparent bodies. I shall show that, if we start from any given state of motion in a system without translation, we may deduce from it a corresponding state that can exist in the same system after a translation has been imparted to it. Centres of particles in the moving system $\\Sigma$ are obtained from those in $\\Sigma'$ by the deformation $(1/(kl),\\,1/l,\\,1/l)$. Corresponding instants are defined by equating true time in $\\Sigma'$ to local time (5) in $\\Sigma$. Interior configurations of atoms are likewise related by that deformation. Under these assumptions the primed moments, fields, and local time obey the *same* functional relations in $\\Sigma$ as the unprimed quantities do in $\\Sigma'$ as functions of true time."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "\"Theorem of corresponding states\": every optical history in a rest lab has a counterpart in a moving lab, written in local time and contracted geometry. That is why ether wind is invisible in many experiments."
+            },
+            {
+              "type": "context",
+              "body": "This is Lorentz's substitute for the relativity principle: not \"all inertial frames are equal,\" but \"the ether equations plus contraction/local time produce matching appearances.\""
+            }
+          ]
+        },
+        {
+          "id": "s10-2",
+          "label": "eq.(32)–(l=1)",
+          "left": [
+            "Consistency of dynamics requires that masses and accelerations transform so that $$m\\mathfrak{j}(\\Sigma)=(l^2,\\,l^2/k,\\,l^2/k)\\,m\\mathfrak{j}(\\Sigma').\\qquad(32)$$ From (4)–(5) the accelerations satisfy $$\\mathfrak{j}(\\Sigma)=\\Bigl(\\frac{l}{k^3},\\,\\frac{l}{k^2},\\,\\frac{l}{k^2}\\Bigr)\\,\\mathfrak{j}(\\Sigma'),\\qquad(33)$$ which with (32) demands $$m(\\Sigma)=(k^3 l,\\,kl,\\,kl)\\,m(\\Sigma').$$ Comparing with (31) shows transverse masses always match; longitudinal matching requires $$\\frac{d(klw)}{dw}=k^3 l.$$ But $d(kw)/dw=k^3$, so $dl/dw=0$ and $l=\\mathrm{const}$. Since $l=1$ at $w=0$, we must take $l=1$. Thus the influence of a translation on dimensions is confined to those parallel to the motion, these becoming $k$ times smaller than at rest."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Fixing $l=1$ eliminates transverse contraction. Only longitudinal FitzGerald–Lorentz contraction by $\\gamma^{-1}=\\sqrt{1-w^2/c^2}$ remains — the modern length-contraction factor."
+            },
+            {
+              "type": "notation",
+              "body": "Final transformation (Lorentz 1904 with $l=1$): $$x'=kx,\\quad y'=y,\\quad z'=z,\\quad t'=k\\Bigl(t-\\frac{w}{c^2}x\\Bigr),\\quad k=\\frac{1}{\\sqrt{1-w^2/c^2}}.$$"
+            },
+            {
+              "type": "forward",
+              "body": "Einstein 1905 writes the reciprocal form between two inertial frames without a preferred ether; Minkowski 1908 treats the same map as an isometry of spacetime."
+            },
+            {
+              "type": "check",
+              "body": "Why does $d(kw)/dw=k^3$ force $l$ independent of $w$? Differentiate $klw$ with $l=l(w)$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-11",
+      "heading": "§ 11. Optical and mechanical consequences",
+      "blocks": [
+        {
+          "id": "s11-1",
+          "label": "¶1–3",
+          "left": [
+            "It is easily seen that the proposed theory can account for a large number of facts. If in a system without translation some regions have continually $\\mathbf{p}=0$, $\\mathbf{d}=0$, $\\mathbf{h}=0$, then in the corresponding moving state the same regions remain dark: it will be impossible to detect an influence of the Earth's motion on any optical experiment, made with a terrestrial source of light, in which the geometrical distribution of light and darkness is observed. Many experiments on interference and diffraction belong to this class. In the second place, intensity ratios in adjacent parts of the field are likewise unaltered by a translation. These conclusions contain an explanation of Michelson's negative result, more general than the one previously given, and they show why Rayleigh and Brace could find no signs of double refraction produced by the motion of the Earth."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Corresponding states $\\Rightarrow$ fringe geometry and intensity contrasts in a terrestrial lab do not reveal $w$. Michelson–Morley and Rayleigh–Brace are covered in one stroke."
+            },
+            {
+              "type": "forward",
+              "body": "Einstein 1905 gets the same nulls from the relativity and light postulates without corresponding-state machinery."
+            }
+          ]
+        },
+        {
+          "id": "s11-2",
+          "label": "¶4–6",
+          "left": [
+            "As to the experiments of Trouton and Noble, their negative result becomes at once clear, if we admit the hypotheses of §8. The only effect of the translation must have been a contraction of the whole system of electrons and other particles constituting the charged condenser and the beam and thread of the torsion-balance. Such a contraction does not give rise to a sensible change of direction. It need hardly be said that the present theory is put forward with all due reserve. Though it seems to me that it can account for all well established facts, it leads to some consequences that cannot as yet be put to the test of experiment. One of these is that the result of Michelson's experiment must remain negative, if the interfering rays of light are made to travel through some ponderable transparent body. Our assumption about the contraction of the electrons cannot in itself be pronounced to be either plausible or inadmissible."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Trouton–Noble null: torque expected from §1 is cancelled once the apparatus is contracted consistently with §8. Lorentz is candid that electron deformation is speculative (rotation of electrons would be awkward)."
+            },
+            {
+              "type": "check",
+              "body": "Why does a uniform contraction of condenser + torsion fibre produce no first-order change of the fibre's equilibrium angle?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-12",
+      "heading": "§ 12. Molecular motion",
+      "blocks": [
+        {
+          "id": "s12-1",
+          "label": "¶1",
+          "left": [
+            "It remains to say some words about molecular motion. We may conceive that bodies in which this has a sensible influence undergo the same deformation as systems of particles of constant relative position. If molecular velocities are small compared with $w$, and molecular forces are short-range so that differences of local time within a neighbourhood may be neglected, the force–acceleration relation (21) still applies provided the masses of all particles are influenced by a translation to the same degree as the electromagnetic masses of the electrons."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Extends contraction/corresponding-states reasoning from static lattices to thermal motion — needed if solids are kinetic, not purely static."
+            },
+            {
+              "type": "context",
+              "body": "Universal velocity-dependent mass for all matter foreshadows relativistic inertia, still motivated here by electromagnetic electron mass plus analogy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-13",
+      "heading": "§ 13. Kaufmann's measurements",
+      "blocks": [
+        {
+          "id": "s13-1",
+          "label": "¶1–eq.(35)",
+          "left": [
+            "The values (30) which I have found for the longitudinal and transverse masses of an electron are not the same as those formerly obtained by Abraham. The ground for this difference is solely that, in his theory, the electrons are treated as spheres of invariable dimensions. As regards the transverse mass, Abraham's results have been confirmed in a most remarkable way by Kaufmann's measurements of the deflexion of radium-rays in electric and magnetic fields. Therefore, if there is not to be a most serious objection to the theory I have now proposed, it must be possible to show that those measurements agree with my values nearly as well as with those of Abraham. My theory replaces Abraham's function $\\psi(\\beta)$ in $$m_2=\\frac{3}{4}\\cdot\\frac{e^2}{6\\pi c^2 R}\\psi(\\beta)\\qquad(35)$$ by $$\\frac{4}{3}k=\\frac{4}{3}(1-\\beta^2)^{-1/2},$$ where now $\\beta=w/c$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Here $\\beta=w/c$ (Kaufmann–Abraham usage) — *not* Einstein's 1905 $\\beta=\\gamma$, and *not* Lorentz's $k$. Transverse mass $\\propto\\gamma=k$ in Lorentz's deformable-electron model."
+            },
+            {
+              "type": "context",
+              "body": "Kaufmann (1901–03) measured $e/m$ vs velocity for β-rays. Early analyses favoured Abraham; later work (Bucherer, Neumann, etc.) favoured Lorentz–Einstein. In 1904 Lorentz argues his fit is already competitive."
+            },
+            {
+              "type": "forward",
+              "body": "Einstein 1905 §10 gives the same $m_\\parallel\\propto\\gamma^3$, $m_\\perp\\propto\\gamma$ without committing to an electromagnetic electron model."
+            }
+          ]
+        },
+        {
+          "id": "s13-2",
+          "label": "¶2–tables",
+          "left": [
+            "Lorentz reanalyses Kaufmann's series by allowing a rescaling of the velocity inference and testing constancy of a reduced coefficient $k'_2$ built from $(1-\\beta'^2)^{-1/2}$. In the published tables the constancy of $k'_2$ \"is seen to come out no less satisfactory than that of\" Kaufmann's Abraham-based $k_2$. He also fits later plates with a least-squares form $\\eta^2=a\\zeta^2+b\\zeta^4$ implied by his equations and finds residuals comparable to Runge's Abraham fit. (Full numerical tables omitted here; see the Amsterdam memoir or the Methuen reprint.)"
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Empirical defence: without a viable Kaufmann fit, the deformable electron — and thus the whole contraction package — would be in trouble."
+            },
+            {
+              "type": "check",
+              "body": "If $m_\\perp\\propto\\gamma=(1-\\beta^2)^{-1/2}$, how should magnetic rigidity $p/(e)$ of a β-ray scale with $\\beta$ for fixed $e$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-14",
+      "heading": "§ 14. Trouton's charging impulse",
+      "blocks": [
+        {
+          "id": "s14-1",
+          "label": "¶1–close",
+          "left": [
+            "I take this opportunity for mentioning an experiment that has been made by Trouton at the suggestion of FitzGerald, in which it was tried to observe a sudden impulse acting on a condenser at the moment of charging or discharging, with plates parallel to the Earth's motion. For a condenser with aether as dielectric, charging produces electromagnetic momentum $$\\mathfrak{G}=\\frac{2U}{c^2}\\mathfrak{w}$$ (to order $w/c$), hence impulses $\\mp\\mathfrak{G}$ on charge/discharge. Trouton observed no jerks. Lorentz estimates the expected angular deflexion relative to a calibrating couple and concludes the apparatus was far too insensitive: with $U'\\sim 1$–$2$ erg of second-order field energy and $w\\sim 3\\times 10^6\\,\\mathrm{cm/s}$, the ratio in his formula (39) is a very small fraction."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Another ether-wind mechanical test, complementary to Trouton–Noble torque. Null result is unsurprising given the estimated scale."
+            },
+            {
+              "type": "forward",
+              "body": "End of the 1904 memoir. Within a year Einstein re-derives the transformation from two postulates; by 1908 Minkowski geometrizes it. Lorentz later largely accepts the Einstein–Minkowski reading while keeping a sentimental ether."
+            },
+            {
+              "type": "check",
+              "body": "Using $G\\sim (2U/c^2)w$ and $w\\ll c$, why is the impulse $\\sim U w/c^2$ tiny compared with ordinary laboratory impulses for macroscopic $U$?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

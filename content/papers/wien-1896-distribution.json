@@ -2,7 +2,410 @@
   "id": "wien-1896-distribution",
   "title": "On the Energy Distribution in the Emission Spectrum of a Black Body",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Wien's 1896 Annalen der Physik argument (US public domain German), written for this project from the public-domain German text (Annalen / Wiedemann Bd. 294, 662–669; cleaned from the project scan and checked against de.Wikisource). It is not copied from the 1897 Philosophical Magazine translation or from any modern copyrighted rendering. Display mathematics restore fractions lost in OCR (Wien's φ_λ ∝ λ^{-5} e^{-c/λϑ}); a few intermediate series steps are restated for readability. Footnotes are folded into the commentary.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "The problem of the spectral distribution",
+      "intro": "Thermodynamics already constrains how black-body radiation scales with temperature; it does not yet fix the shape of the spectrum. Wien states why a hypothesis is still required.",
+      "blocks": [
+        {
+          "id": "intro-1",
+          "label": "¶1",
+          "left": [
+            "While the change of the thermal radiation of a black body, and of its distribution among the individual wavelengths, with temperature can be derived on the basis of the electromagnetic theory of light by purely thermodynamic means without invoking special hypotheses, this has not yet been achieved for the energy distribution itself. And yet it lies in the nature of the matter that the dependence of the intensity on the wavelength should also be completely determinable from the properties of the radiation itself, because it depends only on the temperature and not on the special properties of individual bodies."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "What thermodynamics already gave",
+              "body": "By 1896 Kirchhoff's theorem made the equilibrium spectrum universal for a given temperature. Boltzmann (1884) and Wien (1893) had derived the Stefan–Boltzmann $T^4$ law and the *displacement* scaling of the spectrum from thermodynamics plus electromagnetic theory. Missing: the actual function $\\varphi_\\lambda$ that says how energy is shared among wavelengths."
+            },
+            {
+              "type": "why",
+              "body": "Wien's opening contrast: scaling laws are secure; the *shape* of the curve still needs a molecular hypothesis. That shape — Wien's distribution — is what this paper proposes."
+            },
+            {
+              "type": "forward",
+              "body": "Four years later Rayleigh ([rayleigh-1900-radiation](https://en.wikipedia.org/wiki/Rayleigh–Jeans_law)) attacks the long-wave side classically; Planck ([planck-1900-quantum-hypothesis](https://en.wikipedia.org/wiki/Planck%27s_law), [planck-1901-distribution](https://en.wikipedia.org/wiki/Planck%27s_law)) replaces Wien's exponential with the quantum formula that reduces to Wien at short $\\lambda$."
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "label": "¶2",
+          "left": [
+            "The radiation of a black body corresponds to the state of thermal equilibrium and consequently to a maximum of the entropy. If, for example, some process were known by which a change of the wavelengths could be carried out without expenditure of work and without absorption, in a known way in the sense of an increase of entropy, then the energy distribution in the spectrum of a black body would be completely determined from the condition of maximum entropy. It is true that, as I have shown in an earlier paper, one can always state the entropy of radiation of known intensity and colour, but for the present no physical processes appear by which a transformation of the colour of the required kind proceeds in a surveyable way. A determination of the energy distribution without hypotheses is therefore not possible."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The \"earlier paper\" is Wien, *Wied. Ann.* 52 (1894): entropy of radiation as a function of intensity and wavelength. Without a controllable adiabatic process that reshuffles wavelengths at fixed total energy, the maximum-entropy condition does not pin down $\\varphi_\\lambda$."
+            },
+            {
+              "type": "why",
+              "body": "Methodological confession: pure thermodynamics of radiation is incomplete for the spectrum. The rest of the paper will import Maxwell's velocity distribution as the missing hypothesis — tempered by the already-secured displacement and Stefan–Boltzmann laws."
+            }
+          ]
+        },
+        {
+          "id": "intro-3",
+          "label": "¶3",
+          "left": [
+            "The attempt to found a complete radiation law on certain assumptions has been made by E. v. Lommel and by W. Michelson. The latter makes the following presuppositions:"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Lommel and Michelson",
+              "body": "Lommel (*Wied. Ann.* 3, 1877) and Michelson (*J. de phys.* 1887) had already tried kinetic models of the spectrum. Wien will keep Michelson's *idea* (Maxwell velocities as the statistical engine) but strip most of the ad hoc emission assumptions."
+            },
+            {
+              "type": "why",
+              "body": "Prior art establishes that a Maxwell-based radiation law is conceivable; the next block lists the concrete hypotheses Wien intends to thin out."
+            }
+          ]
+        },
+        {
+          "id": "intro-3b",
+          "label": "¶3 (Michelson)",
+          "left": [
+            "1. Maxwell's law of the distribution of velocities among a large number of molecules is valid also for solid bodies.",
+            "2. The period of oscillation $\\tau$ excited by a molecule is connected with its progressive velocity $v$ by the equation $$\\tau = \\frac{4\\varrho}{v},$$ where $\\varrho$ denotes a constant. (This assumption is obtained from a definite picture of the manner in which the radiation is excited.)",
+            "3. The intensity of the radiation emitted by a molecule is proportional to the number of molecules of the same period of oscillation, further to an undetermined function of the temperature and to a likewise unknown function of the kinetic energy, which is then restricted by a further assumption to a power of $v^2$.",
+            "The law which Michelson obtains from these assumptions yields for the wavelength $\\lambda_m$ of the energy maximum $$\\lambda_m = \\mathrm{const.}\\,\\vartheta,$$ if $\\vartheta$ denotes the absolute temperature. For the rest this law leaves the total emission as a function of temperature undetermined."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Wien writes temperature as $\\vartheta$ (vartheta). Period $\\tau$, molecular speed $v$, length constant $\\varrho$. The fraction $\\tau=4\\varrho/v$ is restored from Michelson's assumption (periodicity set by a molecular length over a speed); 19th-century type and OCR often drop the solidus."
+            },
+            {
+              "type": "context",
+              "body": "Michelson's $\\tau\\propto 1/v$ links colour to molecular speed; his maximum already obeys $\\lambda_m\\propto\\vartheta$ — the displacement relation — but without fixing the Stefan–Boltzmann total."
+            },
+            {
+              "type": "why",
+              "body": "Three molecular hypotheses plus an undetermined intensity law: too many free functions. Wien's contribution is to replace most of this with thermodynamic constraints."
+            }
+          ]
+        },
+        {
+          "id": "intro-4",
+          "label": "¶4–5",
+          "left": [
+            "I have now endeavoured likewise to make use of Michelson's fortunate idea of employing Maxwell's law of the distribution of velocities as the foundation of the radiation law, but to diminish the number of hypotheses — which in this domain are especially uncertain because of our complete ignorance of the excitation of radiation — by drawing on the results obtained by Boltzmann and by myself on a purely thermodynamic path.",
+            "The hypotheses that still remain leave uncertainty in the theoretical foundation, yet they offer the advantage that the results can be compared immediately and on a very extensive scale with experience. Confirmation or refutation by experience will therefore conversely decide on the correctness or incorrectness of the hypotheses and will in that respect be useful for a further development of the molecular theory."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Programme: Maxwell statistics + thermodynamic constraints → a testable $\\varphi_\\lambda$. The molecular story is provisional; experiment is the judge."
+            },
+            {
+              "type": "forward",
+              "body": "Experience *did* decide: Paschen's early data looked favourable (closing paragraph), but Lummer–Pringsheim and Rubens–Kurlbaum (1900) broke Wien's law at long wavelengths — the crisis that opens [planck-1901-distribution](https://en.wikipedia.org/wiki/Planck%27s_law)."
+            },
+            {
+              "type": "check",
+              "body": "List the two thermodynamic results Wien is about to import. Which one constrains the *argument* of the exponential, and which one constrains the *prefactor* $F(\\lambda)$?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gas-model",
+      "heading": "A gas as the radiating body",
+      "intro": "Wien imagines cavity radiation maintained by an absorbing gas mixture so that Maxwell's velocity law applies, then states the emission hypothesis.",
+      "blocks": [
+        {
+          "id": "gas-1",
+          "label": "¶6",
+          "left": [
+            "The proposition that in an empty space surrounded by walls of equal temperature the radiation of a black body is present holds also when the radiation proceeds from gases that are shut off from the cavity by transparent walls which are closed from the outside by reflecting walls. Only the gases must have a finite absorptive power for all wavelengths. There is no doubt that there are gases which emit heat rays by mere elevation of temperature, such as carbon dioxide and water vapour. Strongly superheated vapours can be treated as gases, and by a suitable mixture of different substances one can always imagine a gas mixture prepared that possesses a finite absorptive power for all wavelengths. One must not, however, think here of the radiation which gases emit under the influence of electrical or chemical processes."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Kirchhoff's cavity argument usually invokes solid walls. Wien needs a *gaseous* emitter so Maxwell's law is on firm kinetic-theory ground. The transparent-window / outer-mirror construction keeps the cavity in equilibrium while the gas does the emitting and absorbing. Paschen (1893) is cited for thermal emission of CO₂ and water vapour."
+            },
+            {
+              "type": "why",
+              "body": "Exclude electrical and chemical luminescence — those are not thermal equilibrium radiation and would not obey a universal black-body law."
+            }
+          ]
+        },
+        {
+          "id": "gas-2",
+          "label": "¶7–8",
+          "left": [
+            "If then one takes a gas as the radiating body, Maxwell's law of the distribution of velocities will hold if one places oneself on the ground of the kinetic theory of gases. The absolute temperature will be proportional to the mean kinetic energy of the gas molecules. This assumption has attained a high degree of probability through the work of Clausius and of Boltzmann, and is further supported by Helmholtz's investigations on monocyclic systems, according to which both the kinetic energy and the absolute temperature have the property of being integrating denominators of the differential of the energy supplied.",
+            "In order to avoid the unnecessary prolixity that would arise from introducing the various constituents of the gas mixture, we imagine the mixture so constituted that the homogeneous radiation under consideration is emitted preferentially by one constituent of the gas mixture."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Mean kinetic energy per molecule $\\propto\\vartheta$. Helmholtz's \"integrating denominator\" is the thermodynamic reading of $1/T$ as the factor that turns $\\delta Q$ into an exact differential $dS$."
+            },
+            {
+              "type": "context",
+              "body": "Clausius (1871), Boltzmann (1866), Helmholtz (*Ges. Abh.* vol. 3): standard kinetic-theory pedigree for $T\\leftrightarrow$ mean molecular energy. One-species bookkeeping is a convenience, not a physical restriction."
+            }
+          ]
+        },
+        {
+          "id": "gas-3",
+          "label": "¶9",
+          "left": [
+            "The number of molecules whose velocity lies between $v$ and $v+dv$ is proportional to the quantity $$v^2 e^{-v^2/\\alpha^2}\\,dv,$$ where $\\alpha$ denotes a constant that can be expressed by means of the mean velocity $\\bar{v}$ through the equation $$\\bar{v}^2 = \\tfrac{3}{2}\\alpha^2.$$ The absolute temperature is therefore proportional to $\\alpha^2$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Maxwell speed distribution (3D): density $\\propto v^2 e^{-mv^2/(2kT)}$. Wien's $\\alpha$ absorbs $m$ and $k$; $\\vartheta\\propto\\alpha^2$. Modern notation often writes the rms speed $\\sqrt{\\langle v^2\\rangle}=\\sqrt{3kT/m}$."
+            },
+            {
+              "type": "derivation",
+              "body": "With $f(v)\\propto v^2 e^{-v^2/\\alpha^2}$, the mean square speed is $\\langle v^2\\rangle = \\tfrac{3}{2}\\alpha^2$ after evaluating Gaussian moments — matching Wien's $\\bar{v}^2$."
+            },
+            {
+              "type": "check",
+              "body": "If $\\vartheta\\propto\\alpha^2$ and a molecule of speed $v$ is assigned wavelength $\\lambda(v)$, why will the spectral intensity inevitably contain a factor $e^{-(\\mathrm{something})/\\vartheta}$?"
+            }
+          ]
+        },
+        {
+          "id": "gas-4",
+          "label": "¶10–12",
+          "left": [
+            "The oscillations which a molecule of velocity $v$ emits are, in their dependence on the state of the molecule, completely unknown. The view generally accepted nowadays is probably that the electrical charges of the molecules can excite electromagnetic waves.",
+            "We make the hypothesis that every molecule emits oscillations of a wavelength that depends only on the velocity of the moving molecule and whose intensity is a function of this velocity.",
+            "One can arrive at this consequence by all sorts of special assumptions about the process of radiation; but since such presuppositions are for the present wholly arbitrary, it seems to me safest for the moment to make the necessary hypothesis as simple and general as possible."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The pivotal hypothesis",
+              "body": "One molecule ↔ one wavelength fixed by its speed; intensity likewise a function of speed alone. No detailed Hertzian radiator model — Wien deliberately stays schematic."
+            },
+            {
+              "type": "context",
+              "body": "\"Electrical charges … electromagnetic waves\" nods to Maxwell–Hertz electrodynamics without committing to a mechanism. The hypothesis is phenomenological: $\\lambda=\\lambda(v)$, $I=I(v)$."
+            },
+            {
+              "type": "forward",
+              "body": "Planck will abandon molecular emitters for abstract resonators in equilibrium with the field; the exponential survival in the Wien limit then comes from discrete energy elements $\\varepsilon=h\\nu$, not from Maxwell's $e^{-mv^2/2kT}$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derivation",
+      "heading": "From Maxwell's law to φ_λ",
+      "intro": "Combine the velocity distribution with the displacement and Stefan–Boltzmann laws to fix both the exponential and the λ^{-5} prefactor.",
+      "blocks": [
+        {
+          "id": "der-1",
+          "label": "¶13–14",
+          "left": [
+            "Since the wavelength $\\lambda$ of the radiation emitted by a molecule is a function of $v$, $v$ is also a function of $\\lambda$.",
+            "The intensity $\\varphi_\\lambda$ of the radiation whose wavelength lies between $\\lambda$ and $\\lambda+d\\lambda$ is therefore proportional (1) to the number of molecules that emit oscillations of this period, (2) to a function of the velocity $v$, hence also to a function of $\\lambda$. Accordingly $$\\varphi_\\lambda = F(\\lambda)\\,e^{-f(\\lambda)/\\vartheta},$$ where $F$ and $f$ are two unknown functions and $\\vartheta$ is the absolute temperature."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Change of variables $v\\mapsto\\lambda(v)$ turns Maxwell's $e^{-v^2/\\alpha^2}$ into $e^{-f(\\lambda)/\\vartheta}$ because $\\alpha^2\\propto\\vartheta$. The Jacobian and the unknown intensity-vs-speed factor are absorbed into a still-undetermined prefactor $F(\\lambda)$."
+            },
+            {
+              "type": "notation",
+              "body": "Wien's $\\varphi_\\lambda\\,d\\lambda$ is spectral intensity (energy per unit time / area / wavelength interval, up to normalisation conventions of the period). Modern $u_\\lambda$ or $B_\\lambda$ differ by geometric factors but share the $\\lambda$-shape."
+            },
+            {
+              "type": "why",
+              "body": "Two unknown functions remain — too much freedom. The next two paragraphs use thermodynamics to kill that freedom."
+            }
+          ]
+        },
+        {
+          "id": "der-2",
+          "label": "¶15",
+          "left": [
+            "Now according to the theory given by Boltzmann and by myself, the change of the radiation with temperature is composed of an increase of the total energy in the ratio of the fourth power of the absolute temperature and of a change of the wavelength of every energy quantum enclosed between $\\lambda$ and $\\lambda+d\\lambda$ in the sense that the associated wavelength varies inversely as the absolute temperature. If therefore one imagines the energy at one temperature plotted as a function of the wavelength, this curve would remain unchanged at an altered temperature if the scale of the drawing were changed so that the ordinates were reduced in the ratio $1/\\vartheta^4$ and the abscissae enlarged in the ratio $\\vartheta$. The latter is possible for our value of $\\varphi_\\lambda$ only if in the exponent $\\lambda$ and $\\vartheta$ occur solely as the product $\\lambda\\vartheta$. Denoting a constant by $c$, one must set $$\\frac{f(\\lambda)}{\\vartheta} = \\frac{c}{\\lambda\\vartheta}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Displacement law",
+              "body": "Wien (1893) / Thiesen form: $$\\varphi_\\lambda = \\vartheta^5\\psi(\\lambda\\vartheta)$$ (equivalently $u_\\nu=\\nu^3 f(\\nu/\\vartheta)$). Scaling abscissae by $\\vartheta$ and ordinates by $\\vartheta^{-5}$ (or total energy by $\\vartheta^4$ after integrating) leaves the curve invariant."
+            },
+            {
+              "type": "context",
+              "title": "\"Energy quantum\" ≠ Planck's $h\\nu$",
+              "body": "Wien's *Energiequantum* here means a parcel of spectral energy in a wavelength bin that stretches or compresses under the displacement map — not a discrete oscillator quantum. Planck's $\\varepsilon=h\\nu$ is still four years away."
+            },
+            {
+              "type": "derivation",
+              "body": "For $F(\\lambda)e^{-f(\\lambda)/\\vartheta}$ to be a function of $\\lambda\\vartheta$ times a pure power of $\\vartheta$, the exponent can depend on $\\lambda$ and $\\vartheta$ only through $\\lambda\\vartheta$. The simplest choice matching Maxwell's exponential is $f(\\lambda)/\\vartheta = c/(\\lambda\\vartheta)$."
+            },
+            {
+              "type": "check",
+              "body": "Show that $e^{-c/(\\lambda\\vartheta)}$ is unchanged if $\\lambda\\mapsto\\lambda' = \\lambda\\vartheta/\\vartheta'$ when temperature goes $\\vartheta\\mapsto\\vartheta'$. Why does that implement \"wavelengths scale as $1/\\vartheta$\"?"
+            }
+          ]
+        },
+        {
+          "id": "der-3",
+          "label": "¶16–17",
+          "left": [
+            "The increase of the total energy determines the value of $F(\\lambda)$. One must namely have $$\\int_0^\\infty F(\\lambda)\\,e^{-c/(\\vartheta\\lambda)}\\,d\\lambda = \\mathrm{const.}\\,\\vartheta^4.$$",
+            "$F(\\lambda)$ can be determined by the method of undetermined coefficients. We imagine $F(\\lambda)$ expanded in a series and set $\\lambda = c/(y\\vartheta)$; then upon integration $$\\int_0^\\infty F(\\lambda)\\,e^{-c/(\\vartheta\\lambda)}\\,d\\lambda = \\frac{c}{\\vartheta}\\int_0^\\infty F\\!\\left(\\frac{c}{y\\vartheta}\\right) e^{-y}\\,\\frac{dy}{y^2} = \\sum_n a_n \\vartheta^{n-1} c^{1-n}\\int_0^\\infty e^{-y} y^{n-2}\\,dy.$$ It is therefore required that $$\\mathrm{const.}\\,\\vartheta^4 = \\sum_n a_n \\vartheta^{n-1} c^{1-n}\\,\\Gamma(n-1).$$ Hence all coefficients vanish except one, and for that term $\\vartheta^{n-1}=\\vartheta^4$, so $n=5$. Accordingly $$F(\\lambda) = \\frac{\\mathrm{const.}}{\\lambda^5}.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Substitute $y=c/(\\lambda\\vartheta)$ so $\\lambda=c/(y\\vartheta)$ and $d\\lambda=(c/\\vartheta) y^{-2}\\,dy$. A single power $F(\\lambda)=A\\lambda^{-n}$ yields a factor $\\vartheta^{n-1}$ times a Gamma integral. Matching Stefan–Boltzmann $\\propto\\vartheta^4$ forces $n=5$."
+            },
+            {
+              "type": "notation",
+              "body": "$$\\int_0^\\infty e^{-y} y^{n-2}\\,dy = \\Gamma(n-1)$$ for $n\\gt 1$. Only the $\\lambda^{-5}$ term survives in a pure power expansion."
+            },
+            {
+              "type": "why",
+              "body": "Displacement fixed the *exponent*; Stefan–Boltzmann fixes the *prefactor*. Together they turn Maxwell's schematic exponential into a definite spectral law."
+            }
+          ]
+        },
+        {
+          "id": "der-4",
+          "label": "eq. φ_λ",
+          "left": [
+            "The equation for $\\varphi_\\lambda$ is therefore $$\\varphi_\\lambda = \\frac{C}{\\lambda^5}\\,e^{-c/(\\lambda\\vartheta)}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Wien's distribution law",
+              "body": "Classic form $$\\varphi_\\lambda = C\\lambda^{-5}\\exp\\!-\\!\\bigl(c/(\\lambda\\vartheta)\\bigr).$$ In frequency language (with $\\nu=c_{\\mathrm{light}}/\\lambda$) the same physics is $u_\\nu\\propto\\nu^3 e^{-a\\nu/\\vartheta}$. Two empirical constants $C$ and $c$; no $h$ or $k$ yet."
+            },
+            {
+              "type": "forward",
+              "body": "Planck's law $$u_\\nu = \\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/kT}-1}$$ reduces to Wien's exponential when $h\\nu\\gg kT$. Rayleigh–Jeans $u_\\nu\\propto\\nu^2 T$ is the opposite limit — where Wien fails."
+            },
+            {
+              "type": "check",
+              "body": "Change variables to frequency ($|\\varphi_\\lambda\\,d\\lambda|=|u_\\nu\\,d\\nu|$). Show that $\\lambda^{-5}e^{-c/(\\lambda T)}$ becomes (up to constants) $\\nu^3 e^{-a\\nu/T}$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "properties",
+      "heading": "Maximum, inflection, and asymmetry",
+      "intro": "Wien locates the spectral peak, the inflection points, and shows the curve falls faster on the short-wavelength side.",
+      "blocks": [
+        {
+          "id": "prop-1",
+          "label": "¶18–19",
+          "left": [
+            "From this it follows that $$\\frac{d\\varphi}{d\\lambda} = -\\frac{C\\,e^{-c/(\\lambda\\vartheta)}}{\\lambda^6}\\left(5 - \\frac{c}{\\lambda\\vartheta}\\right),\\qquad \\frac{d^2\\varphi}{d\\lambda^2} = \\frac{C\\,e^{-c/(\\lambda\\vartheta)}}{\\lambda^7}\\left(30 - 12\\frac{c}{\\lambda\\vartheta} + \\frac{c^2}{\\lambda^2\\vartheta^2}\\right).$$ For $$\\lambda = \\frac{c}{5\\vartheta}$$ one has $d\\varphi/d\\lambda = 0$, and $$\\frac{d^2\\varphi}{d\\lambda^2} = -\\frac{5C\\,e^{-5}}{\\lambda^7};$$ $d^2\\varphi/d\\lambda^2$ is negative, so the value corresponds to a maximum. We denote this value by $\\lambda_m$. The associated value of $\\varphi$ is $$\\varphi_m = \\frac{C}{\\lambda_m^5}\\,e^{-5}.$$ Since both $\\varphi$ and $d\\varphi/d\\lambda$ vanish for $\\lambda=\\infty$, the curve is asymptotic to the $\\lambda$-axis."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Set $x=c/(\\lambda\\vartheta)$. Then $\\varphi\\propto\\lambda^{-5}e^{-x}$ and $d\\varphi/d\\lambda=0$ when $5-x=0$, i.e. $x=5$, hence $\\lambda_m\\vartheta = c/5$. The second-derivative test confirms a maximum."
+            },
+            {
+              "type": "notation",
+              "title": "Displacement constant",
+              "body": "$$\\lambda_m\\vartheta = \\frac{c}{5} = \\mathrm{const.}$$ Same qualitative law Michelson already had; here the constant is tied to Wien's $c$ in the exponential. Modern Wien displacement uses Planck's law and gives $\\lambda_{\\mathrm{max}} T\\approx 2898\\,\\mu\\mathrm{m\\cdot K}$ (for $B_\\lambda$), with $hc/(k\\lambda_m T)\\approx 4.9651$ rather than $5$."
+            },
+            {
+              "type": "check",
+              "body": "Why does Planck's peak satisfy $x(1-e^{-x})^{-1}=5$ instead of $x=5$? What does that say about Wien's approximation near the maximum?"
+            }
+          ]
+        },
+        {
+          "id": "prop-2",
+          "label": "¶20–21",
+          "left": [
+            "Further, $d^2\\varphi/d\\lambda^2=0$ for the roots of the equation $$30\\lambda^2\\vartheta^2 - 12c\\lambda\\vartheta + c^2 = 0,$$ hence for $$\\lambda = \\lambda_m\\left(1 \\pm \\frac{1}{\\sqrt{6}}\\right).$$ At these two points the curve has points of inflection. Setting $\\lambda=\\lambda_m(1+\\varepsilon)$, one obtains $$\\varphi_\\lambda = \\frac{C\\,e^{-c/(\\lambda_m(1+\\varepsilon)\\vartheta)}}{\\lambda_m^5(1+\\varepsilon)^5} = \\frac{C\\,e^{-5/(1+\\varepsilon)}}{\\lambda_m^5(1+\\varepsilon)^5},$$ and therefore $$\\log\\frac{\\varphi}{\\varphi_m} = -5\\left(\\log(1+\\varepsilon) - \\frac{\\varepsilon}{1+\\varepsilon}\\right) = -5\\left(\\tfrac12\\varepsilon^2 - \\tfrac23\\varepsilon^3 + \\tfrac34\\varepsilon^4 - \\cdots\\right).$$ If we put $-\\varepsilon$ for $\\varepsilon$, then $$\\log\\frac{\\varphi}{\\varphi_m} = -5\\left(\\tfrac12\\varepsilon^2 + \\tfrac23\\varepsilon^3 + \\tfrac34\\varepsilon^4 - \\cdots\\right).$$ Here the absolute value of the series is larger, so $\\varphi/\\varphi_m$ is smaller than for positive $\\varepsilon$. So long as $\\varepsilon\\lt 1$, the ordinates at equal distance from the maximum are smaller on the side of the short wavelengths."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "With $x=c/(\\lambda\\vartheta)$ and $\\lambda_m\\vartheta=c/5$, inflection at $x^2-12x+30=0$ gives $x=6\\pm\\sqrt{6}$, or $\\lambda/\\lambda_m=5/x=1\\pm 1/\\sqrt{6}$."
+            },
+            {
+              "type": "why",
+              "body": "The series comparison proves the familiar asymmetry of the black-body curve: steeper drop toward the ultraviolet than toward the infrared — already visible in Wien's exponential law."
+            },
+            {
+              "type": "check",
+              "body": "Evaluate $\\varphi/\\varphi_m$ at $\\varepsilon=+0.2$ and $\\varepsilon=-0.2$ from the first two terms of each series. Which side is lower?"
+            }
+          ]
+        },
+        {
+          "id": "prop-3",
+          "label": "¶22",
+          "left": [
+            "In an earlier paper I had deduced that the energy curves of black bodies at different temperatures must not intersect one another. From this it could further be deduced that the curve must fall off more slowly toward the side of the long waves than the curve $$\\frac{\\mathrm{const.}}{\\lambda^5}.$$ This is in fact the case for our curve; $|d\\varphi_\\lambda/d\\lambda|$ is always smaller than $5C/\\lambda^6$ and reaches this limiting value only for $\\vartheta=\\infty$. For indefinitely increasing temperature one would have $\\varphi_\\lambda = C/\\lambda^5$, and the maximum of the energy would approach the wavelength zero without bound."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Wien, *Wied. Ann.* 52 (1894): non-intersection of isotherms of $\\varphi_\\lambda$. A pure $\\lambda^{-5}$ curve would fall too steeply on the red side; the exponential softens that falloff at finite $\\vartheta$."
+            },
+            {
+              "type": "notation",
+              "body": "From $d\\varphi/d\\lambda = -(C e^{-x}/\\lambda^6)(5-x)$ with $x=c/(\\lambda\\vartheta)\\gt 0$, one has $|d\\varphi/d\\lambda| \\lt 5C/\\lambda^6$, with equality only as $x\\to 0$ (i.e. $\\vartheta\\to\\infty$ at fixed $\\lambda$)."
+            },
+            {
+              "type": "forward",
+              "body": "The $T\\to\\infty$ caricature $\\varphi_\\lambda\\propto\\lambda^{-5}$ is *not* the Rayleigh–Jeans law. Classical equipartition later gives $\\varphi_\\lambda\\propto\\vartheta/\\lambda^4$ at long waves — divergent total energy (ultraviolet catastrophe) if extrapolated naively."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paschen",
+      "heading": "Comparison with Paschen",
+      "intro": "Independent empirical fit; the power need not be exactly 5 if Stefan–Boltzmann is set aside.",
+      "blocks": [
+        {
+          "id": "paschen-1",
+          "label": "¶23",
+          "left": [
+            "When I had derived the formula for $\\varphi_\\lambda$ from the theoretical considerations mentioned, Herr Prof. Paschen had independently found the formula $$\\varphi_\\lambda = \\frac{C}{\\lambda^\\alpha}\\,e^{-c/(\\lambda\\vartheta)}$$ (where $\\alpha$ is a constant) as the one that best reproduces his observations, and he had the kindness to inform me of this and to permit the communication of his formula at this place. Herr Prof. Paschen intends to determine the value of the constant $\\alpha$ from the complete reduction and comparison of his observations. If $\\alpha$ is not equal to $5$, the total emission would not follow Stefan's law.",
+            "Charlottenburg, June 1896."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Paschen 1896",
+              "body": "Friedrich Paschen's infrared measurements favoured an exponential of Wien's type. Allowing a free $\\alpha$ interpolates between pure theory ($\\alpha=5$, Stefan–Boltzmann intact) and a slightly more flexible empirical fit. Later work fixed the short-wave success — and the long-wave failure — of $\\alpha=5$."
+            },
+            {
+              "type": "why",
+              "body": "Wien stakes the theory on $\\alpha=5$. If experiment preferred another $\\alpha$, either Stefan–Boltzmann or the molecular hypotheses would have to give. Historically $\\alpha=5$ held in the optical/near-IR; the breakdown was the *exponential*, not the power, at long $\\lambda$."
+            },
+            {
+              "type": "forward",
+              "body": "Reading path: this paper → [rayleigh-1900-radiation](https://en.wikipedia.org/wiki/Rayleigh–Jeans_law) (long-wave classical limit) → [planck-1900-quantum-hypothesis](https://en.wikipedia.org/wiki/Planck%27s_law) / [planck-1901-distribution](https://en.wikipedia.org/wiki/Planck%27s_law) (interpolation that becomes quantum theory)."
+            },
+            {
+              "type": "check",
+              "body": "Integrate $\\int_0^\\infty\\lambda^{-\\alpha}e^{-c/(\\lambda\\vartheta)}\\,d\\lambda$ by the same $y=c/(\\lambda\\vartheta)$ substitution. For which $\\alpha$ is the total $\\propto\\vartheta^4$?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

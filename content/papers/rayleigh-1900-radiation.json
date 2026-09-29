@@ -2,7 +2,231 @@
   "id": "rayleigh-1900-radiation",
   "title": "Remarks upon the Law of Complete Radiation",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "English original from Philosophical Magazine 49 (1900), 539–540, as reprinted in Scientific Papers of Lord Rayleigh, Vol. IV (Cambridge, 1903), pp. 483–485 (paper 260). Cleaned from the Internet Archive OCR of that volume; display equations restored in KaTeX where the scan mangled θ, λ, φ, and exponents. Footnotes of the 1900 note are kept in the left column; the bracketed 1902 addition (Rubens–Kurlbaum / Planck) appears only in the Collected Papers reprint and is labeled as such.",
+  "sections": [
+    {
+      "id": "opening",
+      "heading": "Complete radiation and Wien's law",
+      "intro": "Rayleigh recalls the thermodynamic scaling form of black-body radiation and doubts Wien's fully specified exponential law.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "¶1",
+          "left": [
+            "By complete radiation I mean the radiation from an ideally black body, which according to Stewart* and Kirchhoff is a definite function of the absolute temperature $\\theta$ and the wave-length $\\lambda$. Arguments of (in my opinion†) considerable weight have been brought forward by Boltzmann and W. Wien leading to the conclusion that the function is of the form\n\n$$\\theta^{4}\\,\\varphi(\\theta\\lambda)\\,d\\lambda.\\tag{1}$$",
+            "expressive of the energy in that part of the spectrum which lies between $\\lambda$ and $\\lambda+d\\lambda$. A further specialization by determining the form of the function $\\varphi$ was attempted later‡. Wien concludes that the actual law is\n\n$$c_{1}\\lambda^{-5}e^{-c_{2}/(\\lambda\\theta)}\\,d\\lambda,\\tag{2}$$",
+            "in which $c_{1}$ and $c_{2}$ are constants, but viewed from the theoretical side the result appears to me to be little more than a conjecture. It is, however, supported upon general thermodynamic grounds by Planck§."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "\"Complete radiation\" = equilibrium radiation of an ideal black body (Kirchhoff's universal spectrum). Modern wavelength energy density often written $u_\\lambda(\\lambda,T)\\,d\\lambda$. Equation (1) is Wien's displacement / thermodynamic scaling: $$u_\\lambda(\\lambda,T)=T^{4}\\,f(\\lambda T)$$ (equivalently $T^{5}\\psi(\\lambda T)$ depending on whether one factors $T^{4}$ or $T^{5}$). Rayleigh's $\\theta$ is absolute temperature; $\\varphi$ is an undetermined function of the single argument $\\theta\\lambda$."
+            },
+            {
+              "type": "context",
+              "body": "Balfour Stewart (1858) and Kirchhoff (1859–60) established the universality of black-body radiation. Boltzmann (1884) and Wien (1893) derived the $T^{4}$ total-power law and the displacement scaling (1). Wien's 1896 distribution (2) is the further conjecture that fixes $\\varphi$ (catalog entry `wien-1896-distribution`)."
+            },
+            {
+              "type": "why",
+              "body": "Rayleigh accepts (1) as well founded and treats (2) as empirically useful but theoretically under-motivated — the opening that licenses his long-wave modification."
+            },
+            {
+              "type": "forward",
+              "body": "Planck's early thermodynamic support for Wien is soon abandoned: by late 1900 Rubens–Kurlbaum force a new formula (`planck-1900-quantum-hypothesis`, `planck-1901-distribution`)."
+            }
+          ]
+        },
+        {
+          "id": "open-2",
+          "label": "¶2",
+          "left": [
+            "Upon the experimental side, Wien's law (2) has met with important confirmation. Paschen finds that his observations are well represented, if he takes",
+            "$$c_{2}=14455,$$",
+            "$\\theta$ being measured in centigrade degrees and $\\lambda$ in thousandths of a millimetre ($\\mu$). Nevertheless, the law seems rather difficult of acceptance, especially the implication that as the temperature is raised, the radiation of given wave-length approaches a limit. It is true that for visible rays the limit is out of range. But if we take $\\lambda=60\\,\\mu$, as (according to the remarkable researches of Rubens) for the rays selected by reflexion at surfaces of Sylvin, we see that for temperatures over $1000^{\\circ}$ (absolute) there would be but little further increase of radiation."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Paschen's $c_{2}=14455$ uses $\\lambda$ in micrometres ($\\mu\\mathrm{m}$) and $\\theta$ in absolute degrees of Celsius size (kelvin). Wien's exponential $e^{-c_{2}/(\\lambda\\theta)}$ saturates: as $\\theta\\to\\infty$ at fixed $\\lambda$, (2) approaches the finite ceiling $c_{1}\\lambda^{-5}\\,d\\lambda$."
+            },
+            {
+              "type": "context",
+              "body": "Friedrich Paschen's infrared spectroscopy supported Wien through the late 1890s. Heinrich Rubens's residual-ray (Reststrahlen) work on sylvine (KCl) isolated long infrared wavelengths (~$60\\,\\mu\\mathrm{m}$) — exactly the regime where a high-$T$ ceiling would already be visible if (2) were exact."
+            },
+            {
+              "type": "why",
+              "body": "The physical objection: energy at fixed $\\lambda$ should keep growing with temperature, not asymptote. That motivates replacing Wien's pure $\\lambda^{-5}$ prefactor by something linear in $\\theta$ at long waves."
+            },
+            {
+              "type": "check",
+              "body": "For $\\lambda=60\\,\\mu\\mathrm{m}$ and $\\theta=1000$, compute $c_{2}/(\\lambda\\theta)$ with Paschen's $c_{2}$. Is the exponential already close to 1, so that further heating barely changes (2)?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equipartition",
+      "heading": "Equipartition for the graver modes",
+      "intro": "Rayleigh proposes that Boltzmann–Maxwell equipartition may still hold for long-wavelength modes, even though it fails for the spectrum as a whole.",
+      "blocks": [
+        {
+          "id": "eq-1",
+          "label": "¶3",
+          "left": [
+            "The question is one to be settled by experiment; but in the meantime I venture to suggest a modification of (2), which appears to me more probable *a priori*. Speculation upon this subject is hampered by the difficulties which attend the Boltzmann-Maxwell doctrine of the partition of energy. According to this doctrine every mode of vibration should be alike favoured; and although for some reason not yet explained the doctrine fails in general, it seems possible that it may apply to the graver modes. Let us consider in illustration the case of a stretched string vibrating transversely. According to the Boltzmann-Maxwell law the energy should be equally divided among all the modes, whose frequencies are as 1, 2, 3, …. Hence if $k$ be the reciprocal of $\\lambda$, representing the frequency, the energy between the limits $k$ and $k+dk$ is (when $k$ is large enough) represented by $dk$ simply."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Long-wave equipartition only",
+              "body": "Rayleigh does *not* claim that equipartition gives the entire spectrum. He restricts the classical equal-energy-per-mode idea to the \"graver\" (long-wave, low-frequency) modes, and will graft an exponential cutoff for the rest — an interpolation, not a pure $\\theta/\\lambda^{4}$ law for all $\\lambda$."
+            },
+            {
+              "type": "notation",
+              "body": "Here $k=1/\\lambda$ (spatial frequency / reciprocal wavelength), not Boltzmann's constant. On a one-dimensional string the modes are equally spaced in $k$, so the density of states is flat: energy in $dk$ $\\propto dk$ once each mode carries energy $\\propto\\theta$."
+            },
+            {
+              "type": "context",
+              "body": "By 1900 it was already clear that full equipartition over all electromagnetic modes could not be right (specific heats, the spectrum's short-wave falloff). Rayleigh's move is local: salvage equipartition where $\\lambda\\theta$ is large."
+            }
+          ]
+        },
+        {
+          "id": "eq-2",
+          "label": "¶4",
+          "left": [
+            "When we pass from one dimension to three dimensions, and consider for example the vibrations of a cubical mass of air, we have (*Theory of Sound*, § 267) as the equation for $k^{2}$,\n\n$$p^{2}+q^{2}+r^{2}=k^{2},$$",
+            "where $p$, $q$, $r$ are integers representing the number of subdivisions in the three directions. If we regard $p$, $q$, $r$ as the coordinates of points forming a cubic array, $k$ is the distance of any point from the origin. Accordingly the number of points for which $k$ lies between $k$ and $k+dk$, proportional to the volume of the corresponding spherical shell, may be represented by $k^{2}\\,dk$, and this expresses the distribution of energy according to the Boltzmann-Maxwell law, so far as regards the wave-length or frequency. If we apply this result to radiation, we shall have, since the energy in each mode is proportional to $\\theta$,\n\n$$\\theta k^{2}\\,dk,\\tag{3}$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Lattice points $(p,q,r)$ in the positive octant; radius $k=\\sqrt{p^{2}+q^{2}+r^{2}}$. Shell volume $\\propto k^{2}\\,dk$. With energy $\\propto\\theta$ per mode, spectral energy $\\propto\\theta k^{2}\\,dk$. Change variables $k=1/\\lambda$, $|d\\lambda|=dk/k^{2}$: $$\\theta k^{2}\\,dk=\\theta\\lambda^{-4}\\,d\\lambda,$$ which matches (4). (Polarization and overall numerical factors are omitted — Jeans later supplies the factor $8\\pi$.)"
+            },
+            {
+              "type": "notation",
+              "body": "Modern long-wave (classical) limit of Planck's law: $$u_\\lambda(\\lambda,T)\\,d\\lambda=\\frac{8\\pi k_{\\mathrm{B}}T}{\\lambda^{4}}\\,d\\lambda$$ (up to the conventional $c$ placement for energy density vs intensity). Rayleigh's (4) is the $T/\\lambda^{4}$ dependence without that absolute constant."
+            }
+          ]
+        },
+        {
+          "id": "eq-3",
+          "label": "¶4 (cont.)",
+          "left": [
+            "or, if we prefer it,\n\n$$\\theta\\lambda^{-4}\\,d\\lambda.\\tag{4}$$",
+            "It may be regarded as some confirmation of the suitability of (4) that it is of the prescribed form (1)."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Equation (4) is offered only as the proper *long-wave* form ($\\lambda\\theta$ large), not as a complete radiation law. It already sits inside Wien's thermodynamic envelope (1)."
+            },
+            {
+              "type": "check",
+              "body": "From $k=1/\\lambda$, verify $\\theta k^{2}\\,dk\\leftrightarrow\\theta\\lambda^{-4}\\,d\\lambda$. What power of $\\lambda$ would correspond to a density of states $\\propto k^{3}\\,dk$ instead?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interpolation",
+      "heading": "An interpolating formula",
+      "intro": "Long-wave equipartition (4) plus Wien's exponential yields Rayleigh's suggested compromise (6)–(7).",
+      "blocks": [
+        {
+          "id": "int-1",
+          "label": "¶5",
+          "left": [
+            "The suggestion is that (4) rather than, as according to (2),\n\n$$\\lambda^{-5}\\,d\\lambda\\tag{5}$$",
+            "may be the proper form when $\\lambda\\theta$ is great*. If we introduce the exponential factor, the complete expression will be\n\n$$c_{1}\\theta\\lambda^{-4}e^{-c_{2}/(\\lambda\\theta)}\\,d\\lambda.\\tag{6}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Compare prefactors: Wien (2) $\\propto\\lambda^{-5}$; long-wave classical (4) $\\propto\\theta\\lambda^{-4}$. Formula (6) multiplies the classical $\\theta\\lambda^{-4}$ by Wien's exponential $e^{-c_{2}/(\\lambda\\theta)}$. In $k$-variables the same statement is (7). This is an *ansatz*, not a derivation from a new entropy principle."
+            },
+            {
+              "type": "why",
+              "body": "Structure of the proposal: keep Wien's exponential cutoff for short waves; replace $\\lambda^{-5}$ by $\\theta\\lambda^{-4}$ so that when $\\lambda\\theta$ is large the exponential $\\to 1$ and (6) reduces to (4). Pure $\\theta/\\lambda^{4}$ for the whole spectrum is *not* what Rayleigh recommends here."
+            }
+          ]
+        },
+        {
+          "id": "int-1b",
+          "label": "eq. (7)",
+          "left": [
+            "If, as is probably to be preferred, we make $k$ the independent variable, (6) becomes\n\n$$c_{1}\\theta k^{2}e^{-c_{2}k/\\theta}\\,dk.\\tag{7}$$"
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Planck's 1900–01 law replaces $e^{-c_{2}/(\\lambda\\theta)}$ by $1/(e^{c_{2}/(\\lambda\\theta)}-1)$. For $\\lambda\\theta\\gg c_{2}$ that factor $\\sim\\lambda\\theta/c_{2}$, so Wien's $\\lambda^{-5}$ times $\\lambda\\theta$ recovers exactly the $\\theta\\lambda^{-4}$ of (4) — see the 1902 Collected Papers note below."
+            },
+            {
+              "type": "check",
+              "body": "Show that (6) $\\to$ (4) (up to $c_{1}$) as $\\lambda\\theta\\to\\infty$, and that (6) recovers Wien's $\\lambda^{-5}$ exponential shape (up to a factor $\\theta\\lambda$) when the exponential varies rapidly."
+            }
+          ]
+        },
+        {
+          "id": "int-2",
+          "label": "¶6",
+          "left": [
+            "Whether (6) represents the facts of observation as well as (2) I am not in a position to say. It is to be hoped that the question may soon receive an answer at the hands of the distinguished experimenters who have been occupied with this subject."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Within months, Rubens and Kurlbaum's long-wave measurements (1900–01) show that Wien's (2) fails in the infrared while a formula that grows linearly with $T$ at fixed long $\\lambda$ succeeds — confirming Rayleigh's qualitative anticipation, though Planck's interpolant fits better than (6)."
+            },
+            {
+              "type": "forward",
+              "body": "Next in the quantum path: `planck-1900-quantum-hypothesis` (December 1900 energy elements) and `planck-1901-distribution` (combinatorial derivation of the successful law). Jeans (1905) revisits the absolute factor in the long-wave $\\theta/\\lambda^{4}$ limit; the later textbook name \"Rayleigh–Jeans law\" for that limit is not Rayleigh's 1900 terminology."
+            }
+          ]
+        },
+        {
+          "id": "int-3",
+          "label": "Footnotes (1900)",
+          "left": [
+            "* Stewart's work appears to be insufficiently recognized upon the Continent. [*Collected Papers editorial addition:* See *Phil. Mag.* i. p. 98, 1901; p. 494 below.]",
+            "† *Phil. Mag.* Vol. XLV. p. 522 (1898).",
+            "‡ *Wied. Ann.* Vol. LVIII. p. 662 (1896).",
+            "§ *Wied. Ann.* Vol. i. p. 74 (1900)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "† is Rayleigh's own 1898 *Phil. Mag.* discussion of complete radiation. ‡ is Wien's 1896 distribution paper. § is Planck's early 1900 *Annalen* paper still defending Wien on thermodynamic grounds — months before the December quantum hypothesis."
+            }
+          ]
+        },
+        {
+          "id": "int-4",
+          "label": "[1902 note]",
+          "left": [
+            "*[1902. This is what I intended to emphasize. Very shortly afterwards the anticipation above expressed was confirmed by the important researches of Rubens and Kurlbaum (*Drude Ann.* iv. p. 649, 1901), who operated with exceptionally long waves. The formula of Planck, given about the same time, seems best to meet the observations. According to this modification of Wien's formula, $e^{-c_{2}/(\\lambda\\theta)}$ in (2) is replaced by $1/(e^{c_{2}/(\\lambda\\theta)}-1)$. When $\\lambda\\theta$ is great, this becomes $\\lambda\\theta/c_{2}$, and the complete expression reduces to (4).]"
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Collected Papers addition",
+              "body": "This bracketed note is *not* in the 1900 *Philosophical Magazine* article. It was added for the 1903 *Scientific Papers* reprint (dated 1902 by Rayleigh). It records that Rubens & Kurlbaum confirmed the long-wave rise with $T$, and that Planck's replacement of the Wien exponential by $1/(e^{c_{2}/(\\lambda\\theta)}-1)$ both fits the data and reduces to Rayleigh's (4) when $\\lambda\\theta$ is large."
+            },
+            {
+              "type": "derivation",
+              "body": "For $x=c_{2}/(\\lambda\\theta)\\ll 1$: $$\\frac{1}{e^{x}-1}=\\frac{1}{x+x^{2}/2+\\cdots}\\approx\\frac{1}{x}=\\frac{\\lambda\\theta}{c_{2}}.$$ Wien's $c_{1}\\lambda^{-5}\\cdot(\\lambda\\theta/c_{2})$ yields a multiple of $\\theta\\lambda^{-4}$ — equation (4)."
+            },
+            {
+              "type": "forward",
+              "body": "Read `planck-1901-distribution` for the entropy argument that produces $1/(e^{h\\nu/kT}-1)$, and `wien-1896-distribution` for the exponential law being modified."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -2,57 +2,37 @@
   "id": "pauli-1925-exclusion",
   "title": "On the Connection between the Closing of Electron Groups in Atoms and the Complex Structure of Spectra",
   "textMode": "working-translation",
-  "status": "partial",
-  "readerNote": "Left column is an original English working translation of selected sections of W. Pauli, Z. Phys. 31 (1925), 765–783 (US public domain German), written for this project from the Internet Archive / Zeitschrift für Physik text. It is not copied from modern copyrighted translations. Selection: the opening programme, the four-quantum-number classification of each electron, Stoner’s closed subgroups, and the exclusion rule. Detailed multiplet case studies in the later paragraphs are summarized rather than fully translated.",
-  "missing": "Full translation of the intermediate multiplet/Zeeman bookkeeping for alkaline earths and the detailed case-by-case shell discussions (pp. ~770–782) is not included; those pages apply the exclusion rule to specific electron counts. The exclusion statement itself and the Stoner connection are covered.",
+  "status": "complete",
+  "readerNote": "Selected working translation of Pauli's 1925 Zeitschrift für Physik paper (US public domain German). Left column is an original English rendering for this project from the German OCR of Zeitschrift für Physik vol. 31 on the Internet Archive (and the journal DOI). It is not copied from van der Waerden's *Sources of Quantum Mechanics*, Delphenich, Montambaux, or other modern copyrighted translations. Selection: the essential argument for the fourth quantum number, the exclusion principle, and closed shells / period lengths. Omitted material is listed in `missing`. Historically important: Pauli introduces a classically indescribable two-valuedness of the valence electron and a fourth quantum number, but does *not* identify that number with electron spin — Uhlenbeck–Goudsmit's spinning-electron proposal came later in 1925.",
+  "missing": "Omitted from this selection: most of the detailed alkaline-earth Zeeman bookkeeping with Landé's strong-field recipe (eq. (1) applications beyond the s-term sketch); the full neon/lead/oxygen multiplet inventories and g-sum tables for the building of the eight-shell; Table 1 (Bohr noble-gas scheme) and Table 2 (Stoner scheme) as printed grids; and the extended correspondence-principle kinematics discussion beyond the summary of the difficulty. The left column covers the abstract, §1's classification and permanence argument, the statement of the exclusion rule in §2, the derivation of period lengths 2, 8, 18, 32, the alkaline-earth singlet application, the reciprocity remark for X-ray terms, and the closing methodological paragraph.",
   "sections": [
     {
       "id": "abstract",
-      "heading": "Opening summary",
-      "intro": "Pauli’s abstract states the programme: put the ‘classically indescribable twoness’ on the valence electron, keep closed shells inert, and formulate shell closure quantum-theoretically via Stoner.",
+      "heading": "Abstract",
+      "intro": "Pauli proposes that alkali doublets and the anomalous Zeeman effect express a classically indescribable two-valuedness of the *valence* electron — not a core (Rumpf) angular momentum — and extends that classification, via Stoner, to a general rule for closed shells.",
       "blocks": [
         {
           "id": "abs-1",
-          "label": "title",
+          "label": "p. 765 abstract",
           "left": [
-            "On the connection between the closing of electron groups in the atom and the complex structure of spectra. By W. Pauli jr. in Hamburg. (Received 16 January 1925.)"
-          ],
-          "right": [
-            {
-              "type": "context",
-              "body": "Written in Hamburg between Pauli’s 1924–25 work on the anomalous Zeeman effect and the Uhlenbeck–Goudsmit spin hypothesis (late 1925). Pauli does *not* yet identify his fourth quantum number with electron spin."
-            },
-            {
-              "type": "forward",
-              "body": "Catalog link: uhlenbeck-goudsmit-1925-spin supplies the spin interpretation; Fermi–Dirac statistics later elevate exclusion to a general principle for identical fermions."
-            }
-          ]
-        },
-        {
-          "id": "abs-2",
-          "label": "¶ abstract",
-          "left": [
-            "Especially in view of the Millikan–Landé finding that the alkali doublets can be represented by relativistic formulae, and on the basis of results obtained in an earlier paper, the view is proposed that in these doublets and their anomalous Zeeman effect there is expressed a classically indescribable twoness (*Zweideutigkeit*) of the quantum-theoretic properties of the radiating electron, without the closed rare-gas configuration of the atomic core participating in the form of a core angular momentum or as the seat of the magneto-mechanical anomaly of the atom.",
-            "An attempt is then made, despite the principled difficulties that stand against it, to pursue this standpoint—taken as a provisional working hypothesis—as far as possible in its consequences also for atoms other than the alkalis. It first appears that, in contrast to the usual view, it makes it possible, in the case of a strong external magnetic field—where the coupling forces between atomic core and radiating electron may be neglected—to ascribe to these two partial systems, as regards the number of their stationary states as well as the values of their quantum numbers and their magnetic energy, no properties other than those of the free atomic core and of the radiating electron in the alkalis.",
-            "On the basis of this result one further arrives at a general classification of every electron in the atom by the principal quantum number $n$ and two auxiliary quantum numbers $k_1$ and $k_2$, to which, in the presence of an external field, still a further quantum number $m_1$ is added. In connection with a recent paper of E. C. Stoner this classification leads to a general quantum-theoretic formulation of the closing of the electron groups in the atom."
+            "Especially in view of the Millikan–Landé finding that the alkali doublets can be represented by relativistic formulae, and on the basis of results obtained in an earlier paper, the following view is proposed: that in those doublets and in their anomalous Zeeman effect there comes to expression a classically indescribable two-valuedness of the quantum-theoretical properties of the valence electron, without the closed rare-gas configuration of the atomic residue participating in the form of a core angular momentum or as the seat of the atom's magneto-mechanical anomaly.",
+            "An attempt is then made, despite the principal difficulties that stand against this provisionally adopted working hypothesis, to follow its consequences as far as possible for atoms other than the alkalis. It turns out first that — in contrast to the usual view — this standpoint makes it possible, in the case of a strong external magnetic field (where coupling forces between residue and valence electron may be neglected), to ascribe to those two partial systems, as regards the number of their stationary states and the values of their quantum numbers and magnetic energies, no properties other than those of the free residue and of the valence electron in the alkalis.",
+            "On the basis of that result one further arrives at a general classification of every electron in the atom by the principal quantum number $n$ and two azimuthal quantum numbers $k_1$ and $k_2$, to which, in the presence of an external field, a further quantum number $m_1$ is added. Linking up with a recent paper of E. C. Stoner, this classification leads to a general quantum-theoretical formulation of the closing of electron groups in the atom."
           ],
           "right": [
             {
               "type": "why",
-              "title": "Three moves",
-              "body": "1. Put the doublet/Zeeman anomaly on the *valence electron*, not on a mysterious core magnetism.\n2. In strong fields, treat core and valence electron as separate alkali-like systems (Paschen–Back ideology).\n3. Label every electron by four quantum numbers and read shell closure as occupation limits (Stoner)."
-            },
-            {
-              "type": "notation",
-              "body": "Modern map (post-spin):\n- $n$: principal\n- $k_1\\sim\\ell+1$ (azimuthal; $k_1=1,2,3\\leftrightarrow s,p,d$)\n- $k_2\\sim j+1/2$ (inner quantum number for doublets)\n- $m_1$ (and a magnetic partner $m_2$): space quantization in a strong field\n\nPauli’s fourth number is *not yet* called spin $m_s=\\pm\\tfrac12$."
+              "title": "Programme in one paragraph",
+              "body": "Three moves: (1) put the alkali-doublet / anomalous-Zeeman \"anomaly\" on the *valence electron*, not on a spinning $K$-shell core; (2) keep Bohr's *Aufbauprinzip* (permanence of quantum numbers) even for complex spectra; (3) turn Stoner's shell-counting into a general exclusion rule for equivalent electrons."
             },
             {
               "type": "context",
-              "body": "Millikan–Landé: optical alkali fine structure mirrors X-ray relativity doublets—suggesting the splitting lives in the radiating electron’s relativistic kinematics, not in core precession."
+              "body": "Received 16 January 1925. The \"earlier paper\" is Pauli, Z. Phys. **31**, 373 (1925), on relativistic mass and the Zeeman effect — arguing against essential participation of closed inner shells as core momenta. Millikan–Landé: optical alkali doublets look like X-ray relativity doublets. Stoner: Phil. Mag. **48**, 719 (1924)."
             },
             {
-              "type": "check",
-              "body": "What would go wrong for the Aufbau principle if closed shells carried a permanent core angular momentum that changed whenever a new electron was added?"
+              "type": "forward",
+              "title": "Not yet spin",
+              "body": "Pauli's \"two-valuedness\" (*Zweideutigkeit*) and fourth label are *phenomenological*. Identification with intrinsic electron spin $\\hbar/2$ is Uhlenbeck–Goudsmit (Naturwissenschaften, late 1925) — *after* this paper. Do not read spin back into Pauli's wording here."
             }
           ]
         }
@@ -60,187 +40,314 @@
     },
     {
       "id": "section-1",
-      "heading": "§1. Permanence of the quantum numbers (Aufbauprinzip)",
+      "heading": "§ 1. Permanence of the quantum numbers (building-up principle) for complex structure and Zeeman effect",
+      "intro": "Replace core-momentum models by a four-label classification of the valence electron; show that the *Aufbauprinzip* then survives in strong fields.",
       "blocks": [
         {
           "id": "s1-1",
-          "label": "¶1",
+          "label": "§1 ¶1–2",
           "left": [
-            "In an earlier paper it was emphasized that the usual idea—according to which the inner closed electron shells in the atom, in the form of core angular momenta and as the true seat of the magneto-mechanical anomaly, take an essential part in the complex structure of the optical spectra and their anomalous Zeeman effect—gives rise to various serious difficulties. This suggests opposing to that idea another: that in particular the doublet structure of the alkali spectra as well as their anomalous Zeeman effect has its cause in a classically indescribable twoness of the quantum-theoretic properties of the radiating electron."
+            "In an earlier paper it was stressed that the usual picture — according to which the inner closed electron shells in the atom, in the form of core angular momenta and as the true seat of the magneto-mechanical anomaly, are supposed to participate essentially in the complex structure of the optical spectra and in their anomalous Zeeman effect — leads to various serious difficulties. This suggests opposing to that picture the other view: that in particular the doublet structure of the alkali spectra, as well as their anomalous Zeeman effect, has its cause in a classically indescribable two-valuedness of the quantum-theoretical properties of the valence electron.",
+            "This view is supported especially by the finding of Millikan and Landé that the optical doublets of the alkalis are analogous to the relativity doublets in the X-ray spectra and that their magnitude is determined by a relativistic formula."
           ],
           "right": [
             {
               "type": "context",
-              "body": "The ‘usual’ Landé–Heisenberg *Atomrumpf* picture gave the core a half-integer angular momentum and a magnetic anomaly ($g\\neq1$) to fit alkali doublets. Pauli’s earlier Z. Phys. work had already piled up contradictions for that story."
+              "title": "Against the magnetic core",
+              "body": "Standard 1923–24 models (Landé, Heisenberg, and others) attributed alkali doublets and $g=2$ anomalies to a residual core angular momentum — often the $K$-shell — with a magneto-mechanical anomaly. Pauli's preceding note argued that relativistic mass variation of fast $K$-electrons would then spoil the observed near-universality of Zeeman patterns across $Z$; observation contradicted that, so the core picture is in trouble."
             },
             {
               "type": "why",
-              "body": "If the closed shell is spectroscopically inert, permanence of quantum numbers (Bohr’s Aufbau) survives complex structure—each added electron keeps the quantum numbers it would have on the ion."
+              "body": "If the doublet splitting is a *relativity* effect of the valence electron (Millikan–Landé), it is natural to park the two-valuedness on that electron rather than invent a core magnet."
             }
           ]
         },
         {
           "id": "s1-2",
-          "label": "¶2",
+          "label": "p. 766 $k_1$, $k_2$",
           "left": [
-            "Following this standpoint further, we shall—just as was carried through for the X-ray spectra by Bohr and Coster—assign to the radiating electron, in the stationary states belonging to the emission of the alkali spectra, beside the principal quantum number $n$, two auxiliary quantum numbers $k_1$ and $k_2$. The first (commonly denoted simply by $k$) takes the values $1,2,3,\\ldots$ for the $s$, $p$, $d$, $\\ldots$ terms and changes by one unit in allowed transitions; it determines the magnitude of the central-force interaction of the radiating electron with the atomic core. The second quantum number $k_2$ is, for the two terms of a doublet (e.g. $p_1$ and $p_2$), equal to $k_1-1$ and $k_1$; …"
+            "Pursuing this standpoint further, we shall — just as Bohr and Coster did for the X-ray spectra — assign to the valence electron, in the stationary states belonging to the emission of the alkali spectra, besides the principal quantum number $n$, two azimuthal quantum numbers $k_1$ and $k_2$. The first (commonly denoted simply by $k$) takes the values $1,2,3,\\ldots$ for the $s$, $p$, $d$, $\\ldots$ terms and changes by one unit in allowed transitions; it determines the magnitude of the central-force interaction of the valence electron with the atomic residue.",
+            "The second quantum number $k_2$ equals $k_1-1$ and $k_1$ for the two terms of a doublet (e.g. $p_1$ and $p_2$); in transitions it changes by $\\pm 1$ or $0$, and it determines the magnitude of the relativity correction (modified, following Landé, to allow for penetration of the valence electron into the region of the residue).",
+            "If with Sommerfeld we define the total-angular-momentum quantum number $j$ of the atom in general as the maximum value, belonging to the stationary state considered, of the quantum number $m_1$ that determines the component of angular momentum parallel to an external field (commonly denoted simply by $m$), then for the alkalis one must set $j = k_2 - \\tfrac{1}{2}$. The number of stationary states in a magnetic field for given $k_1$ and $k_2$ is $2j+1 = 2k_2$; the number of those states for both doublet terms with given $k_1$ taken together equals $2(2k_1-1)$."
           ],
           "right": [
             {
               "type": "notation",
-              "body": "Alkali doublets: two terms sharing $n,k_1$ but differing in $k_2$. Modern: same $n,\\ell$ with $j=\\ell\\pm\\tfrac12$. Pauli’s $k_1,k_2$ are the Bohr–Coster X-ray style labels transplanted to optics."
+              "title": "Old $k_1$, $k_2$ ↔ modern $\\ell$, $j$",
+              "body": "Pauli's $k_1$ is Sommerfeld's azimuthal number: $k_1 = \\ell+1$ ($k_1=1,2,3$ for $s,p,d$). His $k_2$ labels the fine-structure member; for alkalis $j = k_2 - \\tfrac{1}{2}$, so the doublet partners are $j=\\ell\\pm\\tfrac{1}{2}$. Modern: states $|n\\,\\ell\\,j\\,m_j\\rangle$. The count $2(2k_1-1)=2(2\\ell+1)$ is today's $2(2\\ell+1)$ spin–orbit slots for a given $\\ell$."
             },
             {
-              "type": "forward",
-              "body": "Once spin exists, $k_2$ encodes $\\mathbf{L}\\cdot\\mathbf{S}$ coupling; here it is still a second *ad hoc* quantum number forced by the spectra."
+              "type": "check",
+              "body": "For a $p$ term ($k_1=2$), verify $2(2k_1-1)=6$. Which modern $(j,m_j)$ list does that recover?"
             }
           ]
         },
         {
           "id": "s1-3",
-          "label": "¶3",
+          "label": "p. 766–767 strong fields",
           "left": [
-            "Without for the moment concerning ourselves with the difficulties opposing the view under discussion, we now try to transfer this formal classification of the radiating electron by the four quantum numbers $n$, $k_1$, $k_2$, $m_1$ also to atoms more complicated than the alkalis. It then appears that on the basis of this classification, in contrast to the usual view, we can hold completely to the permanence of the quantum numbers (Aufbauprinzip) also for the complex structure of the spectra and the anomalous Zeeman effect. This principle, set up by Bohr, states that upon attachment of a further electron to an atom (which as a whole may possibly be charged) the quantum numbers of the electrons already bound retain the same values that belong to them in the corresponding stationary state of the free atomic core."
+            "If we now consider the case of strong fields (Paschen–Back effect), we can introduce, besides $k_1$ and the quantum number $m_1$ just named, instead of $k_2$ also a magnetic quantum number $m_2$, which gives directly the energy of the atom in the magnetic field — that is, the component of the magnetic moment of the valence electron parallel to the field. Corresponding to the two terms of the doublet, it takes the values $m_1+\\tfrac{1}{2}$ and $m_1-\\tfrac{1}{2}$.",
+            "Just as in the doublet structure of the alkali spectra the \"anomaly of the relativity correction\" comes to expression (a different quantum number governs its size than governs the central-force interaction energy of valence electron and residue), so in the deviations of the Zeeman type from the normal Lorentz triplet there appears the analogous \"magneto-mechanical anomaly\" (a different quantum number governs the size of the magnetic moment of the valence electron than governs that of the angular momentum).",
+            "Evidently the appearance of half (effective) quantum numbers, and the value $g=2$ of the splitting factor for the alkali $s$ term formally conditioned by that appearance, are intimately connected with the twofoldness of the term levels. We shall not attempt here a closer theoretical analysis of this state of affairs, and shall take the Zeeman effect of the alkalis as an empirical fact as the basis of the following considerations."
           ],
           "right": [
-            {
-              "type": "why",
-              "body": "Four numbers per electron $\\Rightarrow$ you can count states in a strong field without rewriting the core’s quantum numbers every time a valence electron couples. That rescues Aufbau for complex spectra."
-            },
             {
               "type": "notation",
-              "body": "Strong-field magnetic quantum number $m_1$ (Pauli also uses a magnetic-energy label $m_2$). Together with $n,k_1,k_2$ this is the four-tuple that exclusion will constrain."
+              "body": "In strong fields Pauli's $(m_1,m_2)$ pair is the ancestor of $(\\ell_z, s_z)$ bookkeeping: $m_2$ tracks the *magnetic-moment* projection (in Bohr magnetons), $m_1$ the *angular-momentum* projection (in units $\\hbar$). The alkali $s$-term $g=2$ is the classic spin anomaly — still unexplained dynamically in this paper."
             },
-            {
-              "type": "check",
-              "body": "In a strong magnetic field (Paschen–Back), why can core and valence electron be assigned quantum numbers *separately*?"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "classification",
-      "heading": "Every electron labelled; Stoner’s closed subgroups",
-      "blocks": [
-        {
-          "id": "class-1",
-          "label": "¶4",
-          "left": [
-            "This result now invites one to characterize quite generally every electron in the atom, besides by the principal quantum number $n$, by the two auxiliary quantum numbers $k_1$ and $k_2$, even in the presence of several equivalent electrons or in closed electron groups. Further we shall (also in the cases just named) admit conceptually so strong a magnetic field that we can assign to every electron, independently of the remaining electrons, besides the quantum numbers $n$ and $k_1$, the two quantum numbers $m_1$ and $m_2$ (the latter determining this electron’s share in the magnetic energy of the atom). The connection between $k_2$ and $m_2$ for given $k_1$ and $m_1$ is to be taken from the alkali spectra."
-          ],
-          "right": [
             {
               "type": "why",
-              "body": "The methodological trick: even inside a closed shell, imagine a huge $B$ that decouples electrons, label each, then use adiabatic invariance of statistical weights to return to weak field. Exclusion is stated most cleanly in that strong-field bookkeeping."
-            },
-            {
-              "type": "context",
-              "body": "‘Equivalent electrons’ = same $n$ (and typically same $k_1$)—the spectroscopic term for electrons in the same shell/subshell."
-            }
-          ]
-        },
-        {
-          "id": "stoner-1",
-          "label": "¶5",
-          "left": [
-            "… One is led, in connection with considerations of E. C. Stoner, to the following. That author first proposes … that in contrast to Bohr no opening of a closed subgroup by the radiating electron is assumed, so that the number of electrons in a closed subgroup …",
-            "Stoner remarked further that these numbers of electrons … We can now make this idea of Stoner precise and general …"
-          ],
-          "right": [
-            {
-              "type": "context",
-              "title": "Stoner 1924",
-              "body": "E. C. Stoner (*Phil. Mag.* 1924) redistributed Bohr’s shell electrons into subgroups whose lengths match the number of alkali Zeeman terms—e.g. $2, 2, 4, \\ldots$ patterns that foreshadow $2(2\\ell+1)$."
+              "body": "By refusing a dynamical model and treating alkali Zeeman data as given, Pauli frees the fourth label to be used combinatorially for *all* electrons — the move that unlocks shell closure."
             },
             {
               "type": "forward",
-              "body": "Pauli’s exclusion rule is exactly the quantum rule that *forces* Stoner’s occupation numbers."
+              "body": "Thomas precession (1926) and the Dirac equation (1928) later supply the dynamical $g\\approx 2$; here it remains an empirical input."
             }
           ]
         },
         {
-          "id": "stoner-2",
-          "label": "¶6",
+          "id": "s1-4",
+          "label": "p. 767 Aufbau",
           "left": [
-            "… that the number of electrons in a closed subgroup agrees with the number of the corresponding terms of the Zeeman effect of the alkali spectra, [can be] traced back to the following more general rule concerning the occurrence of equivalent electrons in the atom:"
+            "Without concerning ourselves at first with the difficulties that stand against the view under discussion, we now try to transfer this formal classification of the valence electron by the four quantum numbers $n$, $k_1$, $k_2$, $m_1$ also to atoms more complicated than the alkalis. It then appears that on the basis of this classification — in contrast to the usual view — we can hold completely to the permanence of the quantum numbers (building-up principle) also for the complex structure of the spectra and the anomalous Zeeman effect.",
+            "This principle, set up by Bohr, asserts that when a further electron is attached to an atom (which may as a whole be charged), the quantum numbers of the electrons already bound retain the same values that belong to them in the corresponding stationary state of the free atomic residue."
           ],
           "right": [
             {
               "type": "why",
-              "body": "Bridge sentence: Stoner’s empirical subgroup lengths = count of distinct strong-field alkali states for those quantum numbers = maximum occupation once exclusion is imposed."
+              "title": "Four labels save the Aufbau",
+              "body": "Bohr's *Aufbauprinzip* had seemed to fail for multiplets: attaching an electron appeared to change the residue's number of magnetic orientations (\"unmechanical constraint,\" *Zwang*). With a two-valued valence electron, the residue can keep its free-ion quantum numbers; the extra multiplicity sits on the added electron."
+            },
+            {
+              "type": "context",
+              "body": "Bohr, Ann. Phys. **71**, 228 (1923), esp. p. 276, on *Zwang*. Heisenberg–Landé branching rule (Z. Phys. **25**, 279, 1924) encodes how multiplets proliferate when an electron is added — Pauli will reinterpret that rule as Aufbau + two-valued electrons."
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "exclusion",
-      "heading": "The exclusion rule",
-      "blocks": [
+        },
         {
-          "id": "excl-1",
-          "label": "¶7 (exclusion)",
+          "id": "s1-5",
+          "label": "p. 767–768 alkaline earths",
           "left": [
-            "There can never be two or more equivalent electrons in the atom for which, in strong fields, the values of all quantum numbers $n$, $k_1$, $k_2$, $m_1$ (or, what is the same, $n$, $k_1$, $k_2$, $m_2$) agree. If an electron is present in the atom for which these quantum numbers (in the external field) have definite values, then this state is “occupied.”",
-            "It is to be kept in mind that the principal quantum number $n$ enters essentially into this rule; of course several (non-equivalent) electrons can perfectly well occur in the atom whose values of the quantum numbers $k_1$, $k_2$, $m_1$ agree, but which differ in the principal quantum number $n$."
+            "Consider first specifically the alkaline earths. The spectrum consists here of a singlet and a triplet system. To the quantum states with a definite value of the quantum number $k_1$ of the valence electron there correspond, for the former system, altogether $1\\cdot(2k_1-1)$ stationary states in an external magnetic field, and for the latter system altogether $3\\cdot(2k_1-1)$. This has hitherto been interpreted so that in strong fields the valence electron has in every case $2k_1-1$ orientations, while the atomic residue is capable of one orientation in the former case and of three in the latter. The number of those orientations is evidently different from the number $2$ of orientations of the free residue (alkali-like $s$ term) in the field. Bohr designated this state of affairs as a \"constraint\" not analogous to the action of external force fields.",
+            "But we can now simply interpret the $4(2k_1-1)$ states of the atom altogether by saying that the residue still has two states in the field and the valence electron, as in the alkalis, has $2(2k_1-1)$ states.",
+            "More generally, according to a branching rule set up by Heisenberg and Landé, a stationary state of the residue with $N$ states in the field gives rise, on attachment of a further electron, to two term systems to which, for a definite value of $k_1$ of the attached electron, there correspond altogether $(N+1)(2k_1-1)$ and $(N-1)(2k_1-1)$ states in the field. On our interpretation these $2N(2k_1-1)$ states of the whole atom arise in strong fields from $N$ states of the residue and $2(2k_1-1)$ states of the valence electron. With the assumed quantum-theoretical classification of the electrons, the term manifold required by the branching rule therefore appears simply as a consequence of the building-up principle. On the view proposed here, moreover, Bohr's constraint expresses itself not in a breach of the permanence of the quantum numbers upon coupling of the series electron to the residue, but only in the peculiar two-valuedness of the quantum-theoretical properties of the individual electrons in the stationary states of the atom."
           ],
           "right": [
-            {
-              "type": "notation",
-              "title": "Exclusion principle",
-              "body": "No two electrons share the same four quantum numbers in a strong field:\n$$(n,k_1,k_2,m_1)\\ \\text{unique.}$$\nModern textbook form: no two electrons share $(n,\\ell,m_\\ell,m_s)$."
-            },
             {
               "type": "derivation",
-              "body": "Consequence for a given $(n,k_1)$: count distinct $(k_2,m_1)$ allowed by alkali Zeeman arithmetic $\\Rightarrow$ Stoner’s closed-subgroup length (e.g. $2$ for $s$, $6$ for $p$ once both doublet branches and magnetic slots are counted)."
-            },
-            {
-              "type": "why",
-              "body": "This single prohibition *is* the connection promised in the title: shell closure becomes the statement that every strong-field slot is filled."
+              "body": "Alkaline earths, fixed $k_1$: singlet contributes $2k_1-1$ strong-field slots, triplet $3(2k_1-1)$, total $4(2k_1-1)$. Factor as $$\\underbrace{2}_{\\text{residue }s}\\times\\underbrace{2(2k_1-1)}_{\\text{alkali-like valence}}.$$ Branching: $(N+1)+(N-1)=2N$ multiplies the same valence factor."
             },
             {
               "type": "check",
-              "body": "Why does the rule still constrain the weak-field spectrum? (Hint: Pauli invokes invariance of statistical weights under adiabatic field change.)"
+              "body": "For $N=2$ (alkali-like residue) and $k_1=2$, how many strong-field states does the branching rule predict in total? Does Pauli's factorisation match?"
             }
           ]
         },
         {
-          "id": "excl-2",
-          "label": "¶8",
+          "id": "s1-6",
+          "label": "p. 769–770 every electron",
           "left": [
-            "A closer justification for this rule we cannot give; it seems, however, of itself to present itself as very natural. It refers, as mentioned, in the first instance to the case of strong fields. For thermodynamic reasons [invariance of the statistical weights under adiabatic transformations of the system] the number of stationary states of the atom for given values of the numbers $k_1$ and $k_2$ for the individual electrons and of the value of $m=\\sum m_i$ for the whole atom must nevertheless agree in strong and in weak fields. Therefore we can also in the latter case make definite statements about the number of stationary states and their associated values of $j$ (for a prescribed number of equivalent electrons belonging to the various values of $k_1$ and $k_2$)."
+            "This result now invites us to characterise every electron in the atom, besides by the principal quantum number $n$, by the two azimuthal quantum numbers $k_1$ and $k_2$, even when several equivalent electrons are present or in closed electron groups. Further, we shall (also in the cases just named) admit conceptually so strong a magnetic field that we can assign to each electron, independently of the other electrons, besides the quantum numbers $n$ and $k_1$, the two quantum numbers $m_1$ and $m_2$ (the latter determining that electron's share in the magnetic energy of the atom). The connection between $k_2$ and $m_2$ for given $k_1$ and $m_1$ is to be taken from the alkali spectra.",
+            "Before we apply this quantum-theoretical classification of the electrons in the atom, in the following paragraph, to the problem of the closing of electron groups, we must discuss more carefully the difficulties that stand against the proposed view of complex structure and anomalous Zeeman effects, and the limitation of its significance."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Four quantum numbers per electron",
+              "body": "The combinatorial heart of the paper: *every* electron — including those in closed shells — carries $(n,k_1,k_2)$ and, in a strong field, $(m_1,m_2)$. Shell closure will be \"no two electrons share the full set.\""
+            },
+            {
+              "type": "notation",
+              "body": "Modern transcription (post-spin): $(n,\\ell,m_\\ell,m_s)$ or $(n,\\ell,j,m_j)$. Pauli's quartet is not yet that dictionary — $m_2$ is still an empirical magnetic label tied to alkali Zeeman patterns."
+            }
+          ]
+        },
+        {
+          "id": "s1-7",
+          "label": "p. 770–771 difficulties",
+          "left": [
+            "A still more serious and more principal difficulty, however, is offered by connecting the proposed view with the correspondence principle, which is an indispensable aid for explaining the selection rules for the quantum numbers $k_1$, $j$ and $m$ and the polarisation of the Zeeman components. According to that principle it is not required that one assign to each electron, in a definite stationary state, an orbit uniquely determined in the sense of ordinary kinematics; but to the totality of stationary states of the atom there must correspond a family (class) of orbits with a definite type of their periodicity properties.",
+            "Thus in our case the named selection and polarisation rules require, according to the correspondence principle, the type of motion of a central orbit with a superimposed precession of the orbital plane about a distinguished axis of the atom, to which in weak external magnetic fields there is added a precession about an axis through the nucleus in the field direction. The dynamical explanation of this type of motion of the valence electron hitherto assumed — based on the assumption of deviations of the forces of the residue on this electron from central symmetry — seems incompatible with the representability of the alkali doublets (and therefore also of the size of the corresponding precession frequency) by relativistic formulae.",
+            "So long as this problem remains unsolved, the view of complex structure and anomalous Zeeman effect proposed here certainly cannot be regarded as a sufficient physical foundation for an explanation of these phenomena — especially since in some respects they are even better reproduced by the view ordinarily assumed. It is not excluded that in the future a fusion of these two views will succeed. At the present stage of the question, however, it seemed to us of interest to follow the former view as far as possible in its consequences. In this sense it may also be understood when, in the following paragraph, we apply the standpoint here provisionally adopted — notwithstanding the difficulties opposing it — to the problem of the closing of electron groups in the atom. We shall draw conclusions only about the *number* of possible stationary states of the atom when several equivalent electrons are present, not about the position and arrangement of the term values."
           ],
           "right": [
             {
               "type": "context",
-              "body": "Pauli is explicit: exclusion is a postulate, not derived. Ehrenfest-style adiabatic invariance moves the state count from Paschen–Back back to weak-field multiplets ($j$ values)."
+              "body": "Honest self-limitation: correspondence still wants a precessing orbit picture; relativity doublets fight the old non-central core-force story. Pauli proceeds *combinatorially* — count states, do not claim a finished dynamics."
             },
             {
               "type": "forward",
-              "body": "Wave mechanics (Slater determinants) and later the spin-statistics theorem supply the ‘closer justification’ Pauli says is missing."
+              "body": "The \"fusion\" he hopes for arrives piecemeal: spin (1925), matrix/wave mechanics (1925–26), spin–orbit with Thomas factor, then Dirac. The exclusion rule itself becomes the fermionic antisymmetry postulate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "heading": "§ 2. A general quantum-theoretical rule for the possible occurrence of equivalent electrons in the atom",
+      "intro": "From Stoner's noble-gas counts to the exclusion principle; period lengths and simple spectroscopic tests.",
+      "blocks": [
+        {
+          "id": "s2-1",
+          "label": "§2 opening; periods",
+          "left": [
+            "It is well known that the occurrence of several equivalent electrons in the atom — that is, electrons completely equivalent as regards the values of their quantum numbers and their binding energies — is possible only under special circumstances, which are intimately connected with the regularities of the complex structure of the spectra.",
+            "As already follows from the example of the neon spectrum, this question is most closely linked with the problem of the closing of electron groups in the atom, which conditions the lengths $2$, $8$, $18$, $32$, $\\ldots$ of the periods in the natural system of the elements. This closing consists in the fact that an $n$-quantum electron group is capable of taking up no more than $2n^2$ electrons, whether by emission or absorption of radiation or by other external influences."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Modern: a shell with principal quantum number $n$ holds at most $$\\sum_{\\ell=0}^{n-1} 2(2\\ell+1) = 2n^2$$ electrons. Pauli still writes Bohr's $n$-quantum group; Stoner will refine the *sub*group counts."
+            },
+            {
+              "type": "context",
+              "body": "Spectroscopic teaser in the omitted paragraphs: alkaline-earth normal state is a singlet $S$ (two equivalent $s$ electrons), never a triplet $s$ with the same $n$; neon's ground configuration forces $j=0$. Those facts motivate a counting rule."
             }
           ]
         },
         {
-          "id": "conclusion",
-          "label": "¶9 (closing)",
+          "id": "s2-2",
+          "label": "p. 773–775 Bohr → Stoner",
           "left": [
-            "In general it may still be remarked that the considerations carried through here, as regards the transition from strong to weak or vanishing field, rest in principle on the invariance of the statistical weights of the quantum states. For the existence of a connection of the problem of the closing of the electron groups in the atom with the correspondence principle, as was conjectured by Bohr, there seem however, on the basis of the results obtained, to be no indications present. The problem of a closer justification of the general rule concerning the occurrence of equivalent electrons in the atom that has been taken as basis here will probably be successfully attackable only after a further deepening of the fundamental principles of the quantum theory.",
-            "Hamburg, Institute for Theoretical Physics."
+            "As is well known, Bohr, in his theory of the natural system — which contains a unified summary of the spectroscopic and chemical facts and in particular a quantum-theoretical grounding for the appearance of chemically similar elements such as the iron and platinum metals and the rare earths in the later periods of the system — introduced a subdivision of these electron groups into subgroups. Characterising each electron in the stationary states of the atom, in analogy with the stationary states of a central motion, by a symbol $n_k$ with $k \\le n$, he obtains in general, for an electron group with principal quantum number $n$, $n$ subgroups. In this way Bohr was led to the scheme of the atomic structure of the rare gases reproduced in Table 1. He himself emphasised, however, that the equality of the electron numbers in the different subgroups of a main group here assumed is to a high degree hypothetical, and that a complete and satisfactory theoretical interpretation of the closing of electron groups in the atom — in particular an interpretation of the period lengths $2$, $8$, $18$, $32$, $\\ldots$ in the natural system — could not yet be given.",
+            "Recently essential progress concerning the problem of the closing of electron groups in the atom has been achieved by considerations of E. C. Stoner. This author first proposes a scheme for the atomic structure of the rare gases in which, in contrast to Bohr, no opening of a closed subgroup by the addition of further electrons of the same main group is admitted, so that the number of electrons in a closed subgroup is to depend only on the value of $k$, not on the value of $n$ — that is, not on the presence of further subgroups of the same main group. This already means in itself a great simplification, which moreover could be supported by various empirical facts. One must then assume for $k=1$ two, for $k=2$ six, for $k=3$ ten, and in general for a definite $k$-value $2(2k-1)$ electrons in the closed state of the subgroup concerned, in order to remain in agreement with the empirically known electron numbers of the rare-gas atoms."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With $k=k_1=\\ell+1$: closed subgroup capacity $$2(2k-1)=2(2\\ell+1),$$ i.e. today's orbital capacity including spin. Summing $k=1\\ldots n$ recovers $2n^2$."
+            },
+            {
+              "type": "context",
+              "body": "Stoner, Phil. Mag. **48**, 719 (1924), already noted by Sommerfeld in the preface to the new edition of *Atombau und Spektrallinien*. Bohr's equal-population subgroups are demoted from axiom to historical scaffolding."
+            },
+            {
+              "type": "check",
+              "body": "Compute $2(2k-1)$ for $k=1,2,3,4$ and sum them. Which noble-gas totals ($2$, $10$, $18$, $36$, … cumulative) appear?"
+            }
+          ]
+        },
+        {
+          "id": "s2-3",
+          "label": "p. 775 Stoner ↔ alkali Zeeman",
+          "left": [
+            "Stoner further remarked that these numbers of electrons agree with the number of stationary states of the alkali atoms in an external field for the given value of $k$. He therefore carries the analogy with the stationary states of the alkali spectra still further, by assuming a further subdivision of the subgroups into two partial subgroups characterised by the two numbers $k_1$ and $k_2$, corresponding to the complex structure of those spectra (and of the X-ray spectra), for which $k_1$ agrees with Bohr's number $k$ and one must set $k_2 = k_1-1$ or $k_2 = k_1$ (but for $k_1=1$, in accordance with the simplicity of the $s$ term, only $k_2=1$). Corresponding to the number $2k_2$ of stationary states into which a stationary state of the alkali atoms with definite values of $k_1$ and $k_2$ splits in an external field, Stoner assumes $2k_2$ electrons in the closed partial subgroup belonging to the quantum numbers $n$, $k_1$, $k_2$. The scheme for the atomic structure of the rare gases to which Stoner arrives in this way is represented in Table 2."
           ],
           "right": [
             {
               "type": "why",
-              "body": "Pauli separates exclusion (empirical/natural rule) from Bohr’s hoped-for correspondence explanation of shell closure—and leaves deeper foundation to the future."
+              "body": "Stoner's deep observation: *closed-shell occupancy = number of Zeeman slots of the corresponding alkali term*. Pauli will elevate that numerical coincidence into a prohibition: those slots are singly occupied states."
+            },
+            {
+              "type": "notation",
+              "body": "Partial subgroup $(n,k_1,k_2)$ holds $2k_2$ electrons — matching $2j+1$ with $j=k_2-\\tfrac{1}{2}$."
+            }
+          ]
+        },
+        {
+          "id": "s2-4",
+          "label": "p. 776 exclusion principle",
+          "left": [
+            "We can now make this conception of Stoner's precise and generalise it, if we apply the view of the complex structure of the spectra and of the anomalous Zeeman effect discussed in the preceding paragraph to the case of the presence of equivalent electrons in the atom. Relying there on the possibility of maintaining the permanence of the quantum numbers, we arrived at characterising every electron in the atom, besides by the principal quantum number $n$, by the two azimuthal quantum numbers $k_1$ and $k_2$. In strong magnetic fields there was added a momentum quantum number $m_1$ for each electron, and moreover, besides $k_1$ and $m_1$, instead of $k_2$ a quantum number $m_2$ of the magnetic moment may be used.",
+            "First we see that the use of the two quantum numbers $k_1$ and $k_2$ for every electron is in the best agreement with Stoner's subdivision of Bohr's subgroups. Next, by considering the case of strong magnetic fields, we can reduce Stoner's result — that the number of electrons in a closed subgroup agrees with the number of the corresponding terms of the Zeeman effect of the alkali spectra — to the following more general rule concerning the occurrence of equivalent electrons in the atom:",
+            "There can never be two or more equivalent electrons in the atom for which, in strong fields, the values of all the quantum numbers $n$, $k_1$, $k_2$, $m_1$ (or, what is the same, $n$, $k_1$, $m_1$, $m_2$) agree. If an electron is present in the atom for which these quantum numbers (in the external field) have definite values, this state is \"occupied\".",
+            "It is to be borne in mind that the principal quantum number $n$ enters essentially into this rule; of course several (not equivalent) electrons can very well occur in the atom whose values of the quantum numbers $k_1$, $k_2$, $m_1$ agree, but which differ in the principal quantum number $n$."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The exclusion principle",
+              "body": "This is the paper's famous sentence. Closed-shell counts are no longer a separate postulate: they are the maximum packing under \"at most one electron per full quantum-number tuple.\""
+            },
+            {
+              "type": "notation",
+              "body": "Today: no two electrons share the same orbital quantum numbers *and* spin projection — or, more invariantly, the many-electron wave function is antisymmetric. Pauli states the strong-field occupation version; adiabatic invariance of statistical weights extends the *count* to weak fields."
             },
             {
               "type": "forward",
-              "body": "Within months: electron spin (Uhlenbeck–Goudsmit); within a year: Fermi–Dirac statistics and Heisenberg–Dirac exchange. The ‘classically indescribable twoness’ becomes $s=\\tfrac12$."
+              "body": "Fermi (1926) and Dirac (1926) quantise ideal gases with this exclusion → Fermi–Dirac statistics. Pauli does not yet write a gas theory here."
             },
             {
               "type": "check",
-              "body": "List the four quantum numbers Pauli uses and write their modern $(n,\\ell,m_\\ell,m_s)$ counterparts. Where is the identification still ambiguous in January 1925?"
+              "body": "Why does the rule need $n$ as well as $(k_1,k_2,m_1)$? Give a concrete atom where two electrons share $k_1,k_2,m_1$ but differ in $n$."
+            }
+          ]
+        },
+        {
+          "id": "s2-5",
+          "label": "p. 776–777 weights; periods",
+          "left": [
+            "We can give no closer justification for this rule; it seems, however, to offer itself of its own accord as very natural. It refers, as mentioned, first to the case of strong fields. For thermodynamic reasons [invariance of the statistical weights under adiabatic transformations of the system], however, the number of stationary states of the atom for given values of the numbers $k_1$ and $k_2$ for the individual electrons and of the value of $m_1 = \\sum m_1$ for the whole atom must agree in strong and in weak fields. Therefore we can also in the latter case make definite statements about the number of stationary states and their associated values of $j$ (for a prescribed number of equivalent electrons belonging to the various values of $k_1$ and $k_2$).",
+            "First we see that Stoner's result, and therewith the period lengths $2$, $8$, $18$, $32$, $\\ldots$ in the natural system, are immediately contained in our rule. For then, evidently, for given $k_1$ and $k_2$ there cannot be more equivalent electrons in the atom than the number of associated values of $m_1$ amounts to (namely $2k_2$), and in the closed groups there belongs to each of these values of $m_1$ just one electron."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Capacity of partial subgroup $(k_1,k_2)$: number of allowed $m_1$ values $=2k_2=2j+1$. Summing Stoner subgroups yields period lengths. Example: $n=2$ shell → $k_1=1$ ($2$ electrons) + $k_1=2$ with $k_2=1,2$ ($2+4=6$) → $8$."
+            },
+            {
+              "type": "context",
+              "body": "Adiabatic invariance of weights is the Ehrenfest-style bridge from Paschen–Back counting to zero-field multiplet structure — independent, Pauli notes, of whether classical mechanics holds during the transformation."
+            }
+          ]
+        },
+        {
+          "id": "s2-6",
+          "label": "p. 777 alkaline-earth test",
+          "left": [
+            "Secondly it follows that our rule has as a direct consequence the dropping out of the triplet $s$ term with the same principal quantum number as the normal state in the alkaline earths. For if we examine the possibilities for the equivalent binding of two electrons in $s$ terms (here therefore $k_1=1$, and $k_2$ also can have only the value $1$), then according to our rule the cases are excluded in strong fields that for both electrons $m_1 = +\\tfrac{1}{2}$ or for both electrons $m_1 = -\\tfrac{1}{2}$: rather, one can have only $m_1 = +\\tfrac{1}{2}$ for the first electron and $m_1 = -\\tfrac{1}{2}$ for the second, or conversely, so that the quantum number $m_1 = \\sum m_1$ of the whole atom is capable only of the value $0$. Therefore here also in weak fields (or in the absence of the field) only the value $j=0$ is possible (singlet $S$ term)."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Two equivalent $ns$ electrons: only opposite $m_1=\\pm\\tfrac{1}{2}$ allowed → total $M=0$ only → $^1S_0$, never $^3S$ at the same $n$. Matches the observed alkaline-earth ground terms (Be, Mg, …)."
+            },
+            {
+              "type": "check",
+              "body": "In modern language: why is the equivalent-electron configuration $ns^2$ forced to be a spin singlet?"
+            }
+          ]
+        },
+        {
+          "id": "s2-7",
+          "label": "p. 777–779 reciprocity; X-rays",
+          "left": [
+            "We examine further the case that one electron is removed from a closed group, as it appears in the X-ray spectra. Evidently, when an electron is missing in one of Stoner's partial subgroups, the case is always possible that for one of the values of $m_1$ no electron is present; we call this the \"gap value\" of $m_1$. The remaining electrons then distribute themselves uniquely over the remaining values of $m_1$, so that to each of those values one electron belongs. The sum of those remaining values of $m_1$, and therewith the quantum number $m_1$ of the whole atom, is evidently in each case equal and opposite to the gap value of $m_1$.",
+            "Letting this run through all possible values, and taking into account that an electron can be removed from each partial subgroup, we see that in strong fields the manifold of gap values of $m_1$, and therefore also that of the values of $m_1$, is the same as that of the $m_1$-values of a single electron. Because of the invariance of the statistical weights there follows therefore also for weak fields the equality of the number of stationary states and of the $j$-values of the simply ionised closed electron shells (X-ray spectra) with that of the alkali spectra, as corresponds to experience.",
+            "This is a special case of a general reciprocity law: to every arrangement of the electrons there is a conjugate arrangement in which the gap values of $m_1$ and the occupied values of $m_1$ are interchanged. … The electron numbers of the two conjugate arrangements complement one another to the number of electrons in the closed state of the group (or subgroup) concerned, while the $j$-values of the two arrangements are equal."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Holes ↔ particles",
+              "body": "A missing electron in a closed shell behaves spectroscopically like a single electron (alkali-like X-ray terms). Pauli's reciprocity is an early hole–particle duality for shell occupations — counts and $j$ values, not yet energies."
+            },
+            {
+              "type": "forward",
+              "body": "Dirac sea / semiconductor holes make the same counting idea dynamical. Here it remains a combinatorial identity from exclusion + closed packing."
+            }
+          ]
+        },
+        {
+          "id": "s2-8",
+          "label": "p. 783 closing",
+          "left": [
+            "In general it may still be remarked that the considerations carried through here, as regards the passage from strong to weak or vanishing field, rest in principle on the invariance of the statistical weights of the quantum states. For the existence of a connection of the problem of the closing of electron groups in the atom with the correspondence principle, such as was conjectured by Bohr, there seem, however, on the basis of the results obtained, to be no indications. The problem of a closer justification of the general rule concerning the occurrence of equivalent electrons in the atom here taken as basis will probably be successfully attackable only after a further deepening of the fundamental principles of quantum theory."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Pauli refuses a correspondence-principle \"explanation\" of exclusion: the rule is combinatorial/thermodynamic, awaiting deeper quantum principles."
+            },
+            {
+              "type": "forward",
+              "title": "What came next",
+              "body": "- **Spin:** Uhlenbeck–Goudsmit (1925) interpret the two-valuedness as $s=\\tfrac{1}{2}$.\n- **Statistics:** Fermi and Dirac (1926) build ideal-gas theory on exclusion.\n- **Wave mechanics:** antisymmetry of $\\psi$ under exchange becomes the principle's modern form; Pauli later proves the spin-statistics connection for free fields (1940)."
+            },
+            {
+              "type": "context",
+              "body": "Hamburg, Institute for Theoretical Physics. The paper does *not* claim to have explained *why* exclusion holds — only that it organises shells, periods, and a swath of multiplet absences."
             }
           ]
         }

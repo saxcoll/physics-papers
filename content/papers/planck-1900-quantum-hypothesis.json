@@ -2,7 +2,383 @@
   "id": "planck-1900-quantum-hypothesis",
   "title": "On the Theory of the Energy Distribution Law of the Normal Spectrum",
   "textMode": "working-translation",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Left column is an original English working translation of Planck's 14 December 1900 Verhandlungen talk (US public domain German), written for this project. It is **not** copied from ter Haar (*The Old Quantum Theory*), AIP reprints, or other modern copyrighted English versions. The local German extract at `content/_raw/planck-1900-dec14-german.txt` covers the opening through the introduction of $h$ and $\\varepsilon$ (website chrome trimmed); an Italian teaching translation (`content/_raw/planck-1900-italian.txt`) was used only as a structural cross-check of paragraph order and formulae. Where continuous German page text was missing, left-column paragraphs are labelled [*Reconstruction*] and paraphrase the published argument without fabricating verbatim German. Display mathematics use modern KaTeX. This talk is distinct from the finished 1901 Annalen derivation already in the catalog as [planck-1901-distribution](planck-1901-distribution): here Planck sketches an elementary combinatorial procedure and quotes $h$, $k$, and the spectral law; the Annalen paper supplies the systematic entropy calculation.",
+  "sections": [
+    {
+      "id": "opening",
+      "heading": "Opening — formula, entropy, and programme",
+      "intro": "Planck recalls his October spectral formula, ties its promise to a simple resonator entropy, and announces an elementary combinatorial route rather than a full deduction.",
+      "blocks": [
+        {
+          "id": "open-1",
+          "label": "¶1",
+          "left": [
+            "Gentlemen! When some weeks ago I had the honour to draw your attention to a new formula which seemed to me suited to express the law of distribution of radiant energy over all regions of the normal spectrum, my view of the usefulness of the formula rested, as I already explained then, not only on the apparently good agreement of the few numbers I could then communicate with the measurement results then available — meantime Messrs H. Rubens and F. Kurlbaum have given a direct confirmation for very long waves — but mainly on the simple structure of the form and especially on the fact that it yields a very simple logarithmic expression for the dependence of the entropy of an irradiated, monochromatically oscillating resonator on its vibrational energy, which seemed in any case to promise the possibility of a general interpretation rather more than any other formula hitherto proposed, apart from Wien's, which however is not confirmed by the facts."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "October vs December 1900",
+              "body": "The \"new formula\" is the spectral law Planck announced to the DPG on 19 October 1900 (Verh. 2, 202). Rubens–Kurlbaum residual-ray data had already shown Wien's law failing at long wavelength. This 14 December talk supplies the combinatorial rationale for energy elements $\\varepsilon=h\\nu$."
+            },
+            {
+              "type": "why",
+              "body": "Planck ranks *form* and *entropy simplicity* above curve-fitting. The logarithmic $S(U)$ will become the combinatorial entropy of complexions — the hinge of the quantum step."
+            },
+            {
+              "type": "forward",
+              "body": "The finished Annalen derivation is [planck-1901-distribution](planck-1901-distribution). Keep this talk for the first public statement of $\\varepsilon=h\\nu$ and the elementary counting procedure."
+            }
+          ]
+        },
+        {
+          "id": "open-2",
+          "label": "¶2",
+          "left": [
+            "Entropy implies disorder, and I believed I had to see this disorder in the irregularity with which, even in a perfectly stationary radiation field, the oscillations of the resonator change their amplitude and their phase, provided one considers epochs of time that are large compared with the period of one oscillation but small compared with the time of a measurement. The constant energy of the stationarily oscillating resonator is accordingly to be understood only as a temporal mean value, or — what comes to the same thing — as the instantaneous mean value of the energies of a large number of identical resonators that find themselves in the same stationary radiation field, far enough apart not to influence one another directly."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Ensemble reading: one resonator averaged in time $\\leftrightarrow$ $N$ independent resonators at one instant. Mean energy $U$ of a single resonator; total $U_N=NU$."
+            },
+            {
+              "type": "why",
+              "body": "Entropy is tied to *distributional* disorder of energy among resonators, not to the mere presence of oscillation. That framing licenses a combinatorial count."
+            },
+            {
+              "type": "context",
+              "body": "These \"resonators\" are Planck's fictitious Hertzian oscillators exchanging energy with the field — bookkeeping tools for the spectrum, not literal atoms (though the closing paragraphs reconnect $k$ to molecular constants)."
+            }
+          ]
+        },
+        {
+          "id": "open-3",
+          "label": "¶3–4",
+          "left": [
+            "Since the entropy of a resonator is thus conditioned by the manner of the simultaneous distribution of energy among many resonators, I conjectured that this quantity would have to be calculable in the electromagnetic theory of radiation by introducing probability considerations, whose significance for the second law of thermodynamics Mr L. Boltzmann first brought to light. This conjecture has been confirmed; it has become possible for me to obtain, by a deductive route, an expression for the entropy of a monochromatically oscillating resonator, and therewith also for the distribution of energy in the stationary radiation state — that is, in the normal spectrum — whereby it is only necessary to give the hypothesis of \"natural radiation,\" which I introduced into the electromagnetic theory, a somewhat more far-reaching formulation than hitherto. Moreover there have emerged further relations that seem to me of considerable reach for other domains of physics and of chemistry as well.",
+            "Today, however, I am concerned less to carry through that deduction — which rests on the laws of electromagnetic radiation, of thermodynamics, and of the calculus of probabilities — systematically in all details, than to set before you the real core of the whole theory as clearly as possible; and that can best be done by describing here a new, quite elementary procedure by which, without knowing anything of a spectral formula or of any theory, one can, with the help of a single natural constant, compute the distribution of a given quantity of energy among the individual colours of the normal spectrum, and then, by means of a second natural constant, also compute numerically the temperature of this energy radiation. Much in the procedure to be stated will appear to you arbitrary and cumbersome, but I attach value here, as said, not to a proof of necessity and easy practical executability, but only to the clarity and uniqueness of the given prescriptions for solving the task."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "\"Natural radiation\" (*natürliche Strahlung*): Planck's assumption that radiation phases are irregular enough for irreversible absorption/emission. Here he will sharpen it into equal a priori probability of complexions."
+            },
+            {
+              "type": "why",
+              "body": "Methodological choice: skip the full electromagnetic–thermodynamic derivation (reserved for the 1901 Annalen paper) and exhibit only the combinatorial *kernel* — how to partition energy among colours with two constants $h$ and $k$."
+            },
+            {
+              "type": "forward",
+              "body": "The \"further relations\" foreshadow molecular constants from radiation data (Avogadro/Loschmidt numbers, elementary charge) — Planck's bridge from black-body photography to atomism, later sharpened by Einstein's light-quantum and radiation papers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "heading": "Elementary setup — cavity, resonators, energy elements",
+      "intro": "A reflecting cavity with many monochromatic resonators; total energy $E_t$; provisional assignment of energies $E,E',\\ldots$ to frequency classes; then the discrete energy element $\\varepsilon=h\\nu$.",
+      "blocks": [
+        {
+          "id": "setup-1",
+          "label": "¶5",
+          "left": [
+            "In a diathermanous medium enclosed by reflecting walls, with light-propagation speed $c$, there are situated at suitable mutual distances a large number of linear monochromatically oscillating resonators, namely $N$ with oscillation number $\\nu$ (per second), $N'$ with oscillation number $\\nu'$, $N''$ with oscillation number $\\nu''$, etc., all the $N$ being large numbers. The system contains a given amount of energy: the total energy $E_t$ in erg, which appears partly in the medium as progressive radiation, partly in the resonators as their oscillation. The question is how, in the stationary state, this energy distributes itself among the oscillations of the resonators and among the individual colours of the radiation present in the medium, and what temperature the whole system then possesses."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Frequency classes indexed by primes: $(N,\\nu)$, $(N',\\nu')$, $\\ldots$. Total energy $E_t$; resonator share $E_0$; field share $E_t-E_0$. \"Colour\" = spectral frequency band."
+            },
+            {
+              "type": "context",
+              "body": "Diathermanous = transparent to heat radiation (non-absorbing medium). Reflecting walls enforce a closed radiation system — Kirchhoff's cavity idealization."
+            },
+            {
+              "type": "check",
+              "body": "Why must the resonators be \"far enough apart\"? What would mutual coupling ruin in the combinatorial count?"
+            }
+          ]
+        },
+        {
+          "id": "setup-2",
+          "label": "¶6",
+          "left": [
+            "To answer this question we first attend only to the oscillations of the resonators, and assign them provisionally definite arbitrary energies, namely to the $N$ resonators $\\nu$ say the energy $E$, to the $N'$ resonators $\\nu'$ the energy $E'$, etc. Of course the sum $$E+E'+E''+\\cdots=E_0$$ must be smaller than $E_t$. The remainder $E_t-E_0$ then falls to the radiation present in the medium."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Trial assignment: fix how much energy each frequency *class* holds, then ask how that class energy is shared among its $N$ resonators. Stationarity will pick the assignment that maximises the total number of complexions."
+            },
+            {
+              "type": "notation",
+              "body": "Constraint: $$E_0=\\sum E^{(\\nu)}\\lt E_t.$$ The field energy is whatever is left once resonator energies are chosen."
+            }
+          ]
+        },
+        {
+          "id": "setup-3",
+          "label": "¶7 — energy elements",
+          "left": [
+            "Now the distribution of the energy among the individual resonators within each species still remains to be carried out — first the distribution of the energy $E$ among the $N$ resonators of oscillation number $\\nu$. If $E$ is regarded as an indefinitely divisible quantity, the distribution is possible in infinitely many ways. We consider, however — and this is the most essential point of the whole calculation — $E$ as composed of a quite definite number of finite equal parts, and for that purpose make use of the natural constant $$h=6.55\\times 10^{-27}\\,\\mathrm{erg\\cdot sec}.$$ This constant, multiplied by the common oscillation number $\\nu$ of the resonators, yields the energy element $\\varepsilon$ in erg, and by division of $E$ by $\\varepsilon$ we obtain the number $P$ of energy elements that are to be distributed among the $N$ resonators. If the quotient so computed is not a whole number, one takes for $P$ a neighbouring whole number."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "The quantum step",
+              "body": "Continuous energy $\\Rightarrow$ infinitely many distributions. A finite complexion count forces energy in lumps $\\varepsilon=h\\nu$. Planck still presents $h$ as a calculational natural constant fixed by experiment — not yet as a photon energy."
+            },
+            {
+              "type": "notation",
+              "body": "$$\\varepsilon=h\\nu,\\qquad E=P\\,\\varepsilon\\quad(P\\in\\mathbb{Z}_{\\ge 0}).$$ Modern value $h\\approx 6.626\\times 10^{-27}\\,\\mathrm{erg\\cdot s}$; Planck's $6.55\\times 10^{-27}$ already matches to ~1%."
+            },
+            {
+              "type": "forward",
+              "body": "Einstein (1905) reads $E=h\\nu$ as the energy of a light quantum in [einstein-1905-photoelectric](einstein-1905-photoelectric). Planck's 1900 resonators exchange energy in elements; free radiation quanta come later."
+            },
+            {
+              "type": "context",
+              "body": "Local German OCR of the raw extract misreads \"Division von $E$ durch $\\varepsilon$\" as \"durch $c$\"; the Italian cross-check and every standard edition confirm division by the energy element $\\varepsilon$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complexions",
+      "heading": "Complexions and the most probable distribution",
+      "intro": "Boltzmann's \"complexions\" count how $P$ energy elements may sit on $N$ resonators; the stationary spectrum maximises the product of complexion numbers over frequency classes.",
+      "blocks": [
+        {
+          "id": "comp-1",
+          "label": "¶8",
+          "left": [
+            "[*Reconstruction from the published combinatorial paragraph, cross-checked against the Italian structural order.*] It is then clear that the distribution of the $P$ energy elements among the $N$ resonators can take place in only a finite, perfectly definite number of ways. Each such manner of distribution we call, after an expression used by Mr Boltzmann for a similar concept, a \"complexion.\" If one denotes the resonators by the numbers $1,2,3,\\ldots$, writes these in a row, and under each resonator sets the number of energy elements falling to it, one obtains for every complexion a symbol of the following form: $$\\begin{array}{c|c|c|c|c|c|c|c|c|c}1&2&3&4&5&6&7&8&9&10\\\\\\hline7&38&11&0&9&2&20&4&4&5\\end{array}$$ Here $N=10$, $P=100$ is assumed. The number of all possible complexions equals the number of all possible digit patterns obtainable in this way for the lower row, for given $N$ and $P$. Two complexions are to be regarded as different if the corresponding patterns contain the same digits but in different order."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Stars-and-bars: nonnegative integer solutions of $n_1+\\cdots+n_N=P$. Sample row sums to $100$. Resonators are *distinguishable*; energy elements are treated as indistinguishable units."
+            },
+            {
+              "type": "context",
+              "body": "Boltzmann's 1877 \"complexions\" counted microstates of a gas. Planck transplants the word and the counting to resonator energies — the decisive borrowing that imports $S\\propto\\log W$ into radiation theory."
+            },
+            {
+              "type": "check",
+              "body": "For $N=2$, $P=3$, list the complexions $(n_1,n_2)$. Does the count match $\\binom{2+3-1}{3}=4$?"
+            }
+          ]
+        },
+        {
+          "id": "comp-2",
+          "label": "¶9",
+          "left": [
+            "[*Reconstruction.*] From the theory of combinations the number of all possible complexions is $$\\mathfrak{R}=\\frac{N(N+1)(N+2)\\cdots(N+P-1)}{1\\cdot 2\\cdot 3\\cdots P}=\\frac{(N+P-1)!}{(N-1)!\\,P!},$$ or, to a sufficient approximation, $$\\mathfrak{R}\\approx\\frac{(N+P)^{N+P}}{N^N\\,P^P}.$$ We perform the same calculation for the remaining species of resonators, determining for each the number of possible complexions corresponding to the energy assigned to that species. Multiplication of all the numbers so obtained then gives the total number $R$ of possible complexions for all the resonators taken together, for the provisionally assumed energy distribution."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Stirling $\\log N!\\approx N\\log N-N$ yields $$\\log\\mathfrak{R}\\approx(N+P)\\log(N+P)-N\\log N-P\\log P.$$ For independent frequency classes, $$R=\\prod_\\nu\\mathfrak{R}_\\nu.$$"
+            },
+            {
+              "type": "why",
+              "body": "The product structure encodes independence of different colours at this stage of the argument: maximising $R$ at fixed total resonator energy $E_0$ will couple the classes through a common temperature."
+            },
+            {
+              "type": "forward",
+              "body": "[planck-1901-distribution](planck-1901-distribution) §§3–5 carries the same count through to $S=k\\{(1+U/\\varepsilon)\\log(1+U/\\varepsilon)-(U/\\varepsilon)\\log(U/\\varepsilon)\\}$."
+            }
+          ]
+        },
+        {
+          "id": "comp-3",
+          "label": "¶10",
+          "left": [
+            "[*Reconstruction.*] Likewise to every other arbitrarily presupposed distribution of energies $E,E',E'',\\ldots$ there corresponds a number $R$ of possible complexions, to be determined in the manner explained. Now among all energy distributions compatible with constant $E_0=E+E'+E''+\\cdots$ there is one well-defined distribution for which the number of possible complexions is greater than for any other; we seek this distribution — if need be by trial — for it is precisely the one that the resonators assume in a stationary radiation field when they possess altogether the energy $E_0$. All the quantities $E,E',E'',\\ldots$ are then expressed through the single quantity $E_0$. Division of $E$ by $N$, of $E'$ by $N'$, etc., yields the stationary value of the energy $U_\\nu$, $U'_{\\nu'}$, $U''_{\\nu''}$, $\\ldots$ of a single resonator of each species, and therefrom also the spatial density of the radiant energy in the diathermanous medium belonging to the spectral region $\\nu$ to $\\nu+d\\nu$: $$u_\\nu\\,d\\nu=\\frac{8\\pi\\nu^2}{c^3}\\,U_\\nu\\,d\\nu,$$ whereby the energy contained in the medium is also determined."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Electromagnetic link (classical mode density, both polarizations): $$u_\\nu=\\frac{8\\pi\\nu^2}{c^3}U_\\nu.$$ Rayleigh–Jeans is the same factor with equipartition $U_\\nu=k\\vartheta$; Planck keeps the factor and changes $U_\\nu(\\vartheta)$."
+            },
+            {
+              "type": "why",
+              "body": "Maximum-$R$ principle = maximum entropy at fixed $E_0$. The resonator–field relation then converts mean resonator energies into the spectral density."
+            },
+            {
+              "type": "check",
+              "body": "If each class maximises its own $\\mathfrak{R}_\\nu$ independently without a shared constraint on $\\sum E$, what goes wrong thermodynamically?"
+            }
+          ]
+        },
+        {
+          "id": "comp-4",
+          "label": "¶11",
+          "left": [
+            "[*Reconstruction.*] Of all the quantities named, only $E_0$ still appears as arbitrarily chosen. One sees easily, however, how $E_0$ too is computed from the given total energy $E_t$: if the chosen value of $E_0$ should lead to a value of $E_t$ somewhat too large, it is to be reduced correspondingly, and conversely."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Closing the bookkeeping: adjust the resonator share until the implied field energy (via $u_\\nu$) plus $E_0$ matches the prescribed $E_t$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "heading": "Temperature, radiation law, and necessity",
+      "intro": "A second constant $k$ turns $\\log R_0$ into entropy and temperature; the elementary procedure recovers Planck's spectral law; Wien's displacement law forces $\\varepsilon\\propto\\nu$.",
+      "blocks": [
+        {
+          "id": "law-1",
+          "label": "¶12",
+          "left": [
+            "[*Reconstruction.*] After the stationary distribution of energy has thus been calculated with the help of one constant $h$, one finds the corresponding temperature $\\vartheta$ in degrees by means of a second natural constant $$k=1.346\\times 10^{-16}\\,\\mathrm{erg/deg}$$ through the equation $$\\frac{1}{\\vartheta}=k\\,\\frac{d\\log R_0}{dE_0}.$$ The product $k\\log R_0$ is the entropy of the system of resonators; it is the sum of the entropies of all the individual resonators."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Boltzmann's relation in Planck's packaging: $$S=k\\log R_0,\\qquad\\frac{1}{\\vartheta}=\\frac{dS}{dE_0}.$$ Modern $k\\approx 1.381\\times 10^{-16}\\,\\mathrm{erg/K}$. (Some English reprints misprint the exponent as $10^{-6}$; the Verhandlungen / Italian figures and the 1901 Annalen agree on $10^{-16}$.)"
+            },
+            {
+              "type": "why",
+              "body": "Two constants, two jobs: $h$ sets the energy grain per frequency; $k$ converts complexion count into thermodynamic temperature."
+            },
+            {
+              "type": "forward",
+              "body": "Einstein's 1917 radiation paper ([einstein-1917-radiation](einstein-1917-radiation)) re-derives Planck's law from $A$ and $B$ coefficients with the same $h$ and $k$, adding spontaneous emission."
+            }
+          ]
+        },
+        {
+          "id": "law-2",
+          "label": "¶13",
+          "left": [
+            "[*Reconstruction.*] It would be very inconvenient actually to carry out the calculations indicated, though it would not be without interest to examine once, for a simple case, the degree of approximation to the truth thus attained. A more general calculation, performed exactly according to the prescriptions given and entirely without effort, shows much more directly that the normal energy distribution determined in this way in the irradiated medium is represented by the expression $$u_\\nu\\,d\\nu=\\frac{8\\pi h\\nu^3}{c^3}\\,\\frac{d\\nu}{e^{h\\nu/(k\\vartheta)}-1},$$ which corresponds exactly to the spectral form I established previously: $$E_\\lambda\\,d\\lambda=\\frac{c_1\\lambda^{-5}}{e^{c_2/(\\lambda\\vartheta)}-1}\\,d\\lambda.$$ The formal variations are bound up with the difference in the definitions of $u_\\nu$ and $E_\\lambda$. The upper formula is therefore somewhat more general in that it holds for a completely arbitrary diathermanous medium with light-propagation speed $c$. The numerical values given above for $h$ and $k$ I have calculated from this formula after the measurements of F. Kurlbaum and of O. Lummer and E. Pringsheim."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "From maximising $\\log R$ one finds mean resonator energy $$U=\\frac{h\\nu}{e^{h\\nu/(k\\vartheta)}-1};$$ insert into $u=(8\\pi\\nu^2/c^3)U$. Wavelength form uses $u_\\nu\\,d\\nu=E_\\lambda\\,d\\lambda$ with $\\lambda=c/\\nu$."
+            },
+            {
+              "type": "notation",
+              "body": "Limits: $h\\nu\\ll k\\vartheta$ $\\rightarrow$ Rayleigh–Jeans $u_\\nu\\approx 8\\pi\\nu^2 k\\vartheta/c^3$; $h\\nu\\gg k\\vartheta$ $\\rightarrow$ Wien $u_\\nu\\approx(8\\pi h\\nu^3/c^3)e^{-h\\nu/(k\\vartheta)}$."
+            },
+            {
+              "type": "context",
+              "body": "Kurlbaum: $S_{100}-S_0=0.0731\\,\\mathrm{W/cm^2}$. Lummer–Pringsheim: $\\lambda_m\\vartheta=2940\\,\\mu\\mathrm{m}\\cdot\\mathrm{deg}$. Same inputs as [planck-1901-distribution](planck-1901-distribution) §§11–12."
+            },
+            {
+              "type": "forward",
+              "body": "This is Planck's law — the spectral formula that removes the high-frequency divergence of classical equipartition (the so-called ultraviolet catastrophe — a name popularized later, e.g. Ehrenfest 1911). The Annalen paper derives it from $S(U)$ without the \"elementary\" theatre of trial distributions."
+            }
+          ]
+        },
+        {
+          "id": "law-3",
+          "label": "¶14 — necessity",
+          "left": [
+            "[*Reconstruction.*] I turn now with a few brief remarks to the question of the necessity of the deduction presented. That the energy element $\\varepsilon$ assumed for a species of resonator must be proportional to the frequency $\\nu$ follows immediately from the so-called displacement law of Wien. The relation between $u$ and $U$ is one of the fundamental equations of the electromagnetic theory of radiation. For the rest, the whole deduction rests on the single assumption that the entropy of a system of resonators with given energy is proportional to the logarithm of the total number of complexions possible for that energy; and this assumption can itself be decomposed into two others: (1) that the entropy of the system in a definite state is proportional to the logarithm of the probability of that state, and (2) that the probability of any state is proportional to the number of corresponding complexions — or, in other words, that one definite complexion is just as probable as any other. Theorem (1), applied to radiation processes, has sense only if there is a definition of the probability of a state; for energy radiation one possesses from the outset no other means of defining probability than through the entropy itself. Herein lies one of the differences from the corresponding relations in the kinetic theory of gases. Theorem (2) constitutes the core of the whole theory presented; its proof can be furnished completely only through experience. Theorem (2) can also be interpreted as a more detailed specification of the hypothesis of natural radiation I introduced, and which I have hitherto expressed only in the form that the energy of the radiation distributes itself in a completely \"irregular\" manner over the individual partial frequencies contained in it."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "What is forced vs postulated",
+              "body": "Forced: $\\varepsilon\\propto\\nu$ (Wien displacement); $u\\leftrightarrow U$ (electrodynamics). Postulated: $S\\propto\\log R$ with equal a priori complexions. Empiricism decides (2)."
+            },
+            {
+              "type": "context",
+              "body": "Planck stresses that for radiation, unlike gases, probability is not already defined by molecular mechanics — calling $S=k\\log W$ a definition as much as a discovery."
+            },
+            {
+              "type": "forward",
+              "body": "Equal complexion probability for oscillators is *not* yet Bose counting of indistinguishable light quanta ([bose-1924-statistics](bose-1924-statistics)). Einstein 1905 treats the entropy of diluted radiation as if it were a dilute gas of quanta."
+            },
+            {
+              "type": "check",
+              "body": "If complexions were not equally likely — say weighted by $n!$ for occupation numbers — which modern statistics would you be approaching?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "molecules",
+      "heading": "Molecular constants from $k$",
+      "intro": "Matching radiation entropy to Boltzmann's gas entropy identifies $k=\\omega R$ and yields Avogadro/Loschmidt numbers, mean kinetic energy, and the elementary charge.",
+      "blocks": [
+        {
+          "id": "mol-1",
+          "label": "¶15",
+          "left": [
+            "[*Reconstruction.*] In conclusion I wish to draw attention to an important consequence of the theory developed, which at the same time makes possible a further test of its validity. Mr Boltzmann has shown that the entropy of a monatomic gas in equilibrium is equal to $\\omega R\\log P_0$, where $P_0$ denotes the number of possible complexions for the most probable velocity distribution (the \"permutability\"), $R$ the well-known gas constant ($8.31\\times 10^{7}$ for $O=16$), and $\\omega$ the ratio — the same for all substances — of the mass of a real molecule to the mass of a gram-molecule. If radiating resonators are also present in the gas, then according to the theory developed here the entropy of the total system is proportional to the logarithm of the number of all possible complexions, velocities and radiation taken together. But since, according to the electromagnetic theory of radiation, the velocities of the atoms are completely independent of the distribution of the radiant energy, the total number of complexions is simply equal to the product of the numbers relating to the velocities and those relating to the radiation, so that the total entropy, if $f$ is a factor of proportionality, is represented as $$f\\log(P_0 R_0)=f\\log P_0+f\\log R_0.$$ The first summand is the kinetic entropy, the second the radiation entropy. Comparison with the earlier expression yields $$f=\\omega R=k,$$ or $$\\omega=\\frac{k}{R}=1.62\\times 10^{-24},$$ that is: a real molecule is $1.62\\times 10^{-24}$ of a gram-molecule, or a hydrogen atom weighs $1.62\\times 10^{-24}\\,\\mathrm{g}$ (since $H=1.01$), or: to a gram-molecule of any substance there correspond $1/\\omega=6.175\\times 10^{23}$ real molecules. Mr O. E. Meyer calculates this value as $640\\times 10^{21}$, hence in close agreement."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Here $\\omega=1/N_A$ (reciprocal Avogadro number). Planck's $N_A\\approx 6.175\\times 10^{23}\\,\\mathrm{mol^{-1}}$ vs modern $\\approx 6.022\\times 10^{23}$. Gas constant $R$ in cgs for $O=16$."
+            },
+            {
+              "type": "why",
+              "body": "Independence of mechanical and radiative complexions $\\Rightarrow$ additive entropies $\\Rightarrow$ the *same* $k$ governs gases and radiation. Black-body photometry becomes a route to molecular counts."
+            },
+            {
+              "type": "forward",
+              "body": "Perrin and others would soon measure $N_A$ more directly; Einstein's Brownian-motion and photoelectric papers likewise treat $k$ and $h$ as bridges between macroscopic and molecular scales."
+            }
+          ]
+        },
+        {
+          "id": "mol-2",
+          "label": "¶16",
+          "left": [
+            "[*Reconstruction.*] Loschmidt's constant $N$, that is the number of gas molecules in $1\\,\\mathrm{cm^3}$ at $0^\\circ\\mathrm{C}$ and $1\\,\\mathrm{atm}$, is $$N=\\frac{1\\,013\\,200}{R\\cdot 273\\cdot\\omega}=2.76\\times 10^{19}.$$ Mr Drude finds $N=2.1\\times 10^{19}$. The Boltzmann–Drude constant $\\alpha$, that is the mean kinetic energy of an atom at the absolute temperature $1$, is $$\\alpha=\\frac{3}{2}\\omega R=\\frac{3}{2}k=2.02\\times 10^{-16}.$$ Mr Drude finds $\\alpha=2.65\\times 10^{-16}$. The elementary quantum of electricity $e$, that is the electric charge of a positive monovalent ion or of the electron, is, if $\\varepsilon$ denotes the known charge of a monovalent gram-ion, $$e=\\varepsilon\\,\\omega=4.69\\times 10^{-10}\\ \\text{(electrostatic units)}.$$ Mr F. Richarz finds $1.29\\times 10^{-10}$, Mr J. J. Thomson recently $6.5\\times 10^{-10}$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Loschmidt number (modern $n_0\\approx 2.69\\times 10^{19}\\,\\mathrm{cm^{-3}}$). Mean translational energy $\\tfrac{3}{2}kT$ with Planck's $k$. Elementary charge in esu (statC); modern $e\\approx 4.80\\times 10^{-10}\\,\\mathrm{esu}$."
+            },
+            {
+              "type": "context",
+              "body": "Circa 1900, $e$ and $N$ were still scattered across competing determinations (Richarz low, Thomson high). Planck's radiation route lands near the modern cluster — a striking early success of the quantum constants."
+            },
+            {
+              "type": "check",
+              "body": "From Planck's $k=1.346\\times 10^{-16}$ and $R=8.31\\times 10^{7}$, recompute $\\omega=k/R$ and $1/\\omega$. Do you recover $1.62\\times 10^{-24}$ and $\\approx 6.2\\times 10^{23}$?"
+            }
+          ]
+        },
+        {
+          "id": "mol-3",
+          "label": "¶17",
+          "left": [
+            "[*Reconstruction.*] All these relations, provided the theory is correct, claim not approximate but absolute validity. Since the accuracy of the calculated values coincides essentially with that of the radiation constant $k$, which is relatively the most uncertain, that accuracy thus far exceeds that of all determinations of these quantities made hitherto. The verification of these relations by more direct methods will be a task of further research as important as it is necessary."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Planck stakes the theory on *exact* identification $k=\\omega R$, not a fitting fudge. Improving radiometry of $k$ would sharpen every molecular constant downstream."
+            },
+            {
+              "type": "forward",
+              "body": "The programme continues in [planck-1901-distribution](planck-1901-distribution) (full entropy derivation), [einstein-1905-photoelectric](einstein-1905-photoelectric) ($E=h\\nu$ for light), and [einstein-1917-radiation](einstein-1917-radiation) (emission/absorption coefficients)."
+            },
+            {
+              "type": "context",
+              "body": "Historically this December talk is the birth announcement of the quantum of action in public; the January 1901 Annalen memoir is the archival derivation historians usually cite for the finished argument."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

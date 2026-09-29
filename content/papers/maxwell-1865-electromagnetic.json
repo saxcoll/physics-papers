@@ -2,7 +2,804 @@
   "id": "maxwell-1865-electromagnetic",
   "title": "A Dynamical Theory of the Electromagnetic Field",
   "textMode": "hosted",
-  "status": "stub",
-  "stubNote": "Side-by-side annotation for this paper is not written yet. Overview and source link are in place; open the source and use this page as a bookmark until the full treatment ships.",
-  "sections": []
+  "status": "complete",
+  "readerNote": "Selected English original (Phil. Trans. 155, 1865) from Wikisource: Part I (Introductory), Part III (General Equations), and Part VI (Electromagnetic Theory of Light). Parts II, IV, V, and VII are omitted. Display mathematics restore Maxwell's component equations (A)–(I) as KaTeX from the mangled Wikisource/OCR forms in the clean sources; his variables $F,G,H$, $\\alpha,\\beta,\\gamma$, $P,Q,R$, $f,g,h$, $p,q,r$, $p',q',r'$, $e$, $\\Psi$, $\\mu$, $k$, $\\rho$ are kept. Footnotes collected only where they matter for the argument.",
+  "missing": "Announced selection is complete. Omitted from this side-by-side (present in the full Phil. Trans. memoir): Part II (On Electromagnetic Induction — mutual induction, mechanical action of currents, exploration of the field); Part IV (Mechanical Action in the Field — forces on currents, magnetic poles, and electrified bodies); Part V (Theory of Condensers — capacity, layered dielectrics, electric absorption); Part VII (Calculation of the Coefficients of Electromagnetic Induction — circular currents, self-induction of coils, BA resistance-standard coil). Short editorial markers appear where those parts fall.",
+  "sections": [
+    {
+      "id": "part-i",
+      "heading": "Part I — Introductory",
+      "intro": "Maxwell rejects Weber's velocity-dependent action-at-a-distance force, situates electromagnetism in a dynamical ether, introduces electric displacement, and previews the twenty field equations and the electromagnetic theory of light.",
+      "blocks": [
+        {
+          "id": "i-1",
+          "label": "¶(1)",
+          "left": [
+            "The most obvious mechanical phenomenon in electrical and magnetical experiments is the mutual action by which bodies in certain states set each other in motion while still at a sensible distance from each other. The first step, therefore, in reducing these phenomena into scientific form, is to ascertain the magnitude and direction of the force acting between the bodies, and when it is found that this force depends in a certain way upon the relative position of the bodies and on their electric or magnetic condition, it seems at first sight natural to explain the facts by assuming the existence of something either at rest or in motion in each body, constituting its electric or magnetic state, and capable of acting at a distance according to mathematical laws.",
+            "In this way mathematical theories of statical electricity, of magnetism, of the mechanical action between conductors carrying currents, and of the induction of currents have been formed. In these theories the force acting between the two bodies is treated with reference only to the condition of the bodies and their relative position, and without any express consideration of the surrounding medium.",
+            "These theories assume, more or less explicitly, the existence of substances the particles of which have the property of acting on one another at a distance by attraction or repulsion. The most complete development of a theory of this kind is that of M. W. Weber, who has made the same theory include electrostatic and electromagnetic phenomena.\n\nIn doing so, however, he has found it necessary to assume that the force between two particles depends on their relative velocity, as well as on their distance.",
+            "This theory, as developed by MM. W. Weber and C. Neumann, is exceedingly ingenious, and wonderfully comprehensive in its application to the phenomena of statical electricity, electromagnetic attractions, induction of current and diamagnetic phenomena; and it comes to us with the more authority, as it has served to guide the speculations of one who has made so great an advance in the practical part of electric science, both by introducing a consistent system of units in electrical measurement, and by actually determining electrical quantities with an accuracy hitherto unknown."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Mid-19th-century Continental electrodynamics (Ampère, Weber, Neumann, Riemann) treated forces between charges or current-elements as **action at a distance**. Weber's force law made the force between two charges depend on relative velocity and acceleration as well as separation, unifying electrostatics with electrodynamics and induction."
+            },
+            {
+              "type": "why",
+              "body": "Maxwell's foil: a complete particle theory already exists. He will refuse it on dynamical grounds and replace distant forces by processes in the intervening medium — the electromagnetic field."
+            },
+            {
+              "type": "forward",
+              "body": "Weber–Kohlrausch's electromagnetic/electrostatic unit ratio $v$ reappears in Part VI as the predicted speed of light."
+            }
+          ]
+        },
+        {
+          "id": "i-2",
+          "label": "¶(2)–(3)",
+          "left": [
+            "The mechanical difficulties, however, which are involved in the assumption of particles acting at a distance with forces which depend on their velocities are such as to prevent me from considering this theory as an ultimate one though it may have been, and may yet be useful in leading to the coordination of phenomena.",
+            "I have therefore preferred to seek an explanation of the fact in another direction, by supposing them to be produced by actions which go on in the surrounding medium as well as in the excited bodies, and endeavouring to explain the action between distant bodies without assuming the existence of forces capable of acting directly at sensible distances.",
+            "The theory I propose may therefore be called a theory of the Electromagnetic Field, because it has to do with the space in the neighbourhood of the electric or magnetic bodies, and it may be called a Dynamical Theory, because it assumes that in that space there is matter in motion, by which the observed electromagnetic phenomena are produced."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "title": "Field over force-law",
+              "body": "Two commitments: (1) mediate action through a medium; (2) the medium is a dynamical system (kinetic + potential energy). The later equations are meant as consequences of that dynamics plus experiment."
+            },
+            {
+              "type": "context",
+              "body": "\"Mechanical difficulties\" of velocity-dependent distant forces were debated (energy, reaction, stability). Maxwell's 1861–62 \"Physical Lines of Force\" had already used an ether model; this 1865 paper keeps dynamical language but drops the detailed molecular machinery (see Part III ¶(73))."
+            },
+            {
+              "type": "forward",
+              "body": "\"Electromagnetic field\" as a primary physical object — ancestor of Faraday–Maxwell continuum electrodynamics and, later, relativistic field theory."
+            }
+          ]
+        },
+        {
+          "id": "i-3",
+          "label": "¶(4)–(6)",
+          "left": [
+            "The electromagnetic field is that part of space which contains and surrounds bodies in electric or magnetic conditions.\n\nIt may be filled with any kind of matter, or we may endeavour to render it empty of all gross matter, as in the case of Geissler's tubes and other so called vacua.",
+            "There is always, however, enough of matter left to receive and transmit the undulations of light and heat, and it is because the transmission of these radiations is not greatly altered when transparent bodies of measurable density are substituted for the so-called vacuum, that we are obliged to admit that the undulations are those of an ethereal substance, and not of the gross matter, the presence of which merely modifies in some way the motion of the ether.\n\nWe have therefore some reason to believe, from the phenomena of light and heat, that there is an ethereal medium filling space and permeating bodies, capable of being set in motion and of transmitting that motion from one part to another, and of communicating that motion to gross matter so as to heat it and affect it in various ways.",
+            "Now the energy communicated to the body in heating it must have formerly existed in the moving medium, for the undulations had left the source of heat some time before they reached the body, and during that time the energy must have been half in the form of motion of the medium and half in the form of elastic resilience. From these considerations Professor W. Thomson has argued, that the medium must have a density capable of comparison with that of gross matter, and has even assigned an inferior limit to that density.\n\nWe may therefore receive, as a datum derived from a branch of science independent of that with which we have to deal, the existence of a pervading medium of small but real density, capable of being set in motion, and of transmitting motion from one part to another with great, but not infinite, velocity.",
+            "Hence, the parts of this medium must be so connected that the motion of one part depends in some way on the motion of the rest; and at the same time these connections must be capable of a certain kind of elastic yielding, since the communication of motion is not instantaneous, but occupies time.\n\nThe medium is therefore capable of receiving and storing up two kinds of energy, namely, the \"actual\" energy depending on the motions of its parts, and \"potential\" energy, consisting of the work which the medium will do in recovering from displacement in virtue of its elasticity.\n\nThe propagation of undulations consists in the continual transformation of one of these forms of energy into the other alternately, and at any instant the amount of energy in the whole medium is equally divided, so that half is energy of motion, and half is elastic resilience."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Optics already demanded a luminiferous ether with finite propagation speed. Maxwell imports that medium as the *same* substrate for electromagnetic effects — the bridge that will make light an electromagnetic wave in Part VI."
+            },
+            {
+              "type": "notation",
+              "body": "\"Actual\" energy $\\leftrightarrow$ kinetic; \"potential\" / elastic resilience $\\leftrightarrow$ stored strain energy. For a travelling harmonic wave in a linear medium, time-averaged kinetic and potential energy densities are equal — Maxwell's \"half and half.\""
+            },
+            {
+              "type": "why",
+              "body": "Finite speed + elastic connections $\\Rightarrow$ both magnetic (motion-like) and electric (strain-like) energy in the field — preview of equation (I)."
+            }
+          ]
+        },
+        {
+          "id": "i-4",
+          "label": "¶(7)–(8)",
+          "left": [
+            "A medium having such a constitution may be capable of other kinds of motion and displacement than those which produce the phenomena of light and heat, and some of these may be of such a kind that they may evidenced to our senses by the phenomena they produce.\n\nNow we know that the luminiferous medium is in certain cases acted on by magnetism; for Faraday discovered that when a plane polarized ray traverses a transparent diamagnetic medium in the direction of the lines of magnetic force produced by magnets or currents in the neighbourhood, the plane of polarization is caused to rotate.",
+            "M. Verdet has since discovered that if a paramagnetic body, such as solution of perchloride of iron in ether, be substituted for the diamagnetic body, the rotation is in the opposite direction.\n\nNow Professor W. Thomson has pointed out that no distribution of forces acting between the parts of a medium whose only motion is that of the luminous vibrations, is sufficient to account for the phenomena, but that we must admit the existence of a motion in the medium depending on the magnetization, in addition to the vibratory motion which constitutes light.",
+            "It is true that the rotation by magnetism of the plane of polarization has been observed only in media of considerable density; but the properties of the magnetic field are not so much altered by the substitution of one medium for another, or for a vacuum, as to allow us to suppose that the dense medium does anything more than merely modify the motion of the ether. We have therefore warrantable grounds for inquiring whether there may not be a motion of the ethereal medium going on wherever magnetic effects are observed, and we have some reason to suppose that this motion is one of rotation, having the direction of the magnetic force as its axis."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Faraday rotation (1845) and Verdet's opposite sense in paramagnets: light and magnetism share a medium. Thomson argued that magnetization implies an additional rotational motion in the ether — the seed of Maxwell's molecular-vortex picture (1861–62)."
+            },
+            {
+              "type": "why",
+              "body": "Empirical licence to treat magnetic intensity as a state of motion of the *same* ether that carries light."
+            }
+          ]
+        },
+        {
+          "id": "i-5",
+          "label": "¶(9)–(10)",
+          "left": [
+            "We may now consider another phenomenon observed in the electromagnetic field. When a body is moved across the lines of magnetic force it experiences what is called an electromotive force; the two extremities of the body tend to become oppositely electrified, and an electric current tends to flow through the body. When the electromotive force is sufficiently powerful, and is made to act on certain compound bodies, it decomposes them, and causes one of their components to pass towards on extremity of the body, and the other in the opposite direction.",
+            "Here we have evidence of a force causing an electric current in spite of resistance; electrifying the extremities of a body in opposite ways, a condition which is sustained only by the action of the electromotive force, and which, as soon as that force is removed, tends, with an equal and opposite force, to produce a counter current through the body and to restore the original electrical state of the body; and finally, if strong enough, tearing to pieces chemical compounds and carrying their components in opposite directions, while their natural tendency is to combine, and to combine with a force which can generate an electromotive force in the reverse direction.",
+            "This, then, is a force acting on a body caused by its motion through the electromagnetic field, or by changes occurring in that field itself; and the effect of the force is either to produce a current and heat the body, or to decompose the body, or, when it can do neither, to put the body in a state of electric polarization, — a state of constraint in which opposite extremities are oppositely electrified, and from which the body tends to relieve itself as soon as the disturbing force is removed.",
+            "According to the theory which I propose to explain, this \"electromotive force\" is the force called into play during the communication of motion from one part of the medium to another, and it is by means of this force that the motion of one part causes motion in another part. When electromotive force acts on a conducting circuit it produces a current, which, as it meets with resistance, occasions a continual transformation of electrical energy into heat, which is incapable of being restored again to the form of electrical energy by an reversal of the process."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Phenomenologically: motional EMF ($\\mathbf{v}\\times\\mathbf{B}$), transformer EMF ($-\\partial\\mathbf{B}/\\partial t$), electrostatic gradient ($-\\nabla\\Psi$). All three appear together in Maxwell's equations (D) in Part III."
+            },
+            {
+              "type": "why",
+              "body": "EMF is the coupling that transmits \"motion\" (magnetic state) through the medium — the dynamical reading of Faraday induction."
+            }
+          ]
+        },
+        {
+          "id": "i-6",
+          "label": "¶(11)–(12)",
+          "left": [
+            "But when electromotive force acts on a dielectric it produces a state of polarization of its parts similar in distribution to the polarity of the parts of a mass of iron under the influence of a magnet, and like the magnetic polarization, capable of being described as a state in which every particle has its opposite poles in opposite conditions.",
+            "In a dielectric under the action of electromotive force, we may conceive that the electricity in each molecule is so displaced that one side is rendered positively and the other negatively electrical, but that the electricity remains entirely connected with the molecule, and does not pass from one molecule to another. The effect of this action on the whole dielectric mass is to produce a general displacement of electricity in a certain direction. This displacement does not amount to a current, because when it has attained to a certain value it remains constant, but it is the commencement of a current, and its variations constitute currents in the positive or the negative direction according as the displacement is increasing or decreasing. In the interior of the dielectric there is no indication of electrification, because the electrification of the surface of any molecule is neutralized by the opposite electrification of the surface of the molecules in contact with it; but at the bounding surface of the dielectric, where the electrification is not neutralized, we find the phenomena which indicate positive or negative electrification.",
+            "The relation between the electromotive force and the amount of electric displacement it produces depends on the nature of the dielectric, the same electromotive force producing generally a greater electric displacement in solid dielectrics, such as glass or sulphur, than in air.",
+            "Here, then, we perceive another effect of electromotive force, namely, electric displacement, which according to our theory is a kind of elastic yielding to the action of the force, similar to that which takes place in structures and machines owing to the want of perfect rigidity of the connections."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Displacement current",
+              "body": "Let Maxwell's electric displacement be the vector $\\mathbf{D}=(f,g,h)$. A *steady* $\\mathbf{D}$ is not a current; its time derivative is. Total current (Part III, (A)): $$\\mathbf{J}_{\\mathrm{tot}}=\\mathbf{J}+\\frac{\\partial\\mathbf{D}}{\\partial t}.$$ In modern SI, $\\mathbf{D}=\\varepsilon\\mathbf{E}$ and Ampere–Maxwell reads $$\\nabla\\times\\mathbf{B}=\\mu\\mathbf{J}+\\mu\\varepsilon\\frac{\\partial\\mathbf{E}}{\\partial t}.$$"
+            },
+            {
+              "type": "why",
+              "body": "This is the conceptual hinge of the paper: dielectrics store \"elastic\" electrical strain; changing displacement counts as current. Without it, $\\nabla\\cdot(\\nabla\\times\\mathbf{H})=0$ cannot match $\\partial\\rho/\\partial t$ in open circuits, and electromagnetic waves will not exist."
+            },
+            {
+              "type": "check",
+              "body": "In a charging capacitor, conduction current in the wires stops in the gap. What replaces it between the plates so that $\\nabla\\cdot\\mathbf{J}_{\\mathrm{tot}}=0$ still holds?"
+            },
+            {
+              "type": "forward",
+              "body": "Displacement current is what lets Maxwell close Ampère's law and derive light as an EM wave in Part VI."
+            }
+          ]
+        },
+        {
+          "id": "i-7",
+          "label": "¶(13)–(16)",
+          "left": [
+            "The practical investigation of the inductive capacity of dielectrics is rendered difficult on account of two disturbing phenomena. The first is the conductivity of the dielectric, which, though in many cases exceedingly small, is not altogether insensible. The second is the phenomenon called electric absorption, in virtue of which, when the dielectric is exposed to electromotive force, the electric displacement gradually increases, and when the electromotive force is removed, the dielectric does not instantly return to its primitive state, but only discharges a portion of its electrification, and when left to itself gradually acquires electrification on its surface, as the interior gradually becomes depolarized. Almost all solid dielectrics exhibit this phenomena of electric cables described by Mr. F. Jenkin.",
+            "We have here two other kinds of yielding besides the yielding of the perfect dielectric, which we have compared to a perfectly elastic body. The yielding due to conductivity may be compared to that of a viscous fluid (that is to say, a fluid having great internal friction), or a soft solid on which the smallest force produces a permanent alteration of figure increasing with the time during which the force acts. The yielding due to electric absorption may be compared to that of a cellular elastic body containing a thick fluid in its cavities. Such a body, when subjected to pressure, is compressed by degrees on account of the gradual yielding of the thick fluid; and when the pressure is removed it does not at once recover its figure, because the elasticity of the substance of the body has gradually to overcome the tenacity of the fluid before it can regain complete equilibrium.\n\nSeveral solid bodies in which no such structure as we have supposed can be found, seem to possess a mechanical property of this kind; and it seems probable that the same substances, if dielectrics, may possess the analogous electrical property, and if magnetic, may have corresponding properties relating to the acquisition, retention, and loss of magnetic polarity.",
+            "It appears therefore that certain phenomena in electricity and magnetism lead to the same conclusion as those of optics, namely, that there is an ethereal medium pervading all bodies, and modified only in degree by their presence; that the parts of this medium are capable of being set in motion by electric currents and magnets; that this motion is communicated from one part of the medium to another by forces arising from the connections of those parts; that under the action of these forces there is a certain yielding depending on the elasticity of these connections; and that therefore energy in two different forms may exist in the medium, the one form being the actual energy of motion of its parts, and the other being the potential energy stored up in the connections, in virtue of their elasticity.",
+            "Thus, then, we are led to the conception of a complicated mechanism capable of a vast variety of motion, but at the same time, so connected that the motion of one part depends, according to definite relations, on the motion of other parts, these motions being communicated by forces arising from the relative displacement of the connected parts, in virtue of their elasticity. Such a mechanism must be subject to the general laws of Dynamics, and we ought to be able to work out all the consequences of its motion, provided we know the form of the relation between the motions of the parts."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "\"Electric absorption\" (residual charge / dielectric after-effect) was a practical cable problem (Jenkin, submarine telegraphy). Maxwell models perfect dielectrics as Hookean; conductivity as viscous creep; absorption as a mix — later treated quantitatively in Part V (omitted here)."
+            },
+            {
+              "type": "why",
+              "body": "Programme statement: electromagnetism is Lagrangian dynamics of a connected elastic medium. Part III writes the resulting field equations without needing the detailed \"molecular vortex\" model."
+            }
+          ]
+        },
+        {
+          "id": "i-8",
+          "label": "¶(17)–(18)",
+          "left": [
+            "We know that when an electric current is established in a conducting circuit, the neighbouring part of the field is characterized by certain magnetic properties, and that if two circuits are in the field, the magnetic properties of the field due to the two currents are combined. Thus each part of the field is in connexion with both currents, and the two currents are put in connexion with each other in virtue of their connexion with the magnetization of the field. The first result of this connexion that I propose to examine, is the induction of one current by another, and by the motion of conductors in the field.\n\nThe second result, which is deduced from this, is the mechanical action between conductors carrying currents. The phenomenon of the induction of currents has been deduced from their mechanical action by Helmholtz and Thomson. I have followed the reverse order, and deduced the mechanical action from the laws of induction. I have then described experimental methods of determining the quantities $L$, $M$, $N$, on which these phenomena depend.",
+            "I then apply the phenomena of induction and attraction of currents to the exploration of the electromagnetic field, and the laying down systems of lines of magnetic force which indicate its magnetic properties. By exploring the same field with a magnet, I show the distribution of its equipotential magnetic surfaces, cutting the lines of force at right angles.",
+            "In order to bring these results within the power of symbolical calculation, I then express them in the form of the General Equations of the Electromagnetic Field. These equations express—",
+            "(A) The relation between electric displacement, true conduction, and the total current, compounded of both.\n\n(B) The relation between the lines of magnetic force and the inductive coefficients of a circuit, as already deduced from the laws of induction.\n\n(C) The relation between the strength of a current and its magnetic effects, according to the electromagnetic system of measurement.\n\n(D) The value of the electromotive force in a body, as arising from the motion of the body in the field, the alteration of the field itself, and the variation of electric potential from one part of the field to another.\n\n(E) The relation between electric displacement, and the electromotive force which produces it.\n\n(F) The relation between an electric current, and the electromotive force which produces it.\n\n(G) The relation between the amount of free electricity at any point, and the electric displacements in the neighbourhood.\n\n(H) The relation between the increase or diminution of free electricity and the electric currents in the neighbourhood.\n\nThere are twenty of these equations in all, involving twenty variable quantities."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Modern vector map of (A)–(H)",
+              "body": "- **(A)** $\\mathbf{J}_{\\mathrm{tot}}=\\mathbf{J}+\\partial\\mathbf{D}/\\partial t$\n- **(B)** $\\mathbf{B}=\\nabla\\times\\mathbf{A}$ (his $\\mu(\\alpha,\\beta,\\gamma)=\\nabla\\times(F,G,H)$)\n- **(C)** $\\nabla\\times\\mathbf{H}=4\\pi\\mathbf{J}_{\\mathrm{tot}}$ (his electromagnetic units)\n- **(D)** $\\mathbf{E}=\\mathbf{v}\\times\\mathbf{B}-\\partial\\mathbf{A}/\\partial t-\\nabla\\Psi$\n- **(E)** $\\mathbf{E}=k\\mathbf{D}$ (isotropic; $k\\sim 1/\\varepsilon$)\n- **(F)** $\\mathbf{E}=-\\rho\\mathbf{J}$ (Ohm)\n- **(G)** $e+\\nabla\\cdot\\mathbf{D}=0$\n- **(H)** $\\partial e/\\partial t+\\nabla\\cdot\\mathbf{J}=0$\n\nPlus energy identity **(I)** in Part III. Twenty scalar unknowns: components of $\\mathbf{A}$, $\\mathbf{H}$, $\\mathbf{E}$, $\\mathbf{J}$, $\\mathbf{D}$, $\\mathbf{J}_{\\mathrm{tot}}$, plus $e$ and $\\Psi$."
+            },
+            {
+              "type": "why",
+              "body": "Roadmap of the whole memoir: induction first (Part II, omitted), then the general equations (Part III, hosted), then forces, condensers, light, and coil coefficients."
+            },
+            {
+              "type": "check",
+              "body": "Count: three components each for (A)–(F) is 18, plus (G) and (H) makes 20. Which modern Maxwell equation is \"missing\" as a primary member of this list? (Hint: Faraday is already inside (D) via $-\\partial\\mathbf{A}/\\partial t$.)"
+            }
+          ]
+        },
+        {
+          "id": "i-9",
+          "label": "¶(19)–(20)",
+          "left": [
+            "I then express in terms of these quantities the intrinsic energy of the Electromagnetic Field as depending partly on its magnetic and partly on its electric polarization at every point.\n\nFrom this I determine the mechanical force acting, 1st, on a moveable conductor carrying an electric current; 2ndly, on a magnetic pole; 3rdly, on an electrified body.",
+            "The last result, namely, the mechanical force acting on an electrified body, gives rise to an independent method of electrical measurement founded on its electrostatic effects. The relation between the units employed in the two methods is shown to depend on what I have called the \"electric elasticity\" of the medium, and to be a velocity, which has been experimentally determined by MM. Weber and Kohlrausch.\n\nI then show how to calculate the electrostatic capacity of a condenser, and the specific inductive capacity of a dielectric.\n\nThe case of a condenser composed of parallel layers of substances of different electric resistances and inductive capacities is next examined, and it is shown that the phenomenon called electric absorption will generally occur, that is, the condenser, when suddenly discharged, will after a short time show signs of a residual charge.",
+            "The general equations are next applied to the case of a magnetic disturbance propagated through a non-conductive field, and it is shown that the only disturbances which can be so propagated are those which are transverse to the direction of propagation, and that the velocity of propagation is the velocity $v$, found from experiments such as those of Weber, which expresses the number of electrostatic units of electricity which are contained in one electromagnetic unit.",
+            "This velocity is so nearly that of light, that it seems we have strong reason to conclude that light itself (including radiant heat, and other radiations if any) is an electromagnetic disturbance in the form of waves propagated through the electromagnetic field according to electromagnetic laws. If so, the agreement between the elasticity of the medium as calculated from the rapid alternations of luminous vibrations, and as found by the slow process of electrical experiments, shows how perfect and regular the elastic properties of the medium must be when not encumbered with any matter denser than air. If the same character of the elasticity is retained in dense transparent bodies, it appears that the square of the index of refraction is equal to the product of the specific dielectric capacity and the specific magnetic capacity. Conducting media are shown to absorb such radiations rapidly, and therefore to be generally opaque.\n\nThe conception of the propagation of transverse magnetic disturbances to the exclusion of normal ones is distinctly set forth by Professor Faraday in his \"Thoughts on Ray Vibrations.\" The electromagnetic theory of light, as proposed by him, is the same in substances as that which I have begun to develop in this paper, except that in 1846 there were no data to calculate the velocity of propagation."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Weber–Kohlrausch ratio: one electromagnetic charge unit equals $v$ electrostatic units. Maxwell identifies the wave speed with this $v$. In modern terms the vacuum wave speed is $$c=\\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}},$$ and the same conversion factor between unit systems is $c$."
+            },
+            {
+              "type": "forward",
+              "title": "Light as EM wave",
+              "body": "Part VI computes $V=\\sqrt{k/(4\\pi\\mu)}$ and compares Weber–Kohlrausch $v$ with Fizeau, Foucault, and aberration. Faraday's 1846 \"Thoughts on Ray Vibrations\" had the qualitative idea; Maxwell supplies the speed."
+            },
+            {
+              "type": "why",
+              "body": "The memoir's climax is announced already in the introduction: transverse EM waves at speed $v\\approx$ speed of light."
+            }
+          ]
+        },
+        {
+          "id": "i-10",
+          "label": "¶(21)",
+          "left": [
+            "The general equations are then applied to the calculation of the coefficients of mutual induction of two circular currents and the coefficient of self-induction in a coil. The want of uniformity of the current in the different parts of the section of a wire at the commencement of the current is investigated, I believe for the first time, and the consequent correction of the coefficient of self-induction is found.",
+            "These results are applied to the calculation of the self-induction of the coil used in the experiments of the Committee of the British Association on Standards of Electric Resistance, and the value compared with that deduced from the experiments."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Part VII (omitted) applies the field equations to mutual and self inductance — including non-uniform current at switch-on — and checks the BA resistance-standard coil. Engineering metrology sits beside the theory of light in the same memoir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-ii-omitted",
+      "heading": "Part II — On Electromagnetic Induction (omitted)",
+      "intro": "Not included in this selected reading.",
+      "blocks": [
+        {
+          "id": "omit-ii",
+          "label": "omitted",
+          "left": [
+            "[Part II omitted.] Mutual induction of circuits, the coefficients $L$, $M$, $N$, mechanical action between currents (deduced from induction), and experimental exploration of the field by lines of force and magnetic equipotentials. Maxwell uses this part to motivate the vector potential (\"electromagnetic momentum\") before writing the general equations."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Historically, Part II is where Faraday's electrotonic state becomes Maxwell's $(F,G,H)$. Skip ahead to Part III for the equations themselves; return to the full Phil. Trans. text for the circuit-energy arguments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-iii",
+      "heading": "Part III — General Equations of the Electromagnetic Field",
+      "intro": "Twenty equations in twenty unknowns: total current with displacement (A), $\\mathbf{B}=\\nabla\\times\\mathbf{A}$ (B), Ampère with total current (C), electromotive force (D), constitutive laws (E)–(F), Gauss and continuity (G)–(H), and field energy (I).",
+      "blocks": [
+        {
+          "id": "iii-1",
+          "label": "¶(53)–(55) (A)",
+          "left": [
+            "Let us assume three rectangular directions in space as the axes of $x$, $y$, and $z$, and let all quantities having direction be expressed by their components in these three directions.\n\nElectrical Currents ($p$, $q$, $r$).\n\nAn electrical current consists in the transmission of electricity from one part of a body to another. Let the quantity of electricity transmitted in unit of time across unit of area perpendicular to the axis of $x$ be called $p$, then $p$ is the component of the current at that place in the direction of $x$.",
+            "We shall use the letters $p$, $q$, $r$ to denote the components of the current per unit of area in the directions of $x$, $y$, $z$.",
+            "Electrical Displacements ($f$, $g$, $h$).\n\nElectrical displacement consists in the opposite electrification of the sides of a molecule or particle of a body which may or may not be accompanied with transmission through the body. Let the quantity of electricity which would appear on the faces $dy\\,dz$ of an element $dx$, $dy$, $dz$ cut from the body be $f\\,dy\\,dz$, then $f$ is the component of electric displacement parallel to $x$. We shall use $f$, $g$, $h$ to denote the electric displacements parallel to $x$, $y$, $z$ respectively.",
+            "The variations of the electrical displacement must be added to the currents $p$, $q$, $r$ to get the total motion of electricity, which we may call $p'$, $q'$, $r'$, so that\n$$\np'=p+\\frac{df}{dt},\\quad q'=q+\\frac{dg}{dt},\\quad r'=r+\\frac{dh}{dt}.\\qquad\\text{(A)}\n$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Conduction current density $\\mathbf{J}=(p,q,r)$; electric displacement $\\mathbf{D}=(f,g,h)$; total current $$\\mathbf{J}'=\\mathbf{J}+\\frac{\\partial\\mathbf{D}}{\\partial t}.$$ Equation (A) *defines* the displacement current as $\\partial\\mathbf{D}/\\partial t$."
+            },
+            {
+              "type": "why",
+              "body": "First of the twenty equations — and the one that makes waves and open-circuit Ampère consistency possible."
+            },
+            {
+              "type": "check",
+              "body": "If $\\mathbf{D}$ is constant in time, show $\\mathbf{J}'=\\mathbf{J}$. If $\\mathbf{J}=0$ in a charging capacitor gap, what is $\\mathbf{J}'$?"
+            }
+          ]
+        },
+        {
+          "id": "iii-2",
+          "label": "¶(56)–(57)",
+          "left": [
+            "Electromotive Force ($P$, $Q$, $R$).\n\nLet $P$, $Q$, $R$ represent the components of the electromotive force at any point. Then $P$ represents the difference of potential per unit of length in a conductor placed in the direction of $x$ at the given point. We may suppose an indefinitely short wire placed parallel to $x$ at a given point and touched, during the action of the force $P$, by two small conductors, which are then insulated and removed from the influence of the electromotive force. The value of $P$ might then be ascertained by measuring the charge of the conductors.",
+            "Thus if $l$ be the length of the wire, the difference of potential at its ends will be $Pl$, and if $C$ be the capacity of each of the small conductors the charge on each will be $\\tfrac{1}{2}CPl$. Since the capacities of moderately large conductors, measured on the electromagnetic system, are exceedingly small, ordinary electromotive forces arising from electromagnetic actions could hardly be measured in this way. In practice such measurements are always made with long conductors, forming closed or nearly closed circuits.",
+            "Electromagnetic Momentum ($F$, $G$, $H$).\n\nLet $F$, $G$, $H$ represent the components of electromagnetic momentum at any point of the field, due to any system of magnets or currents.",
+            "Then $F$ is the total impulse of the electromotive force in the direction of $x$ that would be generated by the removal of these magnets or currents from the field, that is, if $P$ be the electromotive force at any instant during the removal of the system\n$$\nF=\\int P\\,dt.\n$$\nHence the part of the electromotive force which depends on the motion of magnets or currents in the field, or their alteration of intensity, is\n$$\nP=-\\frac{dF}{dt},\\quad Q=-\\frac{dG}{dt},\\quad R=-\\frac{dH}{dt}.\\qquad(29)\n$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "$(P,Q,R)\\leftrightarrow\\mathbf{E}$. $(F,G,H)\\leftrightarrow\\mathbf{A}$, the vector potential (\"electromagnetic momentum\" / Faraday's electrotonic state). Induced electric field from a changing vector potential: $$\\mathbf{E}_{\\mathrm{ind}}=-\\frac{\\partial\\mathbf{A}}{\\partial t}.$$"
+            },
+            {
+              "type": "context",
+              "body": "Maxwell's operational definition of $P$ via tiny probe conductors is electrostatic; he immediately notes that EM induction is measured on closed circuits — which is why the scalar potential $\\Psi$ can be added freely in (D) (gauge-like freedom around a loop)."
+            }
+          ]
+        },
+        {
+          "id": "iii-3",
+          "label": "¶(58)–(61) (B)",
+          "left": [
+            "Electromagnetic Momentum of a Circuit.\n\nLet $s$ be the length of the circuit, then if we integrate\n$$\n\\int\\left(F\\frac{dx}{ds}+G\\frac{dy}{ds}+H\\frac{dz}{ds}\\right)ds\\qquad(30)\n$$\nround the circuit, we shall get the total electromagnetic momentum of the circuit, or the number of lines of magnetic force which pass through it, the variations of which measure the total electromotive force in the circuit. This electromagnetic momentum is the same thing to which Professor Faraday has applied the name of the Electrotonic State.\n\nIf the circuit be the boundary of the elementary area $dy\\,dz$, then its electromagnetic momentum is\n$$\n\\left(\\frac{dH}{dy}-\\frac{dG}{dz}\\right)dy\\,dz\n$$\nand this is the number of lines of magnetic force which pass through the area $dy\\,dz$.",
+            "Magnetic Force ($\\alpha$, $\\beta$, $\\gamma$).\n\nLet $\\alpha$, $\\beta$, $\\gamma$ represent the force acting on a unit magnetic pole placed at the given point resolved in the directions of $x$, $y$, and $z$.",
+            "Let $\\mu$ be the ratio of the magnetic induction in a given medium to that in air under an equal magnetizing force, then the number of lines of force in unit of area perpendicular to $x$ will be $\\mu\\alpha$ ($\\mu$ is a quantity depending on the nature of the medium, its temperature, the amount of magnetization already produced, and in crystalline bodies varying with the direction).",
+            "Expressing the electric momentum of small circuits perpendicular to the three axes in this notation, we obtain the following Equations of Magnetic Force,\n$$\n\\mu\\alpha=\\frac{dH}{dy}-\\frac{dG}{dz},\\quad\\mu\\beta=\\frac{dF}{dz}-\\frac{dH}{dx},\\quad\\mu\\gamma=\\frac{dG}{dx}-\\frac{dF}{dy}.\\qquad\\text{(B)}\n$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Circuit integral $\\oint\\mathbf{A}\\cdot d\\boldsymbol{\\ell}=$ flux of $\\mathbf{B}$ through the circuit (Stokes). With magnetic intensity $\\mathbf{H}=(\\alpha,\\beta,\\gamma)$ and induction $\\mathbf{B}=\\mu\\mathbf{H}$ (relative to air), equation (B) is $$\\mathbf{B}=\\nabla\\times\\mathbf{A}.$$"
+            },
+            {
+              "type": "why",
+              "body": "Ties Faraday's electrotonic state to the geometry of magnetic flux — the differential form of the flux rule."
+            },
+            {
+              "type": "check",
+              "body": "From (B), compute $\\nabla\\cdot(\\mu\\boldsymbol{\\alpha})=\\nabla\\cdot(\\nabla\\times\\mathbf{A})$ and conclude $\\nabla\\cdot\\mathbf{B}=0$."
+            }
+          ]
+        },
+        {
+          "id": "iii-4",
+          "label": "¶(62) (C)",
+          "left": [
+            "Equations of Currents.",
+            "It is known from experiment that the motion of a magnetic pole in the electromagnetic field in a closed circuit cannot generate work unless the circuit which the pole describes passes round an electric current. Hence, except in the space occupied by the electric currents,\n$$\n\\alpha\\,dx+\\beta\\,dy+\\gamma\\,dz=d\\phi\\qquad(31)\n$$\na complete differential of $\\phi$, the magnetic potential.",
+            "The quantity $\\phi$ may be susceptible of an indefinite number of distinct values, according to the number of times that the exploring point passes round electric currents in its course, the difference between successive values of $\\phi$ corresponding to a passage completely round a current of strength $c$ being $4\\pi c$.",
+            "Hence if there is no electric current,\n$$\n\\frac{d\\gamma}{dy}-\\frac{d\\beta}{dz}=0,\n$$\nbut if there is a current $p'$,\n$$\n\\frac{d\\gamma}{dy}-\\frac{d\\beta}{dz}=4\\pi p',\\qquad\\frac{d\\alpha}{dz}-\\frac{d\\gamma}{dx}=4\\pi q',\\qquad\\frac{d\\beta}{dx}-\\frac{d\\alpha}{dy}=4\\pi r'.\\qquad\\text{(C)}\n$$\nWe may call these the Equations of Currents."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Away from currents, $\\mathbf{H}=-\\nabla\\phi$ (locally). Ampère's law with *total* current (Maxwell's electromagnetic units): $$\\nabla\\times\\mathbf{H}=4\\pi\\mathbf{J}'.$$ Because $\\mathbf{J}'$ includes $\\partial\\mathbf{D}/\\partial t$, this is already the Ampère–Maxwell law."
+            },
+            {
+              "type": "why",
+              "body": "Using $p'$ rather than $p$ is the quiet revolution: the magnetomotive force around a loop equals $4\\pi$ times the *total* current piercing it, displacement included."
+            },
+            {
+              "type": "forward",
+              "body": "In SI: $\\nabla\\times\\mathbf{H}=\\mathbf{J}+\\partial\\mathbf{D}/\\partial t$. Heaviside–Hertz later streamline Maxwell's twenty equations into the modern vector set."
+            }
+          ]
+        },
+        {
+          "id": "iii-5",
+          "label": "¶(63)",
+          "left": [
+            "Electromotive Force in a Circuit.",
+            "Let $\\xi$ be the electromotive force acting round the circuit $A$, then\n$$\n\\xi=\\int\\left(P\\frac{dx}{ds}+Q\\frac{dy}{ds}+R\\frac{dz}{ds}\\right)ds\\qquad(32)\n$$\nwhere $ds$ is the element of length, and the integration is performed round the circuit.",
+            "Let the forces in the field be those due to the circuits $A$ and $B$, then the electromagnetic momentum of $A$ is\n$$\n\\int\\left(F\\frac{dx}{ds}+G\\frac{dy}{ds}+H\\frac{dz}{ds}\\right)ds=Lu+Mv\\qquad(33)\n$$\nwhere $u$ and $v$ are the currents in $A$ and $B$, and\n$$\n\\xi=-\\frac{d}{dt}(Lu+Mv).\\qquad(34)\n$$\nHence, if there is no motion of the circuit $A$,\n$$\nP=-\\frac{dF}{dt}-\\frac{d\\Psi}{dx},\\quad Q=-\\frac{dG}{dt}-\\frac{d\\Psi}{dy},\\quad R=-\\frac{dH}{dt}-\\frac{d\\Psi}{dz}.\\qquad(35)\n$$\nwhere $\\Psi$ is a function of $x$, $y$, $z$, and $t$, which is indeterminate as far as regards the solution of the above equations, because the terms depending on it will disappear on integrating round the circuit. The quantity $\\Psi$ can always, however, be determined in any particular case when we know the actual conditions of the question. The physical interpretation of $\\Psi$ is, that it represents the electric potential at each point of space."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Faraday for two circuits: $\\mathcal{E}=-d(Lu+Mv)/dt$. Locally, with scalar potential $\\Psi$, $$\\mathbf{E}=-\\frac{\\partial\\mathbf{A}}{\\partial t}-\\nabla\\Psi.$$ The gradient terms cancel around a closed loop — Maxwell's remark is an early gauge observation."
+            },
+            {
+              "type": "derivation",
+              "body": "From $\\oint\\mathbf{E}\\cdot d\\boldsymbol{\\ell}=-d\\Phi_B/dt$ and $\\Phi_B=\\oint\\mathbf{A}\\cdot d\\boldsymbol{\\ell}$, the integrand may be taken as $-\\partial\\mathbf{A}/\\partial t$ up to a gradient."
+            }
+          ]
+        },
+        {
+          "id": "iii-6",
+          "label": "¶(64)–(65) (D)",
+          "left": [
+            "Electromotive Force on a Moving Conductor.\n\nLet a short straight conductor of length $a$, parallel to the axis of $x$, move with a velocity whose components are $dx/dt$, $dy/dt$, $dz/dt$, and let its extremities slide along two parallel conductors with a velocity $ds/dt$. Let us find the alteration of the electromagnetic momentum of the circuit of which this arrangement forms a part.\n\nIn unit of time the moving conductor has travelled distances $dx/dt$, $dy/dt$, $dz/dt$ along the directions of the three axes, and at the same time the lengths of the parallel conductors included in the circuit have each been increased by $ds/dt$.\n\nHence the quantity $\\int(F\\,dx/ds+G\\,dy/ds+H\\,dz/ds)\\,ds$ will be increased by increments due to motion of the conductor and to lengthening of the circuit. The total increment is\n$$\na\\left(\\frac{dF}{dy}-\\frac{dG}{dx}\\right)\\frac{dy}{dt}-a\\left(\\frac{dH}{dx}-\\frac{dF}{dz}\\right)\\frac{dz}{dt},\n$$\nor, by the equations of Magnetic Force (B),\n$$\n-a\\left(\\mu\\gamma\\frac{dy}{dt}-\\mu\\beta\\frac{dz}{dt}\\right).\n$$\nIf $P$ is the electromotive force in the moving conductor parallel to $x$ referred to unit of length, then the actual electromotive force is $Pa$; and since this is measured by the decrement of the electromagnetic momentum of the circuit, the electromotive force due to motion will be\n$$\nP=\\mu\\gamma\\frac{dy}{dt}-\\mu\\beta\\frac{dz}{dt}.\\qquad(36)\n$$\n\nThe complete equations of electromotive force on a moving conductor may now be written as follows:— Equations of Electromotive Force.\n$$\n\\begin{aligned}\nP&=\\mu\\left(\\gamma\\frac{dy}{dt}-\\beta\\frac{dz}{dt}\\right)-\\frac{dF}{dt}-\\frac{d\\Psi}{dx},\\\\\nQ&=\\mu\\left(\\alpha\\frac{dz}{dt}-\\gamma\\frac{dx}{dt}\\right)-\\frac{dG}{dt}-\\frac{d\\Psi}{dy},\\\\\nR&=\\mu\\left(\\beta\\frac{dx}{dt}-\\alpha\\frac{dy}{dt}\\right)-\\frac{dH}{dt}-\\frac{d\\Psi}{dz}.\n\\end{aligned}\\qquad\\text{(D)}\n$$",
+            "The first term on the right-hand side of each equation represents the electromotive force arising from the motion of the conductor itself. This electromotive force is perpendicular to the direction of motion and to the lines of magnetic force; and if a parallelogram be drawn whose sides represent in direction and magnitude the velocity of the conductor and the magnetic induction at that point of the field, then the area of the parallelogram will represent the electromotive force due to the motion of the conductor, and the direction of the force is perpendicular to the plane of the parallelogram.",
+            "The second term in each equation indicates the effect of changes in the position or strength of magnets or currents in the field.",
+            "The third term shows the effect of the electric potential. It has no effect in causing a circulating current in a closed circuit. It indicates the existence of a force urging the electricity to or from certain definite points in the field."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With $\\mathbf{v}=(dx/dt,dy/dt,dz/dt)$ and $\\mathbf{B}=\\mu\\mathbf{H}$, equation (D) is $$\\mathbf{E}=\\mathbf{v}\\times\\mathbf{B}-\\frac{\\partial\\mathbf{A}}{\\partial t}-\\nabla\\Psi.$$ The parallelogram rule is the magnitude of $\\mathbf{v}\\times\\mathbf{B}$."
+            },
+            {
+              "type": "why",
+              "body": "Unifies motional EMF, transformer EMF, and electrostatic field in one local equation — Einstein's 1905 opening asymmetry is already latent in the two stories for $\\mathbf{v}\\times\\mathbf{B}$ vs $-\\partial\\mathbf{A}/\\partial t$."
+            },
+            {
+              "type": "check",
+              "body": "For $\\mathbf{v}=0$ and steady $\\mathbf{A}$, reduce (D) to $\\mathbf{E}=-\\nabla\\Psi$. For a stationary circuit in a changing field, recover $\\oint\\mathbf{E}\\cdot d\\boldsymbol{\\ell}=-d\\Phi_B/dt$."
+            }
+          ]
+        },
+        {
+          "id": "iii-7",
+          "label": "¶(66)–(67) (E)(F)",
+          "left": [
+            "Electric Elasticity.",
+            "When an electromotive force acts on a dielectric, it puts every part of the dielectric into a polarized condition, in which its opposite sides are oppositely electrified. The amount of this electrification depends on the electromotive force and on the nature of the substance, and, in solids having a structure defined by axes, on the direction of the electromotive force with respect to these axes. In isotropic substances, if $k$ is the ratio of the electromotive force to the electric displacement, we may write the Equations of Electric Elasticity,\n$$\nP=kf,\\quad Q=kg,\\quad R=kh.\\qquad\\text{(E)}\n$$",
+            "Electric Resistance.",
+            "When an electromotive force acts on a conductor it produces a current of electricity through it. This effect is additional to the electric displacement already considered. In solids of complex structure, the relation between the electromotive force and the current depends on their direction through the solid. In isotropic substances, which alone we shall here consider, if $\\rho$ is the specific resistance referred to unit of volume, we may write the Equations of Electric Resistance,\n$$\nP=-\\rho p,\\quad Q=-\\rho q,\\quad R=-\\rho r.\\qquad\\text{(F)}\n$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "(E) Constitutive law $\\mathbf{E}=k\\mathbf{D}$. In modern isotropic linear media $\\mathbf{D}=\\varepsilon\\mathbf{E}$, so Maxwell's \"electric elasticity\" $k$ is essentially $1/\\varepsilon$ (in his units). (F) Ohm's law $\\mathbf{E}=-\\rho\\mathbf{J}$ (his sign convention for current sense)."
+            },
+            {
+              "type": "forward",
+              "body": "Wave speed in Part VI is $V=\\sqrt{k/(4\\pi\\mu)}$ — the product of electric elasticity and magnetic permeability. In SI vacuum language that is $c=1/\\sqrt{\\mu\\varepsilon}$."
+            }
+          ]
+        },
+        {
+          "id": "iii-8",
+          "label": "¶(68)–(70) (G)(H)",
+          "left": [
+            "Electric Quantity.\n\nLet $e$ represent the quantity of free positive electricity contained in unit of volume at any part of the field, then, since this arises from the electrification of the different parts of the field not neutralizing each other, we may write the Equation of Free Electricity,\n$$\ne+\\frac{df}{dx}+\\frac{dg}{dy}+\\frac{dh}{dz}=0.\\qquad\\text{(G)}\n$$\n\nIf the medium conducts electricity, then we shall have another condition, which may be called, as in hydrodynamics, the Equation of Continuity,\n$$\n\\frac{de}{dt}+\\frac{dp}{dx}+\\frac{dq}{dy}+\\frac{dr}{dz}=0.\\qquad\\text{(H)}\n$$",
+            "In these equations of the electromagnetic field we have assumed twenty variable quantities, namely: Electromagnetic Momentum $F,G,H$; Magnetic Intensity $\\alpha,\\beta,\\gamma$; Electromotive Force $P,Q,R$; Current due to true conduction $p,q,r$; Electric Displacement $f,g,h$; Total Current $p',q',r'$; Quantity of free Electricity $e$; Electric Potential $\\Psi$.",
+            "Between these twenty quantities we have found twenty equations, viz. three each of Magnetic Force (B), Electric Currents (C), Electromotive Force (D), Electric Elasticity (E), Electric Resistance (F), Total Currents (A); one of Free Electricity (G); one of Continuity (H).",
+            "These equations are therefore sufficient to determine all the quantities which occur in them, provided we know the conditions of the problem. In many questions, however, only a few of the equations are required."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "(G) $e=-\\nabla\\cdot\\mathbf{D}$ (Maxwell's sign). Modern Gauss for $\\mathbf{D}$: $\\nabla\\cdot\\mathbf{D}=\\rho_{\\mathrm{free}}$ amounts to taking $\\rho_{\\mathrm{free}}=-e$ or flipping the displacement sign. (H) Local charge conservation: $$\\frac{\\partial e}{\\partial t}+\\nabla\\cdot\\mathbf{J}=0.$$"
+            },
+            {
+              "type": "derivation",
+              "title": "Consistency of Ampère + Gauss",
+              "body": "Take $\\partial/\\partial t$ of (G) and use (A) and (H): $$\\nabla\\cdot\\mathbf{J}'=\\nabla\\cdot\\mathbf{J}+\\partial(\\nabla\\cdot\\mathbf{D})/\\partial t=\\nabla\\cdot\\mathbf{J}-\\partial e/\\partial t=0.$$ So $\\nabla\\cdot(\\nabla\\times\\mathbf{H})=4\\pi\\nabla\\cdot\\mathbf{J}'=0$ is consistent — the job displacement current was invented to do."
+            },
+            {
+              "type": "check",
+              "body": "Without $\\partial\\mathbf{D}/\\partial t$ in (A), show that (C)+(G)+(H) would conflict wherever $\\partial e/\\partial t\\neq 0$."
+            }
+          ]
+        },
+        {
+          "id": "iii-9",
+          "label": "¶(71)",
+          "left": [
+            "Intrinsic Energy of the Electromagnetic Field.",
+            "We have seen (33) that the intrinsic energy of any system of currents is found by multiplying half the current in each circuit into its electromagnetic momentum. This is equivalent to finding the integral\n$$\nE=\\frac{1}{2}\\sum(Fp'+Gq'+Hr')\\,dV\\qquad(37)\n$$\nover all the space occupied by currents, where $p'$, $q'$, $r'$ are the components of currents, and $F$, $G$, $H$ the components of electromagnetic momentum.",
+            "Substituting the values of $p'$, $q'$, $r'$ from the equations of Currents (C), integrating by parts, and remembering that $\\alpha$, $\\beta$, $\\gamma$ vanish at an infinite distance, then referring to the equations of Magnetic Force (B), this becomes\n$$\nE=\\frac{1}{8\\pi}\\sum(\\alpha\\cdot\\mu\\alpha+\\beta\\cdot\\mu\\beta+\\gamma\\cdot\\mu\\gamma)\\,dV.\\qquad(38)\n$$\nIn isotropic media the value of $\\mu$ is the same in all directions, and we may express the result more simply by saying that the intrinsic energy of any part of the magnetic field arising from its magnetization is\n$$\n\\frac{\\mu}{8\\pi}I^{2}\n$$\nper unit of volume, where $I$ is the magnetic intensity."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Magnetic field energy $$U_B=\\int\\frac{\\mathbf{H}\\cdot\\mathbf{B}}{8\\pi}\\,dV=\\int\\frac{\\mu H^{2}}{8\\pi}\\,dV$$ in Maxwell's electromagnetic units (Gaussian-like). Modern SI: $\\tfrac{1}{2}\\int\\mathbf{H}\\cdot\\mathbf{B}\\,dV$."
+            },
+            {
+              "type": "derivation",
+              "body": "Start from $\\tfrac12\\int\\mathbf{A}\\cdot\\mathbf{J}'\\,dV$, replace $\\mathbf{J}'=(\\nabla\\times\\mathbf{H})/(4\\pi)$, integrate by parts, use $\\mathbf{B}=\\nabla\\times\\mathbf{A}$ — the textbook vector-potential energy identity."
+            }
+          ]
+        },
+        {
+          "id": "iii-10",
+          "label": "¶(72)–(74) (I)",
+          "left": [
+            "Energy may be stored up in the field in a different way, namely, by the action of electromotive force in producing electric displacement. The work done by a variable electromotive force, $P$, in producing a variable displacement, $f$, is got by integrating $\\int P\\,df$ from $P=0$ to the given value of $P$.\n\nSince $P=kf$, equation (E), this quantity becomes $\\int kf\\,df=\\tfrac{1}{2}kf^{2}=\\tfrac{1}{2}Pf$.\n\nHence the intrinsic energy of any part of the field, as existing in the form of electric displacement, is $\\tfrac{1}{2}\\sum(Pf+Qg+Rh)\\,dV$. The total energy existing in the field is therefore\n$$\nE=\\sum\\left\\{\\frac{1}{8\\pi}(\\alpha\\,\\mu\\alpha+\\beta\\,\\mu\\beta+\\gamma\\,\\mu\\gamma)+\\frac{1}{2}(Pf+Qg+Rh)\\right\\}dV.\\qquad\\text{(I)}\n$$",
+            "The first term of this expression depends on the magnetization of the field, and is explained on our theory by actual motion of some kind. The second term depends on the electric polarization of the field, and is explained on our theory by strain of some kind in an elastic medium.",
+            "I have on a former occasion attempted to describe a particular kind of motion and a particular kind of strain, so arranged as to account for the phenomena. In the present paper I avoid any hypothesis of this kind; and in using such words as electric momentum and electric elasticity in reference to the known phenomena of the induction of currents and the polarization of dielectrics, I wish merely to direct the mind of the reader to mechanical phenomena which will assist him in understanding the electrical ones. All such phrases in the present paper are to be considered as illustrative, not as explanatory.",
+            "In speaking of the Energy of the field, however, I wish to be understood literally. All energy is the same as mechanical energy, whether it exists in the form of motion or in that of elasticity, or in any other form. The energy in electromagnetic phenomena is mechanical energy. The only question is, Where does it reside? On the old theories it resides in the electrified bodies, conducting circuits, and magnets, in the form of an unknown quality called potential energy, or the power of producing certain effects at a distance. On our theory it resides in the electromagnetic field, in the space surrounding the electrified and magnetic bodies, as well as in those bodies themselves, and is in two different forms, which may be described without hypothesis as magnetic polarization and electric polarization, or, according to a very probable hypothesis, as the motion and the strain of one and the same medium."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Field energy (I): $$U=\\int\\left(\\frac{\\mathbf{H}\\cdot\\mathbf{B}}{8\\pi}+\\frac{1}{2}\\mathbf{E}\\cdot\\mathbf{D}\\right)dV.$$ Electric term $\\tfrac12\\mathbf{E}\\cdot\\mathbf{D}=\\tfrac12 k D^{2}$ from (E)."
+            },
+            {
+              "type": "why",
+              "title": "Energy in the field",
+              "body": "Decisive ontological claim: electromagnetic energy lives in the field, not only as \"potential\" stored in bodies. Hypothesis of vortices/strain is optional; the energy location is not."
+            },
+            {
+              "type": "forward",
+              "body": "Poynting (1884) will track the *flow* of this energy; Einstein will make the field's inertia and stress part of relativity."
+            },
+            {
+              "type": "context",
+              "body": "\"Former occasion\" = *On Physical Lines of Force* (1861–62). The 1865 memoir is deliberately more abstract."
+            }
+          ]
+        },
+        {
+          "id": "iii-11",
+          "label": "¶(75)",
+          "left": [
+            "The conclusions arrived at in the present paper are independent of this hypothesis, being deduced from experimental facts of three kinds:—\n\n1. The induction of electric currents by the increase or diminution of neighbouring currents according to the changes in the lines of force passing through the circuit.",
+            "2. The distribution of magnetic intensity according to the variations of a magnetic potential.",
+            "3. The induction (or influence) of statical electricity through dielectrics.",
+            "We may now proceed to demonstrate from these principles the existence and laws of the mechanical forces which act upon electric currents, magnets, and electrified bodies placed in the electromagnetic field."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Methodological close of Part III: Faraday induction, magnetostatics, and dielectric induction suffice — no commitment to a specific ether mechanism. Part IV (omitted) derives mechanical forces from the energy."
+            },
+            {
+              "type": "context",
+              "body": "Next hosted section jumps to Part VI (light). Parts IV–V treat forces and condensers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-iv-omitted",
+      "heading": "Part IV — Mechanical Action in the Field (omitted)",
+      "intro": "Not included in this selected reading.",
+      "blocks": [
+        {
+          "id": "omit-iv",
+          "label": "omitted",
+          "left": [
+            "[Part IV omitted.] From the field energy Maxwell derives the mechanical force on a current-carrying conductor, on a magnetic pole, and on an electrified body — including the link between electrostatic and electromagnetic units through the \"electric elasticity\" of the medium (a velocity)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The force on electrified bodies supplies an independent electrostatic metrology; the conversion factor to electromagnetic units is the same $v$ that Part VI compares with the speed of light."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-v-omitted",
+      "heading": "Part V — Theory of Condensers (omitted)",
+      "intro": "Not included in this selected reading.",
+      "blocks": [
+        {
+          "id": "omit-v",
+          "label": "omitted",
+          "left": [
+            "[Part V omitted.] Capacity of condensers, specific inductive capacity, layered dielectrics of different resistance and permittivity, and a dynamical account of electric absorption (residual charge)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Practical sequel to ¶(13)–(14) in Part I. Skip to Part VI for the wave argument."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-vi",
+      "heading": "Part VI — Electromagnetic Theory of Light",
+      "intro": "From the general equations Maxwell derives transverse EM waves at speed $V=\\sqrt{k/(4\\pi\\mu)}$, identifies $V$ with the Weber–Kohlrausch ratio $v$, and compares with Fizeau, Foucault, and aberration.",
+      "blocks": [
+        {
+          "id": "vi-1",
+          "label": "¶(91)",
+          "left": [
+            "At the commencement of this paper we made use of the optical hypothesis of an elastic medium through which the vibrations of light are propagated, in order to show that we have warrantable grounds for seeking, in the same medium, the cause of other phenomena as well as those of light. We then examined electromagnetic phenomena, seeking for their explanation in the properties of the field which surrounds the electrified or magnetic bodies. In this way we arrived at certain equations expressing certain properties of the electromagnetic field. We now proceed to investigate whether these properties of that which constitutes the electromagnetic field, deduced from electromagnetic phenomena alone, are sufficient to explain the propagation of light through the same substance."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Programme inversion: start from EM equations alone (no optical assumptions) and *derive* light-like waves. If the speed matches optical measurements, light is electromagnetic."
+            }
+          ]
+        },
+        {
+          "id": "vi-2",
+          "label": "¶(92)",
+          "left": [
+            "Let us suppose that a plane wave whose direction cosines are $l$, $m$, $n$ is propagated through the field with a velocity $V$. Then all the electromagnetic functions will be functions of\n$$\nw=lx+my+nz-Vt.\n$$",
+            "The equations of Magnetic Force (B) will become\n$$\n\\mu\\alpha=m\\frac{dH}{dw}-n\\frac{dG}{dw},\\quad\\mu\\beta=n\\frac{dF}{dw}-l\\frac{dH}{dw},\\quad\\mu\\gamma=l\\frac{dG}{dw}-m\\frac{dF}{dw}.\n$$\nIf we multiply these equations respectively by $l$, $m$, $n$, and add, we find\n$$\nl\\,\\mu\\alpha+m\\,\\mu\\beta+n\\,\\mu\\gamma=0,\\qquad(62)\n$$\nwhich shows that the direction of the magnetization must be in the plane of the wave."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Plane wave ansatz: fields depend on $\\mathbf{n}\\cdot\\mathbf{r}-Vt$ with unit normal $\\mathbf{n}=(l,m,n)$. From $\\mathbf{B}=\\nabla\\times\\mathbf{A}$ one gets $\\mathbf{n}\\cdot\\mathbf{B}=0$ — magnetic induction is transverse."
+            },
+            {
+              "type": "check",
+              "body": "Why does $l(\\partial H/\\partial w\\cdots)+\\cdots$ cancel? Use $\\mathbf{B}\\propto\\mathbf{n}\\times\\partial_w\\mathbf{A}$."
+            }
+          ]
+        },
+        {
+          "id": "vi-3",
+          "label": "¶(93)–(94)",
+          "left": [
+            "If we combine the equations of Magnetic Force (B) with those of Electric Currents (C), and put for brevity\n$$\nJ=\\frac{dF}{dx}+\\frac{dG}{dy}+\\frac{dH}{dz},\\qquad\\nabla^{2}=\\frac{d^{2}}{dx^{2}}+\\frac{d^{2}}{dy^{2}}+\\frac{d^{2}}{dz^{2}},\\qquad(63)\n$$\nwe obtain\n$$\n4\\pi\\mu p'=\\frac{dJ}{dx}-\\nabla^{2}F,\\quad 4\\pi\\mu q'=\\frac{dJ}{dy}-\\nabla^{2}G,\\quad 4\\pi\\mu r'=\\frac{dJ}{dz}-\\nabla^{2}H.\\qquad(64)\n$$",
+            "If the medium in the field is a perfect dielectric there is no true conduction, and the currents $p'$, $q'$, $r'$ are only variations in the electric displacement, or, by the equations of Total Currents (A),\n$$\np'=\\frac{df}{dt},\\quad q'=\\frac{dg}{dt},\\quad r'=\\frac{dh}{dt}.\\qquad(65)\n$$\nBut these electric displacements are caused by electromotive forces, and by the equations of Electric Elasticity (E),\n$$\nP=kf,\\quad Q=kg,\\quad R=kh.\\qquad(66)\n$$\nThese electromotive forces are due to the variations either of the electromagnetic or the electrostatic functions, as there is no motion of conductors in the field; so that the equations of electromotive force (D) are\n$$\nP=-\\frac{dF}{dt}-\\frac{d\\Psi}{dx},\\quad Q=-\\frac{dG}{dt}-\\frac{d\\Psi}{dy},\\quad R=-\\frac{dH}{dt}-\\frac{d\\Psi}{dz}.\\qquad(67)\n$$",
+            "Combining these equations, we obtain\n$$\nk\\left(\\frac{dJ}{dx}-\\nabla^{2}F\\right)+4\\pi\\mu\\left(\\frac{d^{2}F}{dt^{2}}+\\frac{d^{2}\\Psi}{dx\\,dt}\\right)=0\n$$\n(and cyclic equations for $G$, $H$). If we differentiate the third of these equations with respect to $y$, and the second with respect to $z$, and subtract, $J$ and $\\Psi$ disappear, and by remembering the equations (B) of magnetic force, the results may be written\n$$\nk\\nabla^{2}(\\mu\\alpha)=4\\pi\\mu\\frac{d^{2}}{dt^{2}}(\\mu\\alpha)\\quad\\text{(and likewise for $\\beta$, $\\gamma$)}.\\qquad(69)\n$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Wave equation (modern)",
+              "body": "In a source-free linear medium, Maxwell's equations imply $$\\nabla^{2}\\mathbf{B}-\\mu\\varepsilon\\frac{\\partial^{2}\\mathbf{B}}{\\partial t^{2}}=0$$ (SI). Maxwell's combination of (A)+(B)+(C)+(D)+(E) with $\\mathbf{J}=0$ is the same step in his units: each component of $\\mathbf{B}=\\mu\\mathbf{H}$ obeys a wave equation with speed squared $k/(4\\pi\\mu)$."
+            },
+            {
+              "type": "notation",
+              "body": "His $J=\\nabla\\cdot\\mathbf{A}$. The curl trick eliminates $\\nabla\\Psi$ and isolates the transverse magnetic disturbance."
+            }
+          ]
+        },
+        {
+          "id": "vi-4",
+          "label": "¶(95)",
+          "left": [
+            "If we assume that $\\alpha$, $\\beta$, $\\gamma$ are functions of $lx+my+nz-Vt=w$, the first equation becomes\n$$\nk\\mu\\frac{d^{2}\\alpha}{dw^{2}}=4\\pi\\mu^{2}V^{2}\\frac{d^{2}\\alpha}{dw^{2}},\\qquad(70)\n$$\nor\n$$\nV=\\pm\\sqrt{\\frac{k}{4\\pi\\mu}}.\\qquad(71)\n$$",
+            "The other equations give the same value for $V$, so that the wave is propagated in either direction with a velocity $V$. This wave consists entirely of magnetic disturbances, the direction of magnetization being in the plane of the wave. No magnetic disturbance whose direction of magnetization is not in the plane of the wave can be propagated as a plane wave at all.",
+            "Hence magnetic disturbances propagated through the electromagnetic field agree with light in this, that the disturbance at any point is transverse to the direction of propagation, and such waves may have all the properties of polarized light."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Propagation speed $$V=\\sqrt{\\frac{k}{4\\pi\\mu}}.$$ With $\\mathbf{D}=\\mathbf{E}/k$ and $\\mathbf{B}=\\mu\\mathbf{H}$, this is Maxwell's form of $$V=\\frac{1}{\\sqrt{\\mu\\varepsilon}}$$ (up to his $4\\pi$ unit convention). Transverse $\\mathbf{B}$ $\\Rightarrow$ polarized light is possible."
+            },
+            {
+              "type": "why",
+              "body": "First half of the optical identification: EM waves are transverse, like light. Speed comparison comes next."
+            },
+            {
+              "type": "check",
+              "body": "From $k\\mu = 4\\pi\\mu^{2}V^{2}$ (cancelling $d^{2}\\alpha/dw^{2}\\neq 0$), recover $V^{2}=k/(4\\pi\\mu)$."
+            }
+          ]
+        },
+        {
+          "id": "vi-5",
+          "label": "¶(96)–(97)",
+          "left": [
+            "The only medium in which experiments have been made to determine the value of $k$ is air, in which $\\mu=1$, and therefore, by equation (46),\n$$\nV=v.\\qquad(72)\n$$",
+            "By the electromagnetic experiments of MM. Weber and Kohlrausch,\n$$\nv=310{,}740{,}000\\ \\text{metres per second}\n$$\nis the number of electrostatic units in one electromagnetic unit of electricity, and this, according to our result, should be equal to the velocity of light in air or vacuum.",
+            "The velocity of light in air, by M. Fizeau's experiments, is\n$$\nV=314{,}858{,}000;\n$$\naccording to the more accurate experiments of M. Foucault,\n$$\nV=298{,}000{,}000.\n$$\nThe velocity of light in the space surrounding the earth, deduced from the coefficient of aberration and the received value of the radius of the earth's orbit, is\n$$\nV=308{,}000{,}000.\n$$",
+            "Hence the velocity of light deduced from experiment agrees sufficiently well with the value of $v$ deduced from the only set of experiments we as yet possess. The value of $v$ was determined by measuring the electromotive force with which a condenser of known capacity was charged, and then discharging the condenser through a galvanometer, so as to measure the quantity of electricity in it in electromagnetic measure. The only use made of light in the experiment was to see the instruments. The value of $V$ found by M. Foucault was obtained by determining the angle through which a revolving mirror turned, while the light reflected from it went and returned along a measured course. No use whatever was made of electricity or magnetism.\n\nThe agreement of the results seems to show that light and magnetism are affections of the same substance, and that light is an electromagnetic disturbance propagated through the field according to electromagnetic laws."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In air $\\mu=1$, Maxwell's $v$ from electrostatic vs electromagnetic units equals the wave speed $V$. Modern statement: $$c=\\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}\\approx 2.998\\times 10^{8}\\,\\mathrm{m\\,s}^{-1}.$$ Weber–Kohlrausch (1856) measured the conversion factor by charging a condenser electrostatically and discharging it through a ballistic galvanometer."
+            },
+            {
+              "type": "context",
+              "body": "Contemporary optical speeds: Fizeau toothed wheel (1849), Foucault revolving mirror (1862), and astronomical aberration. The spread ($\\sim 298$–$315\\times 10^{6}\\,\\mathrm{m/s}$) brackets Weber–Kohlrausch's $3.107\\times 10^{8}$. Maxwell judges the agreement \"sufficient.\""
+            },
+            {
+              "type": "why",
+              "title": "Independent measurements",
+              "body": "Electrical experiment never uses light as a signal; optical experiment never uses electricity. Matching speeds is therefore evidence of identity, not circular calibration."
+            },
+            {
+              "type": "forward",
+              "body": "By the 1880s–90s, better $c$ and unit-ratio measurements tighten the match; Hertz (1887–88) produces laboratory EM waves. Einstein (1905) takes the Maxwell–Lorentz light speed as a postulate."
+            },
+            {
+              "type": "check",
+              "body": "Compute the fractional discrepancies $(v-V)/V$ for Fizeau, Foucault, and aberration using Maxwell's quoted figures. Which optical value sits closest to Weber–Kohlrausch?"
+            }
+          ]
+        },
+        {
+          "id": "vi-6",
+          "label": "¶(98)–(100)",
+          "left": [
+            "Let us now go back upon the equations in (94), in which the quantities $J$ and $\\Psi$ occur, to see whether any other kind of disturbance can be propagated through the medium depending on these quantities which disappeared from the final equations.",
+            "If we determine $\\chi$ from the equation $$\\nabla^{2}\\chi=J,\\qquad(73)$$ and $F'$, $G'$, $H'$ from $$F'=F-\\frac{d\\chi}{dx},\\quad G'=G-\\frac{d\\chi}{dy},\\quad H'=H-\\frac{d\\chi}{dz},\\qquad(74)$$ then $$\\frac{dF'}{dx}+\\frac{dG'}{dy}+\\frac{dH'}{dz}=0,\\qquad(75)$$ and the equations in (94) become of the form $$k\\nabla^{2}F'=4\\pi\\mu\\left(\\frac{d^{2}F'}{dt^{2}}+\\frac{d}{dx\\,dt}\\Bigl(\\Psi+\\frac{d\\chi}{dt}\\Bigr)\\right).\\qquad(76)$$",
+            "Differentiating the three equations with respect to $x$, $y$, and $z$, and adding, we find that $$\\Psi=-\\frac{d\\chi}{dt}+\\phi(x,y,z)\\qquad(77)$$ and that $$k\\nabla^{2}F'=4\\pi\\mu\\frac{d^{2}F'}{dt^{2}}$$ (and cyclic for $G'$, $H'$). Hence the disturbances indicated by $F'$, $G'$, $H'$ are propagated with the velocity $V=\\sqrt{k/(4\\pi\\mu)}$ through the field; and since their divergence vanishes, the resultant of these disturbances is in the plane of the wave.",
+            "The remaining part of the total disturbances $F$, $G$, $H$ being the part depending on $\\chi$ is subject to no condition except that expressed in $$\\frac{d\\Psi}{dt}+\\frac{d^{2}\\chi}{dt^{2}}=0.$$ If we perform the operation $\\nabla^{2}$ on this equation, it becomes $$ke=\\frac{dJ}{dt}-k\\nabla^{2}\\phi(x,y,z).\\qquad(79)$$ Since the medium is a perfect insulator, $e$, the free electricity, is immoveable, and therefore $dJ/dt$ is a function of $x$, $y$, $z$, and the value of $J$ is either constant or zero, or uniformly increasing or diminishing with the time; so that no disturbance depending on $J$ can be propagated as a wave.\n\nThe equations of the electromagnetic field, deduced from purely experimental evidence, show that transversal vibrations only can be propagated. If we were to go beyond our experimental knowledge and to assign a definite density to a substance which we should call the electric fluid, and select either vitreous or resinous electricity as the representative of that fluid, then we might have normal vibrations propagated with a velocity depending on this density. We have, however, no evidence as to the density of electricity, as we do not even know whether to consider vitreous electricity as a substance or as the absence of a substance.\n\nHence electromagnetic science leads to exactly the same conclusions as optical science with respect to the direction of the disturbances which can be propagated through the field; both affirm the propagation of transverse vibrations, and both give the same velocity of propagation. On the other hand, both sciences are at a loss when called on to affirm or deny the existence of normal vibrations."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Coulomb-gauge style split: $\\mathbf{A}=\\mathbf{A}'+\\nabla\\chi$ with $\\nabla\\cdot\\mathbf{A}'=0$. Only the solenoidal part radiates as a transverse wave. Longitudinal / \"normal\" modes are not supported by the EM equations alone."
+            },
+            {
+              "type": "why",
+              "body": "Matches the optical requirement of transverse polarized light — and refuses to invent an electric-fluid density just to allow sound-like longitudinal waves."
+            },
+            {
+              "type": "forward",
+              "body": "In modern vacuum electrodynamics, free electromagnetic waves are transverse; longitudinal photon modes are gauge artifacts, not propagating observables."
+            }
+          ]
+        },
+        {
+          "id": "vi-7",
+          "label": "¶(101)",
+          "left": [
+            "Relation between the Index of Refraction and the Electromagnetic Character of the substance.",
+            "The velocity of light in a medium, according to the Undulatory Theory, is $V_0/i$, where $i$ is the index of refraction and $V_0$ is the velocity in vacuum. The velocity, according to the Electromagnetic Theory, is $\\sqrt{k/(4\\pi\\mu)}$, where, by equations (49) and (71), $k=1/(D k_0)$ and $k_0=4\\pi V_0^{2}$.",
+            "Hence\n$$\nD=\\frac{i^{2}}{\\mu},\\qquad(80)\n$$\nor the Specific Inductive Capacity is equal to the square of the index of refraction divided by the coefficient of magnetic induction."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "With refractive index $n$ (Maxwell's $i$) and relative permittivity $D$ (specific inductive capacity), $$n^{2}=D\\,\\mu_{r}$$ in his notation — the Maxwell relation. For non-magnetic transparent media ($\\mu\\approx 1$), $n^{2}\\approx\\varepsilon_r$. Dispersion and resonances make this only approximate for real materials at optical frequencies."
+            },
+            {
+              "type": "check",
+              "body": "For water, optical $n\\approx 1.33$ so $n^{2}\\approx 1.77$, while static $\\varepsilon_r\\approx 80$. Why does Maxwell's relation fail badly here? (Hint: frequency dependence.)"
+            }
+          ]
+        },
+        {
+          "id": "vi-8",
+          "label": "¶(102)–(105)",
+          "left": [
+            "Propagation of Electromagnetic Disturbances in a Crystallized Medium.\n\nLet us now calculate the conditions of propagation of a plane wave in a medium for which the values of $k$ and $\\mu$ are different in different directions. As we do not propose to give a complete investigation of the question in the present imperfect state of the theory as extended to disturbances of short period, we shall assume that the axes of magnetic induction coincide in direction with those of electric elasticity.",
+            "Let the values of the magnetic coefficient for the three axes be $\\lambda$, $\\mu$, $\\nu$, then the equations of magnetic force (B) become $$\\lambda\\alpha=\\frac{dH}{dy}-\\frac{dG}{dz},\\quad\\mu\\beta=\\frac{dF}{dz}-\\frac{dH}{dx},\\quad\\nu\\gamma=\\frac{dG}{dx}-\\frac{dF}{dy}.\\qquad(81)$$ The equations of electric currents (C) remain as before. The equations of electric elasticity (E) will be $$P=4\\pi a^{2}f,\\quad Q=4\\pi b^{2}g,\\quad R=4\\pi c^{2}h,\\qquad(82)$$ where $4\\pi a^{2}$, $4\\pi b^{2}$, and $4\\pi c^{2}$ are the values of $k$ for the axes of $x$, $y$, $z$.",
+            "Combining these equations with (A) and (D) yields a homogeneous system for the second derivatives of $F$, $G$, $H$, $\\Psi$ with respect to $w=lx+my+nz-Vt$. The secular equation $U=0$ (Maxwell's equation (86)) gives two values of $V^{2}$ for each wave-normal $(l,m,n)$, corresponding to the two polarized modes; $V=0$ is non-propagating, and a third root indicates a normal disturbance that is not shown to propagate.",
+            "Now we know that in each principal plane of a crystal the ray polarized in that plane obeys the ordinary law of refraction, and therefore its velocity is the same in whatever direction in that plane it is propagated. If polarized light consists of electromagnetic disturbances in which the electric displacement is in the plane of polarization, then\n$$a^{2}+b^{2}=c^{2}.\\qquad(93)$$\nIf, on the contrary, the electric displacements are perpendicular to the plane of polarization,\n$$\\lambda=\\mu=\\nu.\\qquad(94)$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Anisotropic Maxwell: principal permittivities/permeabilities $\\Rightarrow$ Fresnel's wave-normal equation (two phase speeds). Modern crystal optics uses the dielectric tensor $\\boldsymbol{\\varepsilon}$ far more than $\\boldsymbol{\\mu}$ at optical frequencies."
+            },
+            {
+              "type": "context",
+              "body": "Maxwell is cautious: optical double refraction is large; measured magnetic anisotropy is tiny. He leaves open which vector (E vs D vs H) lies in the \"plane of polarization\" — a 19th-century ambiguity later settled by defining polarization via $\\mathbf{E}$."
+            },
+            {
+              "type": "why",
+              "body": "Shows the EM theory can *in principle* produce crystal optics; data of 1865 are not yet decisive."
+            }
+          ]
+        },
+        {
+          "id": "vi-9",
+          "label": "¶(106)–(107)",
+          "left": [
+            "Relation between Electric Resistance and Transparency.\n\nIf the medium, instead of being a perfect insulator, is a conductor whose resistance per unit of volume is $\\rho$, then there will be not only electric displacements, but true currents of conduction in which electrical energy is transformed into heat, and the undulation is thereby weakened. To determine the coefficient of absorption, let us investigate the propagation along the axis of $x$ of the transverse disturbance $G$.",
+            "By the former equations\n$$\n\\frac{d^{2}G}{dx^{2}}=-4\\pi\\mu\\,q'=-4\\pi\\mu\\left(\\frac{df}{dt}+q\\right),\n$$\nand with (E) and (F),\n$$\n\\frac{d^{2}G}{dx^{2}}=4\\pi\\mu\\left(\\frac{1}{k}\\frac{d^{2}G}{dt^{2}}-\\frac{1}{\\rho}\\frac{dG}{dt}\\right).\\qquad(95)\n$$",
+            "If $G$ is of the form $G=e^{-px}\\cos(qx+nt)$, one finds attenuation tied to conductivity. The proportion of incident light transmitted through thickness $x$ is $e^{-2px}$.",
+            "Most transparent solid bodies are good insulators, whereas all good conductors are very opaque.\n\nElectrolytes allow a current to pass easily and yet are often very transparent. We may suppose, however, that in the rapidly alternating vibrations of light, the electromotive forces act for so short a time that they are unable to effect a complete separation between the particles in combination, so that when the force is reversed the particles oscillate into their former position without loss of energy.\n\nGold, silver, and platinum are good conductors, and yet when reduced to sufficiently thin plates they allow light to pass through them. If the resistance of gold is the same for electromotive forces of short period as for those with which we make experiments, the amount of light which passes through a piece of gold-leaf, of which the resistance was determined by Mr. C. Hockin, would be only $10^{-50}$ of the incident light, a totally imperceptible quantity. I find that between $1/500$ and $1/1000$ of green light gets through such gold-leaf. Much of this is transmitted through holes and cracks; there is enough, however, transmitted through the gold itself to give a strong green hue to the transmitted light. This result cannot be reconciled with the electromagnetic theory of light, unless we suppose that there is less loss of energy when the electromotive forces are reversed with the rapidity of the vibrations of light than when they act for sensible times, as in our experiments."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Telegraph / skin-effect structure: the wave equation gains a first-derivative Ohmic term $\\propto (1/\\rho)\\partial_t G$. Attenuation constant grows with conductivity. Metals should be opaque at macroscopic thickness — as observed."
+            },
+            {
+              "type": "why",
+              "body": "Qualitative success (insulators transparent, metals opaque) plus an honest anomaly: DC resistivity overpredicts gold-leaf absorption. Maxwell concludes optical-frequency conductivity differs from steady current — foreshadowing dispersive $\\varepsilon(\\omega)$, $\\sigma(\\omega)$."
+            },
+            {
+              "type": "forward",
+              "body": "Drude–Lorentz electron theory later explains why optical conductivity of metals differs from DC; thin-film optics confirms green transmission of gold."
+            }
+          ]
+        },
+        {
+          "id": "vi-10",
+          "label": "¶(108)",
+          "left": [
+            "Absolute Values of the Electromotive and Magnetic Forces called into play in the Propagation of Light.",
+            "If the equation of propagation of light is\n$$\nF=A\\cos\\frac{2\\pi}{\\lambda}(z-Vt),\n$$\nthe electromotive force will be\n$$\nP=-A\\frac{2\\pi}{\\lambda}V\\sin\\frac{2\\pi}{\\lambda}(z-Vt),\n$$\nand the energy per unit of volume will be $P^{2}/(8\\pi\\mu V^{2})$, half magnetic and half electric. The energy passing through a unit of area is\n$$\nW=\\frac{P^{2}}{8\\pi\\mu V},\\qquad P=\\sqrt{8\\pi\\mu V W},\n$$\nwhere $V$ is the velocity of light, and $W$ is the energy communicated to unit of area by the light in a second.",
+            "According to Pouillet's data, as calculated by Professor W. Thomson, the mechanical value of direct sunlight at the Earth is $83.4$ foot-pounds per second per square foot. This gives the maximum value of $P$ in direct sunlight at the Earth's distance from the Sun,\n$$\nP=60{,}000{,}000,\n$$\nor about $600$ Daniell's cells per metre. At the Sun's surface the value of $P$ would be about $13{,}000$ Daniell's cells per metre. At the Earth the maximum magnetic force would be $0.193$; at the Sun it would be $4.13$.",
+            "These electromotive and magnetic forces must be conceived to be reversed twice in every vibration of light; that is, more than a thousand million million times in a second."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "For a harmonic plane wave, instantaneous EM energy density averages equally between electric and magnetic parts; intensity $W$ (Poynting flux) fixes the field amplitudes. Maxwell's $P\\propto\\sqrt{W}$ is the peak electric intensity."
+            },
+            {
+              "type": "context",
+              "body": "Order-of-magnitude close: sunlight fields are large in everyday electrical units yet oscillate at $\\sim 10^{15}\\,\\mathrm{Hz}$. A Daniell cell is a mid-19th-century $\\sim 1\\,\\mathrm{V}$ standard — so \"$600$ cells per metre\" is roughly $\\mathrm{kV/m}$ scale peak fields."
+            },
+            {
+              "type": "forward",
+              "body": "Part VII (omitted) returns from light to inductance of coils and the BA resistance standard — the memoir's engineering coda."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-vii-omitted",
+      "heading": "Part VII — Coefficients of Electromagnetic Induction (omitted)",
+      "intro": "Not included in this selected reading.",
+      "blocks": [
+        {
+          "id": "omit-vii",
+          "label": "omitted",
+          "left": [
+            "[Part VII omitted.] Mutual induction of circular currents, self-induction of a coil, non-uniform current density at the start of a current, and comparison with the British Association resistance-standard coil — the metrological application announced in Part I ¶(21)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Closes the memoir by feeding the general equations back into precision electrical measurement. Open the Phil. Trans. text or Wikisource Part VII for the calculations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

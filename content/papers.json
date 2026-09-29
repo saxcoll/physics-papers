@@ -379,7 +379,7 @@
       "prerequisites": [
         "einstein-1905-electrodynamics"
       ],
-      "estimatedMinutes": 75,
+      "estimatedMinutes": 90,
       "difficulty": 2,
       "tags": [
         "special-relativity",
@@ -394,14 +394,14 @@
         "translator": "W. Perrett and G. B. Jeffery (1923)",
         "source": {
           "name": "The Principle of Relativity (Methuen, 1923)",
-          "url": "https://en.wikisource.org/wiki/Space_and_Time",
-          "edition": "Perrett & Jeffery translation of the Cologne address"
+          "url": "https://archive.org/details/principleofrelat00lore_0",
+          "edition": "Perrett & Jeffery translation of the Cologne address; Dover reprint of Methuen"
         },
         "attribution": "English text: W. Perrett & G. B. Jeffery, The Principle of Relativity (Methuen, 1923). US public domain.",
-        "notes": "Full text of the 1923 Methuen Perrett–Jeffery translation of Minkowski's 1908 address. US public domain.",
+        "notes": "Full text of the 1923 Methuen Perrett–Jeffery translation of Minkowski's 1908 Cologne address. Published before 1930, so public domain in the US. Original German (1909 print) is also PD; this site hosts the PD English translation, not a modern copyrighted one.",
         "scope": "full"
       },
-      "blockCount": 9
+      "blockCount": 29
     },
     {
       "id": "maxwell-1865-electromagnetic",
@@ -414,10 +414,10 @@
       "citation": "Philosophical Transactions of the Royal Society of London 155 (1865), 459–512",
       "language": "en",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Maxwell's great memoir. Displacement current, the electromagnetic theory of light, and the general equations of the field. Selected: introduction and the general equations.",
       "prerequisites": [],
-      "estimatedMinutes": 120,
+      "estimatedMinutes": 75,
       "difficulty": 3,
       "tags": [
         "electromagnetism",
@@ -430,14 +430,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "Philosophical Transactions (Internet Archive)",
-          "url": "https://archive.org/details/philtrans05302478",
-          "edition": "Vol. 155 (1865)"
+          "name": "Philosophical Transactions (Wikisource)",
+          "url": "https://en.wikisource.org/wiki/A_Dynamical_Theory_of_the_Electromagnetic_Field",
+          "edition": "Phil. Trans. R. Soc. Lond. 155 (1865), 459–512; Parts I, III, VI"
         },
         "attribution": "Original English, 1865. US public domain.",
-        "notes": "English original 1865. Hosted selected sections (introduction and general equations) from public-domain sources.",
+        "notes": "English original 1865 (before 1930). Hosted selected sections — Part I (Introductory), Part III (General Equations), Part VI (Electromagnetic Theory of Light) — from the Wikisource public-domain text. Parts II, IV, V, and VII omitted. Equations (A)–(I) restored as KaTeX from cleaned Wikisource/OCR sources.",
         "scope": "selected"
-      }
+      },
+      "blockCount": 35
     },
     {
       "id": "michelson-morley-1887",
@@ -451,12 +452,12 @@
       "citation": "American Journal of Science 34 (1887), 333–345",
       "language": "en",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "The interferometer experiment that failed to detect Earth's motion through the ether. The null result forced Lorentz, Fitzgerald, and eventually Einstein to rethink absolute rest.",
       "prerequisites": [
         "maxwell-1865-electromagnetic"
       ],
-      "estimatedMinutes": 60,
+      "estimatedMinutes": 50,
       "difficulty": 2,
       "tags": [
         "optics",
@@ -471,12 +472,13 @@
         "source": {
           "name": "American Journal of Science (Wikisource)",
           "url": "https://en.wikisource.org/wiki/On_the_Relative_Motion_of_the_Earth_and_the_Luminiferous_Ether",
-          "edition": "3rd series, Vol. 34 (1887)"
+          "edition": "3rd series, Vol. 34 (1887), 333–345"
         },
         "attribution": "Original English, 1887. US public domain.",
-        "notes": "English original 1887. Hosted from public-domain Wikisource/Internet Archive text.",
+        "notes": "Full English original of Michelson & Morley, Am. J. Sci. 34 (1887). Hosted from Wikisource public-domain text; mathematics cleaned where HTML/OCR mangled fractions. Figures described in text rather than redrawn.",
         "scope": "full"
-      }
+      },
+      "blockCount": 27
     },
     {
       "id": "lorentz-1904-electromagnetic",
@@ -489,7 +491,7 @@
       "citation": "Proceedings of the Royal Netherlands Academy of Arts and Sciences 6 (1904), 809–831",
       "language": "en",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Lorentz's 1904 memoir introducing the transformations that Einstein would re-derive from two postulates. Local time, length contraction, and electron dynamics short of c — still within an ether framework.",
       "prerequisites": [
         "michelson-morley-1887"
@@ -505,17 +507,17 @@
       "file": "papers/lorentz-1904-electromagnetic.json",
       "license": {
         "originalStatus": "public-domain",
-        "hostedText": "public-domain-translation",
-        "translator": "W. Perrett and G. B. Jeffery (1923)",
+        "hostedText": "public-domain-original",
         "source": {
-          "name": "The Principle of Relativity (Methuen, 1923)",
+          "name": "Proceedings of the Royal Netherlands Academy of Arts and Sciences (Amsterdam, 1904); Wikisource",
           "url": "https://en.wikisource.org/wiki/Electromagnetic_phenomena",
-          "edition": "Perrett & Jeffery translation"
+          "edition": "Lorentz's English text; also reprinted (not retranslated) in Methuen, The Principle of Relativity (1923)"
         },
-        "attribution": "English text: W. Perrett & G. B. Jeffery, The Principle of Relativity (Methuen, 1923). US public domain.",
-        "notes": "1923 Methuen Perrett–Jeffery translation of Lorentz 1904. US public domain. (Lorentz's English original also exists; this site uses the Methuen collection text.)",
+        "attribution": "English text: H. A. Lorentz, Amsterdam Proceedings 6 (1904), 809–831. US public domain. Wikisource transcription.",
+        "notes": "Lorentz published this memoir in English. Left column follows the Amsterdam Proceedings English (Wikisource). Methuen 1923 reprints that English text in The Principle of Relativity; it is not a Perrett–Jeffery translation of a foreign original. Hosted as public-domain-original.",
         "scope": "full"
-      }
+      },
+      "blockCount": 28
     },
     {
       "id": "einstein-1905-brownian",
@@ -603,13 +605,13 @@
       "citation": "Annalen der Physik 49 (1916), 769–822",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Einstein's definitive GR paper. Equivalence principle, generally covariant field equations, and classical tests. Selected sections from the Perrett–Jeffery translation.",
       "prerequisites": [
         "einstein-1905-electrodynamics",
         "minkowski-1908-space-time"
       ],
-      "estimatedMinutes": 200,
+      "estimatedMinutes": 90,
       "difficulty": 3,
       "tags": [
         "general-relativity",
@@ -623,14 +625,15 @@
         "hostedText": "public-domain-translation",
         "translator": "W. Perrett and G. B. Jeffery (1923)",
         "source": {
-          "name": "The Principle of Relativity (Methuen, 1923)",
-          "url": "https://en.wikisource.org/wiki/The_Foundation_of_the_Generalised_Theory_of_Relativity",
-          "edition": "Perrett & Jeffery; selected sections"
+          "name": "The Principle of Relativity (Methuen, 1923; Dover reprint)",
+          "url": "https://archive.org/details/principleofrelat00lore_0",
+          "edition": "Perrett & Jeffery English translation; selected sections A–D as announced"
         },
         "attribution": "English text: W. Perrett & G. B. Jeffery, The Principle of Relativity (Methuen, 1923). US public domain.",
-        "notes": "Selected sections of the 1923 Methuen Perrett–Jeffery translation. US public domain.",
+        "notes": "Selected sections of the 1923 Methuen Perrett–Jeffery translation of Einstein's 1916 Annalen paper, from the Internet Archive scan of The Principle of Relativity (principleofrelat00lore_0). Not the Bose 1920 Calcutta / Wikisource wording. US public domain (published before 1930). Scope: selected—Part A (§§1–4) nearly full; Part B key passages with editorial summaries of §§6–8 and §§10–11; Part C field equations §§13–17; Part D §§21–22 classical tests; §§18–20 omitted.",
         "scope": "selected"
-      }
+      },
+      "blockCount": 41
     },
     {
       "id": "noether-1918-invariants",
@@ -1345,10 +1348,10 @@
       "citation": "Annalen der Physik 58 (1896), 662–669",
       "language": "de",
       "tier": 2,
-      "status": "stub",
+      "status": "complete",
       "overview": "Wien proposes an exponential spectral distribution for black-body radiation that fits the short-wavelength data of the 1890s. Planck's later quantum law reduces to Wien's formula in the high-frequency limit.",
       "prerequisites": [],
-      "estimatedMinutes": 50,
+      "estimatedMinutes": 40,
       "difficulty": 2,
       "tags": [
         "black-body",
@@ -1362,14 +1365,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Annalen der Physik",
+          "name": "Annalen der Physik (Wiley / de.Wikisource)",
           "url": "https://doi.org/10.1002/andp.18962940803",
-          "edition": "58 (1896), 662–669"
+          "edition": "58 [Wiedemann Annalen 294] (1896), 662–669"
         },
         "attribution": "Working translation from Wien's 1896 German text (US PD).",
-        "notes": "Original German US PD (1896). Fresh working translation.",
+        "notes": "Original German US public domain (1896). Left column is a fresh working translation for this project from the Annalen text (project scan + de.Wikisource check); not copied from the 1897 Philosophical Magazine translation or modern copyrighted renderings. Mathematics restored where OCR dropped fraction bars (φ_λ = C λ^{-5} e^{-c/λϑ}). Scope: full short paper.",
         "scope": "full"
-      }
+      },
+      "blockCount": 17
     },
     {
       "id": "rayleigh-1900-radiation",
@@ -1382,12 +1386,12 @@
       "citation": "Philosophical Magazine 49 (1900), 539–540",
       "language": "en",
       "tier": 2,
-      "status": "stub",
-      "overview": "Rayleigh argues that classical equipartition applied to cavity modes yields a spectral density proportional to T/λ⁴ at long wavelengths — the Rayleigh–Jeans limit that later exposes the ultraviolet catastrophe.",
+      "status": "complete",
+      "overview": "In a two-page note Rayleigh accepts Wien's thermodynamic scaling for black-body radiation but doubts Wien's exponential distribution as a complete law. He argues that Boltzmann–Maxwell equipartition may apply to the long-wavelength modes of a cavity, giving a spectral density proportional to θ/λ⁴ when λθ is large, and proposes an interpolating formula that multiplies that classical long-wave form by Wien's exponential cutoff — not a pure T/λ⁴ law for the whole spectrum.",
       "prerequisites": [
         "wien-1896-distribution"
       ],
-      "estimatedMinutes": 30,
+      "estimatedMinutes": 28,
       "difficulty": 2,
       "tags": [
         "black-body",
@@ -1400,14 +1404,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "Philosophical Magazine (Internet Archive)",
-          "url": "https://archive.org/details/londonedinburghd4950lond",
-          "edition": "Series 5, Vol. 49 (1900)"
+          "name": "Scientific Papers of Lord Rayleigh, Vol. IV (Internet Archive)",
+          "url": "https://archive.org/details/scientificpapers04rayliala",
+          "edition": "Cambridge University Press, 1903; paper 260, reprint of Phil. Mag. 49 (1900), 539–540"
         },
-        "attribution": "Original English, 1900. US public domain.",
-        "notes": "English original 1900. Hosted from public-domain sources.",
+        "attribution": "Original English, 1900 (Collected Papers reprint 1903). US public domain.",
+        "notes": "Full English text of Rayleigh's 1900 Philosophical Magazine note as reprinted in Scientific Papers Vol. IV (1903), including the bracketed 1902 Collected Papers addition on Rubens–Kurlbaum and Planck. Hosted from the Internet Archive scan scientificpapers04rayliala. OCR cleaned; equations restored in KaTeX.",
         "scope": "full"
-      }
+      },
+      "blockCount": 10
     },
     {
       "id": "planck-1900-quantum-hypothesis",
@@ -1420,13 +1425,13 @@
       "citation": "Verhandlungen der Deutschen Physikalischen Gesellschaft 2 (1900), 237–245",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "Planck's 14 December 1900 lecture introducing energy elements ε = hν in the combinatorial counting of resonator energy. Distinct from the 1901 Annalen derivation already in the catalog; this is the first public statement of the quantum hypothesis.",
+      "status": "complete",
+      "overview": "Planck's 14 December 1900 DPG talk: an elementary combinatorial procedure that partitions resonator energy into elements ε=hν, maximises complexion counts across frequencies, and recovers the spectral law with fitted constants h and k — the first public statement of the quantum hypothesis. Distinct from the finished 1901 Annalen derivation (planck-1901-distribution).",
       "prerequisites": [
         "wien-1896-distribution",
         "rayleigh-1900-radiation"
       ],
-      "estimatedMinutes": 60,
+      "estimatedMinutes": 45,
       "difficulty": 3,
       "tags": [
         "quantum",
@@ -1440,14 +1445,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Verhandlungen der DPG (facsimile / archive)",
-          "url": "https://archive.org/details/verhandlungende02unkngoog",
-          "edition": "2 (1900), 237–245"
+          "name": "Verhandlungen der Deutschen Physikalischen Gesellschaft (German excerpts + reconstruction)",
+          "url": "https://www.lernhelfer.de/schuelerlexikon/physik-abitur/artikel/die-begruendung-der-quantentheorie-durch-max-planck-im",
+          "edition": "2 (1900), 237–245; Sitzung vom 14. December 1900"
         },
-        "attribution": "Working translation from Planck's December 1900 German text (US PD).",
-        "notes": "Original German US PD (1900). Fresh working translation; distinct from the 1901 Annalen paper.",
+        "attribution": "Working translation from Planck's December 1900 German Verhandlungen text (US PD).",
+        "notes": "Original German US public domain (1900). Fresh working translation for this project from German excerpts of the Dec. 14 talk (local extract content/_raw/planck-1900-dec14-german.txt, from a school-site reprint of the Verhandlungen text) covering the opening through ε=hν; remaining paragraphs are labelled reconstructions paraphrasing the published argument, cross-checked only for structure/formulae against an Italian teaching translation — not copied from ter Haar, AIP, or other modern copyrighted English versions. The previously listed Internet Archive id verhandlungende02unkngoog is a different Verhandlungen volume and was not used. Distinct from the 1901 Annalen paper.",
         "scope": "full"
-      }
+      },
+      "blockCount": 16
     },
     {
       "id": "poincare-1906-electron-dynamics",
@@ -1701,13 +1707,13 @@
       "citation": "Physikalische Zeitschrift 18 (1917), 121–128",
       "language": "de",
       "tier": 2,
-      "status": "stub",
-      "overview": "Einstein introduces spontaneous and stimulated emission coefficients (A and B), derives Planck's law from detailed balance, and argues that each quantum transfer carries momentum hν/c — foreshadowing the photon and the laser.",
+      "status": "complete",
+      "overview": "Einstein introduces spontaneous and stimulated emission coefficients (A and B), derives Planck's law from detailed balance with canonical molecular level populations, and proves that each quantum transfer must carry directed momentum hν/c — foreshadowing the photon and the laser.",
       "prerequisites": [
         "planck-1901-distribution",
         "einstein-1905-photoelectric"
       ],
-      "estimatedMinutes": 70,
+      "estimatedMinutes": 55,
       "difficulty": 2,
       "tags": [
         "quantum",
@@ -1721,14 +1727,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Physikalische Zeitschrift / Einstein Papers",
-          "url": "https://einsteinpapers.press.princeton.edu/vol6-doc/381",
-          "edition": "18 (1917), 121–128"
+          "name": "Physikalische Zeitschrift 18 (1917), 121–128 — German transcription (J. Ebel)",
+          "url": "http://www.ing-buero-ebel.de/strahlung/Original/Einstein.pdf",
+          "edition": "Phys. Z. 18 (1917), 121–128; Ebel transcription of the PD original (also Mitteilungen Phys. Ges. Zürich 1916)"
         },
-        "attribution": "Working translation from Einstein's 1917 German text (US PD).",
-        "notes": "Original German US PD (1917). Fresh working translation.",
-        "scope": "full"
-      }
+        "attribution": "Working translation from Einstein's 1917 German Phys. Z. text (US PD), via J. Ebel's transcription of Phys. Z. 18 (1917), 121–128.",
+        "notes": "Original German of Physikalische Zeitschrift 18 (1917), 121–128 is US public domain (published before 1930). Left column is a fresh working translation for this project from the public-domain German as transcribed at http://www.ing-buero-ebel.de/strahlung/Original/Einstein.pdf (J. Ebel; black Einstein text only — Ebel's blue interpolations omitted). Not copied from the Collected Papers of Albert Einstein English translation, ter Haar, or other modern copyrighted English versions. Scope: selected — Vorbemerkung–§3 in full, condensed §§4–6, and §7; full Doppler/aberration algebra of §5 omitted.",
+        "scope": "selected"
+      },
+      "blockCount": 18
     },
     {
       "id": "einstein-1917-cosmology",
@@ -2098,12 +2105,12 @@
       "citation": "Physical Review 21 (1923), 483–502",
       "language": "en",
       "tier": 2,
-      "status": "stub",
-      "overview": "Compton treats X-ray scattering as photon–electron collisions with energy and momentum conservation, explaining the wavelength shift Δλ = (h/mc)(1 − cos θ) and confirming light quanta.",
+      "status": "complete",
+      "overview": "Compton treats X-ray and γ-ray scattering as photon–electron collisions with energy and momentum conservation. The wavelength shift Δλ = (h/mc)(1 − cos θ) is independent of the primary wavelength; graphite Mo-K and RaC γ-ray data confirm it, and the large-electron hypothesis becomes superfluous.",
       "prerequisites": [
         "einstein-1905-photoelectric"
       ],
-      "estimatedMinutes": 70,
+      "estimatedMinutes": 50,
       "difficulty": 2,
       "tags": [
         "quantum",
@@ -2116,14 +2123,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "Physical Review (APS)",
-          "url": "https://doi.org/10.1103/PhysRev.21.483",
-          "edition": "21 (1923), 483–502"
+          "name": "Physical Review (Internet Archive)",
+          "url": "https://archive.org/details/sim_physical-review_1923-05_21_5",
+          "edition": "21 (1923), 483–502; also DOI https://doi.org/10.1103/PhysRev.21.483"
         },
         "attribution": "Original English, 1923. US public domain.",
-        "notes": "English original 1923. Hosted from public-domain sources.",
-        "scope": "full"
-      }
+        "notes": "English original (Phys. Rev. 21, 1923). Hosted selected sections cleaned from the Internet Archive OCR of the May 1923 Physical Review issue; equations restored in KaTeX. Scope is selected: hypothesis, Δλ derivation, Thomson contrast for σ, and key graphite/γ-ray tests — not the full moving-radiator intensity appendix.",
+        "scope": "selected"
+      },
+      "blockCount": 17
     },
     {
       "id": "bose-1924-statistics",
@@ -2177,13 +2185,13 @@
       "citation": "Zeitschrift für Physik 31 (1925), 765–783",
       "language": "de",
       "tier": 2,
-      "status": "partial",
-      "overview": "Pauli's exclusion principle: no two electrons in an atom share the same set of quantum numbers. Closed shells and the periodic table follow, as does the structure of complex spectra.",
+      "status": "complete",
+      "overview": "Pauli relocates alkali doublets and the anomalous Zeeman effect to a classically indescribable two-valuedness of the valence electron (not a magnetic core), labels every electron by four quantum numbers, and states the exclusion principle: no two equivalent electrons share all quantum numbers in a strong field. Closed-shell capacities and the period lengths 2, 8, 18, 32 follow from Stoner's counting. He does not yet identify the fourth number with spin.",
       "prerequisites": [
         "sommerfeld-1916-fine-structure",
         "bohr-1913-atoms"
       ],
-      "estimatedMinutes": 50,
+      "estimatedMinutes": 55,
       "difficulty": 2,
       "tags": [
         "atomic-structure",
@@ -2197,15 +2205,15 @@
         "hostedText": "working-translation",
         "translator": "Working translation (this project)",
         "source": {
-          "name": "Zeitschrift für Physik",
+          "name": "Zeitschrift für Physik (Internet Archive scan of vol. 31)",
           "url": "https://doi.org/10.1007/BF02980631",
-          "edition": "31 (1925), 765–783; selected"
+          "edition": "31 (1925), 765–783; selected. IA: archive.org/details/zeitschrift-fur-physik-vol-31"
         },
-        "attribution": "Working translation (selected) from Pauli’s 1925 German text (US PD).",
-        "notes": "Original German US PD (1925). Fresh selected working translation of the programme, four-quantum-number classification, Stoner connection, and exclusion rule; detailed multiplet case studies omitted.",
+        "attribution": "Working translation (selected) from Pauli's 1925 German text (US PD), prepared from the Internet Archive OCR of Zeitschrift für Physik vol. 31.",
+        "notes": "Original German US PD (1925). Fresh selected working translation from the IA German OCR / journal DOI; not copied from van der Waerden, Delphenich, Montambaux, or other modern copyrighted translations. Scope is the essential argument for the fourth quantum number, exclusion, and closed shells.",
         "scope": "selected"
       },
-      "blockCount": 11
+      "blockCount": 16
     },
     {
       "id": "uhlenbeck-goudsmit-1925-spin",
@@ -2464,12 +2472,12 @@
       "citation": "Physical Review 30 (1927), 705–740",
       "language": "en",
       "tier": 2,
-      "status": "stub",
-      "overview": "Davisson and Germer diffract electrons from a nickel crystal and measure wavelengths matching de Broglie's λ = h/p — experimental proof of matter waves.",
+      "status": "complete",
+      "overview": "Davisson and Germer bombard a nickel crystal cut parallel to {111} with monoenergetic electrons and find sharp diffraction beams at critical voltages. Most beams map onto Laue positions (with a spacing factor β ≈ 0.7–0.9); near-grazing beams follow a surface grating law nλ = d sin θ. Equivalent wavelengths agree with de Broglie's λ = h/mv — the definitive single-crystal proof of electron waves.",
       "prerequisites": [
         "de-broglie-1924-waves"
       ],
-      "estimatedMinutes": 70,
+      "estimatedMinutes": 45,
       "difficulty": 2,
       "tags": [
         "matter-waves",
@@ -2482,14 +2490,15 @@
         "originalStatus": "public-domain",
         "hostedText": "public-domain-original",
         "source": {
-          "name": "Physical Review (APS)",
-          "url": "https://doi.org/10.1103/PhysRev.30.705",
-          "edition": "30 (1927), 705–740"
+          "name": "Physical Review (Internet Archive)",
+          "url": "https://archive.org/details/sim_physical-review_1927-12_30_6",
+          "edition": "30 (1927), 705–740; selected essentials"
         },
-        "attribution": "Original English, 1927. US public domain.",
-        "notes": "English original 1927. Hosted from public-domain sources.",
-        "scope": "full"
-      }
+        "attribution": "Original English, Physical Review 30 (1927). US public domain. Cleaned from Internet Archive OCR.",
+        "notes": "English original 1927 (US PD). Hosted selected text cleaned from the Internet Archive scan of Physical Review 30 no. 6 (sim_physical-review_1927-12_30_6); Bragg / λ=h/mv formulae restored where OCR was noisy. Not the full apparatus and gas-film monograph.",
+        "scope": "selected"
+      },
+      "blockCount": 14
     },
     {
       "id": "lemaitre-1927-universe",

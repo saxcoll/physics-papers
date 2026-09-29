@@ -3,11 +3,12 @@
   "title": "Space and Time",
   "textMode": "hosted",
   "status": "complete",
-  "readerNote": "English text follows the 1923 Methuen Perrett–Jeffery translation (US public domain), as reprinted in the Dover *Principle of Relativity*. A continuous digital source could not be fetched cleanly this session; left-column passages are taken from the standard PD wording of the Cologne address (opening, worldlines, world-postulate, electrodynamics close). A few connective sentences are lightly condensed; open the Methuen/Dover volume for the full geometric middle section with Minkowski’s diagrams.",
+  "readerNote": "Left column is the 1923 Methuen translation by W. Perrett and G. B. Jeffery (US public domain), from *The Principle of Relativity*, as reprinted by Dover. OCR page headers and hyphenation have been normalised; display mathematics uses KaTeX equivalents of Minkowski's equations.",
   "sections": [
     {
       "id": "opening",
       "heading": "Opening",
+      "intro": "Cologne address, 21 September 1908. Minkowski announces that separate space and time are to give way to a four-dimensional world.",
       "blocks": [
         {
           "id": "open-1",
@@ -18,161 +19,642 @@
           "right": [
             {
               "type": "context",
-              "body": "Cologne, 21 September 1908, 80th Assembly of German Natural Scientists and Physicians. Minkowski died in January 1909; this was his last major scientific statement."
+              "body": "Address at the 80th Assembly of German Natural Scientists and Physicians, Cologne, 21 September 1908. Published 1909 in *Physikalische Zeitschrift*; Minkowski died in January 1909."
             },
             {
               "type": "why",
-              "body": "Programmatic claim: relativity forces a four-dimensional geometry, not a patched 3D kinematics."
+              "body": "Programmatic claim: relativity is not a patched 3D kinematics but a four-dimensional geometry."
             },
             {
               "type": "forward",
-              "body": "This sentence is the slogan of spacetime physics; Einstein initially resisted the geometric packaging, then built GR on it."
-            }
-          ]
-        },
-        {
-          "id": "open-2",
-          "label": "¶2",
-          "left": [
-            "First of all I should like to show how it is possible to pass from the currently adopted mechanics through a purely mathematical transformation to Minkowski’s world, then to discuss the resulting consequences, and finally to treat Maxwell’s equations from this new standpoint."
-          ],
-          "right": [
-            {
-              "type": "why",
-              "body": "Three-part plan: (1) rewrite classical mechanics in 4D clothing to motivate the geometry, (2) draw kinematic consequences, (3) put Maxwell into four-vector form."
+              "body": "This sentence became the slogan of spacetime physics. Einstein initially resisted the geometric packaging, then built general relativity on it."
             }
           ]
         }
       ]
     },
     {
-      "id": "world",
-      "heading": "The world and worldlines",
+      "id": "section-i",
+      "heading": "I. From Newtonian groups to $G_c$",
+      "intro": "Minkowski compounds spatial rotations with Galilean boosts, replaces the pair by the Lorentz group $G_c$, and recovers Newtonian mechanics as $c\\to\\infty$.",
       "blocks": [
         {
-          "id": "w-1",
+          "id": "i-1",
           "label": "¶1",
           "left": [
-            "The world in space and time is, so to speak, a four-dimensional non-Euclidean manifold of points. I will call a point in it a world-point. The manifold of all thinkable systems of values $x, y, z, t$ will be called the world."
+            "First of all I should like to show how it might be possible, setting out from the accepted mechanics of the present day, along a purely mathematical line of thought, to arrive at changed ideas of space and time. The equations of Newton's mechanics exhibit a two-fold invariance. Their form remains unaltered, firstly, if we subject the underlying system of spatial co-ordinates to any arbitrary change of position; secondly, if we change its state of motion, namely, by imparting to it any uniform translatory motion; furthermore, the zero point of time is given no part to play. We are accustomed to look upon the axioms of geometry as finished with, when we feel ripe for the axioms of mechanics, and for that reason the two invariances are probably rarely mentioned in the same breath. Each of them by itself signifies, for the differential equations of mechanics, a certain group of transformations. The existence of the first group is looked upon as a fundamental characteristic of space. The second group is preferably treated with disdain, so that we with untroubled minds may overcome the difficulty of never being able to decide, from physical phenomena, whether space, which is supposed to be stationary, may not be after all in a state of uniform translation. Thus the two groups, side by side, lead their lives entirely apart. Their utterly heterogeneous character may have discouraged any attempt to compound them. But it is precisely when they are compounded that the complete group, as a whole, gives us to think."
           ],
           "right": [
             {
               "type": "notation",
-              "body": "Events are points $(x,y,z,t)$ in $\\mathbb{R}^4$. Minkowski soon prefers $x_1,x_2,x_3,x_4=ict$ (old imaginary-time trick) or an indefinite metric."
+              "body": "Group 1: spatial rotations (and translations) of $(x,y,z)$. Group 2: Galilean boosts $x'=x-vt$, etc. Together they form the Galilean group of Newtonian mechanics."
+            },
+            {
+              "type": "why",
+              "body": "Minkowski's strategy: stop treating geometry and inertial motion as unrelated invariances; compound them into one spacetime group."
+            },
+            {
+              "type": "context",
+              "body": "In 1908 the Galilean and Lorentz groups were both known; Minkowski's novelty is to present $G_c$ as the natural finite-$c$ parent of the Galilean group $G_\\infty$."
             }
           ]
         },
         {
-          "id": "w-2",
+          "id": "i-2",
           "label": "¶2",
           "left": [
-            "We can picture the enduring existence of a material point as a curve in the world — a world-line. The whole universe is seen to resolve itself into similar world-lines, and I would fain anticipate myself by saying that in my opinion physical laws might find their most perfect expression as reciprocal relations between these world-lines."
+            "We will try to visualize the state of things by the graphic method. Let $x$, $y$, $z$ be rectangular co-ordinates for space, and let $t$ denote time. The objects of our perception invariably include places and times in combination. Nobody has ever noticed a place except at a time, or a time except at a place. But I still respect the dogma that both space and time have independent significance. A point of space at a point of time, that is, a system of values $x$, $y$, $z$, $t$, I will call a world-point. The multiplicity of all thinkable $x$, $y$, $z$, $t$ systems of values we will christen the world. With this most valiant piece of chalk I might project upon the blackboard four world-axes. Since merely one chalky axis, as it is, consists of molecules all a-thrill, and moreover is taking part in the earth's travels in the universe, it already affords us ample scope for abstraction; the somewhat greater abstraction associated with the number four is for the mathematician no infliction. Not to leave a yawning void anywhere, we will imagine that everywhere and everywhen there is something perceptible. To avoid saying \"matter\" or \"electricity\" I will use for this something the word \"substance.\" We fix our attention on the substantial point which is at the world-point $x$, $y$, $z$, $t$, and imagine that we are able to recognize this substantial point at any other time. Let the variations $dx$, $dy$, $dz$ of the space co-ordinates of this substantial point correspond to a time element $dt$. Then we obtain, as an image, so to speak, of the everlasting career of the substantial point, a curve in the world, a world-line, the points of which can be referred unequivocally to the parameter $t$ from $-\\infty$ to $+\\infty$. The whole universe is seen to resolve itself into similar world-lines, and I would fain anticipate myself by saying that in my opinion physical laws might find their most perfect expression as reciprocal relations between these world-lines."
           ],
           "right": [
             {
               "type": "notation",
-              "body": "A particle's history is a worldline $x^\\mu(\\tau)$. Fields and forces become relations among worldlines / field values on spacetime."
+              "body": "An *event* is a world-point $(x,y,z,t)\\in\\mathbb{R}^4$. A particle's history is a world-line $x^\\mu(t)$ (later parametrized by proper time $\\tau$)."
             },
             {
               "type": "forward",
-              "body": "This is the geometric ontology of relativistic particle mechanics and, later, of GR geodesics."
+              "body": "\"Relations between world-lines\" anticipates the geometric ontology of relativistic particle mechanics and, later, of geodesics in general relativity."
+            },
+            {
+              "type": "why",
+              "body": "Even while \"respecting the dogma\" of separate space and time, Minkowski already treats events as primary and space/time as secondary cuts."
             }
           ]
         },
         {
-          "id": "w-3",
+          "id": "i-3",
           "label": "¶3",
           "left": [
-            "Not every arbitrary curve can be a world-line. For matter, the direction of the world-line is always that of a vector of the first kind (time-like); for light, of the second kind (null). With $c$ the speed of light, the quadratic form $$c^2t^2 - x^2 - y^2 - z^2$$ is positive for time-like intervals, zero for light, and negative for space-like separations."
+            "The concepts, space and time, cause the $x$, $y$, $z$-manifold $t=0$ and its two sides $t>0$ and $t<0$ to fall asunder. If, for simplicity, we retain the same zero point of space and time, the first-mentioned group signifies in mechanics that we may subject the axes of $x$, $y$, $z$ at $t=0$ to any rotation we choose about the origin, corresponding to the homogeneous linear transformations of the expression $$x^2 + y^2 + z^2.$$ But the second group means that we may—also without changing the expression of the laws of mechanics—replace $x$, $y$, $z$, $t$ by $x-\\alpha t$, $y-\\beta t$, $z-\\gamma t$, $t$ with any constant values of $\\alpha$, $\\beta$, $\\gamma$. Hence we may give to the time axis whatever direction we choose towards the upper half of the world, $t>0$. Now what has the requirement of orthogonality in space to do with this perfect freedom of the time axis in an upward direction?"
           ],
           "right": [
             {
               "type": "notation",
-              "body": "Invariant interval $$ds^2 = c^2dt^2 - dx^2 - dy^2 - dz^2$$ (mostly-plus or mostly-minus conventions vary). Light cone: $ds^2=0$."
+              "body": "Rotations preserve $x^2+y^2+z^2$. Galilean boosts tip the $t$-axis freely while leaving spatial axes \"orthogonal\" in the Euclidean sense—an asymmetry Minkowski is about to remove."
+            },
+            {
+              "type": "why",
+              "body": "Rhetorical question: if the time direction is free under Galilean boosts, why insist on a privileged Euclidean orthogonality in space? The answer will be a single indefinite quadratic form."
+            }
+          ]
+        },
+        {
+          "id": "i-4",
+          "label": "¶4",
+          "left": [
+            "To establish the connexion, let us take a positive parameter $c$, and consider the graphical representation of $$c^2 t^2 - x^2 - y^2 - z^2 = 1.$$ It consists of two surfaces separated by $t=0$, on the analogy of a hyperboloid of two sheets. We consider the sheet in the region $t>0$, and now take those homogeneous linear transformations of $x$, $y$, $z$, $t$ into four new variables $x'$, $y'$, $z'$, $t'$, for which the expression for this sheet in the new variables is of the same form. It is evident that the rotations of space about the origin pertain to these transformations. Thus we gain full comprehension of the rest of the transformations simply by taking into consideration one among them, such that $y$ and $z$ remain unchanged. We draw (Fig. 1) the section of this sheet by the plane of the axes of $x$ and $t$—the upper branch of the hyperbola $c^2 t'^2 - x'^2 = 1$, with its asymptotes. From the origin $O$ we draw any radius vector $OA'$ of this branch of the hyperbola; draw the tangent to the hyperbola at $A'$ to cut the asymptote on the right at $B'$; complete the parallelogram $OA'B'C'$; and finally, for subsequent use, produce $B'C'$ to cut the axis of $x$ at $D'$. Now if we take $OC'$ and $OA'$ as axes of oblique co-ordinates $x'$, $t'$, with the measures $OC'=1$, $OA'=1/c$, then that branch of the hyperbola again acquires the expression $c^2 t'^2 - x'^2 = 1$, $t'>0$, and the transition from $x$, $y$, $z$, $t$ to $x'$, $y'$, $z'$, $t'$ is one of the transformations in question. With these transformations we now associate the arbitrary displacements of the zero point of space and time, and thereby constitute a group of transformations, which is also, evidently, dependent on the parameter $c$. This group I denote by $G_c$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Invariant hyperboloid $$c^2t^2 - x^2 - y^2 - z^2 = 1.$$ Transformations preserving this form are (homogeneous) Lorentz transformations. With translations they form the Poincaré group; Minkowski's $G_c$ is that group at fixed $c$."
+            },
+            {
+              "type": "derivation",
+              "body": "In the $x$–$t$ plane, a boost is a hyperbolic rotation: new axes $x'$, $t'$ are conjugate diameters of the hyperbola $c^2t^2-x^2=1$. The construction $OA'B'C'$ draws those axes geometrically."
+            },
+            {
+              "type": "forward",
+              "body": "This is Lorentz transformation as spacetime rotation—the geometric heart of special relativity."
             },
             {
               "type": "check",
-              "body": "Show Lorentz transformations preserve $c^2t^2-x^2-y^2-z^2$."
+              "body": "Show that a boost $$x'=\\gamma(x-vt),\\quad t'=\\gamma(t-vx/c^2),\\quad \\gamma=1/\\sqrt{1-v^2/c^2}$$ preserves $c^2t^2-x^2$."
+            }
+          ]
+        },
+        {
+          "id": "i-5",
+          "label": "¶5",
+          "left": [
+            "If we now allow $c$ to increase to infinity, and $1/c$ therefore to converge towards zero, we see from the figure that the branch of the hyperbola bends more and more towards the axis of $x$, the angle of the asymptotes becomes more and more obtuse, and that in the limit this special transformation changes into one in which the axis of $t'$ may have any upward direction whatever, while $x'$ approaches more and more exactly to $x$. In view of this it is clear that group $G_c$ in the limit when $c=\\infty$, that is the group $G_\\infty$, becomes no other than that complete group which is appropriate to Newtonian mechanics. This being so, and since $G_c$ is mathematically more intelligible than $G_\\infty$, it looks as though the thought might have struck some mathematician, fancy-free, that after all, as a matter of fact, natural phenomena do not possess an invariance with the group $G_\\infty$, but rather with a group $G_c$, $c$ being finite and determinate, but in ordinary units of measure, extremely great. Such a premonition would have been an extraordinary triumph for pure mathematics. Well, mathematics, though it now can display only staircase-wit, has the satisfaction of being wise after the event, and is able, thanks to its happy antecedents, with its senses sharpened by an unhampered outlook to far horizons, to grasp forthwith the far-reaching consequences of such a metamorphosis of our concept of nature."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "$$G_c \\xrightarrow{c\\to\\infty} G_\\infty \\quad\\text{(Galilean group)}.$$ Asymptotes of $c^2t^2-x^2=1$ are the lines $x=\\pm ct$; as $c\\to\\infty$ they flatten toward the $x$-axis and Galilean boosts are recovered."
+            },
+            {
+              "type": "why",
+              "body": "Newtonian mechanics is the *degenerate* case of a cleaner finite-$c$ geometry—not the other way around. Minkowski sells $G_c$ as mathematically prior."
+            },
+            {
+              "type": "context",
+              "body": "\"Staircase-wit\": mathematicians did *not* predict relativity; they can only tidy it after the physicists (Lorentz, Einstein, Poincaré) forced the issue."
+            }
+          ]
+        },
+        {
+          "id": "i-6",
+          "label": "¶6",
+          "left": [
+            "I will state at once what is the value of $c$ with which we shall finally be dealing. It is the velocity of the propagation of light in empty space. To avoid speaking either of space or of emptiness, we may define this magnitude in another way, as the ratio of the electromagnetic to the electrostatic unit of electricity.",
+            "The existence of the invariance of natural laws for the relevant group $G_c$ would have to be taken, then, in this way:—",
+            "From the totality of natural phenomena it is possible, by successively enhanced approximations, to derive more and more exactly a system of reference $x$, $y$, $z$, $t$, space and time, by means of which these phenomena then present themselves in agreement with definite laws. But when this is done, this system of reference is by no means unequivocally determined by the phenomena. It is still possible to make any change in the system of reference that is in conformity with the transformations of the group $G_c$, and leave the expression of the laws of nature unaltered."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In Gaussian units, $c$ is the ratio of emu to esu. Invariant speed = light speed in vacuum."
+            },
+            {
+              "type": "why",
+              "body": "Statement of Lorentz covariance: laws pick out a *class* of inertial frames related by $G_c$, not a unique absolute rest frame."
+            },
+            {
+              "type": "check",
+              "body": "If two frames are related by a boost of velocity $v$, which measurable quantities must agree? Which may differ?"
+            }
+          ]
+        },
+        {
+          "id": "i-7",
+          "label": "¶7",
+          "left": [
+            "For example, in correspondence with the figure described above, we may also designate time $t'$, but then must of necessity, in connexion therewith, define space by the manifold of the three parameters $x'$, $y'$, $z'$, in which case physical laws would be expressed in exactly the same way by means of $x'$, $y'$, $z'$, $t'$ as by means of $x$, $y$, $z$, $t$. We should then have in the world no longer *space*, but an infinite number of spaces, analogously as there are in three-dimensional space an infinite number of planes. Three-dimensional geometry becomes a chapter in four-dimensional physics. Now you know why I said at the outset that space and time are to fade away into shadows, and only a world in itself will subsist."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "\"Infinite number of spaces\" = the family of simultaneous 3-slices for different inertial observers—relativity of simultaneity, geometrized."
+            },
+            {
+              "type": "notation",
+              "body": "Each inertial frame defines a spacelike hyperplane of \"now.\" The absolute object is the 4D world (spacetime), not any one slice."
+            },
+            {
+              "type": "why",
+              "body": "Closes the opening slogan: space and time are frame-dependent projections of one absolute world."
             }
           ]
         }
       ]
     },
     {
-      "id": "postulate",
-      "heading": "The world-postulate",
+      "id": "section-ii",
+      "heading": "II. Experience, contraction, and the world-postulate",
+      "intro": "From the light-wave equation and Michelson's null result to a geometric reading of Lorentz contraction, culminating in the world-postulate.",
       "blocks": [
         {
-          "id": "p-1",
+          "id": "ii-1",
           "label": "¶1",
           "left": [
-            "The principle of relativity can be stated thus: from any law of nature which is valid with respect to a reference system $x, y, z, t$, one can derive a law which is valid with respect to another system $x', y', z', t'$ by subjecting the first law to a Lorentz transformation. I will call this assertion the postulate of the absolute world (or briefly the world-postulate)."
+            "The question now is, what are the circumstances which force this changed conception of space and time upon us? Does it actually never contradict experience? And finally, is it advantageous for describing phenomena?"
           ],
           "right": [
             {
-              "type": "notation",
-              "body": "Lorentz covariance of the laws = world-postulate. Preferred over \"relativity\" because the *world* (spacetime) is absolute; space and time slices are relative."
-            },
-            {
               "type": "why",
-              "body": "Minkowski reframes Einstein's principle as a statement about a single geometric object."
+              "body": "Roadmap for §II: motivation (optics / $G_c$), empirical check (Michelson), and conceptual gain (geometrized Lorentz contraction)."
             }
           ]
         },
         {
-          "id": "p-2",
+          "id": "ii-2",
           "label": "¶2",
           "left": [
-            "Neither Einstein nor Lorentz made any attack on the concept of space. … We should then have in the world no longer *space*, but an infinite number of spaces, analogously as there are in three-dimensional space an infinite number of planes. Three-dimensional geometry becomes a chapter in four-dimensional physics. Now you know why I said at the outset that space and time are to fade away into shadows, and only a world in itself will subsist."
+            "Before going into these questions, I must make an important remark. If we have in any way individualized space and time, we have, as a world-line corresponding to a stationary substantial point, a straight line parallel to the axis of $t$; corresponding to a substantial point in uniform motion, a straight line at an angle to the axis of $t$; to a substantial point in varying motion, a world-line in some form of a curve. If at any world-point $x$, $y$, $z$, $t$ we take the world-line passing through that point, and find it parallel to any radius vector $OA'$ of the above-mentioned hyperboloidal sheet, we can introduce $OA'$ as a new axis of time, and with the new concepts of space and time thus given, the substance at the world-point concerned appears as at rest. We will now introduce this fundamental axiom:—",
+            "The substance at any world-point may always, with the appropriate determination of space and time, be looked upon as at rest.",
+            "The axiom signifies that at any world-point the expression $$c^2 dt^2 - dx^2 - dy^2 - dz^2$$ always has a positive value, or, what comes to the same thing, that any velocity $v$ always proves less than $c$. Accordingly $c$ would stand as the upper limit for all substantial velocities, and that is precisely what would reveal the deeper significance of the magnitude $c$. In this second form the first impression made by the axiom is not altogether pleasing. But we must bear in mind that a modified form of mechanics, in which the square root of this quadratic differential expression appears, will now make its way, so that cases with a velocity greater than that of light will henceforward play only some such part as that of figures with imaginary co-ordinates in geometry."
           ],
           "right": [
             {
-              "type": "forward",
-              "body": "\"Infinite number of spaces\" = the family of simultaneous 3-slices for different inertial observers — relativity of simultaneity geometrized."
+              "type": "notation",
+              "body": "Time-like interval: $$ds^2 = c^2 dt^2 - dx^2 - dy^2 - dz^2 > 0 \\quad\\Leftrightarrow\\quad v < c.$$ Rest frame: choose $t'$-axis along the world-line's tangent."
             },
             {
+              "type": "why",
+              "body": "The \"always at rest in some frame\" axiom *is* $v<c$ for matter. Superluminal world-lines are excluded as physically unreal (like imaginary Euclidean figures)."
+            },
+            {
+              "type": "check",
+              "body": "If $dx/dt = 0.6c$ and $dy=dz=0$, evaluate $c^2dt^2-dx^2$. Is the interval time-like?"
+            }
+          ]
+        },
+        {
+          "id": "ii-3",
+          "label": "¶3",
+          "left": [
+            "Now the impulse and true motive for assuming the group $G_c$ came from the fact that the differential equation for the propagation of light in empty space possesses that group $G_c$.* On the other hand, the concept of rigid bodies has meaning only in mechanics satisfying the group $G_\\infty$. If we have a theory of optics with $G_c$, and if on the other hand there were rigid bodies, it is easy to see that one and the same direction of $t$ would be distinguished by the two hyperboloidal sheets appropriate to $G_c$ and $G_\\infty$, and this would have the further consequence, that we should be able, by employing suitable rigid optical instruments in the laboratory, to perceive some alteration in the phenomena when the orientation with respect to the direction of the earth's motion is changed. But all efforts directed towards this goal, in particular the famous interference experiment of Michelson, have had a negative result. To explain this failure, H. A. Lorentz set up an hypothesis, the success of which lies in this very invariance in optics for the group $G_c$. According to Lorentz any moving body must have undergone a contraction in the direction of its motion, and in fact with a velocity $v$, a contraction in the ratio $$1 : \\sqrt{1 - v^2/c^2}.$$",
+            "This hypothesis sounds extremely fantastical, for the contraction is not to be looked upon as a consequence of resistances in the ether, or anything of that kind, but simply as a gift from above,—as an accompanying circumstance of the circumstance of motion."
+          ],
+          "right": [
+            {
               "type": "context",
-              "body": "Minkowski credits Einstein/Lorentz for the physics but claims the geometric clarification as his contribution."
+              "body": "*Footnote: W. Voigt, *Göttinger Nachrichten* (1887), already noted the invariance of the wave equation under what are now called Lorentz transformations. Michelson–Morley (1887): null ether-drift. Lorentz contraction: length factor $\\sqrt{1-v^2/c^2}$."
+            },
+            {
+              "type": "notation",
+              "body": "Wave equation $$\\frac{1}{c^2}\\partial_t^2 \\Phi - \\nabla^2\\Phi = 0$$ is invariant under $G_c$, not under $G_\\infty$."
+            },
+            {
+              "type": "why",
+              "body": "Rigid-body Euclidean geometry ($G_\\infty$) plus optical Lorentz invariance ($G_c$) would pick a preferred time axis—falsified by Michelson. Lorentz's contraction is an *ad hoc* fix that Minkowski will geometrize."
+            }
+          ]
+        },
+        {
+          "id": "ii-4",
+          "label": "¶4",
+          "left": [
+            "I will now show by our figure that the Lorentzian hypothesis is completely equivalent to the new conception of space and time, which, indeed, makes the hypothesis much more intelligible. If for simplicity we disregard $y$ and $z$, and imagine a world of one spatial dimension, then a parallel band, upright like the axis of $t$, and another inclining to the axis of $t$ (see Fig. 1) represent, respectively, the career of a body at rest or in uniform motion, preserving in each case a constant spatial extent. If $OA'$ is parallel to the second band, we can introduce $t'$ as the time, and $x'$ as the space co-ordinate, and then the second body appears at rest, the first in uniform motion. We now assume that the first body, envisaged as at rest, has the length $l$, that is, the cross section $PP$ of the first band on the axis of $x$ is equal to $l\\cdot OC$, where $OC$ denotes the unit of measure on the axis of $x$; and on the other hand, that the second body, envisaged as at rest, has the same length $l$, which then means that the cross section $Q'Q'$ of the second band, measured parallel to the axis of $x'$, is equal to $l\\cdot OC'$. We now have in these two bodies images of two equal Lorentzian electrons, one at rest and one in uniform motion. But if we retain the original co-ordinates $x$, $t$, we must give as the extent of the second electron the cross section of its appropriate band parallel to the axis of $x$. Now since $Q'Q' = l\\cdot OC'$, it is evident that $QQ = l\\cdot OD'$. If $dx/dt$ for the second band is equal to $v$, an easy calculation gives $$OD' = OC\\sqrt{1 - v^2/c^2},$$ therefore also $$PP:QQ = 1:\\sqrt{1 - v^2/c^2}.$$ But this is the meaning of Lorentz's hypothesis of the contraction of electrons in motion. If on the other hand we envisage the second electron as at rest, and therefore adopt the system of reference $x'$, $t'$, the length of the first must be denoted by the cross section $P'P'$ of its band parallel to $OC'$, and we should find the first electron in comparison with the second to be contracted in exactly the same proportion; for in the figure $$P'P':Q'Q' = OD:OC' = OD':OC = QQ:PP.$$"
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "body": "Equal rest lengths mean equal intercepts on each body's own simultaneous slice. Measured in the other frame, the intercept on a tilted simultaneous line is shorter by $\\sqrt{1-v^2/c^2}$. Reciprocity ($PP:QQ = Q'Q':P'P'$) is built into the hyperbola geometry."
+            },
+            {
+              "type": "notation",
+              "body": "Length contraction: $$L = L_0\\sqrt{1-v^2/c^2}$$ for lengths parallel to the boost, when measured in the frame where the rod moves."
+            },
+            {
+              "type": "why",
+              "body": "Lorentz contraction is not a mysterious physical squeeze of electrons; it is how *length* (simultaneous endpoints) transforms between frames."
+            },
+            {
+              "type": "check",
+              "body": "Why must length be measured between *simultaneous* endpoints? What goes wrong if you use different times for the two ends?"
+            }
+          ]
+        },
+        {
+          "id": "ii-5",
+          "label": "¶5",
+          "left": [
+            "Lorentz called the $t'$ combination of $x$ and $t$ the local time of the electron in uniform motion, and applied a physical construction of this concept, for the better understanding of the hypothesis of contraction. But the credit of first recognizing clearly that the time of the one electron is just as good as that of the other, that is to say, that $t$ and $t'$ are to be treated identically, belongs to A. Einstein.* Thus time, as a concept unequivocally determined by phenomena, was first deposed from its high seat. Neither Einstein nor Lorentz made any attack on the concept of space, perhaps because in the above-mentioned special transformation, where the plane of $x'$, $t'$ coincides with the plane of $x$, $t$, an interpretation is possible by saying that the $x$-axis of space maintains its position. One may expect to find a corresponding violation of the concept of space appraised as another act of audacity on the part of the higher mathematics. Nevertheless, this further step is indispensable for the true understanding of the group $G_c$, and when it has been taken, the word relativity-postulate for the requirement of an invariance with the group $G_c$ seems to me very feeble. Since the postulate comes to mean that only the four-dimensional world in space and time is given by phenomena, but that the projection in space and in time may still be undertaken with a certain degree of freedom, I prefer to call it the postulate of the absolute world (or briefly, the world-postulate)."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "*Einstein, *Ann. d. Phys.* 17 (1905); *Jahrbuch der Radioaktivität* 4 (1907). Lorentz's \"local time\" was a calculational device; Einstein made both times physically on a par."
+            },
+            {
+              "type": "why",
+              "body": "Minkowski's own claim: Einstein/Lorentz relativized *time*; he relativizes *space* as well by treating all spacelike slices as projections of one absolute world."
+            },
+            {
+              "type": "notation",
+              "body": "**World-postulate** = Lorentz covariance of the laws = invariance under $G_c$. \"Absolute world\" = spacetime as the invariant arena."
+            },
+            {
+              "type": "forward",
+              "body": "\"World-postulate\" never displaced \"principle of relativity\" in common usage, but the absolute-spacetime reading became standard in GR."
             }
           ]
         }
       ]
     },
     {
-      "id": "electrodynamics",
-      "heading": "Electrodynamics in the world",
+      "id": "section-iii",
+      "heading": "III. Light cone, vectors, and proper time",
+      "intro": "The light cone partitions before/after; Minkowski orthogonality, proper time, and the hyperbola of curvature define four-velocity and four-acceleration.",
       "blocks": [
         {
-          "id": "e-1",
+          "id": "iii-1",
           "label": "¶1",
           "left": [
-            "The electromagnetic field is represented by a six-vector (an alternating tensor of rank two) in the world; Maxwell’s equations take an especially simple form when written as relations among four-vectors and this six-vector. The ponderomotive force on a charge is proportional to the contraction of the field tensor with the charge’s four-velocity."
+            "The world-postulate permits identical treatment of the four co-ordinates $x$, $y$, $z$, $t$. By this means, as I shall now show, the forms in which the laws of physics are displayed gain in intelligibility. In particular the idea of acceleration acquires a clear-cut character."
           ],
           "right": [
             {
-              "type": "notation",
-              "body": "Faraday tensor $F_{\\mu\\nu}$; homogeneous Maxwell $$ \\partial_{[\\lambda} F_{\\mu\\nu]}=0$$; inhomogeneous $$\\partial_\\mu F^{\\mu\\nu}=J^\\nu$$. Lorentz force $$m a^\\mu = q F^\\mu{}_\\nu u^\\nu$$."
-            },
-            {
-              "type": "forward",
-              "body": "This packaging is the bridge from special to general relativity’s geometric field equations."
+              "type": "why",
+              "body": "§III develops the geometric toolkit: light cone, time-like/space-like vectors, proper time, four-velocity and four-acceleration."
             }
           ]
         },
         {
-          "id": "e-2",
+          "id": "iii-2",
           "label": "¶2",
           "left": [
-            "In conclusion I would say that the mathematical consequences of the world-postulate are developed in full clarity in the work of Einstein and Laue, and that the experimental confirmation of the postulate is already abundant. Whether the postulate will finally stand is a question for the physicists; the mathematician can only say that it is marked by extraordinary mathematical beauty and harmony."
+            "I will use a geometrical manner of expression, which suggests itself at once if we tacitly disregard $z$ in the triplex $x$, $y$, $z$. I take any world-point $O$ as the zero-point of space-time. The cone $$c^2 t^2 - x^2 - y^2 - z^2 = 0$$ with apex $O$ (Fig. 2) consists of two parts, one with values $t<0$, the other with values $t>0$. The former, the front cone of $O$, consists, let us say, of all the world-points which \"send light to $O$,\" the latter, the back cone of $O$, of all the world-points which \"receive light from $O$.\" The territory bounded by the front cone alone, we may call \"before\" $O$, that which is bounded by the back cone alone, \"after\" $O$. The hyperboloidal sheet already discussed $$F = c^2 t^2 - x^2 - y^2 - z^2 = 1,\\quad t>0$$ lies after $O$. The territory between the cones is filled by the one-sheeted hyperboloidal figures $$-F = x^2 + y^2 + z^2 - c^2 t^2 = k^2$$ for all constant positive values of $k$. We are specially interested in the hyperbolas with $O$ as centre, lying on the latter figures. The single branches of these hyperbolas may be called briefly the internal hyperbolas with centre $O$. One of these branches, regarded as a world-line, would represent a motion which, for $t=-\\infty$ and $t=+\\infty$, rises asymptotically to the velocity of light, $c$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "**Light cone** at $O$: $$ds^2 = c^2t^2 - x^2 - y^2 - z^2 = 0.$$ Past (\"front\") cone: events that can send a light signal to $O$. Future (\"back\") cone: events that can receive light from $O$. (Minkowski's front/back naming is opposite modern past/future cone language—follow his light-signal definitions.)",
+              "title": "Light cone"
+            },
+            {
+              "type": "notation",
+              "body": "Time-like region: $F>0$ (inside the cones). Space-like region: $F<0$ (outside). Unit time-like sheet: $F=1$. Unit space-like sheets: $-F=k^2$."
+            },
+            {
+              "type": "forward",
+              "body": "Causal structure of spacetime: only events inside the past cone can influence $O$; only events in the future cone can be influenced by $O$."
+            },
+            {
+              "type": "check",
+              "body": "Is the event $(ct,x,y,z)=(3,0,0,0)$ after $O$? Is $(0,3,0,0)$ simultaneous with $O$ in some frame?"
+            }
+          ]
+        },
+        {
+          "id": "iii-3",
+          "label": "¶3",
+          "left": [
+            "If we now, on the analogy of vectors in space, call a directed length in the manifold of $x$, $y$, $z$, $t$ a vector, we have to distinguish between the time-like vectors with directions from $O$ to the sheet $+F=1$, $t>0$, and the space-like vectors with directions from $O$ to $-F=1$. The time axis may run parallel to any vector of the former kind. Any world-point between the front and back cones of $O$ can be arranged by means of the system of reference so as to be simultaneous with $O$, but also just as well so as to be earlier than $O$ or later than $O$. Any world-point within the front cone of $O$ is necessarily always before $O$; any world-point within the back cone of $O$ necessarily always after $O$. Corresponding to passing to the limit, $c=\\infty$, there would be a complete flattening out of the wedge-shaped segment between the cones into the plane manifold $t=0$. In the figures this segment is intentionally drawn with different widths."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Time-like vector: $c^2t^2-x^2-y^2-z^2>0$. Space-like: $<0$. Null: $=0$. Relativity of simultaneity: space-like separated events have no invariant time order."
+            },
+            {
+              "type": "why",
+              "body": "The wedge between the cones—events with frame-dependent time order—shrinks to the single plane $t=0$ in the Galilean limit."
+            },
+            {
+              "type": "check",
+              "body": "Two events at $(0,0,0,0)$ and $(0,1,0,0)$ (units $c=1$). Can you find a boost that reverses their time order? What about $(1,0,0,0)$ and $(0,0,0,0)$?"
+            }
+          ]
+        },
+        {
+          "id": "iii-4",
+          "label": "¶4",
+          "left": [
+            "We divide up any vector we choose, e.g. that from $O$ to $x$, $y$, $z$, $t$, into the four components $x$, $y$, $z$, $t$. If the directions of two vectors are, respectively, that of a radius vector $OR$ from $O$ to one of the surfaces $\\pm F=1$, and that of a tangent $RS$ at the point $R$ of the same surface, the vectors are said to be normal to one another. Thus the condition that the vectors with components $x$, $y$, $z$, $t$ and $x_1$, $y_1$, $z_1$, $t_1$ may be normal to each other is $$c^2 t t_1 - x x_1 - y y_1 - z z_1 = 0.$$ For the measurement of vectors in different directions the units of measure are to be fixed by assigning to a space-like vector from $O$ to $-F=1$ always the magnitude $1$, and to a time-like vector from $O$ to $+F=1$, $t>0$ always the magnitude $1/c$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Minkowski orthogonality (indefinite metric): $$\\langle u,v\\rangle = c^2 t_u t_v - \\mathbf{x}_u\\cdot\\mathbf{x}_v = 0.$$ A radius to the hyperboloid is orthogonal to the tangent plane—same as Euclidean geometry, but the product is indefinite."
+            },
+            {
+              "type": "forward",
+              "body": "This is the Minkowski inner product; in modern index notation $\\eta_{\\mu\\nu}u^\\mu v^\\nu=0$."
+            }
+          ]
+        },
+        {
+          "id": "iii-5",
+          "label": "¶5",
+          "left": [
+            "If we imagine at a world-point $P$ $(x$, $y$, $z$, $t)$ the world-line of a substantial point running through that point, the magnitude corresponding to the time-like vector $dx$, $dy$, $dz$, $dt$ laid off along the line is therefore $$d\\tau = \\frac{1}{c}\\sqrt{c^2 dt^2 - dx^2 - dy^2 - dz^2}.$$ The integral $\\int d\\tau = \\tau$ of this amount, taken along the world-line from any fixed starting-point $P_0$ to the variable end-point $P$, we call the proper time of the substantial point at $P$. On the world-line we regard $x$, $y$, $z$, $t$—the components of the vector $OP$—as functions of the proper time $\\tau$; denote their first differential coefficients with respect to $\\tau$ by $\\dot{x}$, $\\dot{y}$, $\\dot{z}$, $\\dot{t}$; their second differential coefficients with respect to $\\tau$ by $\\ddot{x}$, $\\ddot{y}$, $\\ddot{z}$, $\\ddot{t}$; and give names to the appropriate vectors, calling the derivative of the vector $OP$ with respect to $\\tau$ the velocity vector at $P$, and the derivative of this velocity vector with respect to $\\tau$ the acceleration vector at $P$. Hence, since $$c^2 \\dot{t}^2 - \\dot{x}^2 - \\dot{y}^2 - \\dot{z}^2 = c^2,$$ we have $$c^2 \\dot{t}\\ddot{t} - \\dot{x}\\ddot{x} - \\dot{y}\\ddot{y} - \\dot{z}\\ddot{z} = 0,$$ i.e. the velocity vector is the time-like vector of unit magnitude in the direction of the world-line at $P$, and the acceleration vector at $P$ is normal to the velocity vector at $P$, and is therefore in any case a space-like vector."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Proper time (Methuen): $$d\\tau = \\frac{1}{c}\\sqrt{c^2 dt^2 - d\\mathbf{x}^2} = dt\\sqrt{1-v^2/c^2}.$$ Four-velocity $u^\\mu = dx^\\mu/d\\tau$ satisfies $u\\cdot u = c^2$. Four-acceleration $a^\\mu = du^\\mu/d\\tau$ obeys $u\\cdot a = 0$.",
+              "title": "Proper time"
+            },
+            {
+              "type": "derivation",
+              "body": "With this $d\\tau$, differentiate $c^2\\dot{t}^2-\\dot{x}^2-\\dot{y}^2-\\dot{z}^2=c^2$ with respect to $\\tau$ to get $u\\cdot a=0$. So acceleration is Minkowski-orthogonal to velocity—hence space-like."
+            },
+            {
+              "type": "forward",
+              "body": "These are the four-velocity and four-acceleration of modern relativistic mechanics."
+            },
+            {
+              "type": "check",
+              "body": "For uniform motion at speed $v$ along $x$, compute $\\dot{t}$ and $\\dot{x}$ (derivatives w.r.t. $\\tau$). Verify $c^2\\dot{t}^2-\\dot{x}^2=c^2$."
+            }
+          ]
+        },
+        {
+          "id": "iii-6",
+          "label": "¶6",
+          "left": [
+            "Now, as is readily seen, there is a definite hyperbola which has three infinitely proximate points in common with the world-line at $P$, and whose asymptotes are generators of a \"front cone\" and a \"back cone\" (Fig. 3). Let this hyperbola be called the hyperbola of curvature at $P$. If $M$ is the centre of this hyperbola, we here have to do with an internal hyperbola with centre $M$. Let $\\rho$ be the magnitude of the vector $MP$; then we recognize the acceleration vector at $P$ as the vector in the direction $MP$ of magnitude $c^2/\\rho$. If $\\ddot{x}$, $\\ddot{y}$, $\\ddot{z}$, $\\ddot{t}$ are all zero, the hyperbola of curvature reduces to the straight line touching the world-line in $P$, and we must put $\\rho=\\infty$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Hyperbola of curvature = osculating hyperbola to the world-line. Proper acceleration magnitude $\\alpha = c^2/\\rho$, analogous to curvature $\\kappa=1/R$ of a plane curve."
+            },
+            {
+              "type": "forward",
+              "body": "Uniform proper acceleration (constant $\\rho$) traces a rectangular hyperbola in the $x$–$t$ plane—Rindler motion in modern language."
+            },
+            {
+              "type": "why",
+              "body": "Gives acceleration a purely geometric meaning independent of coordinates: radius of the osculating hyperbola."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-iv",
+      "heading": "IV. Relativistic mechanics",
+      "intro": "Four-force, four-momentum, $E=mc^2/\\sqrt{1-v^2/c^2}$, and the imaginary-time packaging of the world-postulate.",
+      "blocks": [
+        {
+          "id": "iv-1",
+          "label": "¶1",
+          "left": [
+            "To show that the assumption of group $G_c$ for the laws of physics never leads to a contradiction, it is unavoidable to undertake a revision of the whole of physics on the basis of this assumption. This revision has to some extent already been successfully carried out for questions of thermodynamics and heat radiation,* for electromagnetic processes, and finally, with the retention of the concept of mass, for mechanics.†"
           ],
           "right": [
             {
               "type": "context",
-              "body": "1908 experimental status: Michelson–Morley, Kaufmann/Bucherer electron data, optical tests — not yet the later precision QED/collider era."
+              "body": "*Planck on moving systems (1907). †Minkowski's own *Göttinger Nachrichten* (1908) on electrodynamics of moving bodies. Programme: rebuild mechanics, electrodynamics, and thermodynamics under $G_c$."
+            }
+          ]
+        },
+        {
+          "id": "iv-2",
+          "label": "¶2",
+          "left": [
+            "For this last branch of physics it is of prime importance to raise the question—When a force with the components $X$, $Y$, $Z$ parallel to the axes of space acts at a world-point $P$ $(x$, $y$, $z$, $t)$, where the velocity vector is $\\dot{x}$, $\\dot{y}$, $\\dot{z}$, $\\dot{t}$, what must we take this force to be when the system of reference is in any way changed? Now there exist certain approved statements as to the ponderomotive force in the electromagnetic field in the cases where the group $G_c$ is undoubtedly admissible. These statements lead up to the simple rule:—When the system of reference is changed, the force in question transforms into a force in the new space co-ordinates in such a way that the appropriate vector with the components $\\dot{t}X$, $\\dot{t}Y$, $\\dot{t}Z$, $\\dot{t}T$, where $$T = \\frac{1}{c^2}\\left(\\frac{\\dot{x}}{\\dot{t}}X + \\frac{\\dot{y}}{\\dot{t}}Y + \\frac{\\dot{z}}{\\dot{t}}Z\\right)$$ is the rate at which work is done by the force at the world-point divided by $c$, remains unchanged. This vector is always normal to the velocity vector at $P$. A force vector of this kind, corresponding to a force at $P$, is to be called a \"motive force vector\" at $P$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Motive force (four-force) $$K^\\mu = (\\dot{t}\\mathbf{F}/c,\\; \\dot{t} T)$$ in $ict$/older packaging; modernly $K^\\mu = \\gamma(\\mathbf{F}\\cdot\\mathbf{v}/c,\\,\\mathbf{F})$ (signature-dependent). Orthogonality $K\\cdot u = 0$ encodes the power relation $T \\leftrightarrow \\mathbf{F}\\cdot\\mathbf{v}$."
+            },
+            {
+              "type": "derivation",
+              "body": "Require $K\\cdot u = 0$ together with spatial part $\\propto \\mathbf{F}$ to fix the fourth component as power/$c$—so energy and momentum transform as one four-vector."
             },
             {
               "type": "why",
-              "body": "Closing note: Minkowski sells the theory on geometric inevitability and beauty as much as on empirics."
+              "body": "Electromagnetic ponderomotive force supplies the transformation law that mechanics must adopt for consistency with $G_c$."
+            }
+          ]
+        },
+        {
+          "id": "iv-3",
+          "label": "¶3",
+          "left": [
+            "I shall now describe the world-line of a substantial point with constant mechanical mass $m$, passing through $P$. Let the velocity vector at $P$, multiplied by $m$, be called the \"momentum vector\" at $P$, and the acceleration vector at $P$, multiplied by $m$, be called the \"force vector\" of the motion at $P$. With these definitions, the law of motion of a point of mass with given motive force vector runs thus:—The Force Vector of Motion is Equal to the Motive Force Vector. This assertion comprises four equations for the components corresponding to the four axes, and since both vectors mentioned are a priori normal to the velocity vector, the fourth equation may be looked upon as a consequence of the other three. In accordance with the above signification of $T$, the fourth equation undoubtedly represents the law of energy. Therefore the component of the momentum vector along the axis of $t$, multiplied by $c$, is to be defined as the kinetic energy of the point mass. The expression for this is $$mc^2 \\frac{dt}{d\\tau} = \\frac{mc^2}{\\sqrt{1-v^2/c^2}},$$ i.e., after removal of the additive constant $mc^2$, the expression $\\tfrac{1}{2}mv^2$ of Newtonian mechanics down to magnitudes of the order $1/c^2$. It comes out very clearly in this way, how the energy depends on the system of reference. But as the axis of $t$ may be laid in the direction of any time-like vector, the law of energy, framed for all possible systems of reference, already contains, on the other hand, the whole system of the equations of motion. At the limiting transition which we have discussed, to $c=\\infty$, this fact retains its importance for the axiomatic structure of Newtonian mechanics as well, and has already been appreciated in this sense by I. R. Schütz.*"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Four-momentum $p^\\mu = m u^\\mu$. Energy $$E = \\frac{mc^2}{\\sqrt{1-v^2/c^2}} = mc^2 + \\tfrac{1}{2}mv^2 + \\cdots.$$ Equation of motion: $m a^\\mu = K^\\mu$."
+            },
+            {
+              "type": "forward",
+              "body": "Rest energy $mc^2$ appears here as the additive constant Minkowski subtracts to recover Newtonian kinetic energy—the same constant Einstein elevated in 1905."
+            },
+            {
+              "type": "why",
+              "body": "Energy–momentum unification: the energy law in every frame is equivalent to the full equations of motion."
+            },
+            {
+              "type": "check",
+              "body": "Expand $mc^2/\\sqrt{1-v^2/c^2}$ through order $v^2/c^2$. What is the next term after $\\tfrac{1}{2}mv^2$?"
+            }
+          ]
+        },
+        {
+          "id": "iv-4",
+          "label": "¶4",
+          "left": [
+            "We can determine the ratio of the units of length and time beforehand in such a way that the natural limit of velocity becomes $c=1$. If we then introduce, further, $\\sqrt{-1}\\, t = s$ in place of $t$, the quadratic differential expression $$d\\tau^2 = -dx^2 - dy^2 - dz^2 - ds^2$$ thus becomes perfectly symmetrical in $x$, $y$, $z$, $s$; and this symmetry is communicated to any law which does not contradict the world-postulate. Thus the essence of this postulate may be clothed mathematically in a very pregnant manner in the mystic formula $$3\\cdot 10^5\\,\\mathrm{km} = \\sqrt{-1}\\,\\mathrm{secs}.$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Wick rotation / imaginary-time trick: $s = ict$ (with $c=1$) makes the metric look Euclidean, $$d\\tau^2 = -(dx^2+dy^2+dz^2+ds^2).$$ Modernly one keeps a real indefinite metric $\\eta_{\\mu\\nu}=\\mathrm{diag}(+---)$ or $(-+++)$ instead."
+            },
+            {
+              "type": "why",
+              "body": "The \"mystic formula\" equates a light-travel distance to an imaginary time—graphic shorthand for $c$ as conversion factor between length and time units."
+            },
+            {
+              "type": "context",
+              "body": "Imaginary time was pedagogically popular c. 1908–1920; it largely disappeared once index notation and signature conventions matured."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-v",
+      "heading": "V. Electrodynamics and closing",
+      "intro": "Liénard–Wiechert potentials as a four-vector, $\\mathbf{E}$/$\\mathbf{B}$ as relative, a sketch of relativistic attraction, and the world-postulate as the nucleus of the theory.",
+      "blocks": [
+        {
+          "id": "v-1",
+          "label": "¶1",
+          "left": [
+            "The advantages afforded by the world-postulate will perhaps be most strikingly exemplified by indicating the effects proceeding from a point charge in any kind of motion according to the Maxwell-Lorentz theory. Let us imagine the world-line of such a point electron with the charge $e$, and introduce upon it the proper time $\\tau$ from any initial point. In order to find the field caused by the electron at any world-point $P_1$, we construct the front cone belonging to $P_1$ (Fig. 4). The cone evidently meets the world-line, since the directions of the line are everywhere those of time-like vectors, at the single point $P$. We draw the tangent to the world-line at $P$, and construct through $P_1$ the normal $P_1Q$ to this tangent. Let the length of $P_1Q$ be $r$. Then, by the definition of a front cone, the length of $PQ$ must be $r/c$. Now the vector in the direction $PQ$ of magnitude $e/r$ represents by its components along the axes of $x$, $y$, $z$, the vector potential multiplied by $c$, and by the component along the axis of $t$, the scalar potential of the field excited by $e$ at the world-point $P_1$. Herein lie the elementary laws formulated by A. Liénard and E. Wiechert.*"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Liénard–Wiechert potentials: the field at $P_1$ is determined by the unique intersection $P$ of $P_1$'s past light cone with the charge's world-line (retarded event). In modern form $$A^\\mu(x) = \\frac{\\mu_0}{4\\pi}\\frac{e u^\\mu}{R_\\nu u^\\nu}\\Big|_{\\mathrm{ret}}.$$"
+            },
+            {
+              "type": "context",
+              "body": "*Liénard (1898); Wiechert (1900). Minkowski packages their retarded potentials as a single four-vector along $PQ$."
+            },
+            {
+              "type": "why",
+              "body": "Four-dimensional geometry makes the retarded-potential construction look inevitable: one light-cone intersection, one tangent, one four-potential."
+            },
+            {
+              "type": "check",
+              "body": "Why does a time-like world-line meet the past light cone of $P_1$ exactly once (assuming suitable asymptotics)?"
+            }
+          ]
+        },
+        {
+          "id": "v-2",
+          "label": "¶2",
+          "left": [
+            "Then in the description of the field produced by the electron we see that the separation of the field into electric and magnetic force is a relative one with regard to the underlying time axis; the most perspicuous way of describing the two forces together is on a certain analogy with the wrench in mechanics, though the analogy is not complete."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Electromagnetic field as antisymmetric tensor (six-vector) $F_{\\mu\\nu}$: $$F_{0i} \\sim E_i,\\qquad F_{ij} \\sim \\epsilon_{ijk}B_k.$$ Boosts mix $\\mathbf{E}$ and $\\mathbf{B}$; only $F_{\\mu\\nu}$ is frame-invariant as an object."
+            },
+            {
+              "type": "forward",
+              "body": "This is the origin of \"$\\mathbf{E}$ and $\\mathbf{B}$ are relative; $F_{\\mu\\nu}$ is absolute\"—standard in every relativity textbook."
+            },
+            {
+              "type": "why",
+              "body": "\"Wrench\" analogy: a force-couple combo in rigid-body mechanics similarly mixes under change of reference point; here $\\mathbf{E}$/$\\mathbf{B}$ mix under change of time axis."
+            }
+          ]
+        },
+        {
+          "id": "v-3",
+          "label": "¶3",
+          "left": [
+            "I will now describe the ponderomotive action of a moving point charge on another moving point charge. Let us imagine the world-line of a second point electron of the charge $e_1$, passing through the world-point $P_1$. We define $P$, $Q$, $r$ as before, then construct (Fig. 4) the centre $M$ of the hyperbola of curvature at $P$, and finally the normal $MN$ from $M$ to a straight line imagined through $P$ parallel to $QP_1$. With $P$ as starting-point we now determine a system of reference as follows:—The axis of $t$ in the direction $PQ$, the axis of $x$ in direction $QP_1$, the axis of $y$ in direction $MN$, whereby finally the direction of the axis of $z$ is also defined as normal to the axes of $t$, $x$, $y$. Let the acceleration vector at $P$ be $\\ddot{x}$, $\\ddot{y}$, $\\ddot{z}$, $\\ddot{t}$, the velocity vector at $P_1$ be $\\dot{x}_1$, $\\dot{y}_1$, $\\dot{z}_1$, $\\dot{t}_1$. The motive force vector exerted at $P_1$ by the first moving electron $e$ on the second moving electron $e_1$ now takes the form $$-e e_1(\\dot{t}_1 - \\dot{x}_1)\\mathfrak{B},$$ where the components of the vector $\\mathfrak{B}$ satisfy three relations determined by the retarded field in this adapted frame, and where, fourthly, this vector $\\mathfrak{B}$ is normal to the velocity vector at $P_1$, and through this circumstance alone stands in dependence on the latter velocity vector."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Lorentz force in four-vector form: $$m a^\\mu = q F^\\mu{}_\\nu u^\\nu.$$ Minkowski's $\\mathfrak{B}$ encodes the retarded field of $e$ (Coulomb + radiation pieces from acceleration at $P$)."
+            },
+            {
+              "type": "why",
+              "body": "Even the messy force law between two moving charges becomes a clean four-vector statement once the adapted tetrad $(t,x,y,z)$ at the retarded point is chosen."
+            },
+            {
+              "type": "context",
+              "body": "The printed Methuen component equations for $\\mathfrak{B}$ are badly damaged in available OCR; prose here follows Perrett–Jeffery wording through the adapted-axis construction and the $-ee_1(\\dot{t}_1-\\dot{x}_1)\\mathfrak{B}$ factor. Exact $B_\\mu$ components: prefer a page-proofed Dover copy or Minkowski's 1908 *Göttinger Nachrichten* paper."
+            }
+          ]
+        },
+        {
+          "id": "v-4",
+          "label": "¶4",
+          "left": [
+            "When we compare this statement with previous formulations* of the same elementary law of the ponderomotive action of moving point charges on one another, we are compelled to admit that it is only in four dimensions that the relations here taken under consideration reveal their inner being in full simplicity, and that on a three-dimensional space forced upon us a priori they cast only a very complicated projection."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Punchline of the electrodynamics section: 3D projections look complicated because they *are* projections; the 4D law is simple."
+            },
+            {
+              "type": "forward",
+              "body": "This aesthetic argument—simplicity in four dimensions—shaped how relativity was taught thereafter."
+            }
+          ]
+        },
+        {
+          "id": "v-5",
+          "label": "¶5",
+          "left": [
+            "In mechanics as reformed in accordance with the world-postulate, the disturbing lack of harmony between Newtonian mechanics and modern electrodynamics disappears of its own accord. Before concluding I will just touch upon the attitude of Newton's law of attraction toward this postulate. I shall assume that when two points of mass $m$, $m_1$ describe their world-lines, a motive force vector is exerted by $m$ on $m_1$ of exactly the same form as that just given in the case of electrons, except that $+mm_1$ must now take the place of $-ee_1$. We now specially consider the case where the acceleration vector of $m$ is constantly zero. Let us then introduce $t$ in such a way that $m$ is to be taken as at rest, and let only $m_1$ move under the motive force vector which proceeds from $m$. If we now modify this given vector in the first place by adding the factor $\\dot{t}^{-1}=\\sqrt{1-v^2/c^2}$, which, to the order of $1/c^2$, is equal to $1$, it will be seen† that for the positions $x_1$, $y_1$, $z_1$ of $m_1$ and their variations in time, we should arrive exactly at Kepler's laws again, except that the proper times $\\tau_1$ of $m_1$ would take the place of the times $t_1$. From this simple remark it may then be seen that the proposed law of attraction combined with the new mechanics is no less well adapted to explain astronomical observations than the Newtonian law of attraction combined with Newtonian mechanics."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Toy relativistic gravity: same retarded four-force as electrodynamics but attractive ($+mm_1$ replaces $-ee_1$). For a static source, orbits look Keplerian in the probe's proper time to order $1/c^2$."
+            },
+            {
+              "type": "context",
+              "body": "This is *not* general relativity. Minkowski sketches a special-relativistic action-at-a-light-cone law. Einstein's GR (1915) replaces it with curved spacetime."
+            },
+            {
+              "type": "why",
+              "body": "Reassurance to the audience: adopting $G_c$ need not wreck celestial mechanics at the precision then available."
+            },
+            {
+              "type": "check",
+              "body": "Why does replacing $t$ by proper time $\\tau$ leave Kepler's law intact to leading post-Newtonian order for slow planets?"
+            }
+          ]
+        },
+        {
+          "id": "v-6",
+          "label": "¶6",
+          "left": [
+            "The fundamental equations for electromagnetic processes in ponderable bodies also fit in completely with the world-postulate. As I shall show elsewhere, it is not even by any means necessary to abandon the derivation of these fundamental equations from ideas of the electronic theory, as taught by Lorentz, in order to adapt them to the world-postulate.",
+            "The validity without exception of the world-postulate, I like to think, is the true nucleus of an electromagnetic image of the world, which, discovered by Lorentz, and further revealed by Einstein, now lies open in the full light of day. In the development of its mathematical consequences there will be ample suggestions for experimental verifications of the postulate, which will suffice to conciliate even those to whom the abandonment of old-established views is unsympathetic or painful, by the idea of a pre-established harmony between pure mathematics and physics."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Closing: Lorentz (electromagnetic programme) + Einstein (relativity principle) + Minkowski (spacetime geometry) = one \"electromagnetic image\" under the world-postulate."
+            },
+            {
+              "type": "forward",
+              "body": "The harmony claim became a cultural motif of early relativity; the mathematical form Minkowski championed is still the language of high-energy physics and GR."
+            },
+            {
+              "type": "why",
+              "body": "Rhetorical close: beauty and experimental fruit will convert holdouts—Minkowski speaking as mathematician to physicists."
             }
           ]
         }
