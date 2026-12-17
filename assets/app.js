@@ -776,7 +776,12 @@ function firstSentence(textValue) {
   const flat = str(textValue).replace(/\s+/g, " ").trim();
   const m = flat.match(/^.*?[.!?](\s|$)/);
   const s = m ? m[0].trim() : flat;
-  return s.length > 220 ? `${s.slice(0, 217)}…` : s;
+  if (s.length <= 220) return s;
+  let cut = s.slice(0, 217);
+  // Never leave a $…$ span open: renderMath would show the raw TeX.
+  const dollars = cut.match(/(?<!\\)\$/g) || [];
+  if (dollars.length % 2) cut = cut.slice(0, cut.lastIndexOf("$")).trimEnd();
+  return `${cut}…`;
 }
 
 function paperNavLabel(meta) {
@@ -1070,6 +1075,7 @@ function refreshCatalogResults(filters) {
   const count = document.getElementById("catalog-count");
   if (list) {
     list.innerHTML = results.map(catalogRowHtml).join("") || `<p class="empty-state">No papers match these filters.</p>`;
+    renderMath(list);
   }
   if (count) count.textContent = `${results.length} of ${index.papers.length} paper${index.papers.length === 1 ? "" : "s"}`;
 }
@@ -1767,6 +1773,9 @@ async function render() {
     else if (route.name === "path") renderPath(route.id);
     else if (route.name === "paper") await renderPaper(route.id, route.blockId);
     else renderHome();
+    // Paper and path views typeset their own math; cards and summaries on the
+    // other views carry $…$ too.
+    if (route.name !== "paper" && route.name !== "path") renderMath(appEl);
   } catch (err) {
     appEl.innerHTML = `<section class="page-head"><h1>Something went wrong</h1><p class="lede">${escapeHtml(String(err?.message || err))}</p></section>`;
   }

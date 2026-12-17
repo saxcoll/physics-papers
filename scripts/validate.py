@@ -65,6 +65,13 @@ def check_math(text: str, where: str, report: Report) -> None:
         if bad in text:
             report.err(where, "contains a control character (probably a LaTeX command like \\times or \\beta written with a single backslash in JSON)")
             break
+    # Drafting notes that slipped into published text ("— actually …", "… wait:", TODO).
+    m = DRAFT_NOTE.search(text)
+    if m:
+        report.err(where, f"looks like a leftover drafting note: {text[max(0, m.start() - 30):m.end() + 30]!r}")
+
+
+DRAFT_NOTE = re.compile(r"(—|--|…|\.\.\.)\s*(actually|wait)\b|\bwait:|\bhmm\b|\b(TODO|FIXME|TBD|XXX)\b", re.I)
 
 
 def load_json(path: Path, report: Report):

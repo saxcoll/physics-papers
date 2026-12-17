@@ -41,7 +41,7 @@
             },
             {
               "type": "notation",
-              "body": "Landau’s Newtonian critical mass for a relativistically degenerate Fermi gas scales as $M_\\mathrm{crit}\\propto 1/\\mu^2$, where $\\mu$ is the mean mass per fermion that supplies the pressure. Replacing electrons by neutrons raises $\\mu$ and *lowers* the Newtonian ceiling — Landau’s neutron estimate quoted later is ~$6\\,M_\\odot$ before GR corrections."
+              "body": "Landau’s Newtonian critical mass for a relativistically degenerate Fermi gas scales as $M_\\mathrm{crit}\\propto 1/\\mu^2$, where $\\mu$ is the mean mass per fermion that supplies the pressure. Replacing electrons by neutrons *lowers* $\\mu$ (from about two nucleon masses per electron to one per neutron) and so *raises* the Newtonian ceiling about fourfold — from ~$1.5\\,M_\\odot$ for an electron-supported star to Landau’s ~$6\\,M_\\odot$ for neutrons, before GR corrections."
             },
             {
               "type": "forward",

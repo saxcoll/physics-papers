@@ -277,7 +277,7 @@
           "right": [
             {
               "type": "derivation",
-              "body": "For $E=e$: $$W_\\tau=\\frac{2\\pi^2 m e^4}{h^2\\tau^2}.$$ Jump $\\tau_1\\to\\tau_2$ ($\\tau_1>\\tau_2$ in Bohr’s emission convention from higher $\\tau$? — actually Bohr takes $\\tau_2$ as initial with larger energy radiated in formation, so $W_{\\tau_2}>W_{\\tau_1}$ when $\\tau_2<\\tau_1$): $$h\\nu=W_{\\tau_2}-W_{\\tau_1}=\\frac{2\\pi^2 me^4}{h^2}\\left(\\frac{1}{\\tau_2^2}-\\frac{1}{\\tau_1^2}\\right).$$"
+              "body": "For $E=e$: $$W_\\tau=\\frac{2\\pi^2 m e^4}{h^2\\tau^2}.$$ Here $W_\\tau$ is the energy radiated in *forming* state $\\tau$ (today's binding energy), so it is larger for smaller $\\tau$. Passing from $\\tau=\\tau_1$ to $\\tau=\\tau_2$ with $\\tau_1>\\tau_2$ therefore radiates $$h\\nu=W_{\\tau_2}-W_{\\tau_1}=\\frac{2\\pi^2 me^4}{h^2}\\left(\\frac{1}{\\tau_2^2}-\\frac{1}{\\tau_1^2}\\right).$$"
             }
           ]
         },

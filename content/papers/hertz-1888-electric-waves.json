@@ -261,7 +261,7 @@
             },
             {
               "type": "derivation",
-              "body": "Check: $(1.08+2.35)/2=1.715\\,\\mathrm{m}\\approx 1.72\\,\\mathrm{m}$. And $C-B\\approx 4.12-1.72=2.40\\,\\mathrm{m}$, which Hertz takes as $\\lambda/4$ spacing between magnetic and electric nodes… wait: B (magnetic node) to C (electric node) is $\\lambda/4$, so $\\lambda/2=4.8\\,\\mathrm{m}$."
+              "body": "Check: $(1.08+2.35)/2=1.715\\,\\mathrm{m}\\approx 1.72\\,\\mathrm{m}$. B (a magnetic node) and C (an electric node) are a quarter-wavelength apart: $C-B\\approx 4.12-1.72=2.40\\,\\mathrm{m}=\\lambda/4$, so the half-wavelength is $\\lambda/2\\approx 4.8\\,\\mathrm{m}$ — the figure Hertz states in the next paragraph."
             },
             {
               "type": "why",
