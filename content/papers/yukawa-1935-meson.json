@@ -66,7 +66,7 @@
             },
             {
               "type": "notation",
-              "body": "Range of the force $\\sim 1/\\lambda$. Identifying $\\lambda = mc/\\hbar$ ( Compompton wave number of the quantum) gives the famous range–mass relation $$R \\sim \\frac{\\hbar}{mc}.$$"
+              "body": "Range of the force $\\sim 1/\\lambda$. Identifying $\\lambda = mc/\\hbar$ (the Compton wave number of the quantum) gives the famous range–mass relation $$R \\sim \\frac{\\hbar}{mc}.$$"
             },
             {
               "type": "check",

@@ -141,14 +141,14 @@
           "label": "eqs. (1)–(3)",
           "left": [
             "We consider first the stationary world. Writing equations (A) for $i,k=1,2,3$ with $i\\neq k$ yields a system for $M$ whose integration gives $$M=A(x_3,x_4)\\sin x_1\\sin x_2+B(x_2,x_4)\\sin x_1+C(x_1,x_4),\\tag{1}$$ with $A,B,C$ arbitrary functions of their arguments. Solving (A) for the Ricci components and eliminating the unknown density $\\varrho$ from the remaining equations, one finds after lengthy but elementary calculation only two possibilities: $$M=M_0=\\mathrm{const},\\tag{2}$$ or $$M=(A_0 x_4+B_0)\\cos x_1,\\tag{3}$$ with constants $M_0,A_0,B_0$.",
-            "If $M$ is a constant, the stationary world is the cylindrical world. Operating with the potentials of $(\\mathrm{D}_{1})$ and determining the density and $\\Lambda$, one recovers Einstein's known result $$\\Lambda=\\frac{c^{2}}{2R^{2}},\\qquad \\varrho=\\frac{2}{\\kappa R^{2}},$$ with the total mass $\\mathfrak{M}$ of space related to $R$ by Einstein's relation (Friedmann writes $\\mathfrak{M}\\propto R/\\kappa$).",
+            "If $M$ is a constant, the stationary world is the cylindrical world. Operating with the potentials of $(\\mathrm{D}_{1})$ and determining the density and $\\Lambda$, one recovers Einstein's known result $$\\Lambda=\\frac{c^{2}}{R^{2}},\\qquad \\varrho=\\frac{2}{\\kappa R^{2}},$$ with the total mass $\\mathfrak{M}$ of space related to $R$ by Einstein's relation (Friedmann writes $\\mathfrak{M}\\propto R/\\kappa$).",
             "In the second possible case, when $M$ is given by (3), a suitable transformation of $x_4$ leads to de Sitter's spherical world with $M=\\cos x_1$; with the help of $(\\mathrm{D}_{2})$ one obtains de Sitter's relations $$\\Lambda=\\frac{3c^{2}}{R^{2}},\\qquad \\varrho=0,\\qquad \\mathfrak{M}=0.$$",
             "We thus have the following result: *the stationary world is either Einstein's cylindrical world or de Sitter's spherical world.*"
           ],
           "right": [
             {
               "type": "notation",
-              "body": "Einstein static universe: $\\Lambda=c^{2}/(2R^{2})>0$ balances dust so $\\dot{R}=0$. De Sitter vacuum: $\\Lambda=3c^{2}/R^{2}$, $\\varrho=0$. (OCR of the Einstein mass formula is damaged; the $\\Lambda$–$\\varrho$ pair above is the standard reconstruction matching Friedmann's prose and de Sitter's clear $\\Lambda=3c^{2}/R^{2}$.)"
+              "body": "Einstein static universe: $\\Lambda=c^{2}/R^{2}>0$ balances dust so $\\dot{R}=0$. De Sitter vacuum: $\\Lambda=3c^{2}/R^{2}$, $\\varrho=0$. (OCR of the Einstein mass formula is damaged; the $\\Lambda$–$\\varrho$ pair above is reconstructed. It follows from Friedmann's own equations (4)–(5) with $R'=R''=0$, agrees with Einstein's 1917 $\\lambda=\\kappa\\rho/2=1/R^{2}$ once Friedmann's time coordinate supplies the factor $c^{2}$, and gives the 1 : 3 ratio to de Sitter's $\\Lambda$ at equal $R$.)"
             },
             {
               "type": "context",
@@ -157,7 +157,7 @@
             },
             {
               "type": "check",
-              "body": "In the modern Friedmann equation, set $\\dot{a}=\\ddot{a}=0$ with $k=+1$ and dust. Recover $\\Lambda=4\\pi G\\varrho/c^{2}$ (or equivalent) and relate to $a=R$. Does it match $\\Lambda=c^{2}/(2R^{2})$ up to $\\kappa$?"
+              "body": "In the modern Friedmann equation, set $\\dot{a}=\\ddot{a}=0$ with $k=+1$ and dust. Recover $\\Lambda=4\\pi G\\varrho/c^{2}=1/a^{2}$ (modern $\\Lambda$, in inverse length squared) and relate to $a=R$. Does it match Friedmann's $\\Lambda=c^{2}/R^{2}$? (His $\\Lambda$ is the modern one times $c^{2}$, because his $x_4$ is a time.)"
             }
           ]
         }
@@ -208,7 +208,7 @@
             },
             {
               "type": "check",
-              "body": "Set $R'=R''=0$ in (4)–(5). Recover Einstein's static $\\Lambda=c^{2}/(2R^{2})$ and $\\varrho=2/(\\kappa R^{2})$. Where does de Sitter ($\\varrho=0$) sit?"
+              "body": "Set $R'=R''=0$ in (4)–(5). Recover Einstein's static $\\Lambda=c^{2}/R^{2}$ and $\\varrho=2/(\\kappa R^{2})$. Where does de Sitter ($\\varrho=0$) sit?"
             }
           ]
         },
