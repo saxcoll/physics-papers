@@ -411,7 +411,12 @@
               "type": "check",
               "body": "At $T=222\\,\\mathrm{K}$, $x\\approx 0{,}17$. Is $C$ still far below $5{,}94$? At $T=1258\\,\\mathrm{K}$, $x\\approx 0{,}95$ — how close is $c=5{,}51$ to the classical plateau?"
             }
-          ]
+          ],
+          "figure": {
+            "src": "figures/einstein-1907-fig1.svg",
+            "alt": "Einstein's specific-heat curve rising from zero at low temperature toward the Dulong–Petit value of 5.94, with Weber's diamond measurements plotted as points lying close to the curve.",
+            "caption": "Einstein's formula (8) for the atomic heat of a solid whose atoms all vibrate at one frequency, against x = T/βν, with Weber's diamond values from the table above placed using βν ≈ 1325 K. The horizontal line is the classical Dulong–Petit value 3R ≈ 5.94 cal/(mol·K). Drawn for this site; Einstein's own figure showed the same curve and points."
+          }
         }
       ]
     }

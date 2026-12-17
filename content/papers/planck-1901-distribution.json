@@ -324,7 +324,12 @@
               "type": "check",
               "body": "Integrate (12) over $\\nu$ from $0$ to $\\infty$ and show $u_{\\mathrm{tot}}\\propto T^4$ (Stefan–Boltzmann), identifying the constant in terms of $h$, $k$, $c$."
             }
-          ]
+          ],
+          "figure": {
+            "src": "figures/planck-1901-fig1.svg",
+            "alt": "Log–log plot of energy density against wavelength at 1600 K. Planck's curve peaks near 1.8 micrometres; Wien's law follows it at short wavelengths and falls below it at long ones; the Rayleigh–Jeans line agrees at long wavelengths and climbs off the top at short ones. A shaded band marks the 24–61 micrometre residual-ray region.",
+            "caption": "Planck's law at 1600 K compared with Wien's law and the Rayleigh–Jeans law, all scaled to Planck's peak. Wien's form fails at long wavelengths, exactly where Rubens and Kurlbaum's residual-ray measurements (shaded, 24–61 µm) forced Planck's hand in October 1900; the Rayleigh–Jeans curve fails at short wavelengths and runs off the top on purpose. Drawn for this site."
+          }
         }
       ]
     },

@@ -1,0 +1,84 @@
+{
+  "id": "meissner-ochsenfeld-1933",
+  "title": "A New Effect at the Onset of Superconductivity",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original: [https://doi.org/10.1007/BF01504252](https://doi.org/10.1007/BF01504252). An English translation with commentary is in A. M. Forrest, 'Meissner and Ochsenfeld revisited', European Journal of Physics 4 (1983), 117–120.",
+  "missing": "The second arrangement in the letter (a hollow lead cylinder, with the field measured inside the cavity) and the quantitative details are not covered.",
+  "sections": [
+    {
+      "id": "letter",
+      "heading": "A new effect at the onset of superconductivity",
+      "intro": "A one-page letter in Die Naturwissenschaften, November 1933, from the Physikalisch-Technische Reichsanstalt in Berlin.",
+      "blocks": [
+        {
+          "id": "question",
+          "label": "¶1",
+          "left": [
+            "What does a superconductor do to a magnetic field when it is cooled through its transition temperature inside one? If superconductivity meant only zero resistance, the magnetic flux inside the metal at the moment of transition should stay frozen in."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "The expectation",
+              "body": "A perfect conductor has $\\mathbf E=0$ inside, and Faraday's law $\\nabla\\times\\mathbf E=-\\partial\\mathbf B/\\partial t$ then forces $\\partial\\mathbf B/\\partial t=0$: whatever field was inside stays. Cooling in a field would trap it; applying the field afterwards would exclude it. The final state would depend on history."
+            }
+          ]
+        },
+        {
+          "id": "arrangement",
+          "label": "¶2",
+          "left": [
+            "To find out, they measured the field just outside superconducting cylinders of lead or tin. In one arrangement two parallel cylinders, about 140 mm long, lie in a uniform field perpendicular to their axes, and a small search coil between them records changes of the field as the metal passes through the transition."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "A search coil measures a change of flux: flipping it, or letting the field change through it, sends a pulse of current through a ballistic galvanometer proportional to the flux change."
+            }
+          ]
+        },
+        {
+          "id": "result",
+          "label": "¶3",
+          "left": [
+            "When the cylinders, cooled in the field, become superconducting, the field outside them changes in the way it would if the metal suddenly had magnetic permeability zero: the field is pushed out of the interior, and the field between the cylinders grows."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Permeability $\\mu=0$ means $\\mathbf B=0$ inside; in Gaussian units the susceptibility is $\\chi=-1/4\\pi$ (in SI, $\\chi=-1$): a perfect diamagnet."
+            },
+            {
+              "type": "check",
+              "body": "Why does excluding flux from two cylinders *raise* the field in the gap between them?",
+              "answer": "Field lines that would have passed through the metal must go around it, so they crowd into the gap; the flux density there increases."
+            }
+          ]
+        },
+        {
+          "id": "new-state",
+          "label": "¶4",
+          "left": [
+            "This is the new effect: the superconductor does not keep the flux it held, it expels it. Superconductivity is therefore more than infinite conductivity."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Because $\\mathbf B=0$ inside whatever the history, the superconducting state is a true thermodynamic state of the metal, like a phase. That made thermodynamics (Gorter and Casimir, 1934) and a phenomenological theory (F. and H. London, 1935) possible."
+            },
+            {
+              "type": "forward",
+              "title": "What followed",
+              "body": "The Londons' equation predicts that fields penetrate only a thin surface layer, the penetration depth, a few tens of nanometres in lead. BCS theory (1957) explained it microscopically, and the same expulsion is behind magnetic levitation."
+            },
+            {
+              "type": "context",
+              "body": "Kamerlingh Onnes discovered zero resistance in 1911 (on this site); it took 22 years to see the magnetic half of the story."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

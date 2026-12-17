@@ -1,0 +1,83 @@
+{
+  "id": "thomson-1928-electron-diffraction",
+  "title": "Experiments on the Diffraction of Cathode Rays",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original (US public domain): [https://doi.org/10.1098/rspa.1928.0022](https://doi.org/10.1098/rspa.1928.0022). A checked transcription will replace this paraphrase when one is made.",
+  "missing": "The photographs, the ring-by-ring measurements and the discussion of intensities and of the celluloid pattern are summarized, not reproduced.",
+  "sections": [
+    {
+      "id": "diffraction",
+      "heading": "Experiments on the diffraction of cathode rays",
+      "intro": "From the University of Aberdeen; published in the Proceedings of the Royal Society on 1 February 1928.",
+      "blocks": [
+        {
+          "id": "background",
+          "label": "Introduction",
+          "left": [
+            "De Broglie's theory gives a moving electron a wavelength $h/mv$. Davisson and Germer's experiments with nickel crystals agree with it qualitatively, and Dymond's work on electrons scattered in helium points the same way. With A. Reid, Thomson had already reported rings when cathode rays passed through a thin celluloid film. This paper extends that work to metal films."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "G. P. Thomson was the son of J. J. Thomson, whose 1897 paper (on this site) established the electron as a particle. Father and son both won Nobel Prizes, for showing the electron is a particle and a wave respectively."
+            },
+            {
+              "type": "context",
+              "body": "Davisson and Germer's 1927 paper is on this site; their method was reflection of slow electrons from a single crystal, Thomson's transmission of fast ones through polycrystalline films."
+            }
+          ]
+        },
+        {
+          "id": "method",
+          "label": "Method",
+          "left": [
+            "A narrow beam of cathode rays, accelerated through some thousands to tens of thousands of volts, passes through a very thin film, and a photographic plate some distance beyond records where the electrons land. A film made of many tiny crystals in random orientation should, if electrons are waves, scatter them into cones about the beam, one for each set of crystal planes, and so draw rings on the plate, as X-rays do in a powder photograph."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Rings and wavelength",
+              "body": "Bragg reflection from planes of spacing $d$ deflects the beam by $2\\theta$ with $\\lambda=2d\\sin\\theta$. For small angles, a ring at distance $L$ has radius $r\\approx L\\cdot2\\theta\\approx L\\lambda/d$. With $\\lambda=h/p$, $r\\propto1/p$."
+            }
+          ]
+        },
+        {
+          "id": "momentum",
+          "label": "Results",
+          "left": [
+            "Sharp rings appear with films of gold, aluminium and celluloid. Their size varies inversely as the momentum of the cathode rays, as de Broglie's relation requires, when the electrons' speed is changed."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "What de Broglie wavelength has an electron accelerated through 30 kV? (Include the relativistic correction.)",
+              "answer": "$\\lambda=h/\\sqrt{2m_eeV(1+eV/2m_ec^2)}$; with $eV=30$ keV the correction factor is 1.029 and $\\lambda\\approx0.070$ Å, a few per cent of an atomic spacing, so diffraction angles of about a degree."
+            },
+            {
+              "type": "notation",
+              "body": "At tens of keV the relativistic correction to $p$ is a few per cent, large enough that careful work had to include it."
+            }
+          ]
+        },
+        {
+          "id": "structure",
+          "label": "Comparison with crystal structure",
+          "left": [
+            "The number of rings and their relative sizes agree with what the known crystal lattices of gold and aluminium predict when de Broglie's wavelength is used, to within the accuracy of the measurements."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Getting the lattice right is the decisive test: the ring pattern is a fingerprint of the face-centred cubic structure, already known from X-ray diffraction. Electrons and X-rays draw the same fingerprint."
+            },
+            {
+              "type": "forward",
+              "body": "Thomson and Davisson shared the 1937 Nobel Prize. Electron diffraction became a standard tool for surfaces and thin films, and the electron microscope relies on the same short wavelengths."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

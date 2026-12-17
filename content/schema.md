@@ -180,6 +180,7 @@ One block = one row of the two-column grid. The left column of a block is one pa
 | `type` | string | One of the six kinds below. |
 | `title` | string \| omitted | Short heading; defaults to the kind's label. |
 | `body` | string | Markdown-lite (see below). |
+| `answer` | string \| omitted | Only on `check` items: a worked answer, shown collapsed behind "Show answer". Markdown-lite. |
 
 | `type` | Label in UI | Use |
 | --- | --- | --- |
@@ -191,6 +192,10 @@ One block = one row of the two-column grid. The left column of a block is one pa
 | `check` | Check yourself | A limit case, dimensional check, or small exercise. |
 
 Not every block needs every type. Typical complete blocks have 1–3 items. Be accurate; do not invent history; where the historical record is uncertain, say so.
+
+### `notation.json`
+
+`content/notation.json` feeds the *Units & notation* page (`#/notation`): `{ "title", "intro", "topics": [ { "id" (kebab-case), "heading", "body" } ] }`. Bodies are Markdown-lite. The validator checks the shape and the math.
 
 ### `Figure`
 

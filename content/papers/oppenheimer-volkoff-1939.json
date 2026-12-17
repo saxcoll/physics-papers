@@ -178,7 +178,12 @@
               "type": "why",
               "body": "A turning point on the $M(\\rho_c)$ curve signals a change of stability. The descending branch past the maximum is the unstable sequence — the GR analogue of Landau’s warning that not every Emden equilibrium is a *stable* equilibrium."
             }
-          ]
+          ],
+          "figure": {
+            "src": "figures/oppenheimer-volkoff-1939-fig1.svg",
+            "alt": "Gravitational mass of a cold neutron-gas star against central density on a log scale, rising to a maximum of 0.71 solar masses at a radius of 9.4 km and then falling for denser cores.",
+            "caption": "Our integration of the TOV equations for a cold ideal neutron Fermi gas, as in the paper. The mass peaks at 0.71 M☉ (radius 9.4 km, central density about 4 × 10¹⁵ g/cm³), matching Oppenheimer and Volkoff's limit; denser configurations lie on the unstable branch. Landau's Newtonian estimate for the same gas was about 6 M☉. Drawn for this site."
+          }
         },
         {
           "id": "results-2",

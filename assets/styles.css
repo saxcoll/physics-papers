@@ -1889,3 +1889,56 @@ h1 {
     break-inside: avoid;
   }
 }
+
+/* ---- answers to "Check yourself" prompts ---- */
+.ann-answer {
+  margin-top: 0.45rem;
+}
+.ann-answer > summary {
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  width: fit-content;
+}
+.ann-answer > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.ann-answer[open] > summary {
+  margin-bottom: 0.35rem;
+}
+.ann-answer > .ann-body {
+  border-left: 2px solid var(--accent-soft);
+  padding-left: 0.6rem;
+}
+
+/* ---- units & notation ---- */
+.paper-units {
+  font-size: 0.85rem;
+  margin: 0.35rem 0 0;
+}
+.notation-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+.notation-section table {
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.notation-section th,
+.notation-section td {
+  border-bottom: 1px solid var(--rule);
+  padding: 0.3rem 0.6rem 0.3rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+/* Figures are drawn on a light plate in both themes; give them room. */
+.block-figure img {
+  max-width: 100%;
+  height: auto;
+}

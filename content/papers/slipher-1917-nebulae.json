@@ -1,0 +1,98 @@
+{
+  "id": "slipher-1917-nebulae",
+  "title": "Nebulae",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original (US public domain): [https://www.roe.ac.uk/~jap/slipher/](https://www.roe.ac.uk/~jap/slipher/). A checked transcription will replace this paraphrase when one is made. John Peacock's page links scans of Slipher's papers; his essay 'Slipher, galaxies, and cosmological velocity fields' (https://arxiv.org/abs/1301.7286) reads the 1917 paper closely.",
+  "missing": "Slipher's table of individual velocities and his remarks on particular spectra are summarized, not reproduced.",
+  "sections": [
+    {
+      "id": "nebulae",
+      "heading": "Nebulae",
+      "intro": "A paper read before the American Philosophical Society in April 1917, reviewing five years of spectra of spiral nebulae taken with the 24-inch refractor at Lowell Observatory.",
+      "blocks": [
+        {
+          "id": "method",
+          "label": "Method",
+          "left": [
+            "The spirals are faint and extended, so Slipher used a spectrograph built for speed rather than resolution and exposed single plates over many nights. The radial velocity of each nebula comes from the shift of its absorption lines against a comparison spectrum."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Doppler shift: $v_r\\approx c\\,\\Delta\\lambda/\\lambda$ for $v\\ll c$. Positive $v_r$ (a redshift) means recession. A shift of $\\Delta\\lambda=1$ Å at 4000 Å is $v_r\\approx 75$ km/s."
+            },
+            {
+              "type": "context",
+              "title": "Why Lowell wanted spectra",
+              "body": "Percival Lowell asked Slipher to take spectra of spirals because he suspected they were solar systems in formation. The work needed exposures that could run to tens of hours, spread over several nights, the plate kept in the dark between them."
+            }
+          ]
+        },
+        {
+          "id": "velocities",
+          "label": "Velocities",
+          "left": [
+            "The Andromeda nebula, measured first in 1912–13, is approaching at about 300 km/s. Most of the others are receding, many at several hundred kilometres a second, a few faster still. Of the 25 spirals now measured, 21 have positive velocities and 4 negative."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "These speeds are huge by the standards of the day: ordinary stars move at a few tens of km/s relative to the Sun. Objects moving this fast are hard to hold in the Milky Way, which was the first physical hint that spirals lie outside it."
+            },
+            {
+              "type": "check",
+              "body": "If the 25 velocities were random in sign, how surprising is a 21 : 4 split?",
+              "answer": "With equal odds each way, the chance of 21 or more positive velocities out of 25 is about 0.05 %, and of a split that lopsided in either direction about 0.1 %. The excess of redshifts is not luck."
+            }
+          ]
+        },
+        {
+          "id": "rotation",
+          "label": "Rotation",
+          "left": [
+            "Inclined spectral lines in some edge-on spirals show that the nebulae rotate, as Slipher found first in 1914."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Rotation measured this way later grew into rotation curves. Flat rotation curves in the 1970s, with Zwicky's cluster argument of 1933, made the case for dark matter."
+            }
+          ]
+        },
+        {
+          "id": "drift",
+          "label": "Our drift",
+          "left": [
+            "Treating the nebular velocities the way stellar velocities are used to find the Sun's motion, Slipher solves for the motion of our own system relative to the spirals and finds it moving at roughly 700 km/s. The velocities are not scattered at random: they are larger and positive in some parts of the sky and smaller or negative in others."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "The solution he made",
+              "body": "The model is $v_i = -\\mathbf V\\cdot\\hat{\\mathbf n}_i + \\varepsilon_i$ for a nebula in direction $\\hat{\\mathbf n}_i$: our velocity $\\mathbf V$ shows up as a dipole across the sky. Add a constant term $K$ and you have the 'K term' that later solutions found large and positive; let $K$ grow with distance and you have Hubble's 1929 fit."
+            },
+            {
+              "type": "forward",
+              "body": "Hubble's 1929 velocities were largely Slipher's. What Slipher lacked was distances: with them, the systematic recession became a velocity–distance law."
+            }
+          ]
+        },
+        {
+          "id": "island-universes",
+          "label": "Island universes",
+          "left": [
+            "If our whole stellar system moves at hundreds of kilometres a second relative to the spirals, it is natural to think of it as one spiral among many, seen from inside. The old suggestion that spiral nebulae are stellar systems at great distances, Slipher writes, is strengthened by these results."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Context",
+              "body": "The 'Great Debate' of 1920 between Shapley and Curtis turned on this question. It was settled in 1925, when Hubble found Cepheids in the Andromeda nebula and Leavitt's law gave its distance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

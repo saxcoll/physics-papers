@@ -653,6 +653,7 @@ function parseRoute() {
   if (parts[0] === "papers") return { name: "papers", filters: parseQuery(queryPart) };
   if (parts[0] === "timeline") return { name: "timeline" };
   if (parts[0] === "about") return { name: "about" };
+  if (parts[0] === "notation") return { name: "notation" };
   if (parts[0] === "path" && parts[1]) return { name: "path", id: parts[1] };
   if (parts[0] === "paper" && parts[1]) return { name: "paper", id: parts[1], blockId: parts[2] || null };
   return { name: "home" };
@@ -661,7 +662,7 @@ function parseRoute() {
 function setNav(name) {
   for (const [key, el] of Object.entries(navEls)) {
     if (!el) continue;
-    const active = key === name || (key === "papers" && (name === "paper" || name === "path"));
+    const active = key === name || (key === "papers" && (name === "paper" || name === "path")) || (key === "about" && name === "notation");
     if (active) el.setAttribute("aria-current", "page");
     else el.removeAttribute("aria-current");
   }
@@ -1225,6 +1226,45 @@ function renderPath(id) {
   renderMath(appEl);
 }
 
+let notationDoc = null;
+
+async function renderNotation() {
+  if (!notationDoc) {
+    appEl.innerHTML = `<p class="loading-line">Loading the units and notation guide…</p>`;
+    try {
+      const res = await fetch(`${CONTENT_BASE}notation.json`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      notationDoc = await res.json();
+    } catch (err) {
+      renderNotFound(`Could not load the units and notation guide (${String(err?.message || err)}).`);
+      return;
+    }
+  }
+  const doc = notationDoc;
+  const sections = listOf(doc.topics);
+  appEl.innerHTML = `
+    <section class="page-head">
+      <p class="eyebrow"><a href="#/about" data-nav>About</a> › Reference</p>
+      <h1>${escapeHtml(str(doc.title, "Units & notation"))}</h1>
+      <div class="lede prose">${renderMarkdownLite(str(doc.intro))}</div>
+      <nav class="notation-toc" aria-label="On this page">${sections.map((sec) => `<a href="#/notation" data-jump="${escapeHtml(str(sec.id))}">${escapeHtml(str(sec.heading))}</a>`).join("")}</nav>
+    </section>
+    ${sections
+      .map(
+        (sec) => `<section class="section prose notation-section" id="notation-${escapeHtml(str(sec.id))}">
+      <h2>${escapeHtml(str(sec.heading))}</h2>
+      ${renderMarkdownLite(str(sec.body))}
+    </section>`,
+      )
+      .join("")}`;
+  appEl.querySelectorAll("[data-jump]").forEach((a) =>
+    a.addEventListener("click", (event) => {
+      event.preventDefault();
+      document.getElementById(`notation-${a.getAttribute("data-jump")}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }),
+  );
+}
+
 function renderAbout() {
   const c = index.collection;
   const cutoff = Number(c.pdCutoffYear) || 1930;
@@ -1250,6 +1290,7 @@ function renderAbout() {
     <section class="section prose">
       <h2>What this is</h2>
       <p>A side-by-side annotated reader for landmark physics papers, roughly 1865 to 1945. The point is to learn physics by seeing how the ideas were actually argued in the primary sources, with a modern commentary kept level with the original so you never lose your place.</p>
+      <p>The papers use units and symbols that have since changed: electrostatic units, $V$ for the speed of light, $\\beta$ for the Lorentz factor. The <a href="#/notation" data-nav>units &amp; notation guide</a> translates them.</p>
       <h2>Copyright policy</h2>
       <ul>
         <li><strong>Only US public-domain text is hosted verbatim.</strong> Works published in ${cutoff} or earlier are public domain in the United States. Translations carry their own copyright; a public-domain original does not make a modern translation free.</li>
@@ -1332,6 +1373,7 @@ function annotationHtml(item, paperId) {
   return `<div class="ann ann-${escapeHtml(type)}">
     <div class="ann-head"><span class="ann-kind">${escapeHtml(ANNOTATION_KINDS[type])}</span>${title !== ANNOTATION_KINDS[type] ? `<span class="ann-title">${escapeHtml(title)}</span>` : ""}</div>
     <div class="ann-body">${renderMarkdownLite(item.body, { paperId })}</div>
+    ${str(item.answer) ? `<details class="ann-answer"><summary>Show answer</summary><div class="ann-body">${renderMarkdownLite(item.answer, { paperId })}</div></details>` : ""}
   </div>`;
 }
 
@@ -1382,7 +1424,10 @@ function readerNoteHtml(meta, doc) {
   const url = safeUrl(lic.source?.url);
   const parts = [];
   if (mode === "paraphrase") {
-    parts.push(`<p><strong>Paraphrase, not the paper.</strong> This paper may still be under US copyright, so the left column is a close summary in our own words, block by block. ${url ? `Open <a href="${escapeHtml(url)}" target="_blank" rel="noopener">the published paper</a> alongside this page and read the two together.` : "Read the published paper alongside this page."}</p>`);
+    const why = lic.originalStatus === "public-domain"
+      ? "This paper is in the US public domain, but we have no checked transcription of it yet"
+      : "This paper may still be under US copyright";
+    parts.push(`<p><strong>Paraphrase, not the paper.</strong> ${why}, so the left column is a close summary in our own words, block by block. ${url ? `Open <a href="${escapeHtml(url)}" target="_blank" rel="noopener">the published paper</a> alongside this page and read the two together.` : "Read the published paper alongside this page."}</p>`);
   } else if (mode === "working-translation") {
     parts.push(`<p><strong>Working translation.</strong> No public-domain English translation of this paper exists, so the left column is a fresh translation of the argument made for this site from the public-domain original${url ? ` (<a href="${escapeHtml(url)}" target="_blank" rel="noopener">source</a>)` : ""}. It follows the original paragraph by paragraph but is not a critical edition; where the German is compressed the translation is too.</p>`);
   }
@@ -1456,6 +1501,7 @@ async function renderPaper(id, blockId) {
         ${listOf(meta.tags).map((t) => `<span class="badge badge-tag">${escapeHtml(str(t))}</span>`).join("")}
       </div>
       <div class="paper-overview prose">${renderMarkdownLite(meta.overview, { paperId: meta.id })}</div>
+      <p class="paper-units"><a href="#/notation" data-nav>Units &amp; notation in these papers</a></p>
       ${prereqs.length ? `<p class="paper-prereqs"><strong>Read first:</strong> ${prereqs.map((p) => `<a href="${paperHref(p)}" data-nav>${escapeHtml(str(p.title))}</a>`).join(" · ")}</p>` : ""}
       ${paperNavHtml(meta)}
       ${licenseBlockHtml(meta)}
@@ -1770,6 +1816,7 @@ async function render() {
     else if (route.name === "papers") renderPapers();
     else if (route.name === "timeline") renderTimeline();
     else if (route.name === "about") renderAbout();
+    else if (route.name === "notation") await renderNotation();
     else if (route.name === "path") renderPath(route.id);
     else if (route.name === "paper") await renderPaper(route.id, route.blockId);
     else renderHome();

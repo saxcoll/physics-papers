@@ -58,6 +58,7 @@ function checkFile(relPath, data, failures) {
           const ann = block.right[i] || {};
           if (ann.title) checkText(relPath, `${bid}.right[${i}].title`, ann.title, failures);
           if (ann.body) checkText(relPath, `${bid}.right[${i}].body`, ann.body, failures);
+          if (ann.answer) checkText(relPath, `${bid}.right[${i}].answer`, ann.answer, failures);
         }
         if (block.figure) {
           for (const f of ["alt", "caption"]) {
@@ -103,6 +104,10 @@ function main() {
   const indexPath = path.join(ROOT, "content/papers.json");
   const index = JSON.parse(fs.readFileSync(indexPath, "utf8"));
   checkFile("content/papers.json", index, failures);
+  const notationPath = path.join(ROOT, "content/notation.json");
+  if (fs.existsSync(notationPath)) {
+    checkFile("content/notation.json", JSON.parse(fs.readFileSync(notationPath, "utf8")), failures);
+  }
 
   const papersDir = path.join(ROOT, "content/papers");
   const files = fs.readdirSync(papersDir).filter((f) => f.endsWith(".json")).sort();

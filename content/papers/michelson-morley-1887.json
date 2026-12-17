@@ -322,7 +322,12 @@
               "type": "why",
               "body": "Headline null: residual $\\lesssim 0.01$ fringe vs $\\sim 0.4$ expected from orbital $v$ alone."
             }
-          ]
+          ],
+          "figure": {
+            "src": "figures/michelson-morley-1887-fig1.svg",
+            "alt": "Fringe displacement against interferometer orientation from 0 to 180 degrees. A large dashed cosine of amplitude 0.2 wavelength shows the expected ether-wind effect, a smaller one shows one-eighth of it, and the observed noon and evening curves wander within a few hundredths of a wavelength.",
+            "caption": "The noon and evening means of the tables above, folded to half a turn with a linear drift removed, compared with the shift expected from the orbital speed alone (0.2 cos 2θ wavelength) and with one-eighth of it. A second-harmonic fit to the observed curves gives about 1/18 (noon) and 1/27 (evening) of the expected amplitude. Drawn for this site; the authors' fig. 6 plots the same means."
+          }
         },
         {
           "id": "res-2",

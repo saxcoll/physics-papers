@@ -52,7 +52,8 @@
         "fermi-1926-statistics",
         "heisenberg-1927-uncertainty",
         "davisson-germer-1927",
-        "dirac-1928-electron"
+        "dirac-1928-electron",
+        "thomson-1928-electron-diffraction"
       ]
     },
     {
@@ -61,7 +62,9 @@
       "subtitle": "Scattering, the neutron, and fission",
       "intro": "Rutherford's nuclear atom, Chadwick's neutron, Meitner–Frisch's fission insight, and Bohr–Wheeler's liquid-drop mechanism.",
       "paperIds": [
+        "geiger-marsden-1909-reflection",
         "rutherford-1911-scattering",
+        "rutherford-1919-nitrogen",
         "gamow-1928-alpha-decay",
         "chadwick-1932-neutron",
         "cockcroft-walton-1932",
@@ -78,12 +81,14 @@
       "subtitle": "From H-theorem to Ising",
       "intro": "Boltzmann's kinetic irreversibility and combinatorial entropy, Gibbs's chemical thermodynamics, Einstein's Brownian motion and quantum specific heats, Bose and Fermi statistics, and Onsager's exact Ising solution. A path from 19th-century kinetic theory to modern statistical mechanics.",
       "paperIds": [
+        "clausius-1865-entropy",
         "boltzmann-1872-h-theorem",
         "boltzmann-1877-entropy-probability",
         "gibbs-1876-equilibria",
         "einstein-1905-brownian",
         "einstein-1907-specific-heats",
         "bose-1924-statistics",
+        "einstein-1925-ideal-gas",
         "fermi-1926-statistics",
         "onsager-1944-ising"
       ]
@@ -99,6 +104,7 @@
         "becquerel-1896-uranium-radiation",
         "curie-curie-1898-polonium",
         "thomson-1897-cathode-rays",
+        "rutherford-soddy-1902-radioactivity",
         "millikan-1913-electron-charge"
       ]
     },
@@ -131,6 +137,8 @@
         "schwarzschild-1916-solution",
         "einstein-1916-general-relativity",
         "einstein-1917-cosmology",
+        "noether-1918-invariants",
+        "dyson-eddington-davidson-1920-deflection",
         "friedmann-1922-universe",
         "lemaitre-1927-universe",
         "hubble-1929-nebulae",
@@ -145,12 +153,15 @@
       "intro": "Einstein's A and B coefficients, Dirac's electron and monopole, Anderson's positron, Fermi's β-decay interaction, and Yukawa's meson — the first steps from quantum mechanics toward quantized fields and particle physics.",
       "paperIds": [
         "einstein-1917-radiation",
+        "dirac-1927-radiation",
         "dirac-1928-electron",
+        "dirac-1930-electrons-protons",
         "dirac-1931-monopole",
         "anderson-1933-positron",
         "fermi-1934-beta-decay",
         "yukawa-1935-meson",
-        "epr-1935"
+        "epr-1935",
+        "neddermeyer-anderson-1937-mesotron"
       ]
     },
     {
@@ -161,8 +172,52 @@
       "paperIds": [
         "kamerlingh-onnes-1911-superconductivity",
         "einstein-1907-specific-heats",
+        "einstein-1925-ideal-gas",
+        "meissner-ochsenfeld-1933",
         "kapitsa-1938-helium",
         "allen-misener-1938-helium"
+      ]
+    },
+    {
+      "id": "the-expanding-universe",
+      "title": "The expanding universe",
+      "subtitle": "From variable stars to dark matter",
+      "intro": "Leavitt finds a way to measure distances with Cepheids; Slipher finds that spiral nebulae rush away from us. Einstein, Friedmann and Lemaître build expanding world models, Hubble joins distances to velocities, Lemaître traces the universe back to a single quantum, and Zwicky finds that a cluster of galaxies moves too fast for what we can see.",
+      "paperIds": [
+        "leavitt-1912-periods",
+        "slipher-1917-nebulae",
+        "einstein-1917-cosmology",
+        "friedmann-1922-universe",
+        "lemaitre-1927-universe",
+        "hubble-1929-nebulae",
+        "lemaitre-1931-beginning",
+        "zwicky-1933-redshift"
+      ]
+    },
+    {
+      "id": "stars-and-collapse",
+      "title": "Stars and collapse",
+      "subtitle": "Degenerate matter, stellar energy and the limits of stability",
+      "intro": "Fermi's statistics for electrons lets Chandrasekhar find a maximum mass for white dwarfs. Bethe works out the nuclear reactions that make stars shine; Oppenheimer and Volkoff find a mass limit for neutron stars, and Oppenheimer and Snyder follow a heavier star as it collapses.",
+      "paperIds": [
+        "fermi-1926-statistics",
+        "chandrasekhar-1931-maximum-mass",
+        "bethe-1939-stellar-energy",
+        "oppenheimer-volkoff-1939",
+        "oppenheimer-snyder-1939"
+      ]
+    },
+    {
+      "id": "what-quantum-mechanics-means",
+      "title": "What quantum mechanics means",
+      "subtitle": "Probability, uncertainty, entanglement",
+      "intro": "Born reads the wavefunction as probability and Heisenberg finds the limits of simultaneous measurement. Einstein, Podolsky and Rosen argue that the theory is incomplete; Bohr replies with complementarity, and Schrödinger answers with the cat and a new word, entanglement.",
+      "paperIds": [
+        "born-1926-collisions",
+        "heisenberg-1927-uncertainty",
+        "epr-1935",
+        "bohr-1935-reply-to-epr",
+        "schrodinger-1935-present-situation"
       ]
     }
   ],
@@ -3095,6 +3150,726 @@
         "scope": "paraphrase"
       },
       "blockCount": 8
+    },
+    {
+      "id": "leavitt-1912-periods",
+      "title": "Periods of 25 Variable Stars in the Small Magellanic Cloud",
+      "originalTitle": "Periods of 25 Variable Stars in the Small Magellanic Cloud",
+      "authors": [
+        "Henrietta Swan Leavitt",
+        "Edward C. Pickering"
+      ],
+      "year": 1912,
+      "citation": "Harvard College Observatory Circular 173 (1912), 1–3",
+      "language": "en",
+      "tier": 1,
+      "overview": "Leavitt shows that the Cepheid variables of the Small Magellanic Cloud obey a straight-line relation between brightness and the logarithm of the period, and argues that because they share one distance the relation is one of true luminosity: the period–luminosity law that became the first rung of the cosmic distance ladder.",
+      "prerequisites": [],
+      "estimatedMinutes": 20,
+      "difficulty": 1,
+      "tags": [
+        "astronomy",
+        "cosmology",
+        "distance-ladder",
+        "cepheids"
+      ],
+      "status": "complete",
+      "textMode": "paraphrase",
+      "file": "papers/leavitt-1912-periods.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Harvard College Observatory Circulars (via NASA ADS)",
+          "url": "https://ui.adsabs.harvard.edu/abs/1912HarCi.173....1L",
+          "edition": "Circular 173, 3 March 1912 (bibcode 1912HarCi.173....1L)"
+        },
+        "attribution": "Paraphrase only; original is US public domain.",
+        "notes": "Left column is our paraphrase plus Leavitt's table and one quoted sentence (public domain). Table transcribed and checked: its periods match the 2025 OGLE cross-match and a fit of mean magnitude on log period gives −2.03 ± 0.10 mag/dex, as that study reports.",
+        "scope": "paraphrase"
+      },
+      "copyrightException": "Public domain in the US; a checked verbatim transcription (or public-domain translation) is not yet available here, so the left column is our paraphrase until one replaces it.",
+      "blockCount": 6
+    },
+    {
+      "id": "slipher-1917-nebulae",
+      "title": "Nebulae",
+      "originalTitle": "Nebulae",
+      "authors": [
+        "Vesto M. Slipher"
+      ],
+      "year": 1917,
+      "citation": "Proceedings of the American Philosophical Society 56 (1917), 403–409",
+      "language": "en",
+      "tier": 2,
+      "overview": "Slipher reports radial velocities for 25 spiral nebulae: 21 receding, 4 approaching, at speeds far beyond any star's. He solves for a drift of our own system of about 700 km/s relative to the spirals and argues they are distant stellar systems. The velocities became most of Hubble's 1929 data.",
+      "prerequisites": [],
+      "estimatedMinutes": 20,
+      "difficulty": 1,
+      "tags": [
+        "cosmology",
+        "redshift",
+        "nebulae"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/slipher-1917-nebulae.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Proceedings of the American Philosophical Society (scans via J. Peacock, ROE)",
+          "url": "https://www.roe.ac.uk/~jap/slipher/",
+          "edition": "56 (1917), 403–409"
+        },
+        "attribution": "Paraphrase only; original is US public domain.",
+        "notes": "Left column is our paraphrase; no verbatim text hosted yet.",
+        "scope": "paraphrase"
+      },
+      "copyrightException": "Public domain in the US; a checked verbatim transcription (or public-domain translation) is not yet available here, so the left column is our paraphrase until one replaces it.",
+      "blockCount": 5
+    },
+    {
+      "id": "dyson-eddington-davidson-1920-deflection",
+      "title": "A Determination of the Deflection of Light by the Sun's Gravitational Field",
+      "originalTitle": "A Determination of the Deflection of Light by the Sun's Gravitational Field, from Observations Made at the Total Eclipse of May 29, 1919",
+      "authors": [
+        "Frank W. Dyson",
+        "Arthur S. Eddington",
+        "Charles Davidson"
+      ],
+      "year": 1920,
+      "citation": "Philosophical Transactions of the Royal Society A 220 (1920), 291–333",
+      "language": "en",
+      "tier": 2,
+      "overview": "The British eclipse expeditions of 1919 measure the bending of starlight by the Sun: 1.98″ ± 0.12″ (Sobral, 4-inch lens) and 1.61″ ± 0.30″ (Príncipe), against Einstein's 1.75″ and the 'Newtonian' 0.87″. The report made general relativity famous.",
+      "prerequisites": [
+        "einstein-1911-light-deflection",
+        "einstein-1916-general-relativity"
+      ],
+      "estimatedMinutes": 30,
+      "difficulty": 1,
+      "tags": [
+        "general-relativity",
+        "light-deflection",
+        "experiment"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/dyson-eddington-davidson-1920-deflection.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Philosophical Transactions of the Royal Society A",
+          "url": "https://doi.org/10.1098/rsta.1920.0009",
+          "edition": "220 (1920), 291–333"
+        },
+        "attribution": "Paraphrase only; original is US public domain.",
+        "notes": "Left column is our paraphrase; no verbatim text hosted yet.",
+        "scope": "paraphrase"
+      },
+      "copyrightException": "Public domain in the US; a checked verbatim transcription (or public-domain translation) is not yet available here, so the left column is our paraphrase until one replaces it.",
+      "blockCount": 5
+    },
+    {
+      "id": "chandrasekhar-1931-maximum-mass",
+      "title": "The Maximum Mass of Ideal White Dwarfs",
+      "originalTitle": "The Maximum Mass of Ideal White Dwarfs",
+      "authors": [
+        "Subrahmanyan Chandrasekhar"
+      ],
+      "year": 1931,
+      "citation": "Astrophysical Journal 74 (1931), 81–82",
+      "language": "en",
+      "tier": 2,
+      "overview": "Chandrasekhar shows that when white-dwarf electrons become relativistic the star is a polytrope of index 3, whose mass is fixed by fundamental constants: 0.91 solar masses for the composition he assumed (about 1.4 for μₑ = 2). Ideal white dwarfs cannot exceed it.",
+      "prerequisites": [
+        "fermi-1926-statistics"
+      ],
+      "estimatedMinutes": 20,
+      "difficulty": 2,
+      "tags": [
+        "astrophysics",
+        "white-dwarfs",
+        "degeneracy"
+      ],
+      "status": "complete",
+      "textMode": "paraphrase",
+      "file": "papers/chandrasekhar-1931-maximum-mass.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Astrophysical Journal (publisher)",
+          "url": "https://doi.org/10.1086/143324",
+          "edition": "74 (1931), 81–82"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright; read it alongside.",
+        "notes": "Published after the US public-domain cutoff. Left column is our paraphrase; no verbatim text hosted.",
+        "scope": "paraphrase"
+      },
+      "blockCount": 6
+    },
+    {
+      "id": "lemaitre-1931-beginning",
+      "title": "The Beginning of the World from the Point of View of Quantum Theory",
+      "originalTitle": "The Beginning of the World from the Point of View of Quantum Theory",
+      "authors": [
+        "Georges Lemaître"
+      ],
+      "year": 1931,
+      "citation": "Nature 127 (1931), 706",
+      "language": "en",
+      "tier": 2,
+      "overview": "Answering Eddington, Lemaître argues that quantum thermodynamics points back to a universe that began as a single quantum, before space and time had meaning: a 'unique atom' that split by a super-radioactive process. The first statement of a big-bang origin.",
+      "prerequisites": [
+        "lemaitre-1927-universe"
+      ],
+      "estimatedMinutes": 15,
+      "difficulty": 1,
+      "tags": [
+        "cosmology",
+        "big-bang"
+      ],
+      "status": "complete",
+      "textMode": "paraphrase",
+      "file": "papers/lemaitre-1931-beginning.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Nature (publisher)",
+          "url": "https://doi.org/10.1038/127706b0",
+          "edition": "127 (1931), 706"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright; read it alongside.",
+        "notes": "Published after the US public-domain cutoff. Left column is our paraphrase; no verbatim text hosted.",
+        "scope": "paraphrase"
+      },
+      "blockCount": 6
+    },
+    {
+      "id": "zwicky-1933-redshift",
+      "title": "The Redshift of Extragalactic Nebulae",
+      "originalTitle": "Die Rotverschiebung von extragalaktischen Nebeln",
+      "authors": [
+        "Fritz Zwicky"
+      ],
+      "year": 1933,
+      "citation": "Helvetica Physica Acta 6 (1933), 110–127",
+      "language": "de",
+      "tier": 2,
+      "overview": "Reviewing the nebular redshifts, Zwicky applies the virial theorem to the Coma cluster: its galaxies move about ten times too fast to be held by their visible mass, so 'dark matter' must outweigh luminous matter several hundredfold. The first dynamical argument for dark matter.",
+      "prerequisites": [
+        "hubble-1929-nebulae"
+      ],
+      "estimatedMinutes": 25,
+      "difficulty": 2,
+      "tags": [
+        "cosmology",
+        "dark-matter",
+        "clusters"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/zwicky-1933-redshift.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Helvetica Physica Acta (translation via NED)",
+          "url": "https://ned.ipac.caltech.edu/level5/March17/Zwicky/Zwicky_contents.html",
+          "edition": "6 (1933), 110–127"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright; read it alongside.",
+        "notes": "Published after the US public-domain cutoff. Left column is our paraphrase; no verbatim text hosted.",
+        "scope": "paraphrase"
+      },
+      "blockCount": 5
+    },
+    {
+      "id": "rutherford-soddy-1902-radioactivity",
+      "title": "The Cause and Nature of Radioactivity, Part I",
+      "originalTitle": "The Cause and Nature of Radioactivity.—Part I",
+      "authors": [
+        "Ernest Rutherford",
+        "Frederick Soddy"
+      ],
+      "year": 1902,
+      "citation": "Philosophical Magazine (6) 4 (1902), 370–396",
+      "language": "en",
+      "tier": 2,
+      "overview": "Separating 'thorium X' from thorium, Rutherford and Soddy find that it loses activity exponentially (half in about four days) while the thorium regains activity at the same rate. Radioactivity, they conclude, accompanies the spontaneous transformation of one kind of atom into another.",
+      "prerequisites": [
+        "curie-curie-1898-polonium"
+      ],
+      "estimatedMinutes": 30,
+      "difficulty": 1,
+      "tags": [
+        "radioactivity",
+        "nuclear",
+        "decay-law"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/rutherford-soddy-1902-radioactivity.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Philosophical Magazine (text via Classic Chemistry, Le Moyne College)",
+          "url": "https://web.lemoyne.edu/GIUNTA/ruthsod.html",
+          "edition": "(6) 4 (1902), 370–396"
+        },
+        "attribution": "Paraphrase only; original is US public domain.",
+        "notes": "Left column is our paraphrase; no verbatim text hosted yet.",
+        "scope": "paraphrase"
+      },
+      "copyrightException": "Public domain in the US; a checked verbatim transcription (or public-domain translation) is not yet available here, so the left column is our paraphrase until one replaces it.",
+      "blockCount": 5
+    },
+    {
+      "id": "geiger-marsden-1909-reflection",
+      "title": "On a Diffuse Reflection of the α-Particles",
+      "originalTitle": "On a Diffuse Reflection of the α-Particles",
+      "authors": [
+        "Hans Geiger",
+        "Ernest Marsden"
+      ],
+      "year": 1909,
+      "citation": "Proceedings of the Royal Society of London A 82 (1909), 495–500",
+      "language": "en",
+      "tier": 2,
+      "overview": "Geiger and Marsden find that about one α particle in 8000 striking platinum bounces back, more for heavier metals, from within a thin layer of the material. The forces this implies led Rutherford to the nuclear atom.",
+      "prerequisites": [
+        "thomson-1897-cathode-rays"
+      ],
+      "estimatedMinutes": 15,
+      "difficulty": 1,
+      "tags": [
+        "nuclear",
+        "scattering",
+        "experiment"
+      ],
+      "status": "complete",
+      "textMode": "paraphrase",
+      "file": "papers/geiger-marsden-1909-reflection.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Proceedings of the Royal Society A",
+          "url": "https://doi.org/10.1098/rspa.1909.0054",
+          "edition": "82 (1909), 495–500"
+        },
+        "attribution": "Paraphrase only; original is US public domain.",
+        "notes": "Left column is our paraphrase; the paper's counting tables are summarized, not reproduced.",
+        "scope": "paraphrase"
+      },
+      "copyrightException": "Public domain in the US; a checked verbatim transcription (or public-domain translation) is not yet available here, so the left column is our paraphrase until one replaces it.",
+      "blockCount": 6
+    },
+    {
+      "id": "rutherford-1919-nitrogen",
+      "title": "Collision of α Particles with Light Atoms. IV. An Anomalous Effect in Nitrogen",
+      "originalTitle": "Collision of α Particles with Light Atoms. IV. An Anomalous Effect in Nitrogen",
+      "authors": [
+        "Ernest Rutherford"
+      ],
+      "year": 1919,
+      "citation": "Philosophical Magazine (6) 37 (1919), 581–587",
+      "language": "en",
+      "tier": 2,
+      "overview": "α particles passing through nitrogen knock out fast hydrogen nuclei, which are absent with oxygen or CO₂. Rutherford concludes that the nitrogen nucleus has been disintegrated and that hydrogen nuclei are among its constituents: the first artificial nuclear reaction and the discovery of the proton.",
+      "prerequisites": [
+        "rutherford-1911-scattering"
+      ],
+      "estimatedMinutes": 20,
+      "difficulty": 1,
+      "tags": [
+        "nuclear",
+        "transmutation",
+        "proton"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/rutherford-1919-nitrogen.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Philosophical Magazine (text via Classic Chemistry, Le Moyne College)",
+          "url": "https://web.lemoyne.edu/GIUNTA/RUTHERFORD.HTML",
+          "edition": "(6) 37 (1919), 581–587"
+        },
+        "attribution": "Paraphrase only; original is US public domain.",
+        "notes": "Left column is our paraphrase; no verbatim text hosted yet.",
+        "scope": "paraphrase"
+      },
+      "copyrightException": "Public domain in the US; a checked verbatim transcription (or public-domain translation) is not yet available here, so the left column is our paraphrase until one replaces it.",
+      "blockCount": 5
+    },
+    {
+      "id": "einstein-1925-ideal-gas",
+      "title": "Quantum Theory of the Monatomic Ideal Gas, Second Paper",
+      "originalTitle": "Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "year": 1925,
+      "citation": "Sitzungsberichte der Preußischen Akademie der Wissenschaften, Phys.-math. Klasse (1925), 3–14",
+      "language": "de",
+      "tier": 2,
+      "overview": "Applying Bose's counting to atoms, Einstein finds that below a critical temperature an ideal gas 'condenses' into its lowest quantum state without any attraction: Bose–Einstein condensation. Its density fluctuations show both particle and wave terms, which he links to de Broglie's matter waves.",
+      "prerequisites": [
+        "bose-1924-statistics"
+      ],
+      "estimatedMinutes": 30,
+      "difficulty": 2,
+      "tags": [
+        "statistical-mechanics",
+        "quantum-statistics",
+        "bose-einstein"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/einstein-1925-ideal-gas.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Sitzungsberichte der Preußischen Akademie der Wissenschaften (offprint scan, Carnegie Mellon University Libraries)",
+          "url": "https://iiif.library.cmu.edu/file/Posner_530.12_E35Q/Posner_530.12_E35Q.pdf",
+          "edition": "Phys.-math. Klasse (1925), 3–14; presented 8 January 1925"
+        },
+        "attribution": "Paraphrase only; original is US public domain.",
+        "notes": "Left column is our paraphrase; no verbatim text hosted yet.",
+        "scope": "paraphrase"
+      },
+      "copyrightException": "Public domain in the US; a checked verbatim transcription (or public-domain translation) is not yet available here, so the left column is our paraphrase until one replaces it.",
+      "blockCount": 5
+    },
+    {
+      "id": "meissner-ochsenfeld-1933",
+      "title": "A New Effect at the Onset of Superconductivity",
+      "originalTitle": "Ein neuer Effekt bei Eintritt der Supraleitfähigkeit",
+      "authors": [
+        "Walther Meissner",
+        "Robert Ochsenfeld"
+      ],
+      "year": 1933,
+      "citation": "Die Naturwissenschaften 21 (1933), 787–788",
+      "language": "de",
+      "tier": 2,
+      "overview": "Measuring the field around tin and lead cylinders as they become superconducting, Meissner and Ochsenfeld find that the metal expels magnetic flux, as if its permeability were zero. A superconductor is not just a perfect conductor but a perfect diamagnet: a new state of matter.",
+      "prerequisites": [
+        "kamerlingh-onnes-1911-superconductivity"
+      ],
+      "estimatedMinutes": 15,
+      "difficulty": 1,
+      "tags": [
+        "condensed-matter",
+        "superconductivity",
+        "low-temperature"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/meissner-ochsenfeld-1933.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Die Naturwissenschaften (publisher)",
+          "url": "https://doi.org/10.1007/BF01504252",
+          "edition": "21 (1933), 787–788"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright; read it alongside.",
+        "notes": "Published after the US public-domain cutoff. Left column is our paraphrase; no verbatim text hosted.",
+        "scope": "paraphrase"
+      },
+      "blockCount": 4
+    },
+    {
+      "id": "clausius-1865-entropy",
+      "title": "On Several Convenient Forms of the Fundamental Equations of the Mechanical Theory of Heat",
+      "originalTitle": "Ueber verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie",
+      "authors": [
+        "Rudolf Clausius"
+      ],
+      "year": 1865,
+      "citation": "Annalen der Physik und Chemie 125 (1865), 353–400",
+      "language": "de",
+      "tier": 2,
+      "overview": "Clausius writes the second law as the vanishing of ∮dQ/T for reversible cycles, so that dQ/T is the differential of a state function, which he names 'entropy'. He ends with the two laws of the universe: its energy is constant and its entropy tends to a maximum.",
+      "prerequisites": [],
+      "estimatedMinutes": 25,
+      "difficulty": 1,
+      "tags": [
+        "thermodynamics",
+        "entropy",
+        "second-law"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/clausius-1865-entropy.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Clausius, The Mechanical Theory of Heat, ed. T. Archer Hirst (London: Van Voorst, 1867), Ninth Memoir",
+          "url": "https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Clauius%20The_Mechanical_Theory_of_Heat%201867.pdf",
+          "edition": "Annalen der Physik und Chemie 125 (1865), 353–400; English 1867"
+        },
+        "attribution": "Paraphrase only; original is US public domain.",
+        "notes": "Left column is our paraphrase; no verbatim text hosted yet.",
+        "scope": "paraphrase"
+      },
+      "copyrightException": "Public domain in the US; a checked verbatim transcription (or public-domain translation) is not yet available here, so the left column is our paraphrase until one replaces it.",
+      "blockCount": 4
+    },
+    {
+      "id": "dirac-1927-radiation",
+      "title": "The Quantum Theory of the Emission and Absorption of Radiation",
+      "originalTitle": "The Quantum Theory of the Emission and Absorption of Radiation",
+      "authors": [
+        "P. A. M. Dirac"
+      ],
+      "year": 1927,
+      "citation": "Proceedings of the Royal Society of London A 114 (1927), 243–265",
+      "language": "en",
+      "tier": 2,
+      "overview": "Dirac quantizes the radiation field: treating the amplitudes of a many-boson wave as operators that create and destroy quanta, he derives Einstein's spontaneous and stimulated emission coefficients from first principles and shows the quantum and wave pictures of light are one theory. The founding paper of quantum electrodynamics.",
+      "prerequisites": [
+        "einstein-1917-radiation",
+        "dirac-1925-fundamental-equations"
+      ],
+      "estimatedMinutes": 40,
+      "difficulty": 3,
+      "tags": [
+        "quantum-field-theory",
+        "qed",
+        "radiation"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/dirac-1927-radiation.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Proceedings of the Royal Society A",
+          "url": "https://doi.org/10.1098/rspa.1927.0039",
+          "edition": "114 (1927), 243–265"
+        },
+        "attribution": "Paraphrase only; original is US public domain.",
+        "notes": "Left column is our paraphrase; no verbatim text hosted yet.",
+        "scope": "paraphrase"
+      },
+      "copyrightException": "Public domain in the US; a checked verbatim transcription (or public-domain translation) is not yet available here, so the left column is our paraphrase until one replaces it.",
+      "blockCount": 5
+    },
+    {
+      "id": "thomson-1928-electron-diffraction",
+      "title": "Experiments on the Diffraction of Cathode Rays",
+      "originalTitle": "Experiments on the Diffraction of Cathode Rays",
+      "authors": [
+        "George Paget Thomson"
+      ],
+      "year": 1928,
+      "citation": "Proceedings of the Royal Society of London A 117 (1928), 600–609",
+      "language": "en",
+      "tier": 3,
+      "overview": "Firing fast electrons through thin films of gold, aluminium and celluloid, G. P. Thomson photographs diffraction rings whose size scales inversely with momentum and matches the known crystal lattices, confirming de Broglie's wavelength independently of Davisson and Germer.",
+      "prerequisites": [
+        "de-broglie-1924-waves"
+      ],
+      "estimatedMinutes": 20,
+      "difficulty": 1,
+      "tags": [
+        "quantum",
+        "matter-waves",
+        "experiment"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/thomson-1928-electron-diffraction.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Proceedings of the Royal Society A",
+          "url": "https://doi.org/10.1098/rspa.1928.0022",
+          "edition": "117 (1928), 600–609"
+        },
+        "attribution": "Paraphrase only; original is US public domain.",
+        "notes": "Left column is our paraphrase; no verbatim text hosted yet.",
+        "scope": "paraphrase"
+      },
+      "copyrightException": "Public domain in the US; a checked verbatim transcription (or public-domain translation) is not yet available here, so the left column is our paraphrase until one replaces it.",
+      "blockCount": 4
+    },
+    {
+      "id": "dirac-1930-electrons-protons",
+      "title": "A Theory of Electrons and Protons",
+      "originalTitle": "A Theory of Electrons and Protons",
+      "authors": [
+        "P. A. M. Dirac"
+      ],
+      "year": 1930,
+      "citation": "Proceedings of the Royal Society of London A 126 (1930), 360–365",
+      "language": "en",
+      "tier": 2,
+      "overview": "To rescue his electron equation from its negative energies, Dirac proposes that the vacuum is a filled 'sea' of negative-energy electrons. A hole in it behaves as a positive particle, which he takes to be the proton. Within two years the hole became the positron: the first prediction of antimatter.",
+      "prerequisites": [
+        "dirac-1928-electron",
+        "pauli-1925-exclusion"
+      ],
+      "estimatedMinutes": 25,
+      "difficulty": 2,
+      "tags": [
+        "quantum-field-theory",
+        "antimatter",
+        "dirac-equation"
+      ],
+      "status": "complete",
+      "textMode": "paraphrase",
+      "file": "papers/dirac-1930-electrons-protons.json",
+      "license": {
+        "originalStatus": "public-domain",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Proceedings of the Royal Society A",
+          "url": "https://doi.org/10.1098/rspa.1930.0013",
+          "edition": "126 (1930), 360–365"
+        },
+        "attribution": "Paraphrase only; original is US public domain.",
+        "notes": "Left column is our paraphrase; no verbatim text hosted yet.",
+        "scope": "paraphrase"
+      },
+      "copyrightException": "Public domain in the US; a checked verbatim transcription (or public-domain translation) is not yet available here, so the left column is our paraphrase until one replaces it.",
+      "blockCount": 6
+    },
+    {
+      "id": "bohr-1935-reply-to-epr",
+      "title": "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete? (Bohr's reply)",
+      "originalTitle": "Can Quantum-Mechanical Description of Physical Reality be Considered Complete?",
+      "authors": [
+        "Niels Bohr"
+      ],
+      "year": 1935,
+      "citation": "Physical Review 48 (1935), 696–702",
+      "language": "en",
+      "tier": 2,
+      "overview": "Bohr answers EPR: their criterion of reality is ambiguous, because a measurement on one particle, though it does not disturb the other mechanically, changes the conditions that define what can be predicted about it. With complementarity, he argues, quantum mechanics is as complete as any description can be.",
+      "prerequisites": [
+        "epr-1935",
+        "heisenberg-1927-uncertainty"
+      ],
+      "estimatedMinutes": 30,
+      "difficulty": 2,
+      "tags": [
+        "quantum-foundations",
+        "complementarity",
+        "epr"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/bohr-1935-reply-to-epr.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Physical Review (publisher)",
+          "url": "https://doi.org/10.1103/PhysRev.48.696",
+          "edition": "48 (1935), 696–702"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright; read it alongside.",
+        "notes": "Published after the US public-domain cutoff. Left column is our paraphrase; no verbatim text hosted.",
+        "scope": "paraphrase"
+      },
+      "blockCount": 5
+    },
+    {
+      "id": "schrodinger-1935-present-situation",
+      "title": "The Present Situation in Quantum Mechanics",
+      "originalTitle": "Die gegenwärtige Situation in der Quantenmechanik",
+      "authors": [
+        "Erwin Schrödinger"
+      ],
+      "year": 1935,
+      "citation": "Die Naturwissenschaften 23 (1935), 807–812, 823–828, 844–849",
+      "language": "de",
+      "tier": 2,
+      "overview": "Schrödinger's survey of quantum mechanics after EPR: the ψ-function as a 'catalogue of expectations', the cat whose fate is tied to a radioactive atom, and 'entanglement', a word he introduces for the way best knowledge of a whole need not include best knowledge of its parts.",
+      "prerequisites": [
+        "epr-1935",
+        "schrodinger-1926-eigenvalues"
+      ],
+      "estimatedMinutes": 35,
+      "difficulty": 2,
+      "tags": [
+        "quantum-foundations",
+        "entanglement",
+        "measurement-problem"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/schrodinger-1935-present-situation.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Die Naturwissenschaften (publisher)",
+          "url": "https://doi.org/10.1007/BF01491891",
+          "edition": "23 (1935), 807–812, 823–828, 844–849"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright; read it alongside.",
+        "notes": "Published after the US public-domain cutoff. Left column is our paraphrase; no verbatim text hosted.",
+        "scope": "paraphrase"
+      },
+      "blockCount": 5
+    },
+    {
+      "id": "neddermeyer-anderson-1937-mesotron",
+      "title": "Note on the Nature of Cosmic-Ray Particles",
+      "originalTitle": "Note on the Nature of Cosmic-Ray Particles",
+      "authors": [
+        "Seth H. Neddermeyer",
+        "Carl D. Anderson"
+      ],
+      "year": 1937,
+      "citation": "Physical Review 51 (1937), 884–886",
+      "language": "en",
+      "tier": 3,
+      "overview": "Cloud-chamber tracks crossing a platinum plate show cosmic-ray particles that lose too little energy to be electrons and ionize too little to be protons: particles of unit charge and intermediate mass. The discovery of the muon.",
+      "prerequisites": [
+        "anderson-1933-positron",
+        "yukawa-1935-meson"
+      ],
+      "estimatedMinutes": 15,
+      "difficulty": 1,
+      "tags": [
+        "particle-physics",
+        "cosmic-rays",
+        "muon"
+      ],
+      "status": "partial",
+      "textMode": "paraphrase",
+      "file": "papers/neddermeyer-anderson-1937-mesotron.json",
+      "license": {
+        "originalStatus": "in-copyright",
+        "hostedText": "paraphrase",
+        "source": {
+          "name": "Physical Review (publisher)",
+          "url": "https://doi.org/10.1103/PhysRev.51.884",
+          "edition": "51 (1937), 884–886"
+        },
+        "attribution": "Paraphrase only. Original may still be in US copyright; read it alongside.",
+        "notes": "Published after the US public-domain cutoff. Left column is our paraphrase; no verbatim text hosted.",
+        "scope": "paraphrase"
+      },
+      "blockCount": 5
     }
   ]
 }

@@ -1,0 +1,98 @@
+{
+  "id": "dirac-1927-radiation",
+  "title": "The Quantum Theory of the Emission and Absorption of Radiation",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original (US public domain): [https://doi.org/10.1098/rspa.1927.0039](https://doi.org/10.1098/rspa.1927.0039). A checked transcription will replace this paraphrase when one is made.",
+  "missing": "The perturbation-theory calculations, the treatment of the interaction energy and the detailed derivations are summarized, not followed step by step.",
+  "sections": [
+    {
+      "id": "radiation",
+      "heading": "The quantum theory of the emission and absorption of radiation",
+      "intro": "Communicated by Niels Bohr and received by the Royal Society on 2 February 1927, written in Copenhagen.",
+      "blocks": [
+        {
+          "id": "aim",
+          "label": "Introduction",
+          "left": [
+            "The new quantum mechanics has so far said little about radiation itself. Dirac aims to treat the emission of radiation and the reaction of the radiation field on the emitting atom, using dynamics that is not strictly relativistic. His route: describe light as an assembly of light quanta obeying the Einstein–Bose statistics, and show that this is equivalent to treating the field's wave amplitudes as quantum variables."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Einstein's 1917 paper (on this site) had introduced the A and B coefficients for spontaneous and stimulated emission, but their ratio came from requiring agreement with Planck's law, not from a dynamical theory. Born, Heisenberg and Jordan (1925) had quantized a field's fluctuations; nobody had coupled a quantized field to an atom."
+            }
+          ]
+        },
+        {
+          "id": "second-quantization",
+          "label": "Many bosons",
+          "left": [
+            "Take the Schrödinger wave of a system of many identical bosons and expand it in stationary states, with amplitudes $b_r$. Dirac treats these amplitudes themselves as non-commuting quantum variables, with $b_rb_r^*-b_r^*b_r=1$. Then $N_r=b_r^*b_r$ is the number of particles in state $r$, and $b_r$, $b_r^*$ change that number by one, with matrix elements that involve $\\sqrt{N_r}$ and $\\sqrt{N_r+1}$."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In today's notation $b_r\\to a_r$, $b_r^*\\to a_r^\\dagger$: $[a_r,a_s^\\dagger]=\\delta_{rs}$, $a_r^\\dagger|N_r\\rangle=\\sqrt{N_r+1}\\,|N_r+1\\rangle$, $a_r|N_r\\rangle=\\sqrt{N_r}\\,|N_r-1\\rangle$. This 'second quantization' is the language of every quantum field theory."
+            },
+            {
+              "type": "derivation",
+              "title": "Where √(N+1) comes from",
+              "body": "$N=a^\\dagger a$ and $[a,a^\\dagger]=1$ give $[N,a^\\dagger]=a^\\dagger$, so $a^\\dagger$ raises $N$ by one. Normalization then fixes $\\|a^\\dagger|N\\rangle\\|^2=\\langle N|aa^\\dagger|N\\rangle=N+1$."
+            }
+          ]
+        },
+        {
+          "id": "zero-state",
+          "label": "Light quanta",
+          "left": [
+            "For light, quanta are created and destroyed, while the formalism so far keeps their number fixed. Dirac's device: a 'zero state' of zero energy and momentum holding an infinite number of quanta. Emission is a jump of a quantum out of the zero state into state $r$; absorption is the reverse. Quanta in the zero state are unobservable."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "It is a trick for using a fixed-number formalism for a variable number of particles; the field-oscillator picture below makes it unnecessary."
+            }
+          ]
+        },
+        {
+          "id": "einstein-coefficients",
+          "label": "Emission and absorption",
+          "left": [
+            "With an interaction term between the atom and the field, the probability of emission into a given mode is proportional to $N_r+1$ and that of absorption to $N_r$. The extra 1 is spontaneous emission. Einstein's A and B coefficients follow, with exactly the ratio Einstein had required, now derived rather than assumed."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "The coefficient ratio",
+              "body": "Emission rate into mode $r$ $\\propto N_r+1$: stimulated ($N_r$) plus spontaneous (1). Summing the spontaneous part over the $8\\pi\\nu^2\\,\\mathrm d\\nu\\,V/c^3$ modes and comparing with the stimulated part per unit energy density gives $A/B=8\\pi h\\nu^3/c^3$."
+            },
+            {
+              "type": "check",
+              "body": "For an atom in thermal radiation at the Sun's surface temperature (5800 K), how does stimulated emission at 500 nm compare with spontaneous emission?",
+              "answer": "The ratio is the mean occupation $\\bar N=1/(e^{h\\nu/kT}-1)$. With $h\\nu/kT\\approx4.96$, $\\bar N\\approx0.007$: spontaneous emission dominates by over a hundred to one. Lasers work by making $N_r$ huge in one mode."
+            }
+          ]
+        },
+        {
+          "id": "oscillators",
+          "label": "Oscillators",
+          "left": [
+            "Dirac then shows that the same results follow if the radiation field is described as a set of harmonic oscillators, one per mode, whose energy and phase are quantized canonical variables. The light-quantum picture and the wave picture of radiation are two descriptions of one theory."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "What it began",
+              "body": "This is the birth of quantum electrodynamics. Weisskopf and Wigner (1930) derived natural line widths from it; Heisenberg and Pauli (1929) and Fermi (1932) extended it to the full field; its infinities were tamed only in the late 1940s."
+            },
+            {
+              "type": "context",
+              "body": "A companion paper the same year treated the scattering of light (dispersion) by the same method."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

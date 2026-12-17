@@ -1,0 +1,136 @@
+{
+  "id": "leavitt-1912-periods",
+  "title": "Periods of 25 Variable Stars in the Small Magellanic Cloud",
+  "textMode": "paraphrase",
+  "status": "complete",
+  "readerNote": "Original (US public domain): [https://ui.adsabs.harvard.edu/abs/1912HarCi.173....1L](https://ui.adsabs.harvard.edu/abs/1912HarCi.173....1L). A checked transcription will replace this paraphrase when one is made. The one sentence in quotation marks is Leavitt's own (public domain); the table is her data as printed.",
+  "sections": [
+    {
+      "id": "circular",
+      "heading": "Periods of 25 Variable Stars in the Small Magellanic Cloud",
+      "intro": "Harvard College Observatory Circular 173, dated 3 March 1912: three pages, one table and two small diagrams. Edward C. Pickering signs it; the opening line says the statement was prepared by Henrietta Swan Leavitt.",
+      "blocks": [
+        {
+          "id": "earlier-hint",
+          "label": "¶1",
+          "left": [
+            "In her 1908 catalogue of 1777 variable stars in the two Magellanic Clouds (Harvard Annals 60, No. 4), Leavitt had already remarked that among the variables of the Small Cloud whose periods she could determine, the brighter ones had the longer periods. At the time the sample seemed too small to justify a general law. Periods found since then for further stars, she now reports, follow the same rule."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Who, where, how",
+              "body": "Leavitt worked as one of the Harvard 'computers', measuring stars on glass photographic plates. The Magellanic Cloud plates came from the 24-inch Bruce telescope at Harvard's southern station in Arequipa, Peru. Finding a variable meant comparing plates taken on different nights; finding its period meant estimating its brightness on dozens of plates and folding the times."
+            },
+            {
+              "type": "why",
+              "body": "The 1908 remark is the seed. The circular turns a hint from 16 stars into a law that holds across a hundredfold range of period, and it says plainly what the law could be used for."
+            }
+          ]
+        },
+        {
+          "id": "table",
+          "label": "Table",
+          "left": [
+            "The table lists the 25 variables by Harvard number with their brightness at maximum and at minimum, on a provisional photographic magnitude scale, and their periods in days, from about $1\\frac14$ days to 127 days:",
+            "$$\\begin{array}{rccr|rccr}\\text{H.V.}&\\text{Max.}&\\text{Min.}&\\text{Period (d)}&\\text{H.V.}&\\text{Max.}&\\text{Min.}&\\text{Period (d)}\\\\ \\hline 1505 & 14.8 & 16.1 & 1.25336 & 1400 & 14.1 & 14.8 & 6.650 \\\\ 1436 & 14.8 & 16.4 & 1.6637 & 1355 & 14.0 & 14.8 & 7.483 \\\\ 1446 & 14.8 & 16.4 & 1.762 & 1374 & 13.9 & 15.2 & 8.397 \\\\ 1506 & 15.1 & 16.3 & 1.87502 & 818 & 13.6 & 14.7 & 10.336 \\\\ 1413 & 14.7 & 15.6 & 2.17352 & 1610 & 13.4 & 14.6 & 11.645 \\\\ 1460 & 14.4 & 15.7 & 2.913 & 1365 & 13.8 & 14.8 & 12.417 \\\\ 1422 & 14.7 & 15.9 & 3.501 & 1351 & 13.4 & 14.4 & 13.08 \\\\ 842 & 14.6 & 16.1 & 4.2897 & 827 & 13.4 & 14.3 & 13.47 \\\\ 1425 & 14.3 & 15.3 & 4.547 & 822 & 13.0 & 14.6 & 16.75 \\\\ 1742 & 14.3 & 15.5 & 4.9866 & 823 & 12.2 & 14.1 & 31.94 \\\\ 1646 & 14.4 & 15.4 & 5.311 & 824 & 11.4 & 12.8 & 65.8 \\\\ 1649 & 14.3 & 15.2 & 5.323 & 821 & 11.2 & 12.1 & 127 \\\\ 1492 & 13.8 & 14.8 & 6.2926 &  &  &  & \\end{array}$$"
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Photographic magnitude $m$: brightness on blue-sensitive plates, on a logarithmic scale where 5 magnitudes is a factor 100 in flux and *larger* numbers are *fainter*: $m_1-m_2=-2.5\\log_{10}(F_1/F_2)$. Leavitt's magnitudes were on a provisional scale later revised, which shifts the zero point and compresses or stretches the range a little."
+            },
+            {
+              "type": "context",
+              "title": "How good was her table?",
+              "body": "A 2025 re-examination matched all 25 stars to the OGLE survey (arXiv:2502.17438). Leavitt's periods agree with modern ones to a fraction of a per cent for almost every star; the largest differences are HV 1446 (1.762 d against OGLE's 1.872 d) and the 127-day HV 821 (128.2 d). The same study finds the slope of her original relation, using the mean of maximum and minimum, to be about −2.0 magnitudes per decade of period."
+            }
+          ]
+        },
+        {
+          "id": "straight-line",
+          "label": "¶2",
+          "left": [
+            "She plotted the maxima and the minima against period, first on an ordinary scale and then against the logarithm of the period. On the logarithmic plot, she wrote, \"a straight line can readily be drawn among each of the two series of points corresponding to maxima and minima\": there is a simple relation between how bright these variables are and how long they take to vary. Her measure of the slope: the logarithm of the period increases by about 0.48 for each magnitude of brightness."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "From her slope to ours",
+              "body": "A straight line on her second diagram means $m = a - b\\log_{10}P$. 'log P up 0.48 per magnitude' is $b\\approx 1/0.48\\approx 2.1$ magnitudes per factor of ten in period. Fitting her table by least squares gives $b=2.02\\pm0.11$ at maximum and $2.05\\pm0.12$ at minimum: the two lines are nearly parallel, so the light amplitude hardly depends on period."
+            },
+            {
+              "type": "check",
+              "body": "Two Cepheids in the Small Cloud have periods of 3 and 30 days. Using Leavitt's slope, about how many times more light does the longer-period star send us?",
+              "answer": "Ten times the period is about 2.1 magnitudes brighter, and 2.1 magnitudes is a flux ratio of $10^{0.4\\times2.1}\\approx 6.9$. So roughly seven times more light."
+            }
+          ],
+          "figure": {
+            "src": "figures/leavitt-1912-fig1.svg",
+            "alt": "Photographic magnitude against period on a logarithmic scale for Leavitt's 25 stars, with maxima as filled circles and minima as open circles. Both sets fall on nearly parallel straight lines, brighter at longer periods, with fitted slopes of −2.02 and −2.05 magnitudes per decade.",
+            "caption": "Leavitt's table, plotted as in her second diagram: magnitude at maximum (filled) and minimum (open) against period on a log scale, with least-squares lines. Brighter is up. Drawn for this site from the table above."
+          }
+        },
+        {
+          "id": "same-distance",
+          "label": "¶3",
+          "left": [
+            "Because the variables are probably all at nearly the same distance from us, Leavitt argues, their periods are apparently tied to how much light they actually emit, which in turn would depend on their mass, density and surface brightness. A star's apparent brightness in the Cloud is, up to a common offset, its true brightness."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "This is the logical step that makes the paper famous. In the Milky Way a faint star might be weak or merely far away. In a distant compact cloud all stars share one distance, so apparent magnitude differs from absolute magnitude by one constant, the distance modulus $m-M=5\\log_{10}(d/10\\,\\mathrm{pc})$."
+            },
+            {
+              "type": "derivation",
+              "title": "Is 'same distance' good enough?",
+              "body": "The Small Cloud is about 60 kpc away and a few kpc deep. A depth of $\\pm3$ kpc changes $5\\log_{10}d$ by only about $\\pm0.1$ mag, small beside the 4-magnitude spread of her stars. Her assumption was sound."
+            }
+          ]
+        },
+        {
+          "id": "calibration-hope",
+          "label": "¶4",
+          "left": [
+            "She ends by hoping that the parallaxes of some variables of this kind can be measured. Then the law, now known only in apparent magnitudes, could be given an absolute scale."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "What the hope became",
+              "body": "Hertzsprung (1913) calibrated it from the statistical parallaxes of nearby Milky Way Cepheids and so estimated the first distance to the Small Cloud. Shapley used it to map the globular clusters (1918). Hubble's discovery of Cepheids in the Andromeda nebula (1925) showed spiral nebulae are galaxies, and his 1929 velocity–distance relation rests partly on the same distances. Baade's 1952 recognition of two kinds of Cepheid doubled the scale."
+            },
+            {
+              "type": "forward",
+              "body": "Today Cepheids calibrated by Gaia parallaxes anchor the distance ladder that gives the local Hubble constant. The 'Leavitt law' is steeper and tighter in the near-infrared, where dust and temperature matter less."
+            },
+            {
+              "type": "check",
+              "body": "Why does the calibration need only *one* nearby Cepheid of known distance, in principle?",
+              "answer": "The slope is set by the Small Cloud stars alone. One star of known distance fixes the zero point $a$ in $M=a-b\\log P$; after that any Cepheid's period gives its absolute magnitude, and comparing with its apparent magnitude gives its distance. In practice many stars are needed because each has scatter and reddening."
+            }
+          ]
+        },
+        {
+          "id": "periods-and-light",
+          "label": "¶5",
+          "left": [
+            "Read with the table, the circular's claim is modest and exact: for these stars, period is a guide to light output. Leavitt does not offer a physical mechanism; she notes only the factors (mass, density, surface brightness) that must lie behind the relation."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Why it works",
+              "body": "The mechanism came later. Eddington's work around 1917–1926 explained Cepheids as radially pulsating stars, and the pulsation period scales roughly as $P\\propto 1/\\sqrt{G\\bar\\rho}$. Bigger, more luminous Cepheids are less dense, so they pulse more slowly: a period–mean-density relation that becomes a period–luminosity relation."
+            },
+            {
+              "type": "derivation",
+              "body": "With $P\\propto\\bar\\rho^{-1/2}\\propto (R^3/M)^{1/2}$ and $L\\propto R^2T^4$ at nearly fixed temperature, $L$ rises steeply with $R$, and $P$ rises with $R$ too. Eliminating $R$ gives $\\log L\\approx \\text{const}+ \\text{slope}\\times\\log P$, a straight line on Leavitt's second diagram."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
