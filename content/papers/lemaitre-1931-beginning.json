@@ -1,0 +1,114 @@
+{
+  "id": "lemaitre-1931-beginning",
+  "title": "The Beginning of the World from the Point of View of Quantum Theory",
+  "textMode": "paraphrase",
+  "status": "complete",
+  "readerNote": "Original: [https://doi.org/10.1038/127706b0](https://doi.org/10.1038/127706b0). Published in 1931, so it enters the US public domain on 1 January 2027; this paraphrase can then be replaced by the text.",
+  "sections": [
+    {
+      "id": "letter",
+      "heading": "The Beginning of the World from the Point of View of Quantum Theory",
+      "intro": "A letter of fewer than 500 words in Nature, 9 May 1931.",
+      "blocks": [
+        {
+          "id": "eddington",
+          "label": "¶1",
+          "left": [
+            "Eddington has said that a beginning of the present order of nature is philosophically repugnant to him. Lemaître answers that quantum theory, as it stands, suggests a beginning quite unlike the present order of nature."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Eddington had argued in an address printed in Nature in March 1931 that the second law points back to a beginning, which he found unpalatable. Lemaître had been his student, and Eddington had publicized Lemaître's 1927 expanding-universe paper (on this site)."
+            }
+          ]
+        },
+        {
+          "id": "quanta",
+          "label": "¶2",
+          "left": [
+            "Thermodynamics, read in quantum terms, says two things: the total energy is constant, and it is shared among quanta whose number keeps increasing. The growth of entropy is the growth in the number of quanta."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Entropy per photon",
+              "body": "For black-body radiation the link is exact: the photon number is $N=\\tfrac{2\\zeta(3)}{\\pi^2}\\left(\\tfrac{kT}{\\hbar c}\\right)^3V$ and the entropy $S=\\tfrac{4\\pi^2}{45}k\\left(\\tfrac{kT}{\\hbar c}\\right)^3V$, so $S\\approx3.6\\,kN$. Entropy is a count of quanta."
+            },
+            {
+              "type": "check",
+              "body": "A box of radiation expands adiabatically. What happens to the number of photons?",
+              "answer": "Adiabatic means constant entropy, and $S\\approx3.6kN$, so the photon number stays fixed while each photon is redshifted. The count of quanta grows only in irreversible processes."
+            }
+          ]
+        },
+        {
+          "id": "fewer",
+          "label": "¶3",
+          "left": [
+            "Run the story backwards and there are ever fewer quanta, until all the energy of the universe is packed into a few, or even into a single, unique quantum."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "This is a genuinely new move: using the arrow of time to argue for an origin, and choosing quantum theory rather than general relativity to describe it."
+            }
+          ]
+        },
+        {
+          "id": "space-time",
+          "label": "¶4",
+          "left": [
+            "With a single quantum, space and time would have no meaning at the start. They would acquire a sensible meaning only when the original quantum had divided into enough quanta. The beginning of the world would then precede, slightly, the beginning of space and time, and it would be far enough from the present order of things not to be repugnant."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "The idea that space and time are not fundamental near the origin is now a theme of quantum gravity; there is still no accepted theory of it."
+            }
+          ]
+        },
+        {
+          "id": "atom",
+          "label": "¶5",
+          "left": [
+            "If quantum theory develops in that direction, one could picture the beginning as a single atom whose atomic weight is the whole mass of the universe. This highly unstable atom would split into smaller and smaller atoms by a kind of super-radioactive process."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Lemaître later called this the 'primeval atom' and developed it in L'Hypothèse de l'atome primitif (1946). It was a cold, nuclear picture."
+            },
+            {
+              "type": "forward",
+              "title": "From atom to big bang",
+              "body": "Gamow, Alpher and Herman (1948) turned it into the hot big bang, predicting relic radiation at a few kelvin; Penzias and Wilson found the cosmic microwave background in 1965. Hoyle coined 'big bang' on the radio in 1949, as a jibe."
+            }
+          ]
+        },
+        {
+          "id": "indeterminacy",
+          "label": "¶6",
+          "left": [
+            "The first quantum need not have contained the whole course of evolution, Lemaître adds. By the uncertainty principle the history of the world does not have to be written in it in advance, like a song recorded on a gramophone disc; the world unfolds, rather than plays back."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "A cosmological use of indeterminacy: the origin fixes the ingredients, not the details."
+            },
+            {
+              "type": "forward",
+              "body": "Inflationary cosmology makes a version of this concrete: galaxies grow from quantum fluctuations stretched to astronomical size, imprinted in the microwave background."
+            },
+            {
+              "type": "check",
+              "body": "Why could Lemaître's 1927 expansion paper not by itself imply a beginning?",
+              "answer": "His 1927 model expanded from a static Einstein universe in the infinite past, so it had no origin. The 1931 letter adds a physical argument from thermodynamics and quantum theory for starting from a dense, simple state."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

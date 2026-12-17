@@ -1,0 +1,85 @@
+{
+  "id": "clausius-1865-entropy",
+  "title": "On Several Convenient Forms of the Fundamental Equations of the Mechanical Theory of Heat",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original (US public domain): [https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Clauius%20The_Mechanical_Theory_of_Heat%201867.pdf](https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Clauius%20The_Mechanical_Theory_of_Heat%201867.pdf). A checked transcription will replace this paraphrase when one is made. That is Hirst's 1867 English edition (public domain); this memoir is the Ninth. The two German sentences in quotation marks are Clausius's own.",
+  "missing": "Most of the memoir, which writes the fundamental equations for various choices of independent variables and applies them to vapours and to 'disgregation', is not covered; only the definition of entropy and the conclusion are.",
+  "sections": [
+    {
+      "id": "ninth-memoir",
+      "heading": "On several convenient forms of the fundamental equations of the mechanical theory of heat",
+      "intro": "Read in Zürich in April 1865 and printed in the Annalen der Physik; translated in 1867 as the Ninth Memoir of Clausius's collected papers, edited by T. Archer Hirst.",
+      "blocks": [
+        {
+          "id": "first-law",
+          "label": "Opening",
+          "left": [
+            "Clausius restates the two fundamental theorems of the mechanical theory of heat. The first, the equivalence of heat and work, says that heat taken in by a body goes into increasing a quantity $U$, determined by the body's state, and into external work. He proposes to call $U$, following Thomson's usage, the energy of the body."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "In Clausius's form, $\\mathrm dQ=\\mathrm dU+A\\,\\mathrm dW$, with heat measured in calories and $A$ the heat equivalent of a unit of work (the reciprocal of Joule's equivalent). Today, with heat and work in joules: $\\delta Q=\\mathrm dU+\\delta W$."
+            }
+          ]
+        },
+        {
+          "id": "second-law",
+          "label": "The second theorem",
+          "left": [
+            "The second theorem, the equivalence of transformations, takes the form that for any reversible cyclic process the integral of $\\mathrm dQ/T$ around the cycle vanishes, $T$ being the absolute temperature; for a cycle that is not reversible it cannot have the sign that would correspond to an uncompensated conversion of heat into work."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "Signs",
+              "body": "Clausius's sign conventions differ from today's. In modern form, with $\\delta Q$ the heat *received* by the system, the Clausius inequality reads $\\oint\\delta Q/T\\le0$, with equality for reversible cycles."
+            },
+            {
+              "type": "derivation",
+              "title": "Why the integral vanishes",
+              "body": "A Carnot engine takes $Q_h$ at $T_h$ and gives up $Q_c$ at $T_c$, with $Q_h/T_h=Q_c/T_c$, so $\\oint\\delta Q/T=Q_h/T_h-Q_c/T_c=0$. Any reversible cycle can be tiled by thin Carnot cycles, whose shared edges cancel."
+            }
+          ]
+        },
+        {
+          "id": "entropy",
+          "label": "Entropy",
+          "left": [
+            "Since $\\oint\\mathrm dQ/T=0$ for every reversible cycle, $\\mathrm dQ/T$ must be the complete differential of a quantity $S$ that depends only on the state of the body. Clausius wants a name for it. Because important scientific quantities should have names drawn from the ancient languages, usable in all modern ones, he takes the Greek word for transformation, τροπή, and forms 'entropy', made deliberately to resemble 'energy', since the two quantities are so closely related in physical meaning."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "$\\mathrm dS=\\delta Q_{\\mathrm{rev}}/T$, in J/K. For an irreversible change between two states, $\\Delta S>\\int\\delta Q/T$ along the actual path."
+            },
+            {
+              "type": "check",
+              "body": "How much does the entropy of 1 kg of ice rise when it melts at 0 °C? (Latent heat 334 kJ/kg.)",
+              "answer": "The heat enters reversibly at constant $T=273.15$ K: $\\Delta S=Q/T=334\\,000/273.15\\approx1.22$ kJ/K."
+            }
+          ]
+        },
+        {
+          "id": "universe",
+          "label": "Conclusion",
+          "left": [
+            "Applying both theorems to the universe as a whole, Clausius closes with two sentences: \"Die Energie der Welt ist constant. Die Entropie der Welt strebt einem Maximum zu\": the energy of the universe is constant; the entropy of the universe tends to a maximum."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Where the two laws went",
+              "body": "Boltzmann (1877, on this site) gave entropy a statistical meaning, $S=k\\log W$. Gibbs put Clausius's two German sentences at the head of his great memoir on heterogeneous equilibria (on this site)."
+            },
+            {
+              "type": "context",
+              "body": "The second sentence fed the nineteenth-century idea of a 'heat death' of the universe. Whether the universe as a whole is the kind of isolated system the theorem assumes is still discussed, now in the context of gravity and cosmology."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

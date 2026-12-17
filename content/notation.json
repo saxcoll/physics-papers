@@ -1,0 +1,36 @@
+{
+  "title": "Units & notation",
+  "intro": "The papers here were written in units and symbols that have since changed. This page collects the conversions and conventions that come up most often. Each paper's right column also flags its own notation where it matters.",
+  "topics": [
+    {
+      "id": "units",
+      "heading": "Gaussian and electrostatic units",
+      "body": "Nearly every paper here before the 1940s uses centimetre–gram–second (cgs) units, and for electricity usually **Gaussian** units. The differences from SI that matter most:\n\n- Coulomb's law is $F=q_1q_2/r^2$, with no $4\\pi\\varepsilon_0$. To turn a Gaussian formula into SI, replace $e^2$ by $e^2/4\\pi\\varepsilon_0$.\n- Magnetic terms carry an explicit $1/c$: the Lorentz force is $\\mathbf{F}=q\\left(\\mathbf{E}+\\tfrac{1}{c}\\mathbf{v}\\times\\mathbf{B}\\right)$.\n- Charge in **electrostatic units** (esu, statcoulomb): $e=4.803\\times10^{-10}$ esu $=1.602\\times10^{-19}$ C. Millikan's 1913 value is $4.774\\times10^{-10}$ esu.\n- Charge in **electromagnetic units** (emu, abcoulomb): 1 emu $=10$ C. Thomson's 1897 $m/e$ is in grams per emu; today's value is $5.69\\times10^{-8}$ g/emu.\n- Energy in ergs: 1 erg $=10^{-7}$ J, and 1 eV $=1.602\\times10^{-12}$ erg. Planck's 1900 $h=6.55\\times10^{-27}$ erg s; today $6.626\\times10^{-27}$ erg s.\n- Magnetic field in gauss: 1 T $=10^4$ G.\n- The fine-structure constant is $\\alpha=e^2/\\hbar c$ in Gaussian units and $e^2/4\\pi\\varepsilon_0\\hbar c$ in SI; either way $\\alpha\\approx1/137$."
+    },
+    {
+      "id": "symbols",
+      "heading": "Symbols that changed meaning",
+      "body": "- **$V$ for the speed of light.** Michelson and Morley write $V$; so does Einstein's 1905 German. The 1923 English translation hosted here uses $c$.\n- **$\\beta$.** In Einstein's 1905 relativity paper $\\beta=1/\\sqrt{1-v^2/c^2}$, today's $\\gamma$. In Einstein's photoelectric (1905) and specific-heat (1907) papers $\\beta$ is the constant in Wien's law, equal to $h/k$, so $\\beta\\nu/T=h\\nu/kT$. Today $\\beta$ usually means $v/c$ or $1/kT$.\n- **$\\vartheta$** is Planck's symbol for absolute temperature; **$k$** is Einstein's 1911 symbol for the gravitational constant $G$ (and, elsewhere, Boltzmann's constant).\n- **$h/2\\pi$.** The matrix-mechanics papers write $h/2\\pi$ in full (for example $pq-qp=\\tfrac{h}{2\\pi i}\\mathbf{1}$); today it is $\\hbar$. Check each paper's notation notes before assuming which is meant.\n- **Vector notation.** Maxwell 1865 writes components with letters: $(P,Q,R)$ for electromotive force, $(\\alpha,\\beta,\\gamma)$ for magnetic force, $(F,G,H)$ for the vector potential. Lorentz 1904 writes $[\\mathbf{a}\\cdot\\mathbf{b}]$ for the cross product $\\mathbf{a}\\times\\mathbf{b}$ and $\\mathrm{rot}$ for curl.\n- **Numbers.** German papers use a decimal comma ($5{,}94$ means $5.94$). Older English papers write temperatures as $4^\\circ\\!.2$ K for 4.2 K and angles as $0''\\!.83$ for 0.83 arcseconds."
+    },
+    {
+      "id": "relativity",
+      "heading": "Relativity conventions",
+      "body": "- **Imaginary time.** Minkowski 1908 writes $x_4=ict$, which makes the interval look like a Euclidean distance. Modern texts keep time real and put the sign in the metric, with signature $(-,+,+,+)$ or $(+,-,-,-)$; papers and textbooks differ.\n- **Christoffel brackets.** Einstein 1915–16 writes the connection as $\\left\\{{\\mu\\nu\\atop\\alpha}\\right\\}$ where today we write $\\Gamma^\\alpha_{\\mu\\nu}$, and the 1916 paper introduces the convention of summing over repeated indices.\n- **Unimodular coordinates.** Einstein's 1915–17 papers choose coordinates with $\\sqrt{-g}=1$, which shortens the field equations. Modern treatments rarely do.\n- **The constant $\\kappa$.** Einstein writes $R_{\\mu\\nu}=-\\kappa\\left(T_{\\mu\\nu}-\\tfrac12g_{\\mu\\nu}T\\right)$ with $\\kappa=8\\pi G/c^2$ when $T$ is built from mass density ($8\\pi G/c^4$ from energy density). Signs and factors of $c$ shift between papers; the right column flags them.\n- **$\\Lambda$ and time units.** Friedmann's time coordinate is a time, not $ct$, so his $\\Lambda$ is the modern $\\Lambda$ times $c^2$."
+    },
+    {
+      "id": "quantum",
+      "heading": "Quantum notation",
+      "body": "- **Old quantum theory** uses action variables $J$ and angle variables $w$, with the quantum condition $\\oint p\\,dq=nh$.\n- **Matrix mechanics.** Heisenberg 1925 writes amplitudes as $q(n,n-\\alpha)$, labelled by the two states a transition connects; Born and Jordan collect them into matrices.\n- **Dirac's q-numbers** are quantities that need not commute; c-numbers are ordinary numbers.\n- **Wave mechanics.** Schrödinger's $\\psi$ satisfies an eigenvalue equation for the energy $E$; Born 1926 reads $|\\psi|^2$ as a probability.\n- **Magneton.** The Bohr magneton is $\\mu_B=e\\hbar/2m_ec$ in Gaussian units ($e\\hbar/2m_e$ in SI)."
+    },
+    {
+      "id": "astro-nuclear",
+      "heading": "Astronomy and nuclear units",
+      "body": "- **Parsec.** 1 pc $=3.086\\times10^{18}$ cm $=3.26$ light-years; 1 Mpc $=10^6$ pc. \"Km/sec per $10^6$ parsecs\" in Lemaître and Hubble is today's km s$^{-1}$ Mpc$^{-1}$.\n- **Magnitudes** run backwards: smaller is brighter, and 5 magnitudes is a factor of 100 in brightness. Apparent magnitude $m$ and absolute magnitude $M$ (the magnitude at 10 pc) differ by the distance modulus $m-M=5\\log_{10}(d/10\\,\\mathrm{pc})$.\n- **Arcseconds.** $1''=4.85\\times10^{-6}$ rad.\n- **Solar mass.** $M_\\odot=1.989\\times10^{33}$ g.\n- **Nuclear sizes and energies.** 1 fermi (fm) $=10^{-13}$ cm; 1 MeV $=1.602\\times10^{-6}$ erg. Atomic weights before 1961 are on a scale with oxygen $=16$, not carbon-12 $=12$.\n- **Radioactive names.** Early papers name decay products by the parent: thorium X is radium-224; thorium emanation is radon-220 (\"thoron\"); radium emanation is radon-222; radium C is bismuth-214, whose daughter polonium-214 (radium C′) emits the fast α particles Rutherford used in 1919."
+    },
+    {
+      "id": "words",
+      "heading": "Old words",
+      "body": "- **Corpuscle**: Thomson's word for the electron.\n- **Ponderable**: having weight, i.e. ordinary matter as opposed to the aether.\n- **Light quantum** (*Lichtquant*): the photon. G. N. Lewis coined \"photon\" in 1926.\n- **Neutron** in Pauli's 1930 letter meant what Fermi later called the neutrino; Chadwick's 1932 neutron is a different particle.\n- **Mesotron / meson**: in the late 1930s, the cosmic-ray particle we now call the muon, which was at first mistaken for Yukawa's nuclear-force quantum (today's pion).\n- **Supraconductor**: superconductor.\n- **Emanation**: a radioactive gas (radon isotopes)."
+    }
+  ]
+}

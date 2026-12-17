@@ -213,7 +213,12 @@
               "type": "why",
               "body": "Even $p\\sim b$ already gives $\\phi\\sim 50°$–$90°$. Large angles require impact parameters of nuclear size — hence the tiny solid angle and the $1$ in $10^4$ rates."
             }
-          ]
+          ],
+          "figure": {
+            "src": "figures/rutherford-1911-fig1.svg",
+            "alt": "Two panels. Left: hyperbolic paths of alpha particles passing a nucleus at impact parameters from 0.1 b to 2 b, deflected by 157, 127, 90, 53 and 28 degrees. Right: the number scattered per solid angle against deflection angle on a log scale, falling steeply as cosecant to the fourth power of half the angle.",
+            "caption": "(a) Orbits integrated numerically for a point nucleus, for p = 0.1, 0.25, 0.5, 1 and 2 b; the deflections reproduce cot(φ/2) = 2p/b and the angles in Rutherford's table. (b) The resulting count per unit solid angle, proportional to csc⁴(φ/2), relative to its value at 90°. Drawn for this site."
+          }
         }
       ]
     },

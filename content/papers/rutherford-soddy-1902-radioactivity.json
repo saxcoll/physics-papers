@@ -1,0 +1,107 @@
+{
+  "id": "rutherford-soddy-1902-radioactivity",
+  "title": "The Cause and Nature of Radioactivity, Part I",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original (US public domain): [https://web.lemoyne.edu/GIUNTA/ruthsod.html](https://web.lemoyne.edu/GIUNTA/ruthsod.html). A checked transcription will replace this paraphrase when one is made. That page (Carmen Giunta, Le Moyne College) gives the text of Part I.",
+  "missing": "The sections on experimental method, the chemical properties of ThX, the effect of conditions, the radiations, and the long theoretical discussion (§§2, 5–7, 9, 11–13) are not covered.",
+  "sections": [
+    {
+      "id": "part-one",
+      "heading": "The Cause and Nature of Radioactivity, Part I",
+      "intro": "Philosophical Magazine, September 1902, from McGill University, Montreal. A parallel version appeared in the Journal of the Chemical Society the same year.",
+      "blocks": [
+        {
+          "id": "starting-point",
+          "label": "§1",
+          "left": [
+            "Thorium compounds are radioactive in the same sense as uranium compounds, but they also give off a radioactive gas, the 'emanation', and they make surfaces exposed to that gas temporarily active, the 'excited activity'. The emanation loses half its activity in about a minute, the excited activity in about eleven hours. Crookes had shown that a highly active substance, UrX, could be separated chemically from uranium. The authors set out to do the same for thorium and to follow what happens next."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "'Activity' here is the ionization current an electrometer measures when the radiation ionizes air, which is proportional to the rate of decay. 'Half its value in a minute' is the half-life, though that word came later."
+            },
+            {
+              "type": "context",
+              "title": "Modern names",
+              "body": "In modern terms: the emanation is radon-220 (half-life 56 s), the excited activity is lead-212 and its products (10.6 h), and ThX, about to appear, is radium-224 (3.66 days). Nobody yet knew that elements could change into one another."
+            }
+          ]
+        },
+        {
+          "id": "thx",
+          "label": "§3",
+          "left": [
+            "When thorium is precipitated from solution with ammonia, the filtrate, evaporated down, leaves a tiny residue that is far more active, weight for weight, than thorium itself. The precipitated thorium has lost a large part of its activity. The active constituent separated in this way the authors call thorium X."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Chemistry separates two substances with different properties. If the activity follows the separated fraction, then activity belongs to a distinct kind of matter, not to thorium as such. That is the clue the rest of the paper follows."
+            }
+          ]
+        },
+        {
+          "id": "decay-recovery",
+          "label": "§4",
+          "left": [
+            "Watched over weeks, the two parts behave as mirror images. The ThX steadily loses activity; the thorium steadily regains it. Leaving aside the first two days, when both curves are irregular, the time for the ThX to lose half its activity equals the time for the thorium to recover half of what it lost, about four days in each case. Over any interval the percentage of activity lost by the one roughly equals the percentage regained by the other, so the total stays constant."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "The law behind the curves",
+              "body": "Suppose thorium makes ThX at a constant rate $q$ and each ThX atom decays with probability $\\lambda$ per unit time. Then $\\mathrm dN/\\mathrm dt=q-\\lambda N$. Separated ThX: $N=N_0e^{-\\lambda t}$. Thorium starting with none: $N=(q/\\lambda)(1-e^{-\\lambda t})$. The two add to a constant, and $t_{1/2}=\\ln2/\\lambda\\approx4$ d gives $\\lambda\\approx0.17$ per day."
+            },
+            {
+              "type": "check",
+              "body": "Eight days after the separation, what fraction of its initial activity does the ThX retain, and what fraction of its lost activity has the thorium regained?",
+              "answer": "Eight days is two half-periods: the ThX keeps $(1/2)^2=25\\%$, and the thorium has regained $75\\%$."
+            }
+          ],
+          "figure": {
+            "src": "figures/rutherford-soddy-1902-fig1.svg",
+            "alt": "Two curves over 24 days: the activity of separated thorium X falls exponentially from 100 percent, and the recovered activity of the thorium rises from zero toward 100 percent. They cross at 50 percent at about 4 days.",
+            "caption": "The law Rutherford and Soddy drew from their later readings: ThX decays with a half-period of about 4 days, and thorium regains its activity at the same rate. These are curves from that law, not their data points. Drawn for this site."
+          }
+        },
+        {
+          "id": "cause",
+          "label": "§§8, 13",
+          "left": [
+            "The explanation they propose: thorium is continually producing ThX at a constant rate, and ThX loses its activity according to an exponential law. Radioactivity is then at once an atomic phenomenon and the accompaniment of a chemical change in which new kinds of matter are produced. Since no known chemical change involves energies like these, the changes must be taking place within the atom."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "This is the theory of radioactive transformation: atoms of one element turn, spontaneously and at random, into atoms of another. The exponential law means each atom has a fixed chance of decaying per unit time, regardless of its age."
+            },
+            {
+              "type": "context",
+              "title": "Transmutation",
+              "body": "Soddy later recalled exclaiming that this was transmutation, and Rutherford warning him not to call it that or they would be taken for alchemists."
+            },
+            {
+              "type": "forward",
+              "body": "Their 1903 paper 'Radioactive Change' set out the full scheme of successive transformations. Rutherford received the 1908 Nobel Prize in Chemistry; Soddy, the 1921 prize, for isotopes."
+            }
+          ]
+        },
+        {
+          "id": "non-separable",
+          "label": "§10",
+          "left": [
+            "Part of thorium's activity cannot be removed by any of the chemical treatments they tried. The authors treat this 'non-separable' activity separately from the part due to ThX and its products."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Thorium-232 is itself an α emitter with a half-life of 14 billion years, and the chain between it and ThX includes radiothorium (thorium-228), chemically identical to thorium and so inseparable from it: the kind of puzzle that led Soddy to the idea of isotopes in 1913."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

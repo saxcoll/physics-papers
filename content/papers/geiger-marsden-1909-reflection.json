@@ -1,0 +1,106 @@
+{
+  "id": "geiger-marsden-1909-reflection",
+  "title": "On a Diffuse Reflection of the α-Particles",
+  "textMode": "paraphrase",
+  "status": "complete",
+  "readerNote": "Original (US public domain): [https://doi.org/10.1098/rspa.1909.0054](https://doi.org/10.1098/rspa.1909.0054). A checked transcription will replace this paraphrase when one is made.",
+  "sections": [
+    {
+      "id": "reflection",
+      "heading": "On a Diffuse Reflection of the α-Particles",
+      "intro": "A short paper from Rutherford's laboratory in Manchester, received by the Royal Society on 19 May 1909.",
+      "blocks": [
+        {
+          "id": "question",
+          "label": "¶1",
+          "left": [
+            "Since β particles are known to be reflected diffusely by metal plates, the authors ask whether α particles, far heavier and faster, are also turned back when they strike a plate."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "title": "Who",
+              "body": "Hans Geiger was Rutherford's assistant; Ernest Marsden was a twenty-year-old undergraduate. Rutherford suggested the experiment as a research exercise, expecting little."
+            }
+          ]
+        },
+        {
+          "id": "arrangement",
+          "label": "¶2",
+          "left": [
+            "A strong α-particle source is placed so that its rays fall on a metal plate, and a zinc-sulphide screen is set where no α particle can reach it directly: a lead plate blocks the straight path. Any scintillation seen on the screen through a microscope must come from an α particle that has been turned back by the plate."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Scintillation counting: each α particle striking zinc sulphide makes a tiny flash, counted by eye through a microscope in a darkened room, after the observer's eyes had adapted to the dark."
+            }
+          ]
+        },
+        {
+          "id": "metals",
+          "label": "¶3",
+          "left": [
+            "Reflected α particles are found. Their number depends strongly on the metal: heavy metals such as lead, gold and platinum reflect far more than light ones such as aluminium."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Rutherford's 1911 paper (on this site, §6) uses these relative numbers and finds them roughly in line with his single-scattering law for nuclear charges proportional to atomic weight."
+            }
+          ]
+        },
+        {
+          "id": "thickness",
+          "label": "¶4",
+          "left": [
+            "With gold foils of increasing thickness, the number reflected rises with thickness at first and then levels off. The reflection is therefore not a surface effect: it happens inside the material, within a layer of definite depth."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "A surface effect would not depend on the foil behind the surface. A volume effect also means a particle is turned back somewhere inside and must then escape; particles turned too deep lose their energy before they get out, hence the levelling off."
+            }
+          ]
+        },
+        {
+          "id": "fraction",
+          "label": "¶5",
+          "left": [
+            "Comparing the reflected particles with the number falling on the plate, they find that of the α particles striking platinum about one in 8000 is reflected."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Why 1 in 8000 is shocking",
+              "body": "If the large angle were built from many small random deflections of typical size $\\theta_1$, the chance of a total deflection $\\Theta$ after $n$ encounters would go as $\\exp(-\\Theta^2/n\\theta_1^2)$: for $\\Theta\\sim90^\\circ$ and plausible $\\sqrt n\\,\\theta_1$ of a degree or two, astronomically small. One in 8000 needs single violent encounters."
+            },
+            {
+              "type": "check",
+              "body": "Why compare with a magnetic field? Estimate the field that would bend a 7 MeV α particle (momentum $1.2\\times10^{-19}$ kg m/s) around a circle of radius $6\\times10^{-7}$ m (the gold layer's thickness).",
+              "answer": "$B=p/(qr)=1.2\\times10^{-19}/(3.2\\times10^{-19}\\times6\\times10^{-7})\\approx6\\times10^{5}$ T, about $6\\times10^{9}$ gauss: the absurd order of the authors' $10^9$."
+            }
+          ]
+        },
+        {
+          "id": "surprise",
+          "label": "¶6",
+          "left": [
+            "Given the speed and mass of the α particle, the authors find it surprising that a gold layer only about $6\\times10^{-5}$ cm thick can turn some of them through 90° or more. To do the same with a magnetic field would take about $10^9$ gauss."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "What it led to",
+              "body": "Rutherford later said it was as if a 15-inch shell fired at tissue paper had come back. His 1911 explanation was a tiny, massive, charged nucleus; Geiger and Marsden's 1913 measurements confirmed its predicted angular law."
+            },
+            {
+              "type": "context",
+              "body": "The paper itself offers no model. It reports the effect and its size and leaves the explanation open."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

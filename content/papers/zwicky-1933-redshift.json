@@ -1,0 +1,92 @@
+{
+  "id": "zwicky-1933-redshift",
+  "title": "The Redshift of Extragalactic Nebulae",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original: [https://ned.ipac.caltech.edu/level5/March17/Zwicky/Zwicky_contents.html](https://ned.ipac.caltech.edu/level5/March17/Zwicky/Zwicky_contents.html). That page carries an English translation (H. Andernach) and links to the German original; an English translation also appeared in General Relativity and Gravitation 41 (2009), 207–224.",
+  "missing": "The review of redshift observations and of the competing theories (§§1–4) is condensed to two blocks; the Coma argument (§5) is covered in full.",
+  "sections": [
+    {
+      "id": "redshift",
+      "heading": "The redshift of extragalactic nebulae",
+      "intro": "Helvetica Physica Acta, 1933 (in German). Most of the paper reviews the redshift data and theories of it; the short section on the Coma cluster is the part that made history.",
+      "blocks": [
+        {
+          "id": "data",
+          "label": "§§1–2",
+          "left": [
+            "Zwicky reviews Hubble and Humason's measurements: redshifts grow in proportion to distance, reaching velocities of about 20,000 km/s, with a constant of proportionality of about 558 km/s per megaparsec."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Hubble constant $H$: recession velocity per unit distance. Zwicky's 558 km/s/Mpc reflects the short distance scale of the time; today $H_0\\approx70$ km/s/Mpc, so his distances, and hence his masses, are off by large factors."
+            }
+          ]
+        },
+        {
+          "id": "theories",
+          "label": "§§3–4",
+          "left": [
+            "He weighs explanations: expanding relativistic world models, and alternatives in which light loses energy on its way, including his own 1929 proposal of a gravitational 'drag' on photons. None, in his view, is free of difficulties."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "'Tired light' has since been excluded: distant supernovae fade more slowly in proportion to their redshift ($1+z$ time dilation), and surface brightness falls as the expanding picture predicts."
+            }
+          ]
+        },
+        {
+          "id": "coma",
+          "label": "§5",
+          "left": [
+            "In the Coma cluster, eight nebulae have measured velocities, and they differ from one another enormously, by more than 1000 km/s around their mean. Zwicky asks whether the visible mass of the cluster can bind members moving that fast."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Line-of-sight velocity dispersion $\\sigma_r$: the spread of measured radial velocities about the cluster mean. A modern reanalysis of Zwicky's eight values gives $\\sigma_r\\approx1000\\pm360$ km/s."
+            }
+          ]
+        },
+        {
+          "id": "virial",
+          "label": "§5 (cont.)",
+          "left": [
+            "If the cluster has settled into a steady state, the virial theorem says the mean kinetic energy is half the magnitude of the mean potential energy. Taking a radius of about a million light-years and some 800 nebulae of $10^9$ solar masses each, the total mass is about $1.6\\times10^{45}$ g, and the expected velocity spread is only about 80 km/s. To produce the observed spread of 1000 km/s or more, the mean density of the cluster would have to be at least 400 times that inferred from the luminous matter. If confirmed, Zwicky says, dark matter (dunkle Materie) is present in far greater density than luminous matter."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "The arithmetic",
+              "body": "For a uniform sphere $|E_{pot}|=\\tfrac35GM^2/R$, so $\\langle v^2\\rangle=\\tfrac35GM/R$. With $M=1.6\\times10^{45}$ g and $R=9.5\\times10^{23}$ cm: $\\langle v^2\\rangle^{1/2}\\approx 82$ km/s. The observed 1000 km/s is a *radial* spread; the full 3-D value is $\\sqrt3$ times larger, so the mass must rise by $3\\times(1000/80)^2\\approx470$: 'at least 400'."
+            },
+            {
+              "type": "check",
+              "body": "Zwicky's mass-to-light estimate scales how with the Hubble constant he adopted?",
+              "answer": "Distances go as $1/H$. The virial mass $\\propto\\sigma^2R$ scales as $1/H$, but the luminosity $\\propto d^2$ scales as $1/H^2$, so $M/L\\propto H$. Lowering $H$ from 558 to 70 cuts the overdensity by about 8, from 400 to about 50: still far more mass than light."
+            },
+            {
+              "type": "forward",
+              "body": "Modern Coma: about $10^{15}\\,M_\\odot$, of which some 85 % is dark matter and most of the ordinary matter is X-ray-emitting hot gas between the galaxies, which Zwicky could not see."
+            }
+          ]
+        },
+        {
+          "id": "unsolved",
+          "label": "§5 (end)",
+          "left": [
+            "Other readings fare no better. If the system were not bound, it would fly apart over time; the gravitational redshift inside the cluster is only a few parts in $10^8$ and cannot account for the spread. The large velocity dispersion in Coma, and in other dense groups, remains an unsolved problem."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "Smith found the same for the Virgo cluster in 1936, and Zwicky expanded the argument in English in 1937. The problem came back in the 1970s with galaxy rotation curves and is now one pillar of the evidence for dark matter."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

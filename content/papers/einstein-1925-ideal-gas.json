@@ -1,0 +1,108 @@
+{
+  "id": "einstein-1925-ideal-gas",
+  "title": "Quantum Theory of the Monatomic Ideal Gas, Second Paper",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original (US public domain): [https://iiif.library.cmu.edu/file/Posner_530.12_E35Q/Posner_530.12_E35Q.pdf](https://iiif.library.cmu.edu/file/Posner_530.12_E35Q/Posner_530.12_E35Q.pdf). A checked transcription will replace this paraphrase when one is made. That is a scan of the original offprint (German). An English translation is in the Collected Papers of Albert Einstein, vol. 14, Doc. 385: https://einsteinpapers.press.princeton.edu/vol14-trans/401",
+  "missing": "The derivations of the equation of state and of the fluctuation formula, and Einstein's further remarks after §8, are summarized only in part.",
+  "sections": [
+    {
+      "id": "second-paper",
+      "heading": "Quantum theory of the monatomic ideal gas, second paper",
+      "intro": "Presented to the Prussian Academy on 8 January 1925. The numbering continues from Einstein's first paper on the subject (1924), which applied Bose's way of counting light quanta to the atoms of a gas.",
+      "blocks": [
+        {
+          "id": "analogy",
+          "label": "Introduction",
+          "left": [
+            "If it is right to treat radiation as a gas of quanta, Einstein argues, the analogy must run both ways: the theory of the ideal gas built on Bose's counting has to be taken just as seriously. This paper follows its consequences."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Bose (1924, on this site) derived Planck's law by counting how many ways quanta can be distributed over phase-space cells, without labelling individual quanta. Einstein had the paper translated, published it, and applied the same counting to atoms."
+            }
+          ]
+        },
+        {
+          "id": "saturation",
+          "label": "§6",
+          "left": [
+            "In the classical theory one can choose any volume and temperature for a given amount of gas. Here that is no longer so. At a given temperature the density of molecules that the gas can hold in its moving states has a maximum, reached as Einstein's parameter $A$ approaches 1."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "title": "The bound",
+              "body": "$A=e^{\\mu/kT}$ (now the fugacity). The number density in moving states is $n=\\lambda_T^{-3}\\sum_{\\tau\\ge1}A^\\tau/\\tau^{3/2}$ with thermal wavelength $\\lambda_T=h/\\sqrt{2\\pi mkT}$. Since $A\\le1$, $n\\lambda_T^3\\le\\sum\\tau^{-3/2}=\\zeta(3/2)=2.612$."
+            }
+          ]
+        },
+        {
+          "id": "condensation",
+          "label": "§6 (cont.)",
+          "left": [
+            "What happens if one adds more molecules at that temperature, or cools at fixed density? The excess molecules go into the quantum state of zero kinetic energy. A part of the gas 'condenses' there, without any attractive forces, while the rest remains a 'saturated ideal gas', as a vapour stays saturated above its liquid."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "The condensate fraction",
+              "body": "At fixed density, the critical temperature satisfies $n\\lambda_{T_c}^3=2.612$, i.e. $kT_c=\\tfrac{2\\pi\\hbar^2}{m}\\left(\\tfrac n{2.612}\\right)^{2/3}$. Below it the moving states hold $N(T/T_c)^{3/2}$, so the condensate holds $N_0=N[1-(T/T_c)^{3/2}]$."
+            },
+            {
+              "type": "check",
+              "body": "Fritz London (1938) applied this to liquid helium-4 (density 0.145 g/cm³). What $T_c$ does the formula give?",
+              "answer": "$n=2.18\\times10^{28}\\,\\mathrm m^{-3}$, $m=6.65\\times10^{-27}$ kg: $T_c\\approx3.1$ K, close to helium's λ point at 2.17 K. Not exact, because liquid helium is far from an ideal gas."
+            }
+          ],
+          "figure": {
+            "src": "figures/einstein-1925-fig1.svg",
+            "alt": "Share of atoms in the lowest quantum state against temperature in units of the critical temperature: zero above 1, rising below it as 1 minus (T over Tc) to the 3/2, reaching 1 at zero temperature.",
+            "caption": "Einstein's condensation for an ideal Bose gas at fixed density, for a very large gas: below T꜀ the zero-energy state holds N₀/N = 1 − (T/T꜀)^3/2. Drawn for this site."
+          }
+        },
+        {
+          "id": "dependence",
+          "label": "§7",
+          "left": [
+            "Bose's counting, Einstein notes in reply to critics, does not treat the molecules as statistically independent of one another. It expresses an indirect, still mysterious mutual influence of the molecules."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The 'influence' is indistinguishability: counting states rather than labelled particles. Quantum mechanics soon made it a symmetry of the wavefunction; particles counted this way are now called bosons."
+            },
+            {
+              "type": "forward",
+              "body": "Fermi (1926) and Dirac (1926) found the other way to count, for particles obeying the exclusion principle (on this site)."
+            }
+          ]
+        },
+        {
+          "id": "fluctuations",
+          "label": "§8",
+          "left": [
+            "The fluctuations in the number of molecules in a small volume contain two terms: one as if the molecules were independent particles, and another of the form that interfering waves would produce. This is the same double structure Einstein had found for radiation in 1909. He connects it with de Broglie's recent thesis, which associates a wave field with material particles."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Two kinds of noise",
+              "body": "For a group of $g$ states with mean occupation $\\bar n$, Bose counting gives $\\langle\\Delta n^2\\rangle=\\bar n+\\bar n^2/g$. The first term is Poisson noise of particles; the second is wave interference noise."
+            },
+            {
+              "type": "forward",
+              "title": "What it set off",
+              "body": "Schrödinger read this paper and de Broglie's thesis on Einstein's recommendation; wave mechanics (1926, on this site) followed within a year."
+            },
+            {
+              "type": "forward",
+              "body": "Gaseous Bose–Einstein condensates were made in 1995, in rubidium (Cornell and Wieman, about 170 nK) and sodium (Ketterle), seventy years after this paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

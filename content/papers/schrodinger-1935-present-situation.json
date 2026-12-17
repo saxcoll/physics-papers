@@ -1,0 +1,102 @@
+{
+  "id": "schrodinger-1935-present-situation",
+  "title": "The Present Situation in Quantum Mechanics",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original: [https://doi.org/10.1007/BF01491891](https://doi.org/10.1007/BF01491891). That is Part I; Parts II and III are doi:10.1007/BF01491914 and doi:10.1007/BF01491987. An English translation by J. D. Trimmer appeared in Proceedings of the American Philosophical Society 124 (1980), 323–338.",
+  "missing": "Sections 3, 4, 6, 9, 14 and 15 (examples of probability predictions, ideal ensembles, the change of epistemological standpoint, ψ as a description of the state, the change of entanglement with time, and whether the theory is a law of nature or a calculating device) are not covered.",
+  "sections": [
+    {
+      "id": "situation",
+      "heading": "The present situation in quantum mechanics",
+      "intro": "Published in three instalments in Die Naturwissenschaften (29 November, 6 and 13 December 1935), written in Oxford after the EPR paper, which a footnote says prompted it.",
+      "blocks": [
+        {
+          "id": "models",
+          "label": "§§1–2",
+          "left": [
+            "Classical physics builds a model of a natural object whose state at any instant is fixed by a set of determining quantities, and whose later states follow. In quantum mechanics the same model variables appear, but the theory gives only the statistics of the values they will be found to have when measured."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The paper is Schrödinger's survey of what quantum mechanics says and does not say, fifteen sections long. It is remembered for one paragraph and one word."
+            }
+          ]
+        },
+        {
+          "id": "cat",
+          "label": "§5",
+          "left": [
+            "Should the variables then be thought of as blurred? For something like the spread-out charge of a nucleus, perhaps. But one can build quite ridiculous cases. A cat is shut in a steel chamber with a device it cannot touch: a Geiger counter with a speck of radioactive substance so small that within an hour perhaps one atom decays, and perhaps, with equal probability, none. If one does, the counter fires and, through a relay, a hammer smashes a small flask of hydrocyanic acid. Left alone for an hour, the cat is alive if no atom has decayed; the first decay would have poisoned it. The ψ-function of the whole system would express this by having the living and the dead cat mixed, or smeared out, in equal parts. An indeterminacy confined to the atomic domain has become a macroscopic one, which direct observation settles. That should stop us from naively accepting a 'blurred model' as a picture of reality: a shaky or out-of-focus photograph is not the same as a snapshot of clouds and fog banks."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The cat is a reductio: it is meant to show that reading ψ as a literal description of the world leads to absurdity at large scale, not to claim that cats are in superpositions."
+            },
+            {
+              "type": "forward",
+              "title": "Since then",
+              "body": "Decoherence theory (from the 1970s) explains why interference between 'live' and 'dead' is unobservable in practice; whether that solves the measurement problem is still argued. 'Cat states' of light, ions and superconducting circuits are now made deliberately."
+            },
+            {
+              "type": "check",
+              "body": "Why does Schrödinger choose an amplifying chain (atom → counter → hammer → poison) rather than just a cat near a radioactive atom?",
+              "answer": "The chain links one microscopic event to a macroscopic outcome with certainty, so whatever indeterminacy the atom has must, if ψ is taken literally, be passed on unchanged to the cat."
+            }
+          ]
+        },
+        {
+          "id": "catalogue",
+          "label": "§§7–8",
+          "left": [
+            "The ψ-function, Schrödinger proposes, is best regarded as a catalogue of expectations: a compendium of what we may expect from measurements, representing maximal knowledge of the system. On measurement the catalogue changes abruptly, in a way the theory's smooth time evolution does not describe."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "'Maximal knowledge' corresponds to a pure state $|\\psi\\rangle$; non-maximal knowledge to a mixture, a density matrix $\\rho$."
+            }
+          ]
+        },
+        {
+          "id": "entanglement",
+          "label": "§§10–11",
+          "left": [
+            "When two systems interact and then separate, the catalogue for the pair can be maximal while neither system has a maximal catalogue of its own: best possible knowledge of a whole does not include best possible knowledge of its parts. Schrödinger calls this 'Verschränkung', entanglement. Measuring one system then changes the catalogue of the other, and which catalogue it gets depends on what the experimenter chooses to measure."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "An entangled state cannot be written as a product $|\\psi_A\\rangle|\\psi_B\\rangle$. The reduced state of each part is then mixed: $\\rho_A=\\mathrm{Tr}_B|\\Psi\\rangle\\langle\\Psi|$ has $\\mathrm{Tr}\\,\\rho_A^2<1$."
+            },
+            {
+              "type": "context",
+              "body": "In an English paper of the same year (Proceedings of the Cambridge Philosophical Society) Schrödinger called entanglement not one but the characteristic trait of quantum mechanics, and introduced the word 'steering' for the experimenter's influence."
+            }
+          ]
+        },
+        {
+          "id": "example",
+          "label": "§§12–13",
+          "left": [
+            "His example is EPR's: two systems whose positions and momenta are correlated after an interaction. By measuring either the position or the momentum of the first, the experimenter can predict, at will, the position or the momentum of the second, which has not been touched."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Where the word went",
+              "body": "Entanglement is now a resource: quantum key distribution, teleportation and quantum computing all depend on it. The word came into common use only in the 1990s."
+            },
+            {
+              "type": "check",
+              "body": "For the Bell state $(|01\\rangle-|10\\rangle)/\\sqrt2$, what is the reduced state of one qubit?",
+              "answer": "$\\rho_A=\\tfrac12(|0\\rangle\\langle0|+|1\\rangle\\langle1|)$: completely mixed. The pair is known maximally, each half not at all."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

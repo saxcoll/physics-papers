@@ -1,0 +1,111 @@
+{
+  "id": "dyson-eddington-davidson-1920-deflection",
+  "title": "A Determination of the Deflection of Light by the Sun's Gravitational Field",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original (US public domain): [https://doi.org/10.1098/rsta.1920.0009](https://doi.org/10.1098/rsta.1920.0009). A checked transcription will replace this paraphrase when one is made. The short phrase in quotation marks in the conclusion is the authors' own (public domain).",
+  "missing": "The plate-measurement tables, the solutions for plate constants and the instrumental details are summarized, not reproduced.",
+  "sections": [
+    {
+      "id": "eclipse",
+      "heading": "The 1919 eclipse expeditions",
+      "intro": "Read at a joint meeting of the Royal Society and the Royal Astronomical Society on 6 November 1919 and printed in the Philosophical Transactions in 1920.",
+      "blocks": [
+        {
+          "id": "three-answers",
+          "label": "Purpose",
+          "left": [
+            "The expeditions were to decide among three possibilities: that gravity does not bend light at all; that it bends light by 0.87″ at the Sun's edge, the value obtained by treating light like a Newtonian particle; or that it bends light by 1.75″, the value Einstein's general theory gives. In both non-zero cases the bending falls off inversely with distance from the Sun's centre."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Where 1.75″ comes from",
+              "body": "For a ray passing at distance $r$ from a mass $M$, general relativity gives $\\alpha=4GM/(c^2r)$; the Newtonian corpuscle gives half. At the solar limb, $r=R_\\odot=6.96\\times10^{8}$ m, $4GM_\\odot/(c^2R_\\odot)=8.5\\times10^{-6}$ rad $=1.75''$."
+            },
+            {
+              "type": "context",
+              "body": "Einstein's 1911 paper (on this site) predicted only the 'half' value, 0.83″ with the solar data he used: equivalence-principle time warping alone. The 1915 theory doubles it, because space is curved too. The eclipse was therefore a test of the new theory, not just of gravity acting on light."
+            },
+            {
+              "type": "check",
+              "body": "Stars are photographed at an angular distance of 2 solar radii from the Sun's centre. What deflection does each hypothesis predict?",
+              "answer": "The deflection scales as $1/r$, so halve the limb values: 0.87″ (Einstein) and 0.44″ (Newtonian), or zero."
+            }
+          ]
+        },
+        {
+          "id": "expeditions",
+          "label": "Plan",
+          "left": [
+            "The eclipse of 29 May 1919 was chosen because the Sun then stood among the bright stars of the Hyades, an unusually rich field. One party went to Sobral in northern Brazil with the Greenwich astrographic lens and a 4-inch lens; the other, Eddington's, went to the island of Príncipe off West Africa with the Oxford astrographic lens. Each eclipse plate is compared with plates of the same field taken at night, when the Sun is elsewhere."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "The measured quantity is the radial shift of each star image between eclipse and comparison plates, after removing differences of scale, orientation and centring between the two plates. Those plate constants are solved for along with the deflection."
+            },
+            {
+              "type": "context",
+              "body": "The plan was laid by the Astronomer Royal, Frank Dyson, in 1917, while the war was still on. Crommelin and Davidson observed at Sobral; Eddington and Cottingham at Príncipe."
+            }
+          ]
+        },
+        {
+          "id": "principe",
+          "label": "Príncipe",
+          "left": [
+            "At Príncipe cloud covered the Sun for most of totality. Only a few plates showed enough stars, and the comparison had to rest on those. The result is a limb deflection of 1.61″ with a probable error of 0.30″."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Probable error: the half-width containing 50 % of the probability, $0.674\\sigma$ for a Gaussian. 1.61″ ± 0.30″ (p.e.) is 1.61″ ± 0.45″ in standard deviations."
+            },
+            {
+              "type": "check",
+              "body": "Is the Príncipe result compatible with 0.87″?",
+              "answer": "The difference 0.74″ is about 1.7 standard deviations ($\\sigma\\approx0.45''$). It disfavours the half value but does not exclude it alone; the Sobral 4-inch result carries most of the weight."
+            }
+          ]
+        },
+        {
+          "id": "sobral",
+          "label": "Sobral",
+          "left": [
+            "At Sobral the sky was clear. The 4-inch lens gave seven good plates; their star shifts follow the inverse-distance law and give 1.98″ with a probable error of 0.12″. The astrographic images were blurred, which the authors attribute to the Sun's heat altering the figure of the feeding mirror; that change of focus affects the scale in a way the reduction cannot fully separate, and the astrographic plates, giving 0.93″, are given little weight."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "This is the decision critics later questioned: dropping the plates that favoured the 'Newtonian' value. The authors' reason was instrumental, not theoretical, and in 1979 a re-measurement of the Sobral plates with modern equipment supported the full deflection. Historians still argue about how strong the 1919 evidence was; few dispute what it showed."
+            }
+          ],
+          "figure": {
+            "src": "figures/eddington-1920-fig1.svg",
+            "alt": "Dot plot of light deflection at the Sun's limb for three plate sets: Sobral 4-inch lens 1.98 ± 0.12 arcseconds, Príncipe astrographic 1.61 ± 0.30, and Sobral astrographic 0.93 with no error quoted, against dashed reference lines at 0.87 (Newtonian) and 1.75 (Einstein).",
+            "caption": "The three reductions with their quoted probable errors, against the 'Newtonian' and Einsteinian predictions. Drawn for this site from the values reported in the paper."
+          }
+        },
+        {
+          "id": "conclusion",
+          "label": "Conclusion",
+          "left": [
+            "The authors conclude that the Sobral and Príncipe results leave little doubt that light is deflected near the Sun, and that the deflection is \"of the amount demanded by Einstein's generalised theory of relativity\"."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "Since then",
+              "body": "The announcement made Einstein a public figure overnight. Modern radio interferometry of quasars passing near the Sun confirms the relativistic value to about one part in $10^4$, and the Cassini spacecraft's radio delay (2003) measured the light-bending parameter $\\gamma$ as $1+(2.1\\pm2.3)\\times10^{-5}$."
+            },
+            {
+              "type": "forward",
+              "body": "Gravitational lensing, the same bending on galactic scales, now maps dark matter and finds exoplanets."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "bohr-1935-reply-to-epr",
+  "title": "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete? (Bohr's reply)",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original: [https://doi.org/10.1103/PhysRev.48.696](https://doi.org/10.1103/PhysRev.48.696). The Physical Review makes it free to read.",
+  "missing": "Bohr's discussion of time and energy measurements with clocks, and much of his general argument, are condensed; the slit examples and the reply to EPR are covered.",
+  "sections": [
+    {
+      "id": "reply",
+      "heading": "Bohr's reply to Einstein, Podolsky and Rosen",
+      "intro": "Received by the Physical Review on 13 July 1935 and published on 15 October, under the same title as the EPR paper.",
+      "blocks": [
+        {
+          "id": "thesis",
+          "label": "Abstract",
+          "left": [
+            "Bohr argues that the 'criterion of physical reality' proposed by Einstein, Podolsky and Rosen contains an essential ambiguity when it is applied to quantum phenomena. From the standpoint of complementarity, he claims, quantum mechanics fulfils, within its scope, all rational demands of completeness."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "EPR (on this site) argued that if one can predict a quantity with certainty without disturbing a system, it corresponds to an element of reality, and that quantum mechanics, which cannot assign both position and momentum, is incomplete."
+            },
+            {
+              "type": "notation",
+              "body": "Complementarity: Bohr's view that some descriptions (position and momentum, particle and wave) need mutually exclusive experimental arrangements, and that together, not separately, they exhaust what can be said about an object."
+            }
+          ]
+        },
+        {
+          "id": "slit",
+          "label": "A slit",
+          "left": [
+            "Bohr starts with a single particle passing through a slit in a diaphragm. If the diaphragm is rigidly fixed to the support that defines the frame of reference, the slit tells us where the particle was, but the momentum it exchanged with the diaphragm passes uncontrollably into the support. If instead the diaphragm is free to move and its momentum is measured before and after, we can follow the particle's momentum, but we lose the diaphragm as a fixed marker of position. The two arrangements exclude each other."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "Bohr's point is that the impossibility is not a defect of the apparatus but a feature of what 'measuring position' and 'measuring momentum' physically mean."
+            }
+          ]
+        },
+        {
+          "id": "two-slits",
+          "label": "The EPR case",
+          "left": [
+            "Now let two particles pass at once through two parallel slits in a movable diaphragm whose momentum is measured. Afterwards their separation and their total momentum are both known. Measuring the position of one particle then lets us predict the position of the other; measuring its momentum lets us predict the other's momentum. This is exactly the situation EPR describe."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Why both can be known",
+              "body": "For two particles on a line, $[x_1-x_2,\\,p_1+p_2]=[x_1,p_1]-[x_2,p_2]=i\\hbar-i\\hbar=0$. The separation and the total momentum can both be sharp, even though $x_1$ and $p_1$ cannot."
+            },
+            {
+              "type": "check",
+              "body": "After the pair leaves the diaphragm, you measure $p_1$. What do you know about particle 2, and what can you no longer find out about particle 1?",
+              "answer": "$p_2=P-p_1$ follows from the known total $P$. But your momentum measurement on particle 1 uncontrollably shifts its position, so you can no longer use particle 1's position to infer $x_2$. You must choose which prediction to make."
+            }
+          ]
+        },
+        {
+          "id": "ambiguity",
+          "label": "The ambiguity",
+          "left": [
+            "In such a case, Bohr grants, there is no question of a mechanical disturbance of the second particle. But the phrase 'without in any way disturbing a system' is ambiguous: the measurement on the first particle still influences the very conditions that define what kinds of prediction can be made about the second. Those conditions are an inherent part of the description of any phenomenon to which the words 'physical reality' can properly be applied, so the EPR argument does not show that quantum mechanics is incomplete."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "This is the crux, and its most quoted passage. Einstein was not persuaded; many readers have found it obscure. Bohr's claim is that 'reality' must be attached to whole experimental arrangements, not to objects in isolation."
+            },
+            {
+              "type": "forward",
+              "title": "How it was settled, in part",
+              "body": "Bell (1964) turned the dispute into an experiment: no local hidden-variable theory can match all the quantum correlations. Experiments from Aspect's (1982) to the loophole-free tests of 2015 side with quantum mechanics; the 2022 Nobel Prize honoured that work."
+            }
+          ]
+        },
+        {
+          "id": "relativity",
+          "label": "Closing",
+          "left": [
+            "Bohr closes by comparing the situation with relativity, where the description of phenomena depends essentially on the frame of reference, and argues that the renunciation of classical ideals in quantum theory is of the same rational kind."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Bohr often drew this analogy: just as simultaneity is defined only relative to a frame, he argued, 'position' and 'momentum' are defined only relative to a measuring arrangement."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "dirac-1930-electrons-protons",
+  "title": "A Theory of Electrons and Protons",
+  "textMode": "paraphrase",
+  "status": "complete",
+  "readerNote": "Original (US public domain): [https://doi.org/10.1098/rspa.1930.0013](https://doi.org/10.1098/rspa.1930.0013). A checked transcription will replace this paraphrase when one is made. Works published in 1930 entered the US public domain on 1 January 2026.",
+  "sections": [
+    {
+      "id": "holes",
+      "heading": "A theory of electrons and protons",
+      "intro": "Communicated by R. H. Fowler and received by the Royal Society on 6 December 1929.",
+      "blocks": [
+        {
+          "id": "difficulty",
+          "label": "The difficulty",
+          "left": [
+            "Dirac's relativistic wave equation for the electron has solutions with negative kinetic energy as well as positive. In classical theory one could simply discard them, since energy changes continuously and could never jump across the gap. In quantum theory it can: an electron could fall into a negative-energy state by emitting radiation."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "For a free particle $E=\\pm\\sqrt{p^2c^2+m^2c^4}$: the two branches are separated by a gap of $2mc^2\\approx1.02$ MeV."
+            },
+            {
+              "type": "context",
+              "body": "Dirac's 1928 equation (on this site) explained spin and the hydrogen fine structure; the negative energies were its embarrassment."
+            }
+          ]
+        },
+        {
+          "id": "cannot-ignore",
+          "label": "Intermediate states",
+          "left": [
+            "Nor can the negative-energy states be ignored in calculations: they appear as intermediate states, and leaving them out gives wrong answers, for instance for the scattering of light by electrons."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "Waller had shown that the low-frequency limit of the Klein–Nishina scattering formula, Thomson's classical result, comes out right only if the negative-energy states are kept as intermediate states."
+            }
+          ]
+        },
+        {
+          "id": "sea",
+          "label": "The sea",
+          "left": [
+            "Dirac's proposal: in the world as it is, nearly all the negative-energy states are already occupied, one electron in each, as the exclusion principle allows. Electrons of positive energy then have almost nowhere to fall. A uniform, infinite sea of occupied states is unobservable."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The exclusion principle, invented for atoms, here becomes a property of the vacuum. The vacuum is no longer empty; it is a filled state."
+            }
+          ]
+        },
+        {
+          "id": "holes",
+          "label": "Holes",
+          "left": [
+            "An unoccupied negative-energy state, a 'hole' in the sea, would show itself. It would behave like a particle with positive energy and positive charge, moving in an electromagnetic field as a positively charged particle would."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Why a hole is positive",
+              "body": "Removing an electron of charge $-e$, energy $-|E|$ and momentum $-\\mathbf p$ from the sea changes the totals by $+e$, $+|E|$ and $+\\mathbf p$. The hole carries the opposite of what was removed: positive charge, positive energy."
+            }
+          ]
+        },
+        {
+          "id": "protons",
+          "label": "Protons",
+          "left": [
+            "Dirac identifies the holes with protons, the only positively charged particles known, and hopes that the difference in mass will come out of the interaction between the electrons. An electron dropping into a hole would mean an electron and a proton annihilating, their energy going into radiation, at least two light quanta."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "Why must annihilation of an electron with a hole produce at least two photons when nothing else is nearby?",
+              "answer": "In the frame where the pair's total momentum is zero, a single photon would have to carry energy without momentum, which is impossible. Two photons going in opposite directions conserve both."
+            },
+            {
+              "type": "forward",
+              "title": "The hole is not a proton",
+              "body": "Oppenheimer (1930) pointed out that atoms would then annihilate in a fraction of a second, and Weyl showed the hole must have the electron's mass. In 1931 (in his monopole paper, on this site) Dirac called the hole an 'anti-electron'; Anderson found it in 1932 (on this site)."
+            }
+          ]
+        },
+        {
+          "id": "fields",
+          "label": "Fields",
+          "left": [
+            "To deal with the infinite charge of the sea, Dirac assumes that only departures from the uniform state of occupation produce electric fields."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "body": "The idea that the vacuum's 'normal' state is the zero of charge and energy, and that its distortions are physical, became vacuum polarization and charge renormalization in quantum electrodynamics. Hole theory was later replaced by quantum field theory, in which electrons and positrons enter symmetrically."
+            },
+            {
+              "type": "context",
+              "body": "The paper is short, but it contains the first prediction of antimatter, even though Dirac did not yet see it as one."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

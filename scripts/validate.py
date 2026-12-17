@@ -267,7 +267,14 @@ def validate_paper_file(meta: dict, path: Path, report: Report) -> int:
                         check_math(ann["body"], f"{awhere}.body", report)
                     if "title" in ann and not isinstance(ann["title"], str):
                         report.err(awhere, "title must be a string")
-                    extra = set(ann) - {"type", "title", "body"}
+                    if "answer" in ann:
+                        if ann.get("type") != "check":
+                            report.err(awhere, "answer is only allowed on 'check' annotations")
+                        elif not is_str(ann.get("answer")):
+                            report.err(awhere, "answer must be a non-empty string")
+                        else:
+                            check_math(ann["answer"], f"{awhere}.answer", report)
+                    extra = set(ann) - {"type", "title", "body", "answer"}
                     if extra:
                         report.warn(awhere, f"unexpected keys {sorted(extra)}")
             fig = block.get("figure")
@@ -300,6 +307,46 @@ def validate_paper_file(meta: dict, path: Path, report: Report) -> int:
     if status == "complete" and block_count and annotated / block_count < 0.6:
         report.warn(where, f"only {annotated}/{block_count} blocks have annotations for a 'complete' paper")
     return block_count
+
+
+NOTATION = CONTENT / "notation.json"
+
+
+def validate_notation(report: Report) -> None:
+    """content/notation.json: the units & notation guide (#/notation)."""
+    if not NOTATION.exists():
+        return
+    doc = load_json(NOTATION, report)
+    where = "notation.json"
+    if not isinstance(doc, dict):
+        report.err(where, "top level must be an object")
+        return
+    for key in ("title", "intro"):
+        if not is_str(doc.get(key)):
+            report.err(where, f"{key} must be a non-empty string")
+        else:
+            check_math(doc[key], f"{where} {key}", report)
+    topics = doc.get("topics")
+    if not isinstance(topics, list) or not topics:
+        report.err(where, "topics must be a non-empty array")
+        return
+    seen = set()
+    for i, t in enumerate(topics):
+        twhere = f"{where} topics[{i}]"
+        if not isinstance(t, dict):
+            report.err(twhere, "topic must be an object")
+            continue
+        tid = t.get("id")
+        if not is_str(tid) or not KEBAB.match(tid):
+            report.err(twhere, "id must be kebab-case")
+        elif tid in seen:
+            report.err(twhere, f"duplicate id {tid}")
+        seen.add(tid)
+        for key in ("heading", "body"):
+            if not is_str(t.get(key)):
+                report.err(twhere, f"{key} must be a non-empty string")
+            else:
+                check_math(t[key], f"{twhere}.{key}", report)
 
 
 def main(argv: list[str]) -> int:
@@ -453,6 +500,8 @@ def main(argv: list[str]) -> int:
         for path in sorted(PAPERS_DIR.glob("*.json")):
             if path.stem not in ids:
                 report.err(str(path.relative_to(ROOT)), "paper file is not listed in papers.json")
+
+    validate_notation(report)
 
     if not report.errors:
         print(f"OK {INDEX.relative_to(ROOT)}")

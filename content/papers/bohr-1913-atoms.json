@@ -297,7 +297,12 @@
               "type": "forward",
               "body": "Lyman series was confirmed in the vacuum UV soon after; Brackett/Pfund come from $\\tau_2=4,5$."
             }
-          ]
+          ],
+          "figure": {
+            "src": "figures/bohr-1913-fig1.svg",
+            "alt": "Energy-level diagram for hydrogen with levels n = 1 to 6 and the ionization limit, E = −13.6 eV/n². Arrows down to n = 1 form the ultraviolet Lyman series, arrows to n = 2 the visible Balmer series with Hα 656, Hβ 486, Hγ 434 and Hδ 410 nm, and arrows to n = 3 the infrared Paschen series.",
+            "caption": "Bohr's levels in modern units (E = −13.6 eV/n²) and the series they generate: jumps ending on τ₂ = 1, 2 and 3 give the Lyman, Balmer and Paschen series. In 1913 only the Balmer and Paschen series were known; Bohr expected a τ₂ = 1 series in the extreme ultraviolet, which Lyman identified in 1914. Drawn for this site."
+          }
         },
         {
           "id": "s2-4",

@@ -85,7 +85,7 @@ self.addEventListener("fetch", (event) => {
 
   if (request.mode === "navigate") {
     event.respondWith(networkFirst(request, SHELL_CACHE, "./index.html"));
-  } else if (path === "content/papers.json" || path.startsWith("content/papers/")) {
+  } else if (path === "content/papers.json" || path === "content/notation.json" || path.startsWith("content/papers/")) {
     event.respondWith(networkFirst(request, CONTENT_CACHE));
   } else if (path.startsWith("content/figures/") || path.startsWith("assets/vendor/katex/fonts/")) {
     event.respondWith(staleWhileRevalidate(event, CONTENT_CACHE));

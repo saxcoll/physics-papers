@@ -1,0 +1,93 @@
+{
+  "id": "neddermeyer-anderson-1937-mesotron",
+  "title": "Note on the Nature of Cosmic-Ray Particles",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original: [https://doi.org/10.1103/PhysRev.51.884](https://doi.org/10.1103/PhysRev.51.884).",
+  "missing": "The track-by-track data and the authors' discussion of possible alternative explanations are summarized, not reproduced.",
+  "sections": [
+    {
+      "id": "note",
+      "heading": "Note on the nature of cosmic-ray particles",
+      "intro": "A short letter in the Physical Review, received 30 March 1937 and published 15 May, from Caltech.",
+      "blocks": [
+        {
+          "id": "earlier",
+          "label": "¶1",
+          "left": [
+            "Earlier measurements of the energy lost by particles in cosmic-ray showers showed a loss proportional to the incident energy, in approximate agreement with the quantum theory of radiation by fast electrons, up to about 400 MeV."
+          ],
+          "right": [
+            {
+              "type": "notation",
+              "body": "Radiative loss (bremsstrahlung) for an electron: $\\mathrm dE/\\mathrm dx\\approx-E/X_0$, so a fixed fraction of the energy goes per radiation length $X_0$ (about 3 mm in platinum, 0.5 cm in lead). Heavier particles radiate far less, by $(m_e/m)^2$."
+            },
+            {
+              "type": "context",
+              "body": "Anderson had discovered the positron with a cloud chamber in 1932 (on this site); Neddermeyer was his student and collaborator."
+            }
+          ]
+        },
+        {
+          "id": "plate",
+          "label": "¶2",
+          "left": [
+            "In new cloud-chamber photographs taken in a magnetic field, the particles cross a platinum plate 1 cm thick, so their momentum can be measured from the curvature above and below it. Two kinds appear. Shower particles lose a large fraction of their energy in the plate, as electrons should. Others, of the same curvature, lose only a little."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "From track to momentum",
+              "body": "Curvature gives momentum: $p=eB\\rho$, or $p\\,[\\mathrm{MeV}/c]=300\\,B[\\mathrm T]\\,\\rho[\\mathrm m]$. Comparing $\\rho$ above and below the plate gives the energy lost in it."
+            }
+          ]
+        },
+        {
+          "id": "not-electrons",
+          "label": "¶3",
+          "left": [
+            "The penetrating particles cannot be electrons. At the same energy, electrons in the same plate lose far more, so the difference is not a failure of radiation theory at high energies but a difference between the particles."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The logic is clean because both groups are seen in the same chamber at the same momenta: whatever is true of the theory is true of both, so different losses mean different particles."
+            }
+          ]
+        },
+        {
+          "id": "not-protons",
+          "label": "¶4",
+          "left": [
+            "Nor can they be protons. At these momenta a proton would ionize much more heavily than the tracks show, and some of the penetrating particles are negative."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "A particle of momentum 300 MeV/c leaves a lightly ionizing track. Why does that argue against a proton?",
+              "answer": "For a proton ($mc^2=938$ MeV) $p=300$ MeV/c means $\\beta\\approx0.30$, and ionization rises roughly as $1/\\beta^2$, about ten times minimum: a thick track. A particle of about 100 MeV/c² at the same momentum has $\\beta\\approx0.95$ and ionizes near minimum, like an electron."
+            }
+          ]
+        },
+        {
+          "id": "conclusion",
+          "label": "Conclusion",
+          "left": [
+            "The authors conclude that there exist particles of unit charge, both positive and negative, with a mass greater than that of a free electron and much smaller than that of a proton."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "What the particle was",
+              "body": "Street and Stevenson reported the same that year; Nishina's group measured a mass of about 180 electron masses. The 'mesotron' was taken for Yukawa's nuclear-force particle (on this site) until Conversi, Pancini and Piccioni showed in 1947 that it hardly interacts with nuclei. It is the muon, a heavy electron, 207 times the electron's mass; Yukawa's particle, the pion, was found the same year."
+            },
+            {
+              "type": "forward",
+              "body": "I. I. Rabi's reaction to the muon, 'Who ordered that?', sums up why it mattered: nothing in the theory needed it. It is still one of the puzzles of the generations of matter."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

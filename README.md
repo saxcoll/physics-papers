@@ -4,7 +4,7 @@ A static, side-by-side annotated reader for landmark physics papers (roughly 186
 
 No login. No server. No build step. Progress, notes, and highlights stay in this browser.
 
-The catalog currently holds **74** papers across nine curated paths (relativity, quantum, nucleus, thermodynamics, radiation/radioactivity, atomic structure, cosmology, QFT origins, and low-temperature condensed matter).
+The catalog currently holds **92** papers across twelve curated paths (relativity, quantum, nucleus, thermodynamics, radiation/radioactivity, atomic structure, cosmology, QFT origins, low-temperature condensed matter, the expanding universe, stars and collapse, and what quantum mechanics means). Twelve papers carry figures drawn for the site from their own data or formulas (`content/figures/`).
 
 ## Run locally
 
@@ -31,6 +31,8 @@ assets/favicon.svg
 assets/vendor/katex/       KaTeX for offline math
 content/papers.json        index: papers, paths, licenses
 content/papers/<id>.json   side-by-side body per paper
+content/figures/           SVG figures drawn for the site (data or formulas from the papers)
+content/notation.json      units & notation guide (#/notation)
 content/_incoming/         optional patch files for catalog merges
 content/schema.md          data model
 scripts/validate.py        content validator

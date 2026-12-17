@@ -1,0 +1,89 @@
+{
+  "id": "rutherford-1919-nitrogen",
+  "title": "Collision of α Particles with Light Atoms. IV. An Anomalous Effect in Nitrogen",
+  "textMode": "paraphrase",
+  "status": "partial",
+  "readerNote": "Original (US public domain): [https://web.lemoyne.edu/GIUNTA/RUTHERFORD.HTML](https://web.lemoyne.edu/GIUNTA/RUTHERFORD.HTML). A checked transcription will replace this paraphrase when one is made. The conclusion in quotation marks is Rutherford's own sentence (public domain).",
+  "missing": "The apparatus, absorption measurements and the comparisons in detail are summarized, not reproduced.",
+  "sections": [
+    {
+      "id": "nitrogen",
+      "heading": "An anomalous effect in nitrogen",
+      "intro": "The fourth of four papers on α-particle collisions with light atoms, published together in the Philosophical Magazine in June 1919.",
+      "blocks": [
+        {
+          "id": "background",
+          "label": "Earlier papers",
+          "left": [
+            "Swift α particles passing through hydrogen set hydrogen nuclei moving fast enough to travel several times farther than the α particles themselves; these 'H atoms' make faint scintillations well beyond the α range. In nitrogen and oxygen the struck atoms recoil only short distances."
+          ],
+          "right": [
+            {
+              "type": "derivation",
+              "title": "Why H atoms go far",
+              "body": "Head-on collision of mass $4m$ with mass $m$ at rest: the light particle leaves with $\\tfrac{2\\cdot4}{4+1}=1.6$ times the α speed. With the range–speed relations of the time, that made its range about four times the α range."
+            }
+          ]
+        },
+        {
+          "id": "anomaly",
+          "label": "The anomaly",
+          "left": [
+            "With dry air in the apparatus, scintillations appear beyond the range of the α particles and of the recoiling nitrogen and oxygen atoms, at about the range of H atoms. They do not appear with oxygen or carbon dioxide. They must come from nitrogen or from some other constituent of air."
+          ],
+          "right": [
+            {
+              "type": "why",
+              "body": "The control gases do the work: oxygen and CO₂ have similar stopping power but give no long-range particles, so the effect belongs to the nitrogen."
+            }
+          ]
+        },
+        {
+          "id": "pure-nitrogen",
+          "label": "Pure nitrogen",
+          "left": [
+            "With carefully dried pure nitrogen the number of long-range scintillations is greater than with air, by a ratio of about 1.25, the value to be expected if they come from the nitrogen."
+          ],
+          "right": [
+            {
+              "type": "check",
+              "body": "Why exactly 1.25?",
+              "answer": "Air is about four-fifths nitrogen, so at the same pressure pure nitrogen has $1/0.8=1.25$ times as many nitrogen nuclei in the α particles' path."
+            }
+          ]
+        },
+        {
+          "id": "identity",
+          "label": "What the particles are",
+          "left": [
+            "The long-range particles carry a positive charge, are deflected by a magnetic field, and have about the same range and energy as the H atoms set moving by α particles in hydrogen. Rutherford identifies them as hydrogen nuclei."
+          ],
+          "right": [
+            {
+              "type": "context",
+              "body": "The magnetic test in 1919 was rough; Rutherford and Chadwick's later work confirmed the identification and found the same effect in several other light elements."
+            }
+          ]
+        },
+        {
+          "id": "conclusion",
+          "label": "Conclusion",
+          "left": [
+            "Rutherford's conclusion: \"the nitrogen atom is disintegrated under the intense forces developed in a close collision with a swift α particle, and that the hydrogen atom which is liberated formed a constituent part of the nitrogen nucleus.\" With projectiles of still greater energy, he suggests, the nuclei of many light atoms might be broken up."
+          ],
+          "right": [
+            {
+              "type": "forward",
+              "title": "The reaction",
+              "body": "Blackett's cloud-chamber photographs (1925) showed what happens: the α particle is absorbed, a proton flies off, and oxygen-17 remains, $^{14}\\mathrm N+\\alpha\\to{}^{17}\\mathrm O+p$. Rutherford proposed the name 'proton' in 1920."
+            },
+            {
+              "type": "forward",
+              "body": "Cockcroft and Walton (1932, on this site) supplied the 'projectiles of greater energy' from an accelerator."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
